@@ -72,6 +72,11 @@
       "sha256": "773130cda8596648f5513191847d33091e0934805956d001140802274d6d50bb"
     },
     {
+      "path": "imagenes/Ascend to Zero.webp",
+      "size": 49956,
+      "sha256": "cd240029ebdfec45a456ceb3a296b0d7e4cc76c0b5c857d878621ec95b2ccea0"
+    },
+    {
       "path": "imagenes/Ashes of the Singularity II.webp",
       "size": 27518,
       "sha256": "4b2d082a9da5ebdbda237bc0b62061539694df56ee1f64f90c3920fc049bfdd0"
@@ -407,6 +412,11 @@
       "sha256": "6e69165670c2f1e8af03f06b0f16c6a96b4eb72818344da29a21bfeb10e7a787"
     },
     {
+      "path": "imagenes/Deadly Days Roadtrip.webp",
+      "size": 69626,
+      "sha256": "adea3a09f24cea49c079db4285bf09e12265eb2013a12d4e259fc02e25574ea4"
+    },
+    {
       "path": "imagenes/Death Stranding 2 On The Beach Digital Deluxe Edition.webp",
       "size": 46460,
       "sha256": "616c4047fd2ae40f0f915074dee498ad225fcfe25dc912b37d57bcec8c35ae6e"
@@ -535,6 +545,11 @@
       "path": "imagenes/Elden Ring.webp",
       "size": 9244,
       "sha256": "ccdc90a5f4d5944a14e28fad5d2e016fb583e545930fec4500ae86244bc97b17"
+    },
+    {
+      "path": "imagenes/Enotria The Last Song.webp",
+      "size": 50854,
+      "sha256": "17b41c767f36c6be1cb15985a91970108ed9f0a8e1bf70e1f33b01f55dd43b78"
     },
     {
       "path": "imagenes/Enslaved Odyssey To The West Premium Edition.webp",
@@ -730,6 +745,11 @@
       "path": "imagenes/Graveyard Keeper.webp",
       "size": 52962,
       "sha256": "3798ed1828b09ee998d5c146444d447b452894ec1f5db4f6ada432630f6fac6b"
+    },
+    {
+      "path": "imagenes/Grime II.webp",
+      "size": 58514,
+      "sha256": "6962bc7b8eca4be75bea4564c60af3546a04493a2dbd867899fdb4fa2edad3f5"
     },
     {
       "path": "imagenes/Ground Branch.webp",
@@ -1220,6 +1240,11 @@
       "path": "imagenes/Replaced Supporter Edition.webp",
       "size": 55458,
       "sha256": "b76aa1aa6f249435ed0afc5b8a48667af0710b5849062d4824e9d3496bef5e26"
+    },
+    {
+      "path": "imagenes/Reshine.webp",
+      "size": 28880,
+      "sha256": "bbfec9a8dfe6379295d2cfe19a834bf93fbf36cb4635d34d05b090c08daf41f2"
     },
     {
       "path": "imagenes/Resident Evil 2 Deluxe Edition.webp",
@@ -1732,6 +1757,11 @@
       "sha256": "16cd3ec6c4c954aeadf2270c4a296f4f3e185bea2d0141222f40b9d3d847b3d5"
     },
     {
+      "path": "imagenes/We Are Football 2027.webp",
+      "size": 21266,
+      "sha256": "bb6019983408d62addfd3bf8eeeb472f90f71ff5e3298d4c56963f00d40805ef"
+    },
+    {
       "path": "imagenes/Wicked Seed.webp",
       "size": 14916,
       "sha256": "a2d87d05dbe340f1d854f13fc5d052debdefac656f4a9d89a93af7c9814755ea"
@@ -2210,6 +2240,36 @@
       "path": "capturas/Armored Core VI Fires Of Rubicon Deluxe Edition/6.webp",
       "size": 20886,
       "sha256": "932a57da32cce4224d6ed0f70d1cc222a485c061a5778a2e7e9c8e2718a64ed2"
+    },
+    {
+      "path": "capturas/Ascend to Zero/1.webp",
+      "size": 40024,
+      "sha256": "ee02225096ef6c9bd93a90b817ac9c3acedacda1df4e5f2ba5255c2c22a400b1"
+    },
+    {
+      "path": "capturas/Ascend to Zero/2.webp",
+      "size": 34528,
+      "sha256": "5fe7439893240e2db2eed71ce8b89de910dc1cf462857e81cdb834f3e0e15137"
+    },
+    {
+      "path": "capturas/Ascend to Zero/3.webp",
+      "size": 13314,
+      "sha256": "e796d80b61ca959c0cdd46a1765e7a2a656a44bc7d89cafa2f0e1b9ad791edda"
+    },
+    {
+      "path": "capturas/Ascend to Zero/4.webp",
+      "size": 38618,
+      "sha256": "c8ddd682db144431b479fedb4de169b5094e9439dfc7c27a9a46d2915351a989"
+    },
+    {
+      "path": "capturas/Ascend to Zero/5.webp",
+      "size": 30002,
+      "sha256": "9cde74cac5f21495dd2d2f18cb26d912f29e9e67ecac2ca08c37d4bfc0bac526"
+    },
+    {
+      "path": "capturas/Ascend to Zero/6.webp",
+      "size": 20998,
+      "sha256": "d35627d4ef254cd087df50e7215d9790031dc4db8abc9385ff24c6e1fd95334e"
     },
     {
       "path": "capturas/Ashes of the Singularity II/1.webp",
@@ -4232,6 +4292,46 @@
       "sha256": "12018cc3eef754f91fa818e52f4157ffff62677dcd571d3f048283d803ea173a"
     },
     {
+      "path": "capturas/Deadly Days Roadtrip/1.webp",
+      "size": 35842,
+      "sha256": "62b3834e9d50b8bfafba03b40e16039f8d006a2c4d171ff79129d29bf0f37c71"
+    },
+    {
+      "path": "capturas/Deadly Days Roadtrip/2.webp",
+      "size": 16818,
+      "sha256": "fae61b0e8af56a0c3ef1acc7a84fc3d5e5a5abf8de5dcb38eccfcb26024b563f"
+    },
+    {
+      "path": "capturas/Deadly Days Roadtrip/3.webp",
+      "size": 43982,
+      "sha256": "7a495deacb0f5e094c2f06a98b94f39aa280da9c42e6244f86f348944cf0a3ed"
+    },
+    {
+      "path": "capturas/Deadly Days Roadtrip/4.webp",
+      "size": 28154,
+      "sha256": "a8a0763efb72da9da0d3febf059e03e257ebe440ab8c65486ab888e395dd62f4"
+    },
+    {
+      "path": "capturas/Deadly Days Roadtrip/5.webp",
+      "size": 39316,
+      "sha256": "09a4950586151e876a8a27566770382195fd77666c0e0fb48e5c5acb5b818744"
+    },
+    {
+      "path": "capturas/Deadly Days Roadtrip/6.webp",
+      "size": 28840,
+      "sha256": "5982a18a607ea3b2c226055120847abc83c02afd8df4749a25b3a02e660bcb96"
+    },
+    {
+      "path": "capturas/Deadly Days Roadtrip/7.webp",
+      "size": 24212,
+      "sha256": "4144e7f44c9f2d565fa47979dab1ddec79fc7ebd63f9e19bfe3fb386605bddd4"
+    },
+    {
+      "path": "capturas/Deadly Days Roadtrip/8.webp",
+      "size": 53058,
+      "sha256": "60d85eb3a1c22baba4f76c1f73d32a5e50fe497cc79f86ac6d8d491627fe74e1"
+    },
+    {
       "path": "capturas/Death Stranding 2 On The Beach Digital Deluxe Edition/1.webp",
       "size": 15810,
       "sha256": "144d61e66fe53eeb43b42b55dba5309e914f3699c347b3228caeca99e92509da"
@@ -5010,6 +5110,36 @@
       "path": "capturas/Elden Ring Shadow of the Erdtree Deluxe Edition/6.webp",
       "size": 14362,
       "sha256": "047218a38d56bceb65aa36d85d27c5392008af8e33e8a463e7c45ec40a261636"
+    },
+    {
+      "path": "capturas/Enotria The Last Song/1.webp",
+      "size": 30822,
+      "sha256": "675db443ae68f9b4f28ec4fb58ca4a5e50a9474b55131fb4e9e339929b2cbd68"
+    },
+    {
+      "path": "capturas/Enotria The Last Song/2.webp",
+      "size": 17002,
+      "sha256": "6a9823d9504c10a322bbfff6c3e3d2695565c4b616a573fdf916d102e4af7628"
+    },
+    {
+      "path": "capturas/Enotria The Last Song/3.webp",
+      "size": 12690,
+      "sha256": "f6b402782ae84b5207dde75c9a1d66871b65ef29c832601599334d7e85af3566"
+    },
+    {
+      "path": "capturas/Enotria The Last Song/4.webp",
+      "size": 18636,
+      "sha256": "98da73aa371c82c14575d2318433d9958b97e975987e66633b84a14a7724cb73"
+    },
+    {
+      "path": "capturas/Enotria The Last Song/5.webp",
+      "size": 12748,
+      "sha256": "9fe9d3e18cde69be10a9364f3d7617c8f06ab11d91adf3dbc5e21193503bbfa4"
+    },
+    {
+      "path": "capturas/Enotria The Last Song/6.webp",
+      "size": 29784,
+      "sha256": "6e3c87810e03e330842a2bc6a38d0a4295c0c3da6692da610b7b8b49e0659351"
     },
     {
       "path": "capturas/Enslaved Odyssey To The West Premium Edition/1.webp",
@@ -6180,6 +6310,36 @@
       "path": "capturas/Graveyard Keeper 2/6.webp",
       "size": 28280,
       "sha256": "654270be6d3ac190dcd463abd5908334c1390511d1ad9ba2043832292591bb3e"
+    },
+    {
+      "path": "capturas/Grime II/1.webp",
+      "size": 16038,
+      "sha256": "2c7a982d7091ca5d9a61b5c22a3234606fc4c245aa49d2262d01711bed59b930"
+    },
+    {
+      "path": "capturas/Grime II/2.webp",
+      "size": 15608,
+      "sha256": "211622ec87b37f0b6adf4a65ad7452d81b2948b50b2f4919b0adf15b52f6f2c2"
+    },
+    {
+      "path": "capturas/Grime II/3.webp",
+      "size": 15200,
+      "sha256": "0311fd12e597ef10f01db215007ad8fbd757097216fcb566ad5433107532f40b"
+    },
+    {
+      "path": "capturas/Grime II/4.webp",
+      "size": 20700,
+      "sha256": "9aba146a08f564b99fef02547348f1a8181271f35888c0b1f3b46fcf3cfac56f"
+    },
+    {
+      "path": "capturas/Grime II/5.webp",
+      "size": 12488,
+      "sha256": "4f5fe7f2e57b15db582069886b99915e6699d3bad8901ec3375c103c8bae67d0"
+    },
+    {
+      "path": "capturas/Grime II/6.webp",
+      "size": 11980,
+      "sha256": "acd6687935bce4471db037bd47ae26ba4d13f76be9ccdf049fa4e94585e3e0b3"
     },
     {
       "path": "capturas/Ground Branch/1.webp",
@@ -9100,6 +9260,36 @@
       "path": "capturas/Replaced Supporter Edition/6.webp",
       "size": 27310,
       "sha256": "7b69401629bddd33313fd87a48cedfee9938b11c05cc170272028b7fb6ed9f39"
+    },
+    {
+      "path": "capturas/Reshine/1.webp",
+      "size": 18358,
+      "sha256": "3b9eece9a105683ffd3d3cb0e98f766556d271304b83777c0308f34a7f4888e5"
+    },
+    {
+      "path": "capturas/Reshine/2.webp",
+      "size": 33890,
+      "sha256": "84e4c57d352bc07af0492830ea8c65433dc0aa6e90414b19d4d8b763b5695835"
+    },
+    {
+      "path": "capturas/Reshine/3.webp",
+      "size": 24878,
+      "sha256": "f8f8268defd3d33c875691632024baf00dcf87c2b13fbebc645431613123dd6f"
+    },
+    {
+      "path": "capturas/Reshine/4.webp",
+      "size": 28146,
+      "sha256": "01f98d56d9a70c1806c6ca5c0f3f99d047d7de7ed03a919dac0beda93a518ea3"
+    },
+    {
+      "path": "capturas/Reshine/5.webp",
+      "size": 32410,
+      "sha256": "a50430d8deee85fc360860324656dc5949dde4943c5e2c867f0146f28e41abf8"
+    },
+    {
+      "path": "capturas/Reshine/6.webp",
+      "size": 29682,
+      "sha256": "123bde0283af8255091d6254991df1757a71ffaf31ecd092682995e9abc9c6fe"
     },
     {
       "path": "capturas/Resident Evil 2 Deluxe Edition/1.webp",
@@ -12142,6 +12332,46 @@
       "sha256": "08c3a8043eebdc9396b9f0bb675ae762d872f6080a151f4da53887f6aebc871b"
     },
     {
+      "path": "capturas/We Are Football 2027/1.webp",
+      "size": 37192,
+      "sha256": "fea81dd85b583aac1228687ce28500941b274034226e51fc87689902dc6b5852"
+    },
+    {
+      "path": "capturas/We Are Football 2027/2.webp",
+      "size": 23254,
+      "sha256": "adbf08613b49265bc90c7f58ab83ec5af9fe681e36f7e35140e916cfbb63f599"
+    },
+    {
+      "path": "capturas/We Are Football 2027/3.webp",
+      "size": 16524,
+      "sha256": "d63b212081ed9415f73cf4d9c7d027249f3d3c862b343e27ae51f7ea7ed51980"
+    },
+    {
+      "path": "capturas/We Are Football 2027/4.webp",
+      "size": 9142,
+      "sha256": "da41a41dca59c273e9f08cf262cacceca916ced11f0dc31219e6af021130cc21"
+    },
+    {
+      "path": "capturas/We Are Football 2027/5.webp",
+      "size": 17974,
+      "sha256": "cd0e59f062c990a837a57f34b8bc7077280a5d309742e10955a3705d8a010db5"
+    },
+    {
+      "path": "capturas/We Are Football 2027/6.webp",
+      "size": 17784,
+      "sha256": "2c97dff4c641c6d144a68ef530b0b736edd0cf989d92e3ccb86b25a860a7cc56"
+    },
+    {
+      "path": "capturas/We Are Football 2027/7.webp",
+      "size": 12112,
+      "sha256": "ad3db9c1caa941a1b4ba1218796ecf816d2253e53512e80adbc769396d6f784b"
+    },
+    {
+      "path": "capturas/We Are Football 2027/8.webp",
+      "size": 12566,
+      "sha256": "e26c760595139780a0061f516bcf2ff6a622f7edf15a3f51d48f0620c4790ba2"
+    },
+    {
       "path": "capturas/Wicked Seed/1.webp",
       "size": 14326,
       "sha256": "70aa960fd5a8d3af68ebee03cb92bf56c3117f3816bcb7331f785f1347b36895"
@@ -12592,6 +12822,11 @@
       "sha256": "5f8b4f8bbab8b4b9f6b506df8fca389199fb8229b7a317a232f37163f162d9ff"
     },
     {
+      "path": "sinopsis/Ascend to Zero.txt",
+      "size": 634,
+      "sha256": "5f68111166875b8d1c09faa4a1499e8c4c673a77908dc987e7270f6a59c40f9f"
+    },
+    {
       "path": "sinopsis/Ashes of the Singularity II.txt",
       "size": 868,
       "sha256": "d4fa26b046e077e893cda914aac296026b61b74183f8bab27e5b338996ec18c1"
@@ -12932,6 +13167,11 @@
       "sha256": "9f5422b905f328c892c2a8bd79db5c4ee9ecf6ca7550b9788aee8b22deb52dce"
     },
     {
+      "path": "sinopsis/Deadly Days Roadtrip.txt",
+      "size": 851,
+      "sha256": "0ad9abeb844df2131e46271d0ed15cb803a296db8f4b9c5b4bb61137844c4852"
+    },
+    {
       "path": "sinopsis/Death Stranding 2 On The Beach Digital Deluxe Edition.txt",
       "size": 944,
       "sha256": "bdb083c2fd508d2cf3d814df504c87d4449edfdcf3e233ca0420db594517bd8e"
@@ -13060,6 +13300,11 @@
       "path": "sinopsis/Elden Ring.txt",
       "size": 927,
       "sha256": "292b1e71a61fc1543958eeb4a8a84f689fa27370150286e98ab139638122660d"
+    },
+    {
+      "path": "sinopsis/Enotria The Last Song.txt",
+      "size": 503,
+      "sha256": "8ab86c8726ab7f41cb1429e2b4b37256b6d4db1ec145baa2f0de4adc9d93cd56"
     },
     {
       "path": "sinopsis/Enslaved Odyssey To The West Premium Edition.txt",
@@ -13255,6 +13500,11 @@
       "path": "sinopsis/Graveyard Keeper.txt",
       "size": 1258,
       "sha256": "cf111c611792d3ff4096df87652550357d0e3fc7e2b1b7559ea5f5e7a1f6e98d"
+    },
+    {
+      "path": "sinopsis/Grime II.txt",
+      "size": 820,
+      "sha256": "917ec1172e57b1c8133f6b002f58eabfdb886e57e7856d840137ba2f9b426ede"
     },
     {
       "path": "sinopsis/Ground Branch.txt",
@@ -13745,6 +13995,11 @@
       "path": "sinopsis/Replaced Supporter Edition.txt",
       "size": 476,
       "sha256": "db58f201b0cb279afe05c87068b1f9e4d5cd8448446dc3cc6d134eda62b27ad6"
+    },
+    {
+      "path": "sinopsis/Reshine.txt",
+      "size": 1103,
+      "sha256": "4572315dc61377d031c78e3c1058dae3ff7f428bc0a5d66136a9b0cadc66365a"
     },
     {
       "path": "sinopsis/Resident Evil 2 Deluxe Edition.txt",
@@ -14257,6 +14512,11 @@
       "sha256": "eaa0c3ae20be5de2c4e1bbd8a8282a8d95d6ab211050461c4dbd92ba1c4a92c7"
     },
     {
+      "path": "sinopsis/We Are Football 2027.txt",
+      "size": 1128,
+      "sha256": "b4fbfbc735633d3c3f759077370ea7a8dd866ad9f9b63609d360198c1530aea5"
+    },
+    {
       "path": "sinopsis/Wicked Seed.txt",
       "size": 260,
       "sha256": "61e22a81fa8495d67bf03bae98b679071f61f1e27535180eda2516e1cd88664f"
@@ -14390,6 +14650,11 @@
       "path": "datos/Armored Core VI Fires Of Rubicon Deluxe Edition.txt",
       "size": 247,
       "sha256": "6f1eb175a4833e68a9d71d3862afaccd4ea8e8623ae18d911b3fb6e0a9c4c82c"
+    },
+    {
+      "path": "datos/Ascend to Zero.txt",
+      "size": 219,
+      "sha256": "f16d0882bb4cb509f19bbb8f8629d9bf389a23122164d880a5f8485f5b780ee5"
     },
     {
       "path": "datos/Ashes of the Singularity II.txt",
@@ -14737,6 +15002,11 @@
       "sha256": "67448b1bd57c4e32c6e85d47813b15188b7febeecd5da77a77e191259eb6df89"
     },
     {
+      "path": "datos/Deadly Days Roadtrip.txt",
+      "size": 217,
+      "sha256": "8f71e4e3a7cc1e51c51a3358335511fedcb065d29c0c122d633260e3d1287608"
+    },
+    {
       "path": "datos/Death Stranding 2 On The Beach Digital Deluxe Edition.txt",
       "size": 193,
       "sha256": "85294fe93d12ea73971bafee002c3690b53e76ce867496ff9fbfdc940c395ce6"
@@ -14865,6 +15135,11 @@
       "path": "datos/Elden Ring.txt",
       "size": 223,
       "sha256": "5be8cd7d298a5cced2656dcbe705af14902a4ab9000addd4d29be5e1a1dbfb17"
+    },
+    {
+      "path": "datos/Enotria The Last Song.txt",
+      "size": 224,
+      "sha256": "78e0909591781a9f3a8d2241e284f75bcc6930233977255d3f635d4416c89ab3"
     },
     {
       "path": "datos/Enslaved Odyssey To The West Premium Edition.txt",
@@ -15060,6 +15335,11 @@
       "path": "datos/Graveyard Keeper.txt",
       "size": 192,
       "sha256": "de437ed436d8344582b0cba41723dedf0d746904e7d32ac6ceb85b1c2794375e"
+    },
+    {
+      "path": "datos/Grime II.txt",
+      "size": 205,
+      "sha256": "735205c5d2b7398c966fc346b54aaa64a11f0fa94b398ac17597f6d97fe346ed"
     },
     {
       "path": "datos/Ground Branch.txt",
@@ -15550,6 +15830,11 @@
       "path": "datos/Replaced Supporter Edition.txt",
       "size": 216,
       "sha256": "bceaccb90929a0d100ff36434e78ddbbe2ed7d218a73ea66656bd42adeeeba74"
+    },
+    {
+      "path": "datos/Reshine.txt",
+      "size": 209,
+      "sha256": "e04e0c0941d9dabcfdd519e1de2d0a474663f38631107b697d01574ffe637bfd"
     },
     {
       "path": "datos/Resident Evil 2 Deluxe Edition.txt",
@@ -16060,6 +16345,11 @@
       "path": "datos/Watch Dogs.txt",
       "size": 209,
       "sha256": "8e1078f8f731caee6074a82de7097c51b4d352bc3b47a75a0f6d521620a3a683"
+    },
+    {
+      "path": "datos/We Are Football 2027.txt",
+      "size": 225,
+      "sha256": "65ec51783ee6e8a1c0c43aadb64cb7e0f7fc883f0bc10e6cab91c92f1a3cfaae"
     },
     {
       "path": "datos/Wicked Seed.txt",

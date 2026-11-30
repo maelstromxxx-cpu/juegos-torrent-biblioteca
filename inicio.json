@@ -1,11 +1,11 @@
 {
   "version": 1,
   "destacado": {
-    "juego": "Crysis Remastered",
+    "juego": "Crysis 2 Remastered",
     "texto": "Volvé a vivir la experiencia del icónico FPS que llevó el realismo y la libertad a otro nivel."
   },
   "recomendado": {
-    "juego": "Singularity",
-    "texto": "Un shooter de ciencia ficción con una historia atrapante y un manejo del tiempo como eje central."
+    "juego": "BioShock Infinite",
+    "texto": "Si no jugaste esta obra maestra retirate nomas capo."
   }
 }

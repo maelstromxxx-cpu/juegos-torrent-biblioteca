@@ -1432,6 +1432,21 @@
       "sha256": "4e351c823fb4ab0facdabb9a43515c67cfcb65ff9870fbacc14b7e370d99d4b9"
     },
     {
+      "path": "imagenes/Sniper Ghost Warrior 3.webp",
+      "size": 105274,
+      "sha256": "03ea3c6c326995d49b94f1e77cee8e9c509827cc1e2c2f9fc56187053f935415"
+    },
+    {
+      "path": "imagenes/Sniper Ghost Warrior Contracts 2 Deluxe Arsenal Edition.webp",
+      "size": 57456,
+      "sha256": "5aa89f70453d602ad4cd249f952565cdeac932029af9ceb94fc67f1c2afb22e1"
+    },
+    {
+      "path": "imagenes/Sniper Ghost Warrior Contracts.webp",
+      "size": 76040,
+      "sha256": "c258e5f7c14bdd550cc72cb843d93f2e9c6d10ab22eb0efee705ecac07c7fb96"
+    },
+    {
       "path": "imagenes/Solo Leveling Arise Overdrive.webp",
       "size": 23446,
       "sha256": "7c2bbb7dd99bae52419a42d2cf8bd189213d0a2e6f9d68284e90ef7165f73d07"
@@ -10457,6 +10472,126 @@
       "sha256": "087a55357e183be407ef23d28ccdf2620c91cabe117a15456faf2146c2cb9301"
     },
     {
+      "path": "capturas/Sniper Ghost Warrior 3/1.webp",
+      "size": 9616,
+      "sha256": "5016d30d3fa5e9cc18974916bbd7c223ff8b636b8630a4f43d39ec44d9e562ef"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior 3/2.webp",
+      "size": 29586,
+      "sha256": "0c4b98cc638db7fec821a807b7d1717bde2e996bc7a7171ab539b1900bc7030f"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior 3/3.webp",
+      "size": 27646,
+      "sha256": "d359781c039ec8b191c61ea4e8eccc32fe81b4e0f3283f490e393ff727426385"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior 3/4.webp",
+      "size": 18578,
+      "sha256": "cf6efd710aba91c992ee2137cd8d4c3db5958d2f7e16a61c76806d1a84bcd552"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior 3/5.webp",
+      "size": 16718,
+      "sha256": "0b9cf586e65826f4cb4d5591ed9ecbcde41a21f1eaa10f109b88256bfdc437a4"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior 3/6.webp",
+      "size": 19634,
+      "sha256": "50c4393d05bc00809e227061cc8954c48c00ca6a97437403031abb3214adff32"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior 3/7.webp",
+      "size": 16304,
+      "sha256": "85245892de0ff222b10eef85cf47bb551d000b127bd4b712d2629a310a789515"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior 3/8.webp",
+      "size": 16366,
+      "sha256": "54d2137754a4b5eb34e25f12e98b2def164749b2a01828e2dfa05a0e471be57e"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts/1.webp",
+      "size": 23656,
+      "sha256": "af350b68703f1d5acaa9d0c6d992194d10ddaeea1610b67fed8f5072d8818142"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts/2.webp",
+      "size": 15158,
+      "sha256": "a579c65439e9ea125676b4db93e1b973f8fc7c58dc207a144bd05cce22e415e1"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts/3.webp",
+      "size": 31860,
+      "sha256": "532923349dbe0bd2747e1fadaad9a6a0c04c8d02cdc02803237c8c93e5114122"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts/4.webp",
+      "size": 25682,
+      "sha256": "8b8f6a03c065894ff850110e8b5c7fed48bafcdf71b60bcbe1e78fc1db7e1ab9"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts/5.webp",
+      "size": 24482,
+      "sha256": "d63d55032cef15217874e6f8b4aa9440343eb8c1ffcf1cad59b742e1eeea1ec0"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts/6.webp",
+      "size": 26430,
+      "sha256": "6c85b318786f89b8ee6e8d90b5947f3c6de23398836a080d700ef6cbccc75951"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts/7.webp",
+      "size": 12384,
+      "sha256": "bdd2f5e0c081e8851396f6839b160175addff0f313a018d3d253026eeaf1e9a5"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts/8.webp",
+      "size": 12644,
+      "sha256": "5e1a5f304d971d3ae0020256c502fadf130f5df6cc11b8632a4445d114371287"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts 2 Deluxe Arsenal Edition/1.webp",
+      "size": 32450,
+      "sha256": "543017315e1c5a55741f38ce27899b4fa803c73cad9d34f490e9b15c4ec7cd86"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts 2 Deluxe Arsenal Edition/2.webp",
+      "size": 30566,
+      "sha256": "b6390348466e3eb7c957ac900ba1b19fc7f3be0326958ee3e96fa56ebea90939"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts 2 Deluxe Arsenal Edition/3.webp",
+      "size": 25836,
+      "sha256": "2133ae0d38eae25d89fca0d6efb60b41703adb3217c7d5b8074202fdc406c821"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts 2 Deluxe Arsenal Edition/4.webp",
+      "size": 23242,
+      "sha256": "6cfcbf5fab8a57a6438183acde39e6a1ef4646b292d6ee514495d2697ebf71c4"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts 2 Deluxe Arsenal Edition/5.webp",
+      "size": 22496,
+      "sha256": "ae3747369964dc1098ec1ffa3e89ec51657092145618de1db7942897619b6f57"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts 2 Deluxe Arsenal Edition/6.webp",
+      "size": 24684,
+      "sha256": "daa0c1215680935f6a6efae864519eee5df38c5d0a4ae8ecbeec882a79c40eb9"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts 2 Deluxe Arsenal Edition/7.webp",
+      "size": 15336,
+      "sha256": "4dafe4f586f3dbf9ea0d50734c4d1dda3a131142ec8e3f9adfadb3e0f1a9b096"
+    },
+    {
+      "path": "capturas/Sniper Ghost Warrior Contracts 2 Deluxe Arsenal Edition/8.webp",
+      "size": 25060,
+      "sha256": "df695dea62eb352907404f8c6f0fa11660009e149a08f112fb9e300aa0857689"
+    },
+    {
       "path": "capturas/Solo Leveling Arise Overdrive/1.webp",
       "size": 24786,
       "sha256": "34c3b155320c434447b0d167cb8d7af7cb26beadfff2fea84d94d4c6a11363e9"
@@ -14542,6 +14677,21 @@
       "sha256": "962f1d0ae6e75466ac088e0bb501da1099f8c4597e3a9ba8fbd62bc9600143c0"
     },
     {
+      "path": "sinopsis/Sniper Ghost Warrior 3.txt",
+      "size": 928,
+      "sha256": "4b24e6ffdf29573d56d1e9b8e1cb27b9991e0e58dceddda8396e7c489e8b8854"
+    },
+    {
+      "path": "sinopsis/Sniper Ghost Warrior Contracts 2 Deluxe Arsenal Edition.txt",
+      "size": 866,
+      "sha256": "656850d0a7fd4b7a316e89f9f172566f7543f27c0f5b80573d444b3f154ba261"
+    },
+    {
+      "path": "sinopsis/Sniper Ghost Warrior Contracts.txt",
+      "size": 651,
+      "sha256": "b3acf39562b4fbcf0057a4615040e932d3e6ba6e74f4ed97fd3447f06d304231"
+    },
+    {
       "path": "sinopsis/Solo Leveling Arise Overdrive.txt",
       "size": 485,
       "sha256": "82c6ab73a1a7efbb5fd43b8daf110bc86518c7653e84da6856e55ab443f82897"
@@ -16425,6 +16575,21 @@
       "path": "datos/Sniper Elite Resistance Deluxe Edition.txt",
       "size": 277,
       "sha256": "b6c6a5fb95d2bcde50577e7e827f8114c531f41585887f44917cee07cfb118a4"
+    },
+    {
+      "path": "datos/Sniper Ghost Warrior 3.txt",
+      "size": 218,
+      "sha256": "77663d3d6dd2879376a59efd91565785b05018a1d7477e33cbacb9594eea4670"
+    },
+    {
+      "path": "datos/Sniper Ghost Warrior Contracts 2 Deluxe Arsenal Edition.txt",
+      "size": 193,
+      "sha256": "6e0483e11fad2325ea29eeb5467859e1c6e6cd2edd574ff584c6ad7adfe200ad"
+    },
+    {
+      "path": "datos/Sniper Ghost Warrior Contracts.txt",
+      "size": 202,
+      "sha256": "d35e5e5e91bf2f8edc579e76403ce4658844b838c8a4437a9654e839d135ce3a"
     },
     {
       "path": "datos/Solo Leveling Arise Overdrive.txt",

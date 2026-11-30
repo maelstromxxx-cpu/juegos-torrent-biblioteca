@@ -52,6 +52,11 @@
       "sha256": "9e275b5cb811d0539c7fde787b6f535ed36eaf4d66a4752f60a9bda3a6964f0f"
     },
     {
+      "path": "imagenes/Animaly Bar No Humanity!.webp",
+      "size": 35888,
+      "sha256": "d77333a30617321286f4ce4e95c33d4162f4602b639ff24f244e1497aaeeebb9"
+    },
+    {
       "path": "imagenes/Anno Mutationem Collectors Edition.webp",
       "size": 55310,
       "sha256": "ccfc6a53f9a090e7443dad7bcb14d6aef2b74922e463493822db2a9ef7d90fae"
@@ -62,6 +67,11 @@
       "sha256": "b45d6e752ff4a706f9212184124ce2454e955bfff5f6acbbd7b632bcb29fe166"
     },
     {
+      "path": "imagenes/Appulse.webp",
+      "size": 20166,
+      "sha256": "b10dcd0c0529ebebcdd0783f80209bfd3be589c00615ed95f474cfb2e93be29d"
+    },
+    {
       "path": "imagenes/Arma Reforger Deluxe Edition.webp",
       "size": 29604,
       "sha256": "7698ca0906c0b38788abc3303cb6a9fbbb111d5625d1958f85907ed8bf04c4fe"
@@ -70,6 +80,11 @@
       "path": "imagenes/Armored Core VI Fires Of Rubicon Deluxe Edition.webp",
       "size": 83546,
       "sha256": "773130cda8596648f5513191847d33091e0934805956d001140802274d6d50bb"
+    },
+    {
+      "path": "imagenes/As Long As She Forgot.webp",
+      "size": 29618,
+      "sha256": "532e38c3838c1d9bcdb5d4ea84f266aa5b17237635456cb0ce6d2b7af5774641"
     },
     {
       "path": "imagenes/Ascend to Zero.webp",
@@ -327,9 +342,9 @@
       "sha256": "47c33e04a45fb07e40b88d5579ae3e39b8885fa92f1a6c59dbc31ad25ea52ca2"
     },
     {
-      "path": "imagenes/Company of Heroes 3 Ultimate Bundle.webp",
-      "size": 50462,
-      "sha256": "4748cd835a4c74859bda39a74eab9c072704783b626745873b96ececdbfe93c7"
+      "path": "imagenes/Company of Heroes 3.webp",
+      "size": 85322,
+      "sha256": "50cc78fb42e955c7f182114c0ebe66b6e434370201ca490a5bed04d9897e1191"
     },
     {
       "path": "imagenes/Conan Exiles Enhanced Complete Edition.webp",
@@ -982,6 +997,11 @@
       "sha256": "8a5765abb3569f8ad22bad47f413be80641f69e6db98469a31a0264d493de0e8"
     },
     {
+      "path": "imagenes/MeowFactory.webp",
+      "size": 25472,
+      "sha256": "99b528c79acf794269107b6a07649da8ddaa8a3b44749a7398aab190231414be"
+    },
+    {
       "path": "imagenes/Metal Gear Solid 4 Guns of the Patriots Master Collection.webp",
       "size": 23068,
       "sha256": "3a9c148c7ca691300dc6c4fb50246d4bd040acff9e7af944f9d15d45eb7a7aaf"
@@ -1192,6 +1212,11 @@
       "sha256": "1504315f6e8d79fe9c5e9c98da016e8ae375106b648c04d6d4bb7d63263013a1"
     },
     {
+      "path": "imagenes/Railroad Corporation 2.webp",
+      "size": 26296,
+      "sha256": "76bccf120d7c9f1f79629361a0ce7931c97e2103cf9328f4c8977dfd61165f33"
+    },
+    {
       "path": "imagenes/Railway Empire 2 Deluxe Edition.webp",
       "size": 88900,
       "sha256": "247bb725cd09bf2903f855cea47e1a062d3e5d4371cb6de5ea80e32cfa78413e"
@@ -1372,6 +1397,11 @@
       "sha256": "59de2af7e6722edb170e29e4284fe853410cadfd0c48b6df77cf71c026fa7b2c"
     },
     {
+      "path": "imagenes/Sir Whoopass Immortal Death.webp",
+      "size": 32684,
+      "sha256": "ee0f1cfb3bba3f265baed455cb55d31bd9e8e103690d730e21c41ceba1b98e24"
+    },
+    {
       "path": "imagenes/Sledders.webp",
       "size": 47328,
       "sha256": "e7e8043e20bb17be703d81bb59dbe390b511b760eda828e5fe8e19501832be6b"
@@ -1502,6 +1532,11 @@
       "sha256": "bbde02ff4326906d848380fb375a24142c68bad9c14db4cdd35e2ecb784f8cbe"
     },
     {
+      "path": "imagenes/Tank Squad.webp",
+      "size": 29880,
+      "sha256": "adb9d406094041f665c38834fc4eda6fd226183a3bfbeaa4ca60ec37140af6f5"
+    },
+    {
       "path": "imagenes/Tape to Tape.webp",
       "size": 106408,
       "sha256": "e3b823adb73597008d0820c9eedc01343c737d8e3c7cfdab12a4ccfe3213eff5"
@@ -1540,6 +1575,11 @@
       "path": "imagenes/The Alters Deluxe Edition.webp",
       "size": 35198,
       "sha256": "a0d20a3a7c959e5d147afa202808f858088bcb29d8a406a18335a855365d35c2"
+    },
+    {
+      "path": "imagenes/The Awakener Battle Tendency.webp",
+      "size": 27952,
+      "sha256": "d1a22072bbbfcad5a3b8ddbdbb9afb7d01c91c1458412a4172b0646da9485fff"
     },
     {
       "path": "imagenes/The Berlin Apartment.webp",
@@ -1692,6 +1732,11 @@
       "sha256": "5a83a45ed4c815936bd9561ccc808440aef208f0825dd1d2dc5a15efadad1d10"
     },
     {
+      "path": "imagenes/Trakonius.webp",
+      "size": 18432,
+      "sha256": "de63612bce7209312a29f95197b24c1fb0266d95c17c2a5db81f391a1c0b9dd7"
+    },
+    {
       "path": "imagenes/Uncharted Legacy of Thieves Collection.webp",
       "size": 64756,
       "sha256": "b51a103d842dc55808805e534c6bbfc1120d73f8e7bdffa7549405680aae7081"
@@ -1725,6 +1770,11 @@
       "path": "imagenes/Void Breaker.webp",
       "size": 30346,
       "sha256": "267762188bb635c27c5578be3cbb3c8fb153694e86fa6c6b47076e8d0c4dbc5b"
+    },
+    {
+      "path": "imagenes/Wall World Strategy.webp",
+      "size": 34480,
+      "sha256": "e6dbaee2337c55caa7531dd5e0ce731953ce859fb33f2df4e362b184e4df95b1"
     },
     {
       "path": "imagenes/Warhammer 40.000 Space Marine II.webp",
@@ -2122,6 +2172,36 @@
       "sha256": "57f72da6b63eb3290553a32b6d808ac391a3c904614b15d5da22e798cf8210e0"
     },
     {
+      "path": "capturas/Animaly Bar No Humanity!/1.webp",
+      "size": 11742,
+      "sha256": "ef3c4dfc06beb4a1067cd93cc547dcf8a00f694d07719d4021fc405bae6509c5"
+    },
+    {
+      "path": "capturas/Animaly Bar No Humanity!/2.webp",
+      "size": 10048,
+      "sha256": "3a7a4f5609e5e45e2be39cfd665366661f5d1cc8040b7ad2669b4720b1322b64"
+    },
+    {
+      "path": "capturas/Animaly Bar No Humanity!/3.webp",
+      "size": 11366,
+      "sha256": "2f7c1c40bffd035e5ac1055a181965f8cae43e04d3506c297b6354ca264664ef"
+    },
+    {
+      "path": "capturas/Animaly Bar No Humanity!/4.webp",
+      "size": 4184,
+      "sha256": "982ef5dd9331485b9d5e097067b4d1fa36089d53a4b322f80760063127dbf062"
+    },
+    {
+      "path": "capturas/Animaly Bar No Humanity!/5.webp",
+      "size": 15972,
+      "sha256": "e9c0a02738e27fff5f85e771691cc1c216250ba2e586acb3f9650b1ded893ef2"
+    },
+    {
+      "path": "capturas/Animaly Bar No Humanity!/6.webp",
+      "size": 6396,
+      "sha256": "3dcfb1bd4ea97ae2bef9c620a1d9820cebd1ca771e7e00bbeae0c8f1410527ad"
+    },
+    {
       "path": "capturas/Anno Mutationem Collectors Edition/1.webp",
       "size": 16778,
       "sha256": "3e35b085af3e52601976d464908755bd3580afed1eda772ee0f0f24de803fc9e"
@@ -2182,6 +2262,31 @@
       "sha256": "42d94fbb6a9471ff566580343d32e6e7d999e540223187fa7f4978e7e7af8a75"
     },
     {
+      "path": "capturas/Appulse/1.webp",
+      "size": 32210,
+      "sha256": "46bb3e5888ac83b18ef7d30d1182de9ec3f2f002f4bf6401f1247c68077fd5e2"
+    },
+    {
+      "path": "capturas/Appulse/2.webp",
+      "size": 36288,
+      "sha256": "9e47cfd419a743213907df481cb35638b2acfa6411d79382c1ff3c504b12b300"
+    },
+    {
+      "path": "capturas/Appulse/3.webp",
+      "size": 29284,
+      "sha256": "8e15f623d8f9b860195f88575aa14687d1a3ef3ca4a1b2d005389d839283b4be"
+    },
+    {
+      "path": "capturas/Appulse/4.webp",
+      "size": 34594,
+      "sha256": "4e8d66e8cefe2bd85eb33ba07773160a26992fa09e39ed45952b638d95422a46"
+    },
+    {
+      "path": "capturas/Appulse/5.webp",
+      "size": 34862,
+      "sha256": "788c8827648d657ffa403f9f828147d6642c2b94935fe7af08a281429c4413ee"
+    },
+    {
       "path": "capturas/Arma Reforger Deluxe Edition/1.webp",
       "size": 28284,
       "sha256": "2f8dd368b257a847ee12b1d1161532f4e84b30af5721408ba1aa6501c19f652b"
@@ -2240,6 +2345,36 @@
       "path": "capturas/Armored Core VI Fires Of Rubicon Deluxe Edition/6.webp",
       "size": 20886,
       "sha256": "932a57da32cce4224d6ed0f70d1cc222a485c061a5778a2e7e9c8e2718a64ed2"
+    },
+    {
+      "path": "capturas/As Long As She Forgot/1.webp",
+      "size": 22480,
+      "sha256": "c36b7818a3c107353d83d28eb8881a477193170abec7d10cfcb91e09bb07d3cb"
+    },
+    {
+      "path": "capturas/As Long As She Forgot/2.webp",
+      "size": 6850,
+      "sha256": "1cfcbd25c35647c39a876448a2cd06a3ead0dceea779e906de866885cc0fb3ba"
+    },
+    {
+      "path": "capturas/As Long As She Forgot/3.webp",
+      "size": 10862,
+      "sha256": "f8be700a8a603aae33a6079f3096c4d925ed8a8f9b3da276c6874b01e76f4736"
+    },
+    {
+      "path": "capturas/As Long As She Forgot/4.webp",
+      "size": 11340,
+      "sha256": "e8b050f75df48e8a0b3321cfc1b88461ec2d9b1878aad608b1943acfc962da61"
+    },
+    {
+      "path": "capturas/As Long As She Forgot/5.webp",
+      "size": 10370,
+      "sha256": "b152eca088b1844760f4b24cf5f8eb8931fe5f870ff689e559332d76b0890124"
+    },
+    {
+      "path": "capturas/As Long As She Forgot/6.webp",
+      "size": 3748,
+      "sha256": "8d1740b85f4081b3ccccf02e92320279165acb8d3d731b076bda42b7046ce84e"
     },
     {
       "path": "capturas/Ascend to Zero/1.webp",
@@ -3782,34 +3917,44 @@
       "sha256": "b001ea6b13d43fabc3f7397a04bcda15a945b698dcbb020809902700f046dfae"
     },
     {
-      "path": "capturas/Company of Heroes 3 Ultimate Bundle/1.webp",
+      "path": "capturas/Company of Heroes 3/1.webp",
       "size": 15868,
       "sha256": "96d291069b32dd509ca33b9225389d2b2e1aa303827ea1c1270b16f1bacd167a"
     },
     {
-      "path": "capturas/Company of Heroes 3 Ultimate Bundle/2.webp",
+      "path": "capturas/Company of Heroes 3/2.webp",
       "size": 20298,
       "sha256": "1b55b49611662cbf209fbed931f8c8501aec343fa97f9782d840208c566f1cf8"
     },
     {
-      "path": "capturas/Company of Heroes 3 Ultimate Bundle/3.webp",
+      "path": "capturas/Company of Heroes 3/3.webp",
       "size": 30816,
       "sha256": "aa1e849722320f9dbf24cf30ee4d52f0b8e986f971df12ff3c0e5aa68131de47"
     },
     {
-      "path": "capturas/Company of Heroes 3 Ultimate Bundle/4.webp",
+      "path": "capturas/Company of Heroes 3/4.webp",
       "size": 41340,
       "sha256": "04d66836dfa0db36e0ef37c2281c99f2d96d1dce4c05bdfa91d4824359ac3242"
     },
     {
-      "path": "capturas/Company of Heroes 3 Ultimate Bundle/5.webp",
+      "path": "capturas/Company of Heroes 3/5.webp",
       "size": 17958,
       "sha256": "c5f2941ce33416b21d129f99a7c615968f24288b60bc8cb1563e5c4ef66aafd9"
     },
     {
-      "path": "capturas/Company of Heroes 3 Ultimate Bundle/6.webp",
+      "path": "capturas/Company of Heroes 3/6.webp",
       "size": 32158,
       "sha256": "b0790b917482dd98a8b5319f38b3359d9e84285777cf195fcf1a56e3c3a894bf"
+    },
+    {
+      "path": "capturas/Company of Heroes 3/7.webp",
+      "size": 30338,
+      "sha256": "253b9f1fbb58f555681197d6daee6f11d2f84d1701b450677470d671222029d9"
+    },
+    {
+      "path": "capturas/Company of Heroes 3/8.webp",
+      "size": 34982,
+      "sha256": "d74fdbb2d7e4c196c19443dba2b789f9c7e45a44ce66823f87deffc7b9c93b0e"
     },
     {
       "path": "capturas/Conan Exiles Enhanced Complete Edition/1.webp",
@@ -7717,6 +7862,36 @@
       "sha256": "7d6642cbcb43a2e375f680ad492391347d7a8c020ba671aa7f48503b1d0269ae"
     },
     {
+      "path": "capturas/MeowFactory/1.webp",
+      "size": 40806,
+      "sha256": "731b0fd13e494d2a79d3800e162d46bb0648bccc694ff22405857422979cd306"
+    },
+    {
+      "path": "capturas/MeowFactory/2.webp",
+      "size": 40638,
+      "sha256": "08084684b3a4ce6322d0bf815d3ad66b9eb50bb2868a8769ae7e9da26ac6d521"
+    },
+    {
+      "path": "capturas/MeowFactory/3.webp",
+      "size": 34020,
+      "sha256": "b6531dadb1f8456c7580f3580d864b1410b26b7730d7809753ed0599af812849"
+    },
+    {
+      "path": "capturas/MeowFactory/4.webp",
+      "size": 42192,
+      "sha256": "cb2a7b315528ce98f7907ec077f16e32a48d9be887f8ab36fcf13887f1ef3587"
+    },
+    {
+      "path": "capturas/MeowFactory/5.webp",
+      "size": 34394,
+      "sha256": "d597a8bbf4034bd26f52839db38e8e5187ed330b36528ca9bade4ef4a7aa8d42"
+    },
+    {
+      "path": "capturas/MeowFactory/6.webp",
+      "size": 49356,
+      "sha256": "9278fbe446c212cb1302710932c903a1bd38af0cb0b54c3e59ec9114345829ab"
+    },
+    {
       "path": "capturas/Metal Gear Solid 4 Guns of the Patriots Master Collection/1.webp",
       "size": 15196,
       "sha256": "341f3c9936a5889ac83c71df6788fa039601b76583bf6f09afaeb08711edfaff"
@@ -8962,6 +9137,36 @@
       "sha256": "c4f21f7f97d4f814081a6ce2b5bd258ab8dddbbd8d8bd21ec73cfaebeb82ec89"
     },
     {
+      "path": "capturas/Railroad Corporation 2/1.webp",
+      "size": 41404,
+      "sha256": "3b839a438825b2be7b88a6202164a234dfb403a25e1a8a01c936dab9930d604c"
+    },
+    {
+      "path": "capturas/Railroad Corporation 2/2.webp",
+      "size": 42880,
+      "sha256": "7a64edf64f8872e891bf26233cfd93f1ffdd8ebb030bdd94a2df17f37d137b54"
+    },
+    {
+      "path": "capturas/Railroad Corporation 2/3.webp",
+      "size": 22942,
+      "sha256": "53b4e82c8ac1b954c75560e7e44b39e4a4696850969dc09bf40bd57ca3efec32"
+    },
+    {
+      "path": "capturas/Railroad Corporation 2/4.webp",
+      "size": 17604,
+      "sha256": "56920779a3c43c6a11879d708794fa12c97dfe24f0e3870a084c92621430a5c2"
+    },
+    {
+      "path": "capturas/Railroad Corporation 2/5.webp",
+      "size": 42192,
+      "sha256": "29ce9e2cdc2dd8ad1ee41cf1da801646525ae86f491136b132b313eacaea1461"
+    },
+    {
+      "path": "capturas/Railroad Corporation 2/6.webp",
+      "size": 28214,
+      "sha256": "3f1de9799bd97756e0b8bb27d6d8179f56bc539c708c489cde458a9a30c68fac"
+    },
+    {
       "path": "capturas/Railway Empire 2 Deluxe Edition/1.webp",
       "size": 29800,
       "sha256": "659f8e0c19d53c2a2f468081fc2c7df3cb096dcfa040094ed032d2902a451e59"
@@ -10042,6 +10247,36 @@
       "sha256": "b3804ff571f608bb7992136ed58da9d161b693d2f28be6b1d9c07e69875cf7b8"
     },
     {
+      "path": "capturas/Sir Whoopass Immortal Death/1.webp",
+      "size": 22182,
+      "sha256": "ff60d67e2f4c145e6e4f0d2c7d4fc95680c69f9d11fd24e26362b0014bfb4b0d"
+    },
+    {
+      "path": "capturas/Sir Whoopass Immortal Death/2.webp",
+      "size": 27874,
+      "sha256": "2f3a653ca2df65f9e78b0714cda0f7e213d614bb66faa0026853e773765ef588"
+    },
+    {
+      "path": "capturas/Sir Whoopass Immortal Death/3.webp",
+      "size": 18272,
+      "sha256": "68e9ddb60af9aa22732dd1a1acb1b627115c7f5b8a9574f99bc60e9f1324032f"
+    },
+    {
+      "path": "capturas/Sir Whoopass Immortal Death/4.webp",
+      "size": 21062,
+      "sha256": "b2aed812d216894922e89bfe0082a9125f587da75922c02859f9d1133166f3ca"
+    },
+    {
+      "path": "capturas/Sir Whoopass Immortal Death/5.webp",
+      "size": 39684,
+      "sha256": "df0ea0bf487032aef9993a06b97aee0d560ab929e5185549381f01c11909b262"
+    },
+    {
+      "path": "capturas/Sir Whoopass Immortal Death/6.webp",
+      "size": 25872,
+      "sha256": "041bacfa81c47f14d8ebae94f513b1b8e0600a2ba73e52cee32e851c1e356910"
+    },
+    {
       "path": "capturas/Sledders/1.webp",
       "size": 30130,
       "sha256": "a63e7102b9af204c9b165fa4d156288c51fa492602923100a2822aff498df6ce"
@@ -10822,6 +11057,36 @@
       "sha256": "66d424646bb4898df1cd398a24aad49f6911e154c3945edeb591d939a45eff5e"
     },
     {
+      "path": "capturas/Tank Squad/1.webp",
+      "size": 30904,
+      "sha256": "75a9b8e7e112c18068854d2a57763ed0db06c950c18669c7bcc86c7afd07c6b9"
+    },
+    {
+      "path": "capturas/Tank Squad/2.webp",
+      "size": 35598,
+      "sha256": "e3bcf409c54f0906a2cfd6011f1439051287f4ecc121efff259d5569171777bd"
+    },
+    {
+      "path": "capturas/Tank Squad/3.webp",
+      "size": 23864,
+      "sha256": "460970fed4b046145be50c959a2798c8244fe5c9b7fa93a62f4782523d9bc22b"
+    },
+    {
+      "path": "capturas/Tank Squad/4.webp",
+      "size": 29550,
+      "sha256": "74e2b8a934295c2da019070f23e35d088481bc77e21b30214db619aad49624d6"
+    },
+    {
+      "path": "capturas/Tank Squad/5.webp",
+      "size": 22664,
+      "sha256": "70ed9627c970bd9f48aac7af51050b870b018dd730d1e075d48d3190c34cb6c4"
+    },
+    {
+      "path": "capturas/Tank Squad/6.webp",
+      "size": 20408,
+      "sha256": "7bd42b2c9ee98ef99bc5767323129dfe5907a4133558273a540fe7cd09c75b77"
+    },
+    {
       "path": "capturas/Tape to Tape/1.webp",
       "size": 19980,
       "sha256": "4b68f376606f57ea8e922bc3ff3c11cbf0d59e7d21e007991225903c7510c6cd"
@@ -11060,6 +11325,36 @@
       "path": "capturas/The Alters Deluxe Edition/6.webp",
       "size": 25676,
       "sha256": "6da822ca7f1034ac622e87da9a8c1923ac9f3b6deaedd1c39f2941873362a596"
+    },
+    {
+      "path": "capturas/The Awakener Battle Tendency/1.webp",
+      "size": 41220,
+      "sha256": "3b69a4a161a845737388aa7db6c5cd89704cdc67f2e50c6c58ceb95e05247d17"
+    },
+    {
+      "path": "capturas/The Awakener Battle Tendency/2.webp",
+      "size": 30128,
+      "sha256": "60ad7bbdd02b622ccc9013dda5a85d6698e2809dd1565f8559f6e16adc69c12f"
+    },
+    {
+      "path": "capturas/The Awakener Battle Tendency/3.webp",
+      "size": 11986,
+      "sha256": "b530462de277db86b595b6e65e421105115139fa84bc35e6acbd8083575d0859"
+    },
+    {
+      "path": "capturas/The Awakener Battle Tendency/4.webp",
+      "size": 15688,
+      "sha256": "42aaa9cce3f4499176c61b7d373ea027bd4468e8f2dbad08c9fbf8e0a29cae16"
+    },
+    {
+      "path": "capturas/The Awakener Battle Tendency/5.webp",
+      "size": 6072,
+      "sha256": "81a0982bf025f9b74e11a766ba209b1fe445f598ca75f4dd191a265e50145c7b"
+    },
+    {
+      "path": "capturas/The Awakener Battle Tendency/6.webp",
+      "size": 34360,
+      "sha256": "a4ed5a5487212183cbf0d12a304f6d721b79538c604e9b9ec0ec882a9454dac1"
     },
     {
       "path": "capturas/The Berlin Apartment/1.webp",
@@ -11942,6 +12237,36 @@
       "sha256": "b92f47f7bb38ace06fd549765acf01214450f7fe49ef949b53959849e89c33aa"
     },
     {
+      "path": "capturas/Trakonius/1.webp",
+      "size": 14426,
+      "sha256": "245e2d26907e0e1c0010e51b5874089fc44c3373477a551e17d77116d86a1352"
+    },
+    {
+      "path": "capturas/Trakonius/2.webp",
+      "size": 11334,
+      "sha256": "458ae3d8b13fb7b1da19fde83670f4985c4f08dece4123321503fe468302ed04"
+    },
+    {
+      "path": "capturas/Trakonius/3.webp",
+      "size": 41634,
+      "sha256": "957de796513cf5f9773e9fe0874e3201c3037811f5e4d3137048108fc1cba382"
+    },
+    {
+      "path": "capturas/Trakonius/4.webp",
+      "size": 17226,
+      "sha256": "b1a77ece91243f1a278f04ab97e32768bd24aed1366d875d5c39d4a2a7a20cc8"
+    },
+    {
+      "path": "capturas/Trakonius/5.webp",
+      "size": 10164,
+      "sha256": "0740414773bba018b855b21dad079c03efe4bb994ecd530ce46c8cb0095fb730"
+    },
+    {
+      "path": "capturas/Trakonius/6.webp",
+      "size": 5886,
+      "sha256": "1dc87ba09a990ff8989fafacfa215f123ba05db1f301078c6f38a929dfcfde96"
+    },
+    {
       "path": "capturas/Uncharted Legacy of Thieves Collection/1.webp",
       "size": 11008,
       "sha256": "5dc751c494b8502dbb88f3ea5fb82627d083a4ce0e0624a2a0eff036d0f97099"
@@ -12155,6 +12480,36 @@
       "path": "capturas/Void Breaker/6.webp",
       "size": 27060,
       "sha256": "c87c8184b122da757ef0dc119511cec3658a4cf4aa386f0edf71caef0452d3f9"
+    },
+    {
+      "path": "capturas/Wall World Strategy/1.webp",
+      "size": 25368,
+      "sha256": "e494677b3f91ab5f1df5f1a9773a073fbc0bb7858f7822c9570bac5bc94cd391"
+    },
+    {
+      "path": "capturas/Wall World Strategy/2.webp",
+      "size": 39240,
+      "sha256": "813cb34b61d5e6ae54b8c8845f28d38063a2113e9ee6bb5ce5dd40b8c702510a"
+    },
+    {
+      "path": "capturas/Wall World Strategy/3.webp",
+      "size": 14496,
+      "sha256": "bc48fbe368d10d2142863568715dd60a3ec80ba3c24f5f873237a50dae72d935"
+    },
+    {
+      "path": "capturas/Wall World Strategy/4.webp",
+      "size": 35218,
+      "sha256": "f8f164a7bc487fc2267aba28c62ba2f1e43318151d7a5823da2efda57732f490"
+    },
+    {
+      "path": "capturas/Wall World Strategy/5.webp",
+      "size": 63796,
+      "sha256": "59b6724e1dbd7a0ef61bf20232d34f674eee719790528e422e26c91253944b9b"
+    },
+    {
+      "path": "capturas/Wall World Strategy/6.webp",
+      "size": 40036,
+      "sha256": "f6d6a93112cb67acb1fbad2c78f2c696e76598df9a62e2fc69b50ae318d51fd0"
     },
     {
       "path": "capturas/Warhammer 40.000 Space Marine II/1.webp",
@@ -12802,6 +13157,11 @@
       "sha256": "0349560042fb515c0f17477245c6e5d6dc159619b3948d3a77fbf19c4cd73277"
     },
     {
+      "path": "sinopsis/Animaly Bar No Humanity!.txt",
+      "size": 600,
+      "sha256": "a75915fbd6a11191c5bfbf838aa81f35033477c82555fb43f17e612c9b8cf598"
+    },
+    {
       "path": "sinopsis/Anno Mutationem Collectors Edition.txt",
       "size": 466,
       "sha256": "2547cbcfa12fc48156bdfa48e4213a0c3f8dff4021e7b0e96249e7f4cc307143"
@@ -12812,6 +13172,11 @@
       "sha256": "c00ca187c38bad77b60b7be57a2f50ee9c690fe5685bed0804e6d26f7bba0400"
     },
     {
+      "path": "sinopsis/Appulse.txt",
+      "size": 1329,
+      "sha256": "5fb1ec5e2e79c58ea636c5fe95114e13e8641d1ba3831d2d0119fa43f10a7c32"
+    },
+    {
       "path": "sinopsis/Arma Reforger Deluxe Edition.txt",
       "size": 607,
       "sha256": "a806984a66fe7530f6f09a9c385482fa0cf262798c710615d1ee15a11d0d9ac7"
@@ -12820,6 +13185,11 @@
       "path": "sinopsis/Armored Core VI Fires Of Rubicon Deluxe Edition.txt",
       "size": 926,
       "sha256": "5f8b4f8bbab8b4b9f6b506df8fca389199fb8229b7a317a232f37163f162d9ff"
+    },
+    {
+      "path": "sinopsis/As Long As She Forgot.txt",
+      "size": 685,
+      "sha256": "00ffb129a3054e23cdd7cdc556faf4f1151a0946bb2be3b9356510cd5e68f9ff"
     },
     {
       "path": "sinopsis/Ascend to Zero.txt",
@@ -13082,9 +13452,9 @@
       "sha256": "9170a9a914321c064804f758692a39b2b4f6c8c521893a9c4736904305e44669"
     },
     {
-      "path": "sinopsis/Company of Heroes 3 Ultimate Bundle.txt",
-      "size": 781,
-      "sha256": "d338fe7e6c39f65ae77ecdef90527e4c0c10db335233920c0ed35fa21c733091"
+      "path": "sinopsis/Company of Heroes 3.txt",
+      "size": 1244,
+      "sha256": "53e48febb13bb065020b89306fa3311fcad57e784f7ea3497581bf7b054efc45"
     },
     {
       "path": "sinopsis/Conan Exiles Enhanced Complete Edition.txt",
@@ -13737,6 +14107,11 @@
       "sha256": "57f89be4a76dfd2eb2feb08a2fee565d08aa2a24854869a37c069013bbf232c9"
     },
     {
+      "path": "sinopsis/MeowFactory.txt",
+      "size": 732,
+      "sha256": "14476a33c6e91c9aaebf86394057ea9adf97c80aaa0fd80a7415c1a31cf8c486"
+    },
+    {
       "path": "sinopsis/Metal Gear Solid 4 Guns of the Patriots Master Collection.txt",
       "size": 640,
       "sha256": "b86de7d6f8833f0d23c78e5cb52d853ac446d1fe3074a559f4e6aab1011d4c41"
@@ -13947,6 +14322,11 @@
       "sha256": "d6df7e2f27a7bae4a917b9873ae84edef033eac2e01d098294ffad801170b3e7"
     },
     {
+      "path": "sinopsis/Railroad Corporation 2.txt",
+      "size": 877,
+      "sha256": "5b74e6364cf17f247d900cf0e5c30360ce137ae996ac90dcf5ddac098ef55cac"
+    },
+    {
       "path": "sinopsis/Railway Empire 2 Deluxe Edition.txt",
       "size": 1726,
       "sha256": "88e870a7d1d822c0b0b5c2e852952c1d26a54d529e12b2f6dcae66147b50397b"
@@ -14127,6 +14507,11 @@
       "sha256": "4782610d20a098df74bce5d17f9023700823fb9c7e82fa02238bd5664d27de4d"
     },
     {
+      "path": "sinopsis/Sir Whoopass Immortal Death.txt",
+      "size": 1078,
+      "sha256": "dd49dfab32526ebd8e9fc9c2bdba26ddfff348a1f668c942f83666f19985eed5"
+    },
+    {
       "path": "sinopsis/Sledders.txt",
       "size": 993,
       "sha256": "ac192cf07a3d2470c1073d86ea708f69dd0263969e255ef3150c42a443850d55"
@@ -14257,6 +14642,11 @@
       "sha256": "4a72b94095028d04bcdc457c11efcb059a93661bd6c01ff6027fbbbd11b9fd79"
     },
     {
+      "path": "sinopsis/Tank Squad.txt",
+      "size": 984,
+      "sha256": "d1b00b3e6978c437755c450166dfb3619b992fa8b7f73e6828cc7a7d55bf943c"
+    },
+    {
       "path": "sinopsis/Tape to Tape.txt",
       "size": 1201,
       "sha256": "a77d9f1c2b916a23f134edeeb1a1b04ed7a551af272c134fe113d31253a15eba"
@@ -14295,6 +14685,11 @@
       "path": "sinopsis/The Alters Deluxe Edition.txt",
       "size": 1198,
       "sha256": "296b1c9e4ebdda7085697a492106ea66f8ba7517e6d02d0cfaf141ae173aab07"
+    },
+    {
+      "path": "sinopsis/The Awakener Battle Tendency.txt",
+      "size": 536,
+      "sha256": "668c53e463c6030b39e94f5a63ae4a0bdcd7c8d115d594f52a726ff1eade5237"
     },
     {
       "path": "sinopsis/The Berlin Apartment.txt",
@@ -14447,6 +14842,11 @@
       "sha256": "a249d5ed93738627239c0af269703c9daa9bab01b0f167be18637252cc067822"
     },
     {
+      "path": "sinopsis/Trakonius.txt",
+      "size": 512,
+      "sha256": "db493967e02467b05fb79ea06c9a2f1b2da8d5927a5fbe92ab9ae67dfcfafcd7"
+    },
+    {
       "path": "sinopsis/Uncharted Legacy of Thieves Collection.txt",
       "size": 303,
       "sha256": "5cb8f1f26af7e14bcc7894b46ce3c93ad02cac2b2191e7f0c86a8ba7f887914e"
@@ -14480,6 +14880,11 @@
       "path": "sinopsis/Void Breaker.txt",
       "size": 413,
       "sha256": "382b3dad5f9954cec9214a0fa293c13315f41b6b76c31d51430126b25a809efb"
+    },
+    {
+      "path": "sinopsis/Wall World Strategy.txt",
+      "size": 919,
+      "sha256": "bb5d927edf5824949073143af1b7a86a72a519e44e5bc17be46d7a9b5a4a27be"
     },
     {
       "path": "sinopsis/Warhammer 40.000 Space Marine II.txt",
@@ -14632,6 +15037,11 @@
       "sha256": "5ffee417d59653d7e5d1ee35f6fea2fa1ff0304115dfc8eac6fb4410089b876d"
     },
     {
+      "path": "datos/Animaly Bar No Humanity!.txt",
+      "size": 209,
+      "sha256": "37fb3e30a8f81c7f4dcd298026f119ec7e5c44e971f737ffeacb1e1270672d59"
+    },
+    {
       "path": "datos/Anno Mutationem Collectors Edition.txt",
       "size": 211,
       "sha256": "930124e624c8fee3a92ac4528993b76df15bfa0a599d164c0b10cde478d4c775"
@@ -14642,6 +15052,11 @@
       "sha256": "b1ff737afc09f7ad401aa80b583431ca6543d5260de53584eb0151144675d2d5"
     },
     {
+      "path": "datos/Appulse.txt",
+      "size": 203,
+      "sha256": "372cab259818594aa5a451b03db7a1714047809e70b6ef778ac2b6e6359b6dae"
+    },
+    {
       "path": "datos/Arma Reforger Deluxe Edition.txt",
       "size": 239,
       "sha256": "8f4333457473cacb8c8e9639e7060c4be012b734c2ce625f9ded5dc769e1290f"
@@ -14650,6 +15065,11 @@
       "path": "datos/Armored Core VI Fires Of Rubicon Deluxe Edition.txt",
       "size": 247,
       "sha256": "6f1eb175a4833e68a9d71d3862afaccd4ea8e8623ae18d911b3fb6e0a9c4c82c"
+    },
+    {
+      "path": "datos/As Long As She Forgot.txt",
+      "size": 233,
+      "sha256": "477bcdd14f8002347a8529e76e27d786056dbd5b310f679f9ce6efb66185002c"
     },
     {
       "path": "datos/Ascend to Zero.txt",
@@ -14917,9 +15337,9 @@
       "sha256": "aed1edef6029f09ab6863e26e3c4495c556942e8938ade457ffde09242b9bdbf"
     },
     {
-      "path": "datos/Company of Heroes 3 Ultimate Bundle.txt",
-      "size": 217,
-      "sha256": "145279af75af47fa9d0ad50423fcf7c9283bd20d8e8458c0085671bddc869353"
+      "path": "datos/Company of Heroes 3.txt",
+      "size": 219,
+      "sha256": "d6de0ffaae2a9c9b25cb1d0db3e9f3ab3a60103ec5340f4676ce642735beed7a"
     },
     {
       "path": "datos/Conan Exiles Enhanced Complete Edition.txt",
@@ -15572,6 +15992,11 @@
       "sha256": "dfa0ce5acb3d08c70901ccc1cbb8836367421654483c75e3124ace80bc78a258"
     },
     {
+      "path": "datos/MeowFactory.txt",
+      "size": 199,
+      "sha256": "e511c86154ac1e270e7256ee900ffebed777a802368f2befb34d17dbc59277a1"
+    },
+    {
       "path": "datos/Metal Gear Solid 4 Guns of the Patriots Master Collection.txt",
       "size": 171,
       "sha256": "2fc533c44a9ea5c95abaa6b10b48359508009285853c813a568d56037055818f"
@@ -15782,6 +16207,11 @@
       "sha256": "d551acd5702b2e5cb85bc1dd13783d453d7cdffe48b8d09c47e4c9f785843cd0"
     },
     {
+      "path": "datos/Railroad Corporation 2.txt",
+      "size": 212,
+      "sha256": "e0d94d5048751595c91e8e1ce073c4fac6c068b683c70a4b93bbf1b8df3f04d5"
+    },
+    {
       "path": "datos/Railway Empire 2 Deluxe Edition.txt",
       "size": 193,
       "sha256": "c297b80d8cb943d6ad192b5e5bfcb3965e67dcc950fd5ad395db468b9b5110bd"
@@ -15962,6 +16392,11 @@
       "sha256": "b551ace65e5dd3beffa6c1214c70cfeef470f0d294f19d16c7dded6a84829e87"
     },
     {
+      "path": "datos/Sir Whoopass Immortal Death.txt",
+      "size": 263,
+      "sha256": "c93b4af889fc88f47aa252d3e41ec4e5b668d49ee5e554c75e52f2216b661c77"
+    },
+    {
       "path": "datos/Sledders.txt",
       "size": 243,
       "sha256": "9599e988786cc5878f61c69e9cccd55225fe73708d9a3b8931802d419745e653"
@@ -16092,6 +16527,11 @@
       "sha256": "93e646cf9775b482907bd63b3f66d5d327a76c96ca6d4464764a5a69e41a49af"
     },
     {
+      "path": "datos/Tank Squad.txt",
+      "size": 266,
+      "sha256": "42564ee2eaea9a4adfef0c0bb4438c69cd1509a6c30b61210a717317fef22d26"
+    },
+    {
       "path": "datos/Tape to Tape.txt",
       "size": 205,
       "sha256": "19bee15a38c4ce0e672d37f043713450a0f8e67b34f7fc771e42a1136dfc9781"
@@ -16130,6 +16570,11 @@
       "path": "datos/The Alters Deluxe Edition.txt",
       "size": 206,
       "sha256": "0db32f500225fe98f33f40430a155c18c5b116c0d4a58a6f1a2a40bd260c7b4f"
+    },
+    {
+      "path": "datos/The Awakener Battle Tendency.txt",
+      "size": 197,
+      "sha256": "eea2d790017b445321cf4cc4436b778c08376debb5d6b8a7f4064a97c86a718a"
     },
     {
       "path": "datos/The Berlin Apartment.txt",
@@ -16282,6 +16727,11 @@
       "sha256": "b01a6463f9ed6fcfb22d9477f01afc7f1134ecb4b507fe29dad1c9ba0decd740"
     },
     {
+      "path": "datos/Trakonius.txt",
+      "size": 176,
+      "sha256": "780364183df4c8645bda4afba1e0cf3c14e539ca2a834e2ade2ce24e6b3942f3"
+    },
+    {
       "path": "datos/Uncharted Legacy of Thieves Collection.txt",
       "size": 216,
       "sha256": "b5bac65afeff609440ffaf73a40db4e4dd4abea369271534fd54141acb7022cf"
@@ -16315,6 +16765,11 @@
       "path": "datos/Void Breaker.txt",
       "size": 179,
       "sha256": "014ce1b090eff057e3d19d6f08340cfa9268248ea7a2eac16ba36a522f295297"
+    },
+    {
+      "path": "datos/Wall World Strategy.txt",
+      "size": 191,
+      "sha256": "a058d05fd07a2c11feda25bb22e2cca1af2802ea46b7ee166d55884477df985c"
     },
     {
       "path": "datos/Warhammer 40.000 Space Marine II.txt",

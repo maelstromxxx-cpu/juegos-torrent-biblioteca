@@ -1,11 +1,12 @@
 {
   "version": 1,
   "destacado": {
-    "juego": "The Order 1886",
-    "texto": "Adentrate en un Londres victoriano alternativo y cinematográfico donde librás una guerra secreta en tercera persona.",
-    "titulo_visual": "The Order 1886",
-    "imagen": "inicio/destacado_007b103d678d94f8e245.webp",
-    "sha256": "007b103d678d94f8e2450c30fb61d24d34f749c225ead1c8f89feaaca41ea45c"
+    "juego": "BioShock Infinite The Complete Edition",
+    "texto": "Sumergite en la ciudad flotante de Columbia y viví este aclamado FPS narrativo con todos sus contenidos incluidos.",
+    "titulo_visual": "BioShock Infinite",
+    "subtitulo_visual": "The Complete Edition",
+    "imagen": "inicio/destacado_47da44b921f11f13f469.webp",
+    "sha256": "47da44b921f11f13f4692b8976bb3db569ab5bc50439ec2667d4aa56c2109b6d"
   },
   "recomendado": {
     "juego": "007 First Light [v1.1.0 (Denuvoless)]",

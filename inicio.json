@@ -1,10 +1,11 @@
 {
   "version": 1,
   "destacado": {
-    "juego": "Sniper Ghost Warrior 3 [Season Pass Edition, v1.8 + All DLCs]",
-    "texto": "Viví la experiencia definitiva de francotirador en un mundo abierto hostil donde cada disparo y cada decisión cuentan.",
-    "imagen": "inicio/destacado_ad38d6f3bc8a079628c0.webp",
-    "sha256": "ad38d6f3bc8a079628c02bbc064e0808061485a12494d49ea2648f869228d1eb"
+    "juego": "The Order 1886",
+    "texto": "Adentrate en un Londres victoriano alternativo y cinematográfico donde librás una guerra secreta en tercera persona.",
+    "titulo_visual": "The Order 1886",
+    "imagen": "inicio/destacado_007b103d678d94f8e245.webp",
+    "sha256": "007b103d678d94f8e2450c30fb61d24d34f749c225ead1c8f89feaaca41ea45c"
   },
   "recomendado": {
     "juego": "007 First Light [v1.1.0 (Denuvoless)]",

@@ -1,15 +1,15 @@
 {
   "version": 1,
   "destacado": {
-    "juego": "BioShock Infinite The Complete Edition",
-    "texto": "Sumergite en la ciudad flotante de Columbia y viví este aclamado FPS narrativo con todos sus contenidos incluidos.",
-    "titulo_visual": "BioShock Infinite",
-    "subtitulo_visual": "The Complete Edition",
-    "imagen": "inicio/destacado_47da44b921f11f13f469.webp",
-    "sha256": "47da44b921f11f13f4692b8976bb3db569ab5bc50439ec2667d4aa56c2109b6d"
+    "juego": "Bloodborne Game Of The Year Edition [All DLCs+Online]",
+    "texto": "Adentrate en las calles góticas de Yharnam y enfrentá pesadillas letales en este desafío implacable con su expansión incluida. Ahora en PC",
+    "titulo_visual": "Bloodborne",
+    "subtitulo_visual": "Game Of The Year Edition",
+    "imagen": "inicio/destacado_739029d897476d8e1915.webp",
+    "sha256": "739029d897476d8e1915e0b85748cfb255a008215e887e506c1db6cd10882e7b"
   },
   "recomendado": {
-    "juego": "Bloodborne Game Of The Year Edition [All DLCs+Online]",
-    "texto": "Adentrate en las calles góticas de Yharnam y enfrentá pesadillas letales en este desafío implacable con su expansión incluida."
+    "juego": "MIO Memories in Orbit",
+    "texto": "Explorá una arca espacial decadente llena de robots descontrolados en este metroidvania ágil con un arte visual cautivante."
   }
 }

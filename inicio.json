@@ -2,7 +2,9 @@
   "version": 1,
   "destacado": {
     "juego": "Battlefield 6 [Campaign Only v1.1.2.0 + Bonus OST + HD Textures Pack]",
-    "texto": "Volvé a vivir la experiencia del icónico FPS que llevó el realismo y la libertad a otro nivel."
+    "texto": "Volvé a vivir la experiencia del icónico FPS que llevó el realismo y la libertad a otro nivel.",
+    "imagen": "inicio/destacado_b7807286c410bd93cd09.webp",
+    "sha256": "b7807286c410bd93cd0913edf446a7634b18a147bbf66c52f3a0db02f6352fe8"
   },
   "recomendado": {
     "juego": "007 First Light [v1.1.0 (Denuvoless)]",

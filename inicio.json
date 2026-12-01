@@ -1,10 +1,10 @@
 {
   "version": 1,
   "destacado": {
-    "juego": "Battlefield 6 [Campaign Only v1.1.2.0 + Bonus OST + HD Textures Pack]",
-    "texto": "Volvé a vivir la experiencia del icónico FPS que llevó el realismo y la libertad a otro nivel.",
-    "imagen": "inicio/destacado_b7807286c410bd93cd09.webp",
-    "sha256": "b7807286c410bd93cd0913edf446a7634b18a147bbf66c52f3a0db02f6352fe8"
+    "juego": "Sniper Ghost Warrior 3 [Season Pass Edition, v1.8 + All DLCs]",
+    "texto": "Viví la experiencia definitiva de francotirador en un mundo abierto hostil donde cada disparo y cada decisión cuentan.",
+    "imagen": "inicio/destacado_ad38d6f3bc8a079628c0.webp",
+    "sha256": "ad38d6f3bc8a079628c02bbc064e0808061485a12494d49ea2648f869228d1eb"
   },
   "recomendado": {
     "juego": "007 First Light [v1.1.0 (Denuvoless)]",

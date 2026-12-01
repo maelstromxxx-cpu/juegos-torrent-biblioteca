@@ -1812,7 +1812,7 @@
       "sha256": "a6aab1e5567fa70421dc8fb324485d2ded37a402f339a85bf78419f3df92897e"
     },
     {
-      "path": "imagenes/Watch Dogs 2 Gold Edition.webp",
+      "path": "imagenes/Watch Dogs 2.webp",
       "size": 40588,
       "sha256": "0837a9db93208196883d7ae8b7fd27379dbe18f0457c5ab866519fa8c967541b"
     },
@@ -12797,27 +12797,27 @@
       "sha256": "b56bd86c36901b07b8540d2fdd6107c289d612de93be709067b2dc88742f0ed7"
     },
     {
-      "path": "capturas/Watch Dogs 2 Gold Edition/1.webp",
+      "path": "capturas/Watch Dogs 2/1.webp",
       "size": 17346,
       "sha256": "4451bc681407dc0faef21b5199a402f08cf129bc2e5ec6fb5f5daa8018740438"
     },
     {
-      "path": "capturas/Watch Dogs 2 Gold Edition/2.webp",
+      "path": "capturas/Watch Dogs 2/2.webp",
       "size": 23226,
       "sha256": "0630d5341207d5fab88c96fe5b1b5f08ab676aa5519f8e4ec1e28d0e218e211c"
     },
     {
-      "path": "capturas/Watch Dogs 2 Gold Edition/3.webp",
+      "path": "capturas/Watch Dogs 2/3.webp",
       "size": 30004,
       "sha256": "58fbf0bcaabe2cb0b52fda0d47c67ea590a6f5f04f4748bcefb325425493046c"
     },
     {
-      "path": "capturas/Watch Dogs 2 Gold Edition/4.webp",
+      "path": "capturas/Watch Dogs 2/4.webp",
       "size": 38802,
       "sha256": "ab59cbb00cf4e6108a6317e2616a1496f387d87bb83f8a47e96ec4b3539ea1cc"
     },
     {
-      "path": "capturas/Watch Dogs 2 Gold Edition/5.webp",
+      "path": "capturas/Watch Dogs 2/5.webp",
       "size": 48142,
       "sha256": "08c3a8043eebdc9396b9f0bb675ae762d872f6080a151f4da53887f6aebc871b"
     },
@@ -15057,7 +15057,7 @@
       "sha256": "b34a54dcd7443b3b593fafebab9f71b16690054a9d10910be34728c68c922e27"
     },
     {
-      "path": "sinopsis/Watch Dogs 2 Gold Edition.txt",
+      "path": "sinopsis/Watch Dogs 2.txt",
       "size": 764,
       "sha256": "53767bb3ef0856048a77fdb0085f6bf6af94856672ed705ba488f329dfa222d9"
     },
@@ -16957,7 +16957,7 @@
       "sha256": "48587ed78715c3149d530387102572c47d3083cdb0226ec07e3ab604c38a7785"
     },
     {
-      "path": "datos/Watch Dogs 2 Gold Edition.txt",
+      "path": "datos/Watch Dogs 2.txt",
       "size": 207,
       "sha256": "a9504b863c88f947c8a1bc8e1aec13b2645d4fb4f0fb1a6712969ec2266801ed"
     },

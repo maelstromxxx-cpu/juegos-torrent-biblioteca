@@ -127,6 +127,11 @@
       "sha256": "0d0b17fcc530c4a4e120b5ae9f835a8f3c0082041d8b88c2126f0bdf8ef00bbb"
     },
     {
+      "path": "imagenes/Astro Bot.webp",
+      "size": 24894,
+      "sha256": "77fd9c3db647169566c4179f1497c59bc6f64f78a71019f9e4c0a94ab1dfc928"
+    },
+    {
       "path": "imagenes/ATOM RPG Post-apocalyptic Indie Game.webp",
       "size": 39212,
       "sha256": "4bd619c31e9aa131c03239c59afe10ab513da553b335c17d850750dc019a40c8"
@@ -1087,6 +1092,11 @@
       "sha256": "5ba82796e635fea3c3d62d337c9ba1dac53c45a8172628abe1cc366f6232e0ce"
     },
     {
+      "path": "imagenes/Mutant Football League 2.webp",
+      "size": 41120,
+      "sha256": "9af7923f043df5e1b6491c521d24ee52cfa589c68cde63e18c218ea72672763e"
+    },
+    {
       "path": "imagenes/My Little Puppy.webp",
       "size": 24204,
       "sha256": "950ed76604299605833bdd3b4039373543d51c5057948779b8a41f688e112622"
@@ -1620,6 +1630,11 @@
       "path": "imagenes/The Blood of Dawnwalker Eclipse Edition.webp",
       "size": 63882,
       "sha256": "e316396c87ecc4d6993567577d8d0e8f3a56cd07de7ef1ebced6ed6418b636b4"
+    },
+    {
+      "path": "imagenes/The Boss Gangster Criminal Empire.webp",
+      "size": 23268,
+      "sha256": "4b8dfc94a5dcffdba2667e86771bee0b1c839a75bd25b4f3f3069ec4c709f967"
     },
     {
       "path": "imagenes/The Elder Scrolls V Skyrim Anniversary Edition.webp",
@@ -2645,6 +2660,36 @@
       "path": "capturas/Assassins Creed Shadows Premium Edition/6.webp",
       "size": 26282,
       "sha256": "9c3a84f9c09152721b0128712d0d2cb0cb856fb123752ab97bc425dca418b0bb"
+    },
+    {
+      "path": "capturas/Astro Bot/1.webp",
+      "size": 45882,
+      "sha256": "922a230ff0411faee5cded0d3ef693d61ea9532df9f11630afa3b11ce2046b47"
+    },
+    {
+      "path": "capturas/Astro Bot/2.webp",
+      "size": 21664,
+      "sha256": "149a330d938db13d2e54ad9138c2c5c1ff7be68a348e9801b0ae54dd8f6b01d9"
+    },
+    {
+      "path": "capturas/Astro Bot/3.webp",
+      "size": 28524,
+      "sha256": "c3902ce40e107bc6932689fff238a3f993ef0b03eb61b4faf4fcb7675df56834"
+    },
+    {
+      "path": "capturas/Astro Bot/4.webp",
+      "size": 36588,
+      "sha256": "c18fdebe81925e91132547544f48f493f15e5b6544b5f9eb5375f5d01ae93ee2"
+    },
+    {
+      "path": "capturas/Astro Bot/5.webp",
+      "size": 15168,
+      "sha256": "8b5a4adc694788c9476f848d6a0275477646529fa24a2ec35e486d53f18e5c39"
+    },
+    {
+      "path": "capturas/Astro Bot/6.webp",
+      "size": 9084,
+      "sha256": "03d6de83916b24df9aff797be17db4a4ba1e7956e40435f7b38470ca055e7cc9"
     },
     {
       "path": "capturas/ATOM RPG Post-apocalyptic Indie Game/1.webp",
@@ -8437,6 +8482,36 @@
       "sha256": "4926ed3ae088c5dc8011a5039c17fcdc1feec2accf58b414598d18e81856f2d2"
     },
     {
+      "path": "capturas/Mutant Football League 2/1.webp",
+      "size": 40722,
+      "sha256": "d519caf5087a907433fe9d90b39b6df5a0de778125853be16e527194cc35dd5e"
+    },
+    {
+      "path": "capturas/Mutant Football League 2/2.webp",
+      "size": 41482,
+      "sha256": "0f25828f03d11bd5bbf92f61610a0cf8ec50b993aebdb43298c460d35b27839b"
+    },
+    {
+      "path": "capturas/Mutant Football League 2/3.webp",
+      "size": 43494,
+      "sha256": "06f1cfac00993e8ed75d46c6b32d4f1120fd43dff917c1b8f0e982634e644c77"
+    },
+    {
+      "path": "capturas/Mutant Football League 2/4.webp",
+      "size": 38288,
+      "sha256": "a967728f9d75fb3470561c94d2b6924e98b31170b5925c229ebe6d5dd74bc8f3"
+    },
+    {
+      "path": "capturas/Mutant Football League 2/5.webp",
+      "size": 42150,
+      "sha256": "646488b1dc7d9e08e6b2faca7163dc6ff3b6403b278f3cf1c982c82c2989b1ae"
+    },
+    {
+      "path": "capturas/Mutant Football League 2/6.webp",
+      "size": 23260,
+      "sha256": "23ef84a429e9ec0387805e9cdb092a2f78e67812e03062845e2cf8a7550c5812"
+    },
+    {
       "path": "capturas/My Little Puppy/1.webp",
       "size": 17680,
       "sha256": "49fbe8908e01f4260048bb3730227d014beb8a0c73ed649f6a3b6c79dbd34d3b"
@@ -11657,6 +11732,36 @@
       "sha256": "8d5a085f60cb83ce59a877a0c8520bdca0631e37cb0273d9ad7011a5f722a1a1"
     },
     {
+      "path": "capturas/The Boss Gangster Criminal Empire/1.webp",
+      "size": 23884,
+      "sha256": "e05413d07cb13f18d0833a68ab20b379c6c7ab1105be456109c195b215eaf9c8"
+    },
+    {
+      "path": "capturas/The Boss Gangster Criminal Empire/2.webp",
+      "size": 28524,
+      "sha256": "e45eb678f2ec3eee22164bc2c32e487cacb689e094dfb6a9179bbd78c44960fb"
+    },
+    {
+      "path": "capturas/The Boss Gangster Criminal Empire/3.webp",
+      "size": 17252,
+      "sha256": "8a4ea8e9fc0ccdfa28bac921bd14dde65790a9d8f6fdbac9133ad838cf6def5e"
+    },
+    {
+      "path": "capturas/The Boss Gangster Criminal Empire/4.webp",
+      "size": 24826,
+      "sha256": "dfc9541a87af7474a648290e94e1225389df05f319718c48f982af8c956479fe"
+    },
+    {
+      "path": "capturas/The Boss Gangster Criminal Empire/5.webp",
+      "size": 26896,
+      "sha256": "0cfc9a3a050d45ab48052674dd7d324e144210f9bd662261dad96d35e4bbc243"
+    },
+    {
+      "path": "capturas/The Boss Gangster Criminal Empire/6.webp",
+      "size": 21128,
+      "sha256": "9ce67baf860ae98a5a13d3c176bc33180bde40fd8cb4d6fa67ae73130a554579"
+    },
+    {
       "path": "capturas/The Elder Scrolls V Skyrim Anniversary Edition/1.webp",
       "size": 41220,
       "sha256": "914d3dd4f07fb5957c6f43835c39f7c52a4d7054eddd15f76b83b476b6fee6a5"
@@ -13472,6 +13577,11 @@
       "sha256": "d7548744591bf97a7e4cb7d03893fe55ee2f357b0f1bfd6b302afc61d25a6b4d"
     },
     {
+      "path": "sinopsis/Astro Bot.txt",
+      "size": 495,
+      "sha256": "254099f720914b5b23a7c523619575ab55da9a7cd3a019380f79e74b817019e6"
+    },
+    {
       "path": "sinopsis/ATOM RPG Post-apocalyptic Indie Game.txt",
       "size": 510,
       "sha256": "691413fb8e87ccfa4e8fc92f0ae2c83a2d10d5b3524df55c7b49010436054266"
@@ -14437,6 +14547,11 @@
       "sha256": "fa3b0a3402d1196070d5b17c7fcac6db738f9588fe5704f6cdcff2937762466d"
     },
     {
+      "path": "sinopsis/Mutant Football League 2.txt",
+      "size": 1803,
+      "sha256": "575b28c235a475cda5cd0586af1b757c531898f7e114b35728a6ab7719147df2"
+    },
+    {
       "path": "sinopsis/My Little Puppy.txt",
       "size": 476,
       "sha256": "8608461ea41445b6c75dd742aea391e0e9f5143253f327a1753f1cc3ec09d49a"
@@ -14972,6 +15087,11 @@
       "sha256": "58de70b68252693fbba03096705a9ebd51e8a0df810592b3568465d4c25cf011"
     },
     {
+      "path": "sinopsis/The Boss Gangster Criminal Empire.txt",
+      "size": 592,
+      "sha256": "83dad3ccea1c089c7175f31f29dc3fe8a7a7afb1efd60ec9bec33b5342e4879e"
+    },
+    {
       "path": "sinopsis/The Elder Scrolls V Skyrim Anniversary Edition.txt",
       "size": 980,
       "sha256": "646c6245223a134f50e1b960fec718100b109df9f00371d5785909378084f671"
@@ -15380,6 +15500,11 @@
       "path": "datos/Assassins Creed Shadows Premium Edition.txt",
       "size": 221,
       "sha256": "c1052597e3ad7b61d1ec5211e5cd571dafbaf1cec61724b0e0d77278580f0857"
+    },
+    {
+      "path": "datos/Astro Bot.txt",
+      "size": 307,
+      "sha256": "e1e2b4b8c421b149c8273544c87d0d19ace1a659f1bad9d11ee8bc092fa1abb5"
     },
     {
       "path": "datos/ATOM RPG Post-apocalyptic Indie Game.txt",
@@ -16352,6 +16477,11 @@
       "sha256": "75db42c0a8a0a0de10e5d284dd6f978c5f68309fe1d989995b93822633e64250"
     },
     {
+      "path": "datos/Mutant Football League 2.txt",
+      "size": 233,
+      "sha256": "53c368e6d1b00e2945ec7aea3df735cf87bf2b79947cac33d8e52fb02a82f196"
+    },
+    {
       "path": "datos/My Little Puppy.txt",
       "size": 193,
       "sha256": "88112f3db13c110de1fd14b703e7ceacead5684e6ba32565d31db8a0f0acef16"
@@ -16885,6 +17015,11 @@
       "path": "datos/The Blood of Dawnwalker Eclipse Edition.txt",
       "size": 216,
       "sha256": "f93141b4c2e3fdbb5ee54a9337c5c23e2a12aa39cfb32e14940ebf947238a3cf"
+    },
+    {
+      "path": "datos/The Boss Gangster Criminal Empire.txt",
+      "size": 200,
+      "sha256": "0906990b2434bc30cbc8cf26a8edf2871388d70423f780768693a68f3ef36ed0"
     },
     {
       "path": "datos/The Elder Scrolls V Skyrim Anniversary Edition.txt",

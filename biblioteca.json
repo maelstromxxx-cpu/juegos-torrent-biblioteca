@@ -1822,6 +1822,11 @@
       "sha256": "e6dbaee2337c55caa7531dd5e0ce731953ce859fb33f2df4e362b184e4df95b1"
     },
     {
+      "path": "imagenes/Warhammer 40.000 Dawn of War IV.webp",
+      "size": 106486,
+      "sha256": "90206d39f789dee4040dda90f06197d4bd9315e10f6731a36bd23dc61bd9ed25"
+    },
+    {
       "path": "imagenes/Warhammer 40.000 Space Marine II.webp",
       "size": 108972,
       "sha256": "3b158100f9a73d86cfb2e59fd4d1868714397ad3f1a6853b7ae5634e49ef8a7f"
@@ -12867,6 +12872,36 @@
       "sha256": "f6d6a93112cb67acb1fbad2c78f2c696e76598df9a62e2fc69b50ae318d51fd0"
     },
     {
+      "path": "capturas/Warhammer 40.000 Dawn of War IV/1.webp",
+      "size": 24782,
+      "sha256": "086c974a5731bcf235d21fe43a0bddea6c7b3c3c98f324fe5ad1e95caafad21d"
+    },
+    {
+      "path": "capturas/Warhammer 40.000 Dawn of War IV/2.webp",
+      "size": 21080,
+      "sha256": "765241972b30cf4dc340b3d4ba92eb4fedb54eddcc8e197aa62891edc2dcaab7"
+    },
+    {
+      "path": "capturas/Warhammer 40.000 Dawn of War IV/3.webp",
+      "size": 23348,
+      "sha256": "4217d45233d70ccb9e77a15d796ca848a48197e3f188ae050bce7c941df413cc"
+    },
+    {
+      "path": "capturas/Warhammer 40.000 Dawn of War IV/4.webp",
+      "size": 29746,
+      "sha256": "ba0fb177c42c7e00d11710c517328a28a2931dc2b758eae27c7b4e1b55a90c49"
+    },
+    {
+      "path": "capturas/Warhammer 40.000 Dawn of War IV/5.webp",
+      "size": 24426,
+      "sha256": "7baa16d2c3708cbe3c4b558fd6e5f6953f10d1c91e1f27f7cea0ec728d310fdf"
+    },
+    {
+      "path": "capturas/Warhammer 40.000 Dawn of War IV/6.webp",
+      "size": 25788,
+      "sha256": "e84d9504150b865e42c8add1970925d43ba693e7566d78aae7f72c9c5decfeae"
+    },
+    {
       "path": "capturas/Warhammer 40.000 Space Marine II/1.webp",
       "size": 37438,
       "sha256": "a51effa0cbdb42f86d6915ee37f290c2ec4d510ff8279e3024618f5abbe16fe7"
@@ -15287,6 +15322,11 @@
       "sha256": "bb5d927edf5824949073143af1b7a86a72a519e44e5bc17be46d7a9b5a4a27be"
     },
     {
+      "path": "sinopsis/Warhammer 40.000 Dawn of War IV.txt",
+      "size": 554,
+      "sha256": "e4025201f655954f933eb3508598a6f5a60b2eb0944c8a91283f7c4e3fd1a214"
+    },
+    {
       "path": "sinopsis/Warhammer 40.000 Space Marine II.txt",
       "size": 645,
       "sha256": "8ac0e093d251c1d67a79698bdc739aab98156995c8aca2779b7d6306aee1a71b"
@@ -17215,6 +17255,11 @@
       "path": "datos/Wall World Strategy.txt",
       "size": 191,
       "sha256": "a058d05fd07a2c11feda25bb22e2cca1af2802ea46b7ee166d55884477df985c"
+    },
+    {
+      "path": "datos/Warhammer 40.000 Dawn of War IV.txt",
+      "size": 215,
+      "sha256": "686ca3db55fc77a220874992fe839b5d4dea0356c988066bba369bff556d5d5b"
     },
     {
       "path": "datos/Warhammer 40.000 Space Marine II.txt",

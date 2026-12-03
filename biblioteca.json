@@ -532,6 +532,11 @@
       "sha256": "3d1f34316706dc300b7f2bb1555b49340a71fff8ed6ae4fbb9c05485d96099ba"
     },
     {
+      "path": "imagenes/Dungeon Defenders Ultimate Collection.webp",
+      "size": 97960,
+      "sha256": "35a1e3ad1232e09829f4a3fadf49ed70a56dff064b6047d93f609e7630670098"
+    },
+    {
       "path": "imagenes/Dying Light 2 Stay Human.webp",
       "size": 66860,
       "sha256": "1a79b4864dc490bb9613d0dcb7a38ce55fc2201d9f92a456ca8cded632f4aa85"
@@ -1560,6 +1565,11 @@
       "path": "imagenes/Taboo Trial.webp",
       "size": 55588,
       "sha256": "9a39ce73dbd5d84f388067ec4a677e84233a9b858645a80743f6eb2407f2d880"
+    },
+    {
+      "path": "imagenes/Taenera’s Offer.webp",
+      "size": 17754,
+      "sha256": "d41f3080a3e809e6d609eea03bb43174843809242e92b54e2aeed40cff7d6bc7"
     },
     {
       "path": "imagenes/Takeover 2 Deluxe Edition.webp",
@@ -5135,6 +5145,36 @@
       "path": "capturas/Dune Awakening Ultimate Edition/6.webp",
       "size": 14790,
       "sha256": "97f6190d650d7e7ef2cb4a04176f4368640f31cc046ee54d61695264e5e5477a"
+    },
+    {
+      "path": "capturas/Dungeon Defenders Ultimate Collection/1.webp",
+      "size": 45304,
+      "sha256": "7af2d10e40ce359fd2dcc20d8c5968b1f45e425b6707134772d443dabadc8a44"
+    },
+    {
+      "path": "capturas/Dungeon Defenders Ultimate Collection/2.webp",
+      "size": 40720,
+      "sha256": "bd58f1e7eb018c421a772cd068d6d531093eef5d30ff0327d9a40dbe645cdeda"
+    },
+    {
+      "path": "capturas/Dungeon Defenders Ultimate Collection/3.webp",
+      "size": 42464,
+      "sha256": "55e83375f3b3bc040fcc50bd924b2e7ac1517adad44754700ebf8742e77250bb"
+    },
+    {
+      "path": "capturas/Dungeon Defenders Ultimate Collection/4.webp",
+      "size": 44932,
+      "sha256": "53843f3cb97c8d6521e116f985675764238dc33c2c0bc78191ce303330258c3f"
+    },
+    {
+      "path": "capturas/Dungeon Defenders Ultimate Collection/5.webp",
+      "size": 49754,
+      "sha256": "35dde10754ecccd677712d7bcf90a466d45080dc5f1621bb8ecfa3ee2dcef7e3"
+    },
+    {
+      "path": "capturas/Dungeon Defenders Ultimate Collection/6.webp",
+      "size": 35552,
+      "sha256": "26b725a73f3dee9afbcf17711de12814981748eafbda6c5e483788a768e1341c"
     },
     {
       "path": "capturas/Dying Light 2 Stay Human/1.webp",
@@ -11327,6 +11367,36 @@
       "sha256": "ef63124b1e4b02fe9ee611721d85d2aabbd285db8260fdc471e878e961c1d7cf"
     },
     {
+      "path": "capturas/Taenera’s Offer/1.webp",
+      "size": 9454,
+      "sha256": "74403b708c7383f52edf9533f6db698e30c2e94c9e1377ad59a59fca52745571"
+    },
+    {
+      "path": "capturas/Taenera’s Offer/2.webp",
+      "size": 11058,
+      "sha256": "b268b2faedf24c4fbed5a62c81fe7815d8e2b3df8f6e4a25ca42a3204e5bc710"
+    },
+    {
+      "path": "capturas/Taenera’s Offer/3.webp",
+      "size": 5360,
+      "sha256": "f7023ff4e204b2eb4a2f1c5d5bf7d1efb6d0c92af52d4bb98e3734ffed6d9794"
+    },
+    {
+      "path": "capturas/Taenera’s Offer/4.webp",
+      "size": 5436,
+      "sha256": "696f8e228822a6934b4f4dd5a026359ecd7532826e45ee630c6dc5e8235d1fed"
+    },
+    {
+      "path": "capturas/Taenera’s Offer/5.webp",
+      "size": 11684,
+      "sha256": "5346a2038e2be322488b3e466bdfc32e06f8b3d915a42c429e15a22bf40db62a"
+    },
+    {
+      "path": "capturas/Taenera’s Offer/6.webp",
+      "size": 15036,
+      "sha256": "76ab35bc641b49c61006b5bcb9ac69529cf9afcaa8f2e8fab47bc3eaace79b43"
+    },
+    {
       "path": "capturas/Takeover 2 Deluxe Edition/1.webp",
       "size": 52502,
       "sha256": "7fdb583a4818b08ce7b8dfab7bff31bebe30ccaf5c3eb929e987fcb2e095ba86"
@@ -14032,6 +14102,11 @@
       "sha256": "48912c9de5e241260ce0d42528e2b3b91004e9a48b73cebe52d191a8803ab93f"
     },
     {
+      "path": "sinopsis/Dungeon Defenders Ultimate Collection.txt",
+      "size": 757,
+      "sha256": "bdb7b061f1729f4b3b485f5104ce0ba85c8a42e6f333a04ab6ee333cb51309fa"
+    },
+    {
       "path": "sinopsis/Dying Light 2 Stay Human.txt",
       "size": 1029,
       "sha256": "48933653b5c604773a9dbc4434755835f41ac9c268d3c2faa013d96d72c1b174"
@@ -15062,6 +15137,11 @@
       "sha256": "e8f626b80b064bd8913a3033620577eab82eb048902d88534a36c31d287e7ab7"
     },
     {
+      "path": "sinopsis/Taenera’s Offer.txt",
+      "size": 781,
+      "sha256": "99fce5c926241046600ad049c1216900c763554d7f0f8f471a5d0c6b818defea"
+    },
+    {
       "path": "sinopsis/Takeover 2 Deluxe Edition.txt",
       "size": 626,
       "sha256": "1cbb082f76dc628b33863fa7346c54b4c7e1888271e2dcbe061f9070eeb738c5"
@@ -15965,6 +16045,11 @@
       "path": "datos/Dune Awakening Ultimate Edition.txt",
       "size": 207,
       "sha256": "732da07a87ff041ed4ffffe35db685172acb36d0f286a8e52308acb8ea5e3b7e"
+    },
+    {
+      "path": "datos/Dungeon Defenders Ultimate Collection.txt",
+      "size": 261,
+      "sha256": "9e8379848e0351abb20f356fa0a2ebfc4e20d3d9a2cd1f5bb80871ded48ff24d"
     },
     {
       "path": "datos/Dying Light 2 Stay Human.txt",
@@ -16995,6 +17080,11 @@
       "path": "datos/Taboo Trial.txt",
       "size": 186,
       "sha256": "e7df8dc6ea004776d33b415a873e52b9e41d6aa9b1375d50eaf7afa769336eca"
+    },
+    {
+      "path": "datos/Taenera’s Offer.txt",
+      "size": 186,
+      "sha256": "1791a9c5147ea80804990dd62c899ec0ea6eb465a219b1a52f4b57865faad77c"
     },
     {
       "path": "datos/Takeover 2 Deluxe Edition.txt",

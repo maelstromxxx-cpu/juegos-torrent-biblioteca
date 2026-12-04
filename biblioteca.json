@@ -22,6 +22,11 @@
       "sha256": "c980702bac78bb01b25a7c40bcdce136f5151c28e4d01c1f34a3c265003705f5"
     },
     {
+      "path": "imagenes/Aeterna Noctis Ultimate Edition.webp",
+      "size": 39160,
+      "sha256": "abff01625a53368355852375651297cfe50fd0f61b1048ea48513d7fcb23f7b6"
+    },
+    {
       "path": "imagenes/Afterparty.webp",
       "size": 44454,
       "sha256": "85c2f75b662963b2725576be8325cd4eaecbbfd00de475bd83786ffd7d06f18f"
@@ -905,6 +910,11 @@
       "path": "imagenes/Invincible VS.webp",
       "size": 51496,
       "sha256": "ba7b90fa71526e8cde729f626f8249699fbe44a20fcf5051c5e0bcfe31bb6007"
+    },
+    {
+      "path": "imagenes/John Carpenter’s Toxic Commando.webp",
+      "size": 123980,
+      "sha256": "6b3b214c6bb96c92d508e74b62f3e3943afe62698a6e14f67da9d72752023805"
     },
     {
       "path": "imagenes/Jurassic World Evolution 3 Premium Edition.webp",
@@ -2055,6 +2065,36 @@
       "path": "capturas/Ace Combat 8 Wings Of Theve/6.webp",
       "size": 17982,
       "sha256": "04692a4e9c291deff4925c9a17524ec30e645255a232f98e779f1b6be942e1c7"
+    },
+    {
+      "path": "capturas/Aeterna Noctis Ultimate Edition/1.webp",
+      "size": 9940,
+      "sha256": "271f037973aad57cf0cd0c4f8ea3ab3db522ee57f9274e9959234e480cb929ac"
+    },
+    {
+      "path": "capturas/Aeterna Noctis Ultimate Edition/2.webp",
+      "size": 13424,
+      "sha256": "99718aa25a3e97ce614ecba073eb10c56354cb7869d1d2c07318ff7da7dc5aa9"
+    },
+    {
+      "path": "capturas/Aeterna Noctis Ultimate Edition/3.webp",
+      "size": 16360,
+      "sha256": "d8a872c819d6cf2927b0a237f0ad03e1de179ba2b7448becf15260619cfd168c"
+    },
+    {
+      "path": "capturas/Aeterna Noctis Ultimate Edition/4.webp",
+      "size": 25112,
+      "sha256": "2d9e45e9913a9296c25362f61636b718990aad6dc412a6336ef6a40e5805ce48"
+    },
+    {
+      "path": "capturas/Aeterna Noctis Ultimate Edition/5.webp",
+      "size": 11330,
+      "sha256": "260e47f39f1d6b552f1b6fe2226a1af47970f3554857276c206c38199b05e19f"
+    },
+    {
+      "path": "capturas/Aeterna Noctis Ultimate Edition/6.webp",
+      "size": 32104,
+      "sha256": "2de38074f44882a1cb4077bd7578ca2c9b8b18ca6832b03c27feb5a30364cf40"
     },
     {
       "path": "capturas/Afterparty/1.webp",
@@ -7395,6 +7435,36 @@
       "path": "capturas/Invincible VS/6.webp",
       "size": 27716,
       "sha256": "bd12257d8a0ac20bc660788f21c204c32ed10fcac84824110f4ae9a034242b9d"
+    },
+    {
+      "path": "capturas/John Carpenter’s Toxic Commando/1.webp",
+      "size": 35562,
+      "sha256": "3efc3eae4a49089f35c32781efb336b5755a1c46cc03fd7d0e77cfc52ba50b1b"
+    },
+    {
+      "path": "capturas/John Carpenter’s Toxic Commando/2.webp",
+      "size": 24896,
+      "sha256": "2da33d36ed7b69e0b2c17a5097a1662897c21ffea975e7626cae5864bd60852b"
+    },
+    {
+      "path": "capturas/John Carpenter’s Toxic Commando/3.webp",
+      "size": 35318,
+      "sha256": "8624278581d8b29c56e5aa989a14222388d56f7b76f4da1e5a57fcb6a1d85af0"
+    },
+    {
+      "path": "capturas/John Carpenter’s Toxic Commando/4.webp",
+      "size": 33852,
+      "sha256": "257a54a8c9d7543573656366509916e0032145a45a5148ca6c62cadb72e852b1"
+    },
+    {
+      "path": "capturas/John Carpenter’s Toxic Commando/5.webp",
+      "size": 23982,
+      "sha256": "dee8d1c524275f0e83aae1b46e3fa0f706a7f2408c2e4c9e6e75cbe685d3067a"
+    },
+    {
+      "path": "capturas/John Carpenter’s Toxic Commando/6.webp",
+      "size": 46320,
+      "sha256": "d513b77fd2059fd58e30f1fa97839cc83d9c5f60232113373cfe9858e81d7a75"
     },
     {
       "path": "capturas/Jurassic World Evolution 3 Premium Edition/1.webp",
@@ -13587,6 +13657,11 @@
       "sha256": "1ee02951b2e93ccdba06cd8f270adf190a5c59e1b17c806973a20f718d87245d"
     },
     {
+      "path": "sinopsis/Aeterna Noctis Ultimate Edition.txt",
+      "size": 925,
+      "sha256": "6806e647cda732e05f9492c85f39840ff8a7275ddd2b82247502d4f348deb821"
+    },
+    {
       "path": "sinopsis/Afterparty.txt",
       "size": 650,
       "sha256": "0bc0c894d5180d65f91a56bcad1097b6d9eccf3c031a713bef48c2f31b88fb51"
@@ -14475,6 +14550,11 @@
       "path": "sinopsis/Invincible VS.txt",
       "size": 1067,
       "sha256": "ab21083eaad479a85150be857e1bb84d84c3b92625def49fdc677685ba5832e7"
+    },
+    {
+      "path": "sinopsis/John Carpenter’s Toxic Commando.txt",
+      "size": 1260,
+      "sha256": "336bfb81d104871f40e4db0569802abb392e8fba2708c2e4f3816bef373e9fe8"
     },
     {
       "path": "sinopsis/Jurassic World Evolution 3 Premium Edition.txt",
@@ -15527,6 +15607,11 @@
       "sha256": "23340862b72ab677b20bb9b7b134891c2779c695f9933fd0e2c51698e1f06865"
     },
     {
+      "path": "datos/Aeterna Noctis Ultimate Edition.txt",
+      "size": 225,
+      "sha256": "6ad50121fa5354fa33dcbe5524aae348e5a6920f82b73c525b84d62f3b6bcc12"
+    },
+    {
       "path": "datos/Afterparty.txt",
       "size": 183,
       "sha256": "6431987c488145bf9f7e46ebf7a5ce63e775a5898046b92b68e5997e7ecb9d62"
@@ -16420,6 +16505,11 @@
       "path": "datos/Invincible VS.txt",
       "size": 186,
       "sha256": "236754a2693ff413615064236cca31e25025f635c41ebbcdd4d0f06a0556700f"
+    },
+    {
+      "path": "datos/John Carpenter’s Toxic Commando.txt",
+      "size": 223,
+      "sha256": "b87d11dc38f6ad909b6eba9c181781fa08f10dd7d12068fc65946b52491383cc"
     },
     {
       "path": "datos/Jurassic World Evolution 3 Premium Edition.txt",

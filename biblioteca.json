@@ -62,6 +62,11 @@
       "sha256": "d77333a30617321286f4ce4e95c33d4162f4602b639ff24f244e1497aaeeebb9"
     },
     {
+      "path": "imagenes/Annihilated.webp",
+      "size": 27470,
+      "sha256": "0dad59575f873029f110695e6c531ff6101dadfa47fed01ac0d6da51a226d22c"
+    },
+    {
       "path": "imagenes/Anno Mutationem Collectors Edition.webp",
       "size": 55310,
       "sha256": "ccfc6a53f9a090e7443dad7bcb14d6aef2b74922e463493822db2a9ef7d90fae"
@@ -422,6 +427,11 @@
       "sha256": "b6b0324fd5fe3ec49b579574aef034f99c4fd2c09e86580438769386930d2c55"
     },
     {
+      "path": "imagenes/Curse of Resthaven.webp",
+      "size": 22564,
+      "sha256": "99b1200c137595e3c713539d8bb0a41cc7f9133aad3a1f218f614843c825acbd"
+    },
+    {
       "path": "imagenes/Cyberpunk 2077 Ultimate Edition.webp",
       "size": 25706,
       "sha256": "e5df2e454d6eab6629bce5bb7fd7de30894bfe9fc124784714ff31315f1a972c"
@@ -562,6 +572,11 @@
       "sha256": "a46321383ce5e3b35da82418387ceea0849d529eaaeb64ae6e81857cd88b4bb4"
     },
     {
+      "path": "imagenes/Eastern Era.webp",
+      "size": 38548,
+      "sha256": "3f524064440361d813975ea5dc591650e585f82fade6b7d2531b7fc43c1f216f"
+    },
+    {
       "path": "imagenes/Elden Ring Nightreign Deluxe Edition.webp",
       "size": 96200,
       "sha256": "07a1c9e7882ecb3a5beccbaa436685b601e0cd86f8ba2504aa1cd5b48b03887f"
@@ -650,6 +665,11 @@
       "path": "imagenes/Football Manager 27.webp",
       "size": 89058,
       "sha256": "b9ba08c4877db9f860efe6a6ecddce7cea0e538b96c381e2fec8e10174ce0387"
+    },
+    {
+      "path": "imagenes/Forbidden Solitaire.webp",
+      "size": 179984,
+      "sha256": "63c36bd52f0c903e4481166cfe1bb8978c1372099a7aaef8469b5a65611f314d"
     },
     {
       "path": "imagenes/Forgotton Anne.webp",
@@ -1742,6 +1762,11 @@
       "sha256": "11b7057f6cc3ce3b5872981d677f7f999e49391b4cc108f5cb09cb9d7ecfd93c"
     },
     {
+      "path": "imagenes/The Talos Principle 2.webp",
+      "size": 73400,
+      "sha256": "04c2a275650dda76268ca7b5c990916543387d902398d61c516ce94d6820b897"
+    },
+    {
       "path": "imagenes/The Witcher 3 Wild Hunt Remastered.webp",
       "size": 68648,
       "sha256": "64399930d76599d3b1048f02a57b01ac3902a941e36baf601fefb352267820c0"
@@ -2300,6 +2325,36 @@
       "path": "capturas/Animaly Bar No Humanity!/6.webp",
       "size": 6396,
       "sha256": "3dcfb1bd4ea97ae2bef9c620a1d9820cebd1ca771e7e00bbeae0c8f1410527ad"
+    },
+    {
+      "path": "capturas/Annihilated/1.webp",
+      "size": 17386,
+      "sha256": "ecfc50cc0a5148410b47508efea82ca5ce0fb9f459b0d0594855b48c4ae6f074"
+    },
+    {
+      "path": "capturas/Annihilated/2.webp",
+      "size": 17584,
+      "sha256": "02bf18c8b652450a2a9c63c252c85d5f05e57c5709f4f526317d93dfcc13d856"
+    },
+    {
+      "path": "capturas/Annihilated/3.webp",
+      "size": 11906,
+      "sha256": "c9a0c032994c38fe8be076d20aed4d9d162a8f4748edc8d23ef10b61b8b9887f"
+    },
+    {
+      "path": "capturas/Annihilated/4.webp",
+      "size": 15112,
+      "sha256": "dc8272957c97a428b65c746bc94d7573cbe87f746a75c3ca3204c8a1a70e5e06"
+    },
+    {
+      "path": "capturas/Annihilated/5.webp",
+      "size": 18422,
+      "sha256": "8151778d66c5c8bf3f2dcf39ea2732cd6946fb694526164e20e7a4e2ecbd974a"
+    },
+    {
+      "path": "capturas/Annihilated/6.webp",
+      "size": 17304,
+      "sha256": "73ca66c4360f229a9a717b53c0739cdc4de699690a031e0e1cb31055da6815d9"
     },
     {
       "path": "capturas/Anno Mutationem Collectors Edition/1.webp",
@@ -4487,6 +4542,36 @@
       "sha256": "54a186dfb300bacb56664bfffce89f5e13005278a5f765803153024f331a80e0"
     },
     {
+      "path": "capturas/Curse of Resthaven/1.webp",
+      "size": 10382,
+      "sha256": "3cdce6be49381a476d0dbfffc151c9aa9e7f5e9452ece60d79e7d3eced0cd6c8"
+    },
+    {
+      "path": "capturas/Curse of Resthaven/2.webp",
+      "size": 23216,
+      "sha256": "8fe8e9cc887c7d847fd9452d044a4b8f93375038face4b8b7031ba3a6c17fd2e"
+    },
+    {
+      "path": "capturas/Curse of Resthaven/3.webp",
+      "size": 21774,
+      "sha256": "968d31776714817b663c6e062c9aec392c274d09672b8a4db882c58e22311533"
+    },
+    {
+      "path": "capturas/Curse of Resthaven/4.webp",
+      "size": 20450,
+      "sha256": "4035f116c130d8639f9ae53cb2c75e3cf848d1c1270c2a1a4ced55f874fb258d"
+    },
+    {
+      "path": "capturas/Curse of Resthaven/5.webp",
+      "size": 28520,
+      "sha256": "b3c9b5788977ab6fb91e8fc084b0b754c03d7f82901c4d8a24ef03642893a20f"
+    },
+    {
+      "path": "capturas/Curse of Resthaven/6.webp",
+      "size": 20868,
+      "sha256": "bfab028822ea74e680018a4ac408c2122e489bc8eaf96c335ef93d9a4f88a900"
+    },
+    {
       "path": "capturas/Cyberpunk 2077 Ultimate Edition/1.webp",
       "size": 29398,
       "sha256": "a091a8fac320355bba40a83139e23ff0db8394f23e063e58641b7e366fb5f098"
@@ -5337,6 +5422,36 @@
       "sha256": "32523a1eef6581babf8a59fe05eae73bdb352483192555614c5dbec7dc04d9cf"
     },
     {
+      "path": "capturas/Eastern Era/1.webp",
+      "size": 42680,
+      "sha256": "88c86c63a4195af9b47dfb9062edc3b17b499439184e983b991ed7a2e7c7c24f"
+    },
+    {
+      "path": "capturas/Eastern Era/2.webp",
+      "size": 16258,
+      "sha256": "db0f28b247ad96eaf5ac7574946a66328cd23318864b59e1d8cbd35269bd43fe"
+    },
+    {
+      "path": "capturas/Eastern Era/3.webp",
+      "size": 32014,
+      "sha256": "112cbd10e147a869ea4b22587dd067415a16dbe77fcb17442c1fc41f27b9e759"
+    },
+    {
+      "path": "capturas/Eastern Era/4.webp",
+      "size": 43302,
+      "sha256": "f8c354e3cc6b9a85259944ea319a47a19c8278088e28e9cbd406803e1159f1fe"
+    },
+    {
+      "path": "capturas/Eastern Era/5.webp",
+      "size": 29232,
+      "sha256": "d5742be10c3279fbb8ebaa90201119c2c34f7de0b843afce3e95646c77265d71"
+    },
+    {
+      "path": "capturas/Eastern Era/6.webp",
+      "size": 30966,
+      "sha256": "094021e00da86d510f6e2a186aa8aa927fa645289a0975ac8d7fc937d7a38068"
+    },
+    {
       "path": "capturas/Elden Ring/1.webp",
       "size": 32814,
       "sha256": "732d95b2d848fbdaab8abad602e8625137ecea089b410b0d528a84b8734101ce"
@@ -5875,6 +5990,36 @@
       "path": "capturas/Football Manager 27/7.webp",
       "size": 24866,
       "sha256": "67ab5252e09ce43e3fc1391b0de385df3852b3b13557216c2d878fa4f5e91792"
+    },
+    {
+      "path": "capturas/Forbidden Solitaire/1.webp",
+      "size": 28768,
+      "sha256": "2cd4bd535c380d82c62f1f55e8a77446977ba00e3a8693ae7c641e69a3ad3c51"
+    },
+    {
+      "path": "capturas/Forbidden Solitaire/2.webp",
+      "size": 19124,
+      "sha256": "ea91f9a0ca78ba81cf9670cc49f6498a2269fd16fa52dc3ab6f7288605676ea3"
+    },
+    {
+      "path": "capturas/Forbidden Solitaire/3.webp",
+      "size": 21998,
+      "sha256": "c185c2e064b8cf34009965fc2d0cf8ddb834e70dcd91ceb29b1cf8dda8f44092"
+    },
+    {
+      "path": "capturas/Forbidden Solitaire/4.webp",
+      "size": 24718,
+      "sha256": "2ec0bc32534640bee68308589069af34282015e758ff300e070e6fe3b01133c8"
+    },
+    {
+      "path": "capturas/Forbidden Solitaire/5.webp",
+      "size": 17154,
+      "sha256": "a0b96ca7bea5ed2c9cd4d2f8722645af064b899c592a543b511566ea881a85ca"
+    },
+    {
+      "path": "capturas/Forbidden Solitaire/6.webp",
+      "size": 32984,
+      "sha256": "6b71ce8e345c844f53b571e2d40ff711c0ea70fac29c5552300e9b82085afb16"
     },
     {
       "path": "capturas/Forgotton Anne/1.webp",
@@ -12412,6 +12557,36 @@
       "sha256": "181e885af828130f12446db251c474523d42ef3cd60750e1c008e984c48308a0"
     },
     {
+      "path": "capturas/The Talos Principle 2/1.webp",
+      "size": 41688,
+      "sha256": "f021eb22c1f35591ab37647eee4195a20456fb1f0516bee8d8aec4615f96eefb"
+    },
+    {
+      "path": "capturas/The Talos Principle 2/2.webp",
+      "size": 45328,
+      "sha256": "557ec24f25ba236b3385e7d66a4e6af86addedf9cdaf2c29a2144646bc1ad14d"
+    },
+    {
+      "path": "capturas/The Talos Principle 2/3.webp",
+      "size": 59664,
+      "sha256": "469cf9dd15a8c8ea9895a51da7783a2f7d242c2e3d577e40e0d1e892d0ddd4c5"
+    },
+    {
+      "path": "capturas/The Talos Principle 2/4.webp",
+      "size": 37252,
+      "sha256": "5b7815b8e060dd27b230103d9dca86a566c2763698f301913a08e2d5bb27e55b"
+    },
+    {
+      "path": "capturas/The Talos Principle 2/5.webp",
+      "size": 43538,
+      "sha256": "40c4ef263a560b443b82f8955170a24762a3cf74f27f80b2535a4a6e88f5b45c"
+    },
+    {
+      "path": "capturas/The Talos Principle 2/6.webp",
+      "size": 37842,
+      "sha256": "15950dc045eb82ecf9e82145bf482e1d603b5919d3ee0492fce4f2970b726417"
+    },
+    {
       "path": "capturas/The Witcher 3 Wild Hunt Remastered/01.webp",
       "size": 45572,
       "sha256": "61894db3e297ed83122567bd12fff2767b7d5d528795542a41d4380b19da0a72"
@@ -13697,6 +13872,11 @@
       "sha256": "a75915fbd6a11191c5bfbf838aa81f35033477c82555fb43f17e612c9b8cf598"
     },
     {
+      "path": "sinopsis/Annihilated.txt",
+      "size": 606,
+      "sha256": "7c1f99871a9d23e132ba147346d2e74da4f14dfdb1a5d7456eae836fd9dc92c4"
+    },
+    {
       "path": "sinopsis/Anno Mutationem Collectors Edition.txt",
       "size": 466,
       "sha256": "2547cbcfa12fc48156bdfa48e4213a0c3f8dff4021e7b0e96249e7f4cc307143"
@@ -14062,6 +14242,11 @@
       "sha256": "eee5b7fe4ced089cfed131efc06db99e479abfb727125649fa4ae29743eae243"
     },
     {
+      "path": "sinopsis/Curse of Resthaven.txt",
+      "size": 816,
+      "sha256": "efab770dfc7d1e21a6598249cb3c4dee58fdd7b6f431dfbe727d90d74666b3e5"
+    },
+    {
       "path": "sinopsis/Cyberpunk 2077 Ultimate Edition.txt",
       "size": 828,
       "sha256": "43e45c281a2d3c4c364f38acfc684d737f62a088c56228aff05a9c6e6759283d"
@@ -14202,6 +14387,11 @@
       "sha256": "80baf801b53693691f8977f282fcf326e99d3dff2ce4415ecf97d5e25b1a08f5"
     },
     {
+      "path": "sinopsis/Eastern Era.txt",
+      "size": 996,
+      "sha256": "28a95430111316aecbe2c8f82a987ef5fb624e94f5e4e4547bbe526dcd726eee"
+    },
+    {
       "path": "sinopsis/Elden Ring Nightreign Deluxe Edition.txt",
       "size": 433,
       "sha256": "28f6445b9b7bd49338a6f55a4961fec00bfbb54af8b3be05a3b7e6417ee5f7a0"
@@ -14290,6 +14480,11 @@
       "path": "sinopsis/Football Manager 27.txt",
       "size": 714,
       "sha256": "5a42a2b5bd26eeae5fa51e8036c86b6ee939594018945055c7e129dc82a04356"
+    },
+    {
+      "path": "sinopsis/Forbidden Solitaire.txt",
+      "size": 623,
+      "sha256": "e63847daacfbe6fcea5cf579e3d46a87fb15a69051544a28285c2f278a3a9333"
     },
     {
       "path": "sinopsis/Forgotton Anne.txt",
@@ -15382,6 +15577,11 @@
       "sha256": "eff04088efac4f3d05381db6a344c4a23ea47349a4cace2aef685c18a6027348"
     },
     {
+      "path": "sinopsis/The Talos Principle 2.txt",
+      "size": 1114,
+      "sha256": "9be3eca256deb0a78f9f056bb93982f1a40c1865acd0f20e0b93632da987d646"
+    },
+    {
       "path": "sinopsis/The Witcher 3 Wild Hunt Remastered.txt",
       "size": 265,
       "sha256": "08615eddd5cb5ac3d68779720fb83df64f03652d65a0613ed2423cf64fa91638"
@@ -15645,6 +15845,11 @@
       "path": "datos/Animaly Bar No Humanity!.txt",
       "size": 209,
       "sha256": "37fb3e30a8f81c7f4dcd298026f119ec7e5c44e971f737ffeacb1e1270672d59"
+    },
+    {
+      "path": "datos/Annihilated.txt",
+      "size": 220,
+      "sha256": "f6c0aa888206ee0e5cfcae99102174b54171086e387bf0047fed443160410f91"
     },
     {
       "path": "datos/Anno Mutationem Collectors Edition.txt",
@@ -16017,6 +16222,11 @@
       "sha256": "15dbd9f75a5902b6b2b9bf1f4a1e015b34868def53d1e4570be84c156f697287"
     },
     {
+      "path": "datos/Curse of Resthaven.txt",
+      "size": 184,
+      "sha256": "402658d28905d2ca67acd6f333cc68bb145f7e9f4351b7f39553e1de2e0cc584"
+    },
+    {
       "path": "datos/Cyberpunk 2077 Ultimate Edition.txt",
       "size": 246,
       "sha256": "168862368270ce88ac7abae99577071f10d37c0c57700be376f3d39385fba5fe"
@@ -16157,6 +16367,11 @@
       "sha256": "f80d067cc158aa13a83f15381839be78d00965eee364b786f4bf0434a96ba5a6"
     },
     {
+      "path": "datos/Eastern Era.txt",
+      "size": 204,
+      "sha256": "565caf689e1af9f75a72467091f7847742de89b3e6fb529c03f574bef2f21a42"
+    },
+    {
       "path": "datos/Elden Ring Nightreign Deluxe Edition.txt",
       "size": 192,
       "sha256": "75d8262b76f7dcc5c6c165ba5255abc50b607204c3712f800c6977b5716e60dc"
@@ -16245,6 +16460,11 @@
       "path": "datos/Football Manager 27.txt",
       "size": 286,
       "sha256": "667734cf7cff950287ca7ad90977139853639df82c7055cd125c926f456e8c0a"
+    },
+    {
+      "path": "datos/Forbidden Solitaire.txt",
+      "size": 208,
+      "sha256": "9a3f47942eba56884286edaf75edf9ec5e51d750b2b2def54c3067dc2c9c671b"
     },
     {
       "path": "datos/Forgotton Anne.txt",
@@ -17335,6 +17555,11 @@
       "path": "datos/The Strange City.txt",
       "size": 198,
       "sha256": "6a5d2ec39ff8b0a5bb03c527f17dda3fcfdffa022b35ae03940ee305cae2289d"
+    },
+    {
+      "path": "datos/The Talos Principle 2.txt",
+      "size": 213,
+      "sha256": "19f15a77bb1d168d73cc88703fc5d042f5a8b990148307053cfaa0ff0ed633ba"
     },
     {
       "path": "datos/The Witcher 3 Wild Hunt Remastered.txt",

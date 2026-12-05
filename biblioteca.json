@@ -857,6 +857,16 @@
       "sha256": "a379ac4af1e296784a540756fb938e2302be6f7048ba48a0206a83ef8a60c1a0"
     },
     {
+      "path": "imagenes/Halo Infinite.webp",
+      "size": 61510,
+      "sha256": "09588ec538bc51715032ed6794e8df4b59e9437a15094a7c7b1f1cdba9dbaa91"
+    },
+    {
+      "path": "imagenes/Halo The Master Chief Collection.webp",
+      "size": 89478,
+      "sha256": "c5ce2a940ac16534b919f62b7f5a5103f8daa052164dfb9ec40bf4bd83adc14e"
+    },
+    {
       "path": "imagenes/Halo Wars 2 Complete Edition.webp",
       "size": 42200,
       "sha256": "9f10f2f4358725318aac46c0160b16ca949a4f7a3b7ef1d94e4d032e6128b8df"
@@ -7145,6 +7155,76 @@
       "path": "capturas/Halo Campaign Evolved/6.webp",
       "size": 15946,
       "sha256": "c70553d54b6bf8c6fb6228684c3c7e96251daed24966c963ff1047775daae9e2"
+    },
+    {
+      "path": "capturas/Halo Infinite/1.webp",
+      "size": 24292,
+      "sha256": "d722e2bb064e978af1a079671336468413e81edb72c1285785229583f2c7cdd7"
+    },
+    {
+      "path": "capturas/Halo Infinite/2.webp",
+      "size": 27354,
+      "sha256": "ec63546a643dd5533457508df1ff80531fc6eafdcb2c9dad2217b231adae5ff8"
+    },
+    {
+      "path": "capturas/Halo Infinite/3.webp",
+      "size": 25030,
+      "sha256": "0f21fe891da4ffd70978a57357c98911eaf29d8170e0df6e74547dd3a7e122a7"
+    },
+    {
+      "path": "capturas/Halo Infinite/4.webp",
+      "size": 29246,
+      "sha256": "64f66fa23cccc07b35b15208b1794cf8c30bbc9bfd406e8da337bbeed7f2003c"
+    },
+    {
+      "path": "capturas/Halo Infinite/5.webp",
+      "size": 27702,
+      "sha256": "def1a120555109ccf6bd1b2d2038c1e7eb5cb075ea449ded26ef1ff92cc70ab1"
+    },
+    {
+      "path": "capturas/Halo Infinite/6.webp",
+      "size": 31834,
+      "sha256": "27ebfafa70ff7693e069833c7c06ff2fe323ca3852d80051fdc7c35089102fea"
+    },
+    {
+      "path": "capturas/Halo The Master Chief Collection/1.webp",
+      "size": 42556,
+      "sha256": "631e08a0040becc763b87b4669b28762fe4496cd1121e1ad31135bd660bee005"
+    },
+    {
+      "path": "capturas/Halo The Master Chief Collection/2.webp",
+      "size": 24758,
+      "sha256": "79be690ade06de5bcf3207a6ffa3bcde208d0bd1f88064419c706bcc8b0cce4d"
+    },
+    {
+      "path": "capturas/Halo The Master Chief Collection/3.webp",
+      "size": 35024,
+      "sha256": "ab7755208805f2c13ccfcb3d0bb050be3e0d86c9572539564d01a2e671fc301b"
+    },
+    {
+      "path": "capturas/Halo The Master Chief Collection/4.webp",
+      "size": 24758,
+      "sha256": "c399bd7bb0425a81b9cd5d04ce77c1944c88ab0e65eace21a0fb434494a7ff4f"
+    },
+    {
+      "path": "capturas/Halo The Master Chief Collection/5.webp",
+      "size": 11182,
+      "sha256": "890f03270f88f583aa52a6e849b7db79fdf6463e5bee0a82ef960a0a8cdc0520"
+    },
+    {
+      "path": "capturas/Halo The Master Chief Collection/6.webp",
+      "size": 22830,
+      "sha256": "677d7b60e724514eba64f214ce9be90a8c0e2acf4ace7251e614eaf43b47f841"
+    },
+    {
+      "path": "capturas/Halo The Master Chief Collection/7.webp",
+      "size": 32382,
+      "sha256": "11c329ca5f26967e9fd9748399a0e63a206ba96f0a2b663c393b8860b74c4d22"
+    },
+    {
+      "path": "capturas/Halo The Master Chief Collection/8.webp",
+      "size": 12686,
+      "sha256": "3abffce9e625d01dc5faa9f7b66be0bf8bf05a25180570d3c6566d17463605d4"
     },
     {
       "path": "capturas/Halo Wars 2 Complete Edition/1.webp",
@@ -14777,6 +14857,16 @@
       "sha256": "90881a5f9d4ef7368161f3fbe3c6754fa9f146932250c9e291ec529e3f55288e"
     },
     {
+      "path": "sinopsis/Halo Infinite.txt",
+      "size": 633,
+      "sha256": "bea5d82c8fdd78b957c67d7bb2d00cdcb63bc3fe60fe1cb22f54a8cd871c3e83"
+    },
+    {
+      "path": "sinopsis/Halo The Master Chief Collection.txt",
+      "size": 1567,
+      "sha256": "b58999ff5739f96a6431df56edda53b5e3e8e29f8c0306ea567f849c8ee7f9ca"
+    },
+    {
       "path": "sinopsis/Halo Wars 2 Complete Edition.txt",
       "size": 472,
       "sha256": "6c119e0db17c63568663429077bcc972c9e5072cd945c95d6e3bdad5749e5695"
@@ -16770,6 +16860,16 @@
       "path": "datos/Halo Campaign Evolved.txt",
       "size": 194,
       "sha256": "7d06cefe49ee916c9f9f0758c95d0501eb067e9f50dea6cd5330efec89e50836"
+    },
+    {
+      "path": "datos/Halo Infinite.txt",
+      "size": 263,
+      "sha256": "88a56abe210fd599c8e5d61fb675072c280581c2ae8812d70eb971ef0914f94f"
+    },
+    {
+      "path": "datos/Halo The Master Chief Collection.txt",
+      "size": 217,
+      "sha256": "1e5017f16218ec88da65c1f06ae79d6520557d2d99a2ef0d6bb4e74dd1a52fde"
     },
     {
       "path": "datos/Halo Wars 2 Complete Edition.txt",

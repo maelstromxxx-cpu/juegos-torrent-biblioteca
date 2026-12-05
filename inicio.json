@@ -5,7 +5,9 @@
     "texto": "Una memoria DDR5. Cuatro computadoras. Una tarjeta de crédito. Ningún límite.",
     "subtitulo_visual": "Ultimate Credit Edition",
     "logo": "inicio/logo_43c72cabe049d84e1752.png",
-    "logo_sha256": "43c72cabe049d84e1752ad4e87a5dc547800b05e7120b4f991bceef9fdef2ab4"
+    "logo_sha256": "43c72cabe049d84e1752ad4e87a5dc547800b05e7120b4f991bceef9fdef2ab4",
+    "imagen": "inicio/destacado_5f21c3aab498974c801f.webp",
+    "sha256": "5f21c3aab498974c801fc0596954795ffc4c8d72b5a69f56f1c7604170a840f7"
   },
   "recomendado": {
     "juego": "MIO Memories in Orbit",

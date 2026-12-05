@@ -27,6 +27,11 @@
       "sha256": "abff01625a53368355852375651297cfe50fd0f61b1048ea48513d7fcb23f7b6"
     },
     {
+      "path": "imagenes/After the Wane.webp",
+      "size": 13028,
+      "sha256": "2db759526c85ad18d50177f1624f259ed34bdf60b1c808e2478b4a08f629eefb"
+    },
+    {
       "path": "imagenes/Afterparty.webp",
       "size": 44454,
       "sha256": "85c2f75b662963b2725576be8325cd4eaecbbfd00de475bd83786ffd7d06f18f"
@@ -135,6 +140,11 @@
       "path": "imagenes/Assassins Creed Shadows Premium Edition.webp",
       "size": 44820,
       "sha256": "0d0b17fcc530c4a4e120b5ae9f835a8f3c0082041d8b88c2126f0bdf8ef00bbb"
+    },
+    {
+      "path": "imagenes/Astra Exodus.webp",
+      "size": 36482,
+      "sha256": "9686c6eb8e01462d2260de38ec24b44084ebc09c991c3c576fd980ef5ea5a63f"
     },
     {
       "path": "imagenes/Astro Bot.webp",
@@ -1082,6 +1092,11 @@
       "sha256": "48d8842ebbce9a615e80ddafa00e2e99e218fdf856797c84d3504a00a909864e"
     },
     {
+      "path": "imagenes/Minecraft Dungeons II.webp",
+      "size": 38144,
+      "sha256": "722e9a7a84ec515097f6c919dcf85d5b63976e11bce500e23096a7195618599f"
+    },
+    {
       "path": "imagenes/MIO Memories in Orbit.webp",
       "size": 64294,
       "sha256": "56da3eb2c8b95c643e9f20058cfaf4610fa4ac2a1d877bc92b02686d00f109c8"
@@ -1672,6 +1687,11 @@
       "sha256": "1f24e091d7a8e6ab435d0d24ceb182fdfdc419b7c173c7ccf50b2fbeb79cc22f"
     },
     {
+      "path": "imagenes/The Adventures of Elliot The Millennium Tales.webp",
+      "size": 104758,
+      "sha256": "17f5b60a5ddbe23b912fa7d315601ff7ef2f730ded017ef5c5dba806acf2c214"
+    },
+    {
       "path": "imagenes/The Alters Deluxe Edition.webp",
       "size": 35198,
       "sha256": "a0d20a3a7c959e5d147afa202808f858088bcb29d8a406a18335a855365d35c2"
@@ -2145,6 +2165,36 @@
       "path": "capturas/Aeterna Noctis Ultimate Edition/6.webp",
       "size": 32104,
       "sha256": "2de38074f44882a1cb4077bd7578ca2c9b8b18ca6832b03c27feb5a30364cf40"
+    },
+    {
+      "path": "capturas/After the Wane/1.webp",
+      "size": 9856,
+      "sha256": "d6fd01494e5327d2214e4a7dcade5f9c41496e13b8f23584e2133db953e74a1b"
+    },
+    {
+      "path": "capturas/After the Wane/2.webp",
+      "size": 18790,
+      "sha256": "9d881b8cc39027761292ffacc527f542b7fd0333338c91dc0377bf652ad0d01e"
+    },
+    {
+      "path": "capturas/After the Wane/3.webp",
+      "size": 15494,
+      "sha256": "b821a29be345bdf19d8e3a58ea25a8fac1340a604ab4ff88816fc4ae10441bdd"
+    },
+    {
+      "path": "capturas/After the Wane/4.webp",
+      "size": 13346,
+      "sha256": "5c0534d759cd7d7d6f46eadc90eb42bf3685a4b1f194c587294970bc5402990b"
+    },
+    {
+      "path": "capturas/After the Wane/5.webp",
+      "size": 10194,
+      "sha256": "5d9b902411594947a99c38613da2b36e659ff4583bc8105c53868ce1cb5f2a44"
+    },
+    {
+      "path": "capturas/After the Wane/6.webp",
+      "size": 20568,
+      "sha256": "aad316c75dad80986b1b37224a87f5e50ab98faff583bc14c3976d9a39b9d389"
     },
     {
       "path": "capturas/Afterparty/1.webp",
@@ -2795,6 +2845,36 @@
       "path": "capturas/Assassins Creed Shadows Premium Edition/6.webp",
       "size": 26282,
       "sha256": "9c3a84f9c09152721b0128712d0d2cb0cb856fb123752ab97bc425dca418b0bb"
+    },
+    {
+      "path": "capturas/Astra Exodus/1.webp",
+      "size": 40958,
+      "sha256": "166f8d7f721ee2f766dcdf0d9d8b7f3cceb5db7772986e4b391329fe619d551c"
+    },
+    {
+      "path": "capturas/Astra Exodus/2.webp",
+      "size": 32356,
+      "sha256": "df78a1374e074334301fb3203424bc76497b881d2702e19e2c9899115dbf1cee"
+    },
+    {
+      "path": "capturas/Astra Exodus/3.webp",
+      "size": 32206,
+      "sha256": "c4eb8b98baa97989ae52787113669d8fe374d6d4ede9356badf351d450d6c3a3"
+    },
+    {
+      "path": "capturas/Astra Exodus/4.webp",
+      "size": 25382,
+      "sha256": "495f7d588587a25952d8e867331c6b1bbde403644d28f575ec3bdfd99f2e9572"
+    },
+    {
+      "path": "capturas/Astra Exodus/5.webp",
+      "size": 35040,
+      "sha256": "b6bb327182ce31bfb160a5fbe4b50a5de86e456a77a7083fb14374e69cf5e1cf"
+    },
+    {
+      "path": "capturas/Astra Exodus/6.webp",
+      "size": 31774,
+      "sha256": "46e3f0d55c769beee5e42da89cf3974f61d2fd22bcee2340be1076884c59a56d"
     },
     {
       "path": "capturas/Astro Bot/1.webp",
@@ -8512,6 +8592,36 @@
       "sha256": "addc675f0612612eba7fd13780f11f4898a30166bc07b155965f4367275d96a5"
     },
     {
+      "path": "capturas/Minecraft Dungeons II/1.webp",
+      "size": 18344,
+      "sha256": "61f75c4b9541c4057a96e089907511aabeb9a6fe045d65c6e0e011535abdb95b"
+    },
+    {
+      "path": "capturas/Minecraft Dungeons II/2.webp",
+      "size": 32286,
+      "sha256": "50769ff5fc81268bfb7381102c05eea0335a39eae4f1e8de7f7b9a99b34bb90e"
+    },
+    {
+      "path": "capturas/Minecraft Dungeons II/3.webp",
+      "size": 16908,
+      "sha256": "daff1eff31ca1c23792bfb9b3c57f9cd989babedcfc527d9e5986811d488680b"
+    },
+    {
+      "path": "capturas/Minecraft Dungeons II/4.webp",
+      "size": 26052,
+      "sha256": "1880b212fd5d2bd3c0b415fb6e82a661e546003fd1ce28d5dccb4389db823f85"
+    },
+    {
+      "path": "capturas/Minecraft Dungeons II/5.webp",
+      "size": 25068,
+      "sha256": "d57e13274104f7c405852f463fa6835ee59cd19e3adad74c50a4acc103f98845"
+    },
+    {
+      "path": "capturas/Minecraft Dungeons II/6.webp",
+      "size": 35312,
+      "sha256": "d41396382ad35e9129374e5fb913fa015c81baac3f3d615a6dd3f5cb329c17d4"
+    },
+    {
       "path": "capturas/MIO Memories in Orbit/1.webp",
       "size": 34978,
       "sha256": "88886c6fe7ad7f5298cf6de6e7a9ce0360dd0919ef69a988375b327b147a2fa4"
@@ -12067,6 +12177,36 @@
       "sha256": "03bebd75aca9b13c8634396cf5e8640851b160e504144d7f690772fd46aca19d"
     },
     {
+      "path": "capturas/The Adventures of Elliot The Millennium Tales/1.webp",
+      "size": 21198,
+      "sha256": "053cc22ce45551fb43b717e7a5f15ea83cb67c613d6971ddfd9ac6191f41d21a"
+    },
+    {
+      "path": "capturas/The Adventures of Elliot The Millennium Tales/2.webp",
+      "size": 23098,
+      "sha256": "008bfaf05364c711fd65e151e920d0401324b58ad9c8a3d4860b3a079ff90b49"
+    },
+    {
+      "path": "capturas/The Adventures of Elliot The Millennium Tales/3.webp",
+      "size": 17782,
+      "sha256": "415af8ed0cb24be90aee6877b1ae860003e2c8e9c67847d55cab23f3ca20e790"
+    },
+    {
+      "path": "capturas/The Adventures of Elliot The Millennium Tales/4.webp",
+      "size": 38060,
+      "sha256": "97311a553c8751dd454fec050c468c9a976ef1b7a0fd83aedf35b5d46f678237"
+    },
+    {
+      "path": "capturas/The Adventures of Elliot The Millennium Tales/5.webp",
+      "size": 30728,
+      "sha256": "a63e56811fcba51b91a45a38ca25fd59df1a622c9792c68ad744ede7eeb6056f"
+    },
+    {
+      "path": "capturas/The Adventures of Elliot The Millennium Tales/6.webp",
+      "size": 55052,
+      "sha256": "0676ddd347d42e2b8d2a9c017cfd2d35cda697ac68b702ca0d3650e14929a874"
+    },
+    {
       "path": "capturas/The Alters Deluxe Edition/1.webp",
       "size": 10954,
       "sha256": "5ee2ee787c756ff2bdccc78818d65492dcebdfb64289b4a706a9d114c4e6dea1"
@@ -14022,6 +14162,11 @@
       "sha256": "6806e647cda732e05f9492c85f39840ff8a7275ddd2b82247502d4f348deb821"
     },
     {
+      "path": "sinopsis/After the Wane.txt",
+      "size": 779,
+      "sha256": "856e30d2ee8b1e5edbdde3eed25e5dcbf931015f700db99664dff4f8aa7eb661"
+    },
+    {
       "path": "sinopsis/Afterparty.txt",
       "size": 650,
       "sha256": "0bc0c894d5180d65f91a56bcad1097b6d9eccf3c031a713bef48c2f31b88fb51"
@@ -14130,6 +14275,11 @@
       "path": "sinopsis/Assassins Creed Shadows Premium Edition.txt",
       "size": 572,
       "sha256": "d7548744591bf97a7e4cb7d03893fe55ee2f357b0f1bfd6b302afc61d25a6b4d"
+    },
+    {
+      "path": "sinopsis/Astra Exodus.txt",
+      "size": 722,
+      "sha256": "aa90971ed0a5362b42e18ea55a1cc2c8c25f405a7f1bbf85c39911d04d457797"
     },
     {
       "path": "sinopsis/Astro Bot.txt",
@@ -15082,6 +15232,11 @@
       "sha256": "4ff514fd0e019266373b042d39e6d3676f918a4f76717d489870d8b0fd118443"
     },
     {
+      "path": "sinopsis/Minecraft Dungeons II.txt",
+      "size": 675,
+      "sha256": "e85936cfc2adae53a6a3c4a8cceb154ff776f492c2fa90eb46854468df596114"
+    },
+    {
       "path": "sinopsis/MIO Memories in Orbit.txt",
       "size": 1022,
       "sha256": "2abecb23537b4058b0aa9d5ddcd1f16994241035dfae56b15c23d970b4df8780"
@@ -15672,6 +15827,11 @@
       "sha256": "f9fa2e082822df0a0c9d63791a42d4e01bb8294f185197477b0a4137f78dabca"
     },
     {
+      "path": "sinopsis/The Adventures of Elliot The Millennium Tales.txt",
+      "size": 586,
+      "sha256": "63c32980850e92a4b6039fb12563266956d4615650f0c178667e013b3886f04c"
+    },
+    {
       "path": "sinopsis/The Alters Deluxe Edition.txt",
       "size": 1198,
       "sha256": "296b1c9e4ebdda7085697a492106ea66f8ba7517e6d02d0cfaf141ae173aab07"
@@ -16022,6 +16182,11 @@
       "sha256": "6ad50121fa5354fa33dcbe5524aae348e5a6920f82b73c525b84d62f3b6bcc12"
     },
     {
+      "path": "datos/After the Wane.txt",
+      "size": 177,
+      "sha256": "2f2c2528da89da00b07c56feed90c5f8dec152c6468dd6bdc063d51abccd5a31"
+    },
+    {
       "path": "datos/Afterparty.txt",
       "size": 183,
       "sha256": "6431987c488145bf9f7e46ebf7a5ce63e775a5898046b92b68e5997e7ecb9d62"
@@ -16130,6 +16295,11 @@
       "path": "datos/Assassins Creed Shadows Premium Edition.txt",
       "size": 221,
       "sha256": "c1052597e3ad7b61d1ec5211e5cd571dafbaf1cec61724b0e0d77278580f0857"
+    },
+    {
+      "path": "datos/Astra Exodus.txt",
+      "size": 199,
+      "sha256": "de39336b80b4a2067629d7fc7db92dda62d54727b96b16511db98f26abe90ef7"
     },
     {
       "path": "datos/Astro Bot.txt",
@@ -17087,6 +17257,11 @@
       "sha256": "c76472bacd2f32adfb08b94913b8cdd98941b0b402329467e236cc3c4c251bbd"
     },
     {
+      "path": "datos/Minecraft Dungeons II.txt",
+      "size": 210,
+      "sha256": "0cbd243440407924e856c18ec746cf8981dcb549c25edc8a27765ae2d9878701"
+    },
+    {
       "path": "datos/MIO Memories in Orbit.txt",
       "size": 206,
       "sha256": "aab9afb315f421eb3a4ab5a3d2ce0be5200ce4e3a7a87080cb8167bc4e1b90d4"
@@ -17675,6 +17850,11 @@
       "path": "datos/Terrible Lizards.txt",
       "size": 254,
       "sha256": "eed4c8d64e21295e276974a127c49385c28e97cba60f3bae7527731529c9207c"
+    },
+    {
+      "path": "datos/The Adventures of Elliot The Millennium Tales.txt",
+      "size": 237,
+      "sha256": "21630c6957202c4021f103c66d4d8ddd165581b5c71bb4d4ae3d3ae52a50fc4f"
     },
     {
       "path": "datos/The Alters Deluxe Edition.txt",

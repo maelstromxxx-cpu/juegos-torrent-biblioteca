@@ -1,0 +1,3 @@
+Astra Exodus es un juego retro-inspirado de estrategia espacial 4x basado en turnos, con una campaña épica que incluye múltiples decisiones para el jugador, batallas tácticas espaciales/terrestres en tiempo real y una extensa grilla de investigación semi aleatoria; desarrollado por Atomic Kaiser, un ejército de un gamedev desde Uruguay.
+
+Aprovecha la oportunidad de llevar a la humanidad de regreso a su hogar, mientras descubres los misterios detrás del Éxodo, a través de una narrativa basada en tus decisiones a lo largo de la Campaña. O desafíate a ti mismo en el modo Sandbox, llevando a cualquiera de las varias facciones alienígenas a la victoria, a través de varias condiciones de victoria posibles.

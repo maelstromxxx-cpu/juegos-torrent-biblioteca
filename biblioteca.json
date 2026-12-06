@@ -567,6 +567,11 @@
       "sha256": "1a79b4864dc490bb9613d0dcb7a38ce55fc2201d9f92a456ca8cded632f4aa85"
     },
     {
+      "path": "imagenes/Dying Light The Beast Restored Land.webp",
+      "size": 64658,
+      "sha256": "347943b013368754f971f75ffd7a13723692c3661a736cd08a51a91e53f7a6f4"
+    },
+    {
       "path": "imagenes/EA SPORTS FC 26.webp",
       "size": 63506,
       "sha256": "86a370ecd9c1534da9162de1030283e0377752d15534c25602f2ff4c5952b943"
@@ -1750,6 +1755,11 @@
       "path": "imagenes/The Boss Gangster Criminal Empire.webp",
       "size": 23268,
       "sha256": "4b8dfc94a5dcffdba2667e86771bee0b1c839a75bd25b4f3f3069ec4c709f967"
+    },
+    {
+      "path": "imagenes/The DioField Chronicle.webp",
+      "size": 97828,
+      "sha256": "7f8bb113bb225ba41eaf619b45f65fb1fa4f23415acdc4d5825cef3d1f0c1400"
     },
     {
       "path": "imagenes/The Elder Scrolls V Skyrim Anniversary Edition.webp",
@@ -5470,6 +5480,36 @@
       "path": "capturas/Dying Light 2 Stay Human/6.webp",
       "size": 11968,
       "sha256": "25f50df2fab2333efedce5d93463c9aef7d16bb03a96690ae0dcc68bcc873a37"
+    },
+    {
+      "path": "capturas/Dying Light The Beast Restored Land/1.webp",
+      "size": 18274,
+      "sha256": "1928c21d5ad130966ae81e1c3bd0c71f5e4d92c1d4b85ee5dc62f0240219cd4b"
+    },
+    {
+      "path": "capturas/Dying Light The Beast Restored Land/2.webp",
+      "size": 26332,
+      "sha256": "c3c34e15bee7ef97b914ef5f5cfa6857fc56e407c98081dcabd7f14c23dcc9c8"
+    },
+    {
+      "path": "capturas/Dying Light The Beast Restored Land/3.webp",
+      "size": 28742,
+      "sha256": "3ff115a4e623f65974113716896fed378a094e58ecd2efb3c8a2bc593a4520cc"
+    },
+    {
+      "path": "capturas/Dying Light The Beast Restored Land/4.webp",
+      "size": 28046,
+      "sha256": "83378e66a655f07054e1717b6957b6469ca1c4dee0402e58260b8547934017d9"
+    },
+    {
+      "path": "capturas/Dying Light The Beast Restored Land/5.webp",
+      "size": 17104,
+      "sha256": "b89909c772c683047e2f5dc0a95d8ba8c6d977d16c950a872db6e134c282f5d2"
+    },
+    {
+      "path": "capturas/Dying Light The Beast Restored Land/6.webp",
+      "size": 18792,
+      "sha256": "bf657d4668e44d76d6372478d7167c1e49873b20cd61baf04a13da0df08392a4"
     },
     {
       "path": "capturas/EA SPORTS FC 26/1.webp",
@@ -12607,6 +12647,36 @@
       "sha256": "9ce67baf860ae98a5a13d3c176bc33180bde40fd8cb4d6fa67ae73130a554579"
     },
     {
+      "path": "capturas/The DioField Chronicle/1.webp",
+      "size": 34942,
+      "sha256": "cc43b6e8dd9ca5e45aa6dc4a97e946a987e7ea91d5f2fb2edddf7fd85d59efd1"
+    },
+    {
+      "path": "capturas/The DioField Chronicle/2.webp",
+      "size": 29464,
+      "sha256": "c805dc1aae9f83ded719d888e424dcd32df97ec7d5edd83724dc2d6956dcd1ce"
+    },
+    {
+      "path": "capturas/The DioField Chronicle/3.webp",
+      "size": 22064,
+      "sha256": "27df8db8ca7d502d88e580cf5428a6c0fe8c43d2a8fc473c562283f714dd0858"
+    },
+    {
+      "path": "capturas/The DioField Chronicle/4.webp",
+      "size": 8788,
+      "sha256": "ed4fa8b73d02627fb29d8c40ba5e9b55ea826765572a195083fdbac480b45056"
+    },
+    {
+      "path": "capturas/The DioField Chronicle/5.webp",
+      "size": 13424,
+      "sha256": "7f3c790e16a10330b10d1676db080a98481e938fee54863b49c8f04bb69b6eb1"
+    },
+    {
+      "path": "capturas/The DioField Chronicle/6.webp",
+      "size": 14966,
+      "sha256": "ef8217ad44c6dcbe784150ec7d51e9a6ca7e45ca50e04b96938e3a647fcbbde6"
+    },
+    {
       "path": "capturas/The Elder Scrolls V Skyrim Anniversary Edition/1.webp",
       "size": 41220,
       "sha256": "914d3dd4f07fb5957c6f43835c39f7c52a4d7054eddd15f76b83b476b6fee6a5"
@@ -14957,6 +15027,11 @@
       "sha256": "48933653b5c604773a9dbc4434755835f41ac9c268d3c2faa013d96d72c1b174"
     },
     {
+      "path": "sinopsis/Dying Light The Beast Restored Land.txt",
+      "size": 1323,
+      "sha256": "401c0c26f2f4e2c0993c21762b7bea8cb8b97cdfd6175b0fabd4ee62cb16ab4f"
+    },
+    {
       "path": "sinopsis/EA SPORTS FC 26.txt",
       "size": 337,
       "sha256": "fa2e66813fd95a80aea338716797c90b32bb24b301233e410ed0b88ca57af24f"
@@ -16142,6 +16217,11 @@
       "sha256": "83dad3ccea1c089c7175f31f29dc3fe8a7a7afb1efd60ec9bec33b5342e4879e"
     },
     {
+      "path": "sinopsis/The DioField Chronicle.txt",
+      "size": 1192,
+      "sha256": "a4610c0132572030bdabe3f4a5f40090a663ce442c02181a7736a2b1c360977b"
+    },
+    {
       "path": "sinopsis/The Elder Scrolls V Skyrim Anniversary Edition.txt",
       "size": 980,
       "sha256": "646c6245223a134f50e1b960fec718100b109df9f00371d5785909378084f671"
@@ -17015,6 +17095,11 @@
       "path": "datos/Dying Light 2 Stay Human.txt",
       "size": 213,
       "sha256": "c4ad90645805f2ef4e700fa27a2bffd7044e58ce572c7abdc76ee122a3a8a709"
+    },
+    {
+      "path": "datos/Dying Light The Beast Restored Land.txt",
+      "size": 261,
+      "sha256": "f2b37045bfff742e40cc91389d16046657c13ae6ea6827b80cc48d2159189a72"
     },
     {
       "path": "datos/EA SPORTS FC 26.txt",
@@ -18200,6 +18285,11 @@
       "path": "datos/The Boss Gangster Criminal Empire.txt",
       "size": 200,
       "sha256": "0906990b2434bc30cbc8cf26a8edf2871388d70423f780768693a68f3ef36ed0"
+    },
+    {
+      "path": "datos/The DioField Chronicle.txt",
+      "size": 210,
+      "sha256": "0260fc78d7b61d59a01c80bced348bad41727d9cf71fc9349924c1af224bcc8b"
     },
     {
       "path": "datos/The Elder Scrolls V Skyrim Anniversary Edition.txt",

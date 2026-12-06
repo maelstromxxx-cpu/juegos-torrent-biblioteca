@@ -1007,6 +1007,26 @@
       "sha256": "c10b59ded731b535a8a32421a1b2ec5a7d2f870b611a3591473e78464aeffbfc"
     },
     {
+      "path": "imagenes/Little Nightmares Complete Edition.webp",
+      "size": 47722,
+      "sha256": "086f4565699817cd6e19926eb52f327844902ee1602dfce1e3d1b90b97bb19bd"
+    },
+    {
+      "path": "imagenes/Little Nightmares II.webp",
+      "size": 24756,
+      "sha256": "6b75da526ac77f24f539523599dd61c8b46967c01795b9b82dec4b2114fd91dc"
+    },
+    {
+      "path": "imagenes/Little Nightmares III.webp",
+      "size": 42774,
+      "sha256": "146d1f25ed9cabe70161952f1a39f5c82ca5b1b65c38e1f78d3343fbd8db2f29"
+    },
+    {
+      "path": "imagenes/Little Nightmares.webp",
+      "size": 34328,
+      "sha256": "f45021ae2908445f6ef7bf00133db772d4aab866835070c1b4f1ca22ecd89248"
+    },
+    {
       "path": "imagenes/Lost In Vivo.webp",
       "size": 63152,
       "sha256": "c6dce95e729d067b4bef924b00405e413a0c536e3bb8204166b2ae66fe528aa0"
@@ -1565,6 +1585,11 @@
       "path": "imagenes/Star Fox.webp",
       "size": 42490,
       "sha256": "567fec8184ac52686b3dc07b29be75391bf4df097c93c8a9ec0b036ba8b0ad15"
+    },
+    {
+      "path": "imagenes/Star Wars Battlefront Classic Collection.webp",
+      "size": 79918,
+      "sha256": "d3f83a7d18950cfaee9db668ea35d047c313fec9f65e6317807351211bab5cdd"
     },
     {
       "path": "imagenes/Star Wars Battlefront II.webp",
@@ -8092,6 +8117,136 @@
       "sha256": "5c5929de82d7f661b80ac56d02afcec4ef525a17e24eb9d10c14d0e0dea8d98a"
     },
     {
+      "path": "capturas/Little Nightmares/1.webp",
+      "size": 2480,
+      "sha256": "912262bbcb3ebe7510a612f7efc4ccfe316115b188443ea127b29bf393bb27f0"
+    },
+    {
+      "path": "capturas/Little Nightmares/2.webp",
+      "size": 5150,
+      "sha256": "3768e061fd3e35cd07047a512dc92b12ca97baedf21d7c1786b64c10f70d7b5a"
+    },
+    {
+      "path": "capturas/Little Nightmares/3.webp",
+      "size": 11888,
+      "sha256": "15a51df8ced81efe8da2b811f0194ade73a3792d9cf3f18410605e8384e8e259"
+    },
+    {
+      "path": "capturas/Little Nightmares/4.webp",
+      "size": 8680,
+      "sha256": "19db4980e9d64baf5f072cec5cd34ccceea3d294f4e617b82dd6488d295a8567"
+    },
+    {
+      "path": "capturas/Little Nightmares/5.webp",
+      "size": 4582,
+      "sha256": "439687d543691a9ac2d61319c88b4807368b7dae090a77031393f8c7b7953fa1"
+    },
+    {
+      "path": "capturas/Little Nightmares/6.webp",
+      "size": 5648,
+      "sha256": "c4d330a1948c7e80653ecb6f17d02dd1bf8c29daa75bbce3cdead6c847655f66"
+    },
+    {
+      "path": "capturas/Little Nightmares/7.webp",
+      "size": 6340,
+      "sha256": "d77aced384a5028d4120755ca5132d23bb14a824de2f86ddd5d951b10934e303"
+    },
+    {
+      "path": "capturas/Little Nightmares/8.webp",
+      "size": 13256,
+      "sha256": "c6fad4dbd1ac85bc18f3d20816c811f039a22622f41b2a4ecc5f78dc78a91ce8"
+    },
+    {
+      "path": "capturas/Little Nightmares Complete Edition/1.webp",
+      "size": 2480,
+      "sha256": "912262bbcb3ebe7510a612f7efc4ccfe316115b188443ea127b29bf393bb27f0"
+    },
+    {
+      "path": "capturas/Little Nightmares Complete Edition/2.webp",
+      "size": 5150,
+      "sha256": "3768e061fd3e35cd07047a512dc92b12ca97baedf21d7c1786b64c10f70d7b5a"
+    },
+    {
+      "path": "capturas/Little Nightmares Complete Edition/3.webp",
+      "size": 11888,
+      "sha256": "15a51df8ced81efe8da2b811f0194ade73a3792d9cf3f18410605e8384e8e259"
+    },
+    {
+      "path": "capturas/Little Nightmares Complete Edition/4.webp",
+      "size": 8680,
+      "sha256": "19db4980e9d64baf5f072cec5cd34ccceea3d294f4e617b82dd6488d295a8567"
+    },
+    {
+      "path": "capturas/Little Nightmares Complete Edition/5.webp",
+      "size": 4582,
+      "sha256": "439687d543691a9ac2d61319c88b4807368b7dae090a77031393f8c7b7953fa1"
+    },
+    {
+      "path": "capturas/Little Nightmares Complete Edition/6.webp",
+      "size": 5648,
+      "sha256": "c4d330a1948c7e80653ecb6f17d02dd1bf8c29daa75bbce3cdead6c847655f66"
+    },
+    {
+      "path": "capturas/Little Nightmares II/1.webp",
+      "size": 5010,
+      "sha256": "cf7513ad1da95a569e61843af5fc3dcaf9be3b8afef5f63d41657520c7298416"
+    },
+    {
+      "path": "capturas/Little Nightmares II/2.webp",
+      "size": 6436,
+      "sha256": "777ec2d3e1d68823476a45ba2aa937ab8d8a23638014ba07799b42f7f522f58d"
+    },
+    {
+      "path": "capturas/Little Nightmares II/3.webp",
+      "size": 4494,
+      "sha256": "0b78177ee3bc1347a33948c54af8d443b0057681e16520eea3e14897f4a75352"
+    },
+    {
+      "path": "capturas/Little Nightmares II/4.webp",
+      "size": 5190,
+      "sha256": "e3b6375e32a5798dd7ef9bb19bb52c3db1fb4f923d303835e23057e61140e7a3"
+    },
+    {
+      "path": "capturas/Little Nightmares II/5.webp",
+      "size": 6414,
+      "sha256": "d964c22b342677d36a87c02c21dd22d597ae0168473a5afc43249f6a073d09dc"
+    },
+    {
+      "path": "capturas/Little Nightmares II/6.webp",
+      "size": 8010,
+      "sha256": "d483f6071a8f81c5763f4bbf92c6ad3000f35adbf217b4c5434ef7f18a8cd51f"
+    },
+    {
+      "path": "capturas/Little Nightmares III/1.webp",
+      "size": 6828,
+      "sha256": "94e6c2f5aa8716fad47ee916f12104321859f4f8f1c7dbca36f19edc70fde009"
+    },
+    {
+      "path": "capturas/Little Nightmares III/2.webp",
+      "size": 3228,
+      "sha256": "85b662fc436ee28c57a13586900c2434044d45c14ff56464425e75a29a97f5c3"
+    },
+    {
+      "path": "capturas/Little Nightmares III/3.webp",
+      "size": 4338,
+      "sha256": "fd6320f70e0538e2251ed8eb9f26aa6677fdfb0bd6673d1874e5a674934afdfe"
+    },
+    {
+      "path": "capturas/Little Nightmares III/4.webp",
+      "size": 7970,
+      "sha256": "6f8f8ebe4c7818e0d296bbffa7ad5fbfbe5b4e9b7632029226175a30f20b46a4"
+    },
+    {
+      "path": "capturas/Little Nightmares III/5.webp",
+      "size": 2846,
+      "sha256": "a662d6eaae0f309cb888ade388ada14bab3948b8678e2aabceca090ec780f4f0"
+    },
+    {
+      "path": "capturas/Little Nightmares III/6.webp",
+      "size": 5336,
+      "sha256": "e4cab163358360bc6a7d053c8391d4eedd58ffe5ff53b633e53768028d4bcb20"
+    },
+    {
       "path": "capturas/Lost In Vivo/1.webp",
       "size": 6714,
       "sha256": "c8173151e0c725e1fc90a9a9dcd8ff3959bb63a328cc1ac3d43677f630eec8d7"
@@ -11490,6 +11645,36 @@
       "path": "capturas/Star Wars Battlefront/5.webp",
       "size": 24760,
       "sha256": "b3904fadac547997bba720eaeae05beb91031f27fea97bc483f01a1c9cf1549f"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront Classic Collection/1.webp",
+      "size": 27932,
+      "sha256": "e2bc0db8f16a2b420a93315095b74bbddeadcc05301775a7d095ea3d086d272d"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront Classic Collection/2.webp",
+      "size": 29552,
+      "sha256": "dfb30af33a129b33171c28e9f5d0e48b6c0df134f9c8b1ea81c5a048292e33f1"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront Classic Collection/3.webp",
+      "size": 24502,
+      "sha256": "3dab073c275dd4347ec795fbc28538f8145968bf3de62ea544ae398d29cd73ca"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront Classic Collection/4.webp",
+      "size": 43512,
+      "sha256": "84f01e88ac81ae5b340bda2f3de6c43c142fdafbf2af14d1b292b4593a117da0"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront Classic Collection/5.webp",
+      "size": 27798,
+      "sha256": "be5ffea5a7672d5d8a3fa6161b258efd35b4b89192dad03023230143c9c078da"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront Classic Collection/6.webp",
+      "size": 18926,
+      "sha256": "4211894a1b753257774ff2b71249c4f0080d916fecc5c4cd4c18635b98e25072"
     },
     {
       "path": "capturas/Star Wars Battlefront II/1.webp",
@@ -15212,6 +15397,26 @@
       "sha256": "33ef1d2ada5c15c0514304998a024bfa99367660e330130ce040297692a7d0c6"
     },
     {
+      "path": "sinopsis/Little Nightmares Complete Edition.txt",
+      "size": 497,
+      "sha256": "52e8fe26424b8f41f204e570155cdf19f8a21e12b15d35814add29b5d56a290b"
+    },
+    {
+      "path": "sinopsis/Little Nightmares II.txt",
+      "size": 1291,
+      "sha256": "0b54b14245f8138809cfb4f3bf599bd5126e86a5f2251ceeaa5270315e28a222"
+    },
+    {
+      "path": "sinopsis/Little Nightmares III.txt",
+      "size": 1846,
+      "sha256": "26507c6ed4ba6ad39c6f7008a5acfac68916ca9c0b5bd5b82151fa69e8a3828a"
+    },
+    {
+      "path": "sinopsis/Little Nightmares.txt",
+      "size": 517,
+      "sha256": "8db79117a77e3d96e3c825d3df8230bac8f1cd54d8d1522ec8f80bdcb14bb0f0"
+    },
+    {
       "path": "sinopsis/Lost In Vivo.txt",
       "size": 814,
       "sha256": "fa9d30440cd81263e89725d56fd5641558ad30d8dddda2b358d22cf9059b9ea2"
@@ -15770,6 +15975,11 @@
       "path": "sinopsis/Star Fox.txt",
       "size": 539,
       "sha256": "712d7e0d9c20145671f6e336441488318bf5fd80d5c338de09062f37782642f5"
+    },
+    {
+      "path": "sinopsis/Star Wars Battlefront Classic Collection.txt",
+      "size": 530,
+      "sha256": "13abdc6762934b28308140655eab0c98cf049ea4925faff4cca5d93bf84093a8"
     },
     {
       "path": "sinopsis/Star Wars Battlefront II.txt",
@@ -17247,6 +17457,26 @@
       "sha256": "120c4ee15c13009b223027a22d3907ea7cfb204f9b9854098e776ba1b218a019"
     },
     {
+      "path": "datos/Little Nightmares Complete Edition.txt",
+      "size": 201,
+      "sha256": "a578b8f2deb55fe7fcfc5f4835f1ddc2ebaba59771ecd692a9f20dee40fa63d8"
+    },
+    {
+      "path": "datos/Little Nightmares II.txt",
+      "size": 210,
+      "sha256": "a7a4a522eadca06a75b85c859845a05c2f01420ee745800f6b43d9d1d04efc1e"
+    },
+    {
+      "path": "datos/Little Nightmares III.txt",
+      "size": 221,
+      "sha256": "fee0657a9af3b27218432a3b7c300a6644e74f89338bbaad8b5213ed368096e4"
+    },
+    {
+      "path": "datos/Little Nightmares.txt",
+      "size": 210,
+      "sha256": "bc058aa4dfc8e516fcedf31bd3d11ab5e868c2fc2d96ad0d7c044a301829daca"
+    },
+    {
       "path": "datos/Lost In Vivo.txt",
       "size": 176,
       "sha256": "e9a4e68d28c85a44b8e3e3034258e46bbccebc45733c7d3fd340743bbc1e1927"
@@ -17805,6 +18035,11 @@
       "path": "datos/Star Fox.txt",
       "size": 374,
       "sha256": "f81c6f101ad367091c0eb6a2ceff0c4892b4ff2d4c118027892059367c6fb77c"
+    },
+    {
+      "path": "datos/Star Wars Battlefront Classic Collection.txt",
+      "size": 227,
+      "sha256": "681b7ad5a397feb19e71e4558e3a2c7ac0d4610a7922594c3db444ddc4d5b935"
     },
     {
       "path": "datos/Star Wars Battlefront II.txt",

@@ -8,3 +8,5 @@ Puntuación: 8,4
 Metacritic: 
 Repacker: FitGirl
 Crack: Hypervisor
+Aviso instrucciones: Sí
+Motivo instrucciones: Este juego usa Hypervisor.

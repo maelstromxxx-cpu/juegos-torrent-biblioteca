@@ -1372,6 +1372,16 @@
       "sha256": "b87cc496ae9a32fd70573a581c9aa4335e2eecc97e75edef51f8b46b177410b1"
     },
     {
+      "path": "imagenes/Remnant From the Ashes.webp",
+      "size": 60420,
+      "sha256": "584f974343bbf947782e415e2b0aad33072b5d393e030cca2aeba2aad57d5043"
+    },
+    {
+      "path": "imagenes/Remnant II.webp",
+      "size": 77010,
+      "sha256": "ca4d6b6e31cdbc7e054d9ee4d1b4771ee77d58788b8922291c313c0ba8c9adaf"
+    },
+    {
       "path": "imagenes/Remothered Red Nuns Legacy.webp",
       "size": 19106,
       "sha256": "d11b47b1517ca72f6b48d1f68afcd25e59fba9ad8c6505b9bb89082cb15efe3d"
@@ -10312,6 +10322,61 @@
       "sha256": "a4007783f7fa98f2db3000d92b903484607898429e33d2692c5a140769a82518"
     },
     {
+      "path": "capturas/Remnant From the Ashes/1.webp",
+      "size": 23746,
+      "sha256": "d5b27e9ffd5bf6246ecf57e2e3d7f0e691d8e078498a416d976bb9c03828f691"
+    },
+    {
+      "path": "capturas/Remnant From the Ashes/2.webp",
+      "size": 13792,
+      "sha256": "4fd36c373a1828c7241ff28ead27ee65a312de539184694ed9c647a990b78a01"
+    },
+    {
+      "path": "capturas/Remnant From the Ashes/3.webp",
+      "size": 15588,
+      "sha256": "fbe4b80aaa101beb27ed1cc52650c02fd2d6f6dd5f48769250e30e09b5351082"
+    },
+    {
+      "path": "capturas/Remnant From the Ashes/4.webp",
+      "size": 30348,
+      "sha256": "07746f08e223626777d13e63e494d32b405c8e05750b1d5f40b1d81e1487e3f0"
+    },
+    {
+      "path": "capturas/Remnant From the Ashes/5.webp",
+      "size": 11982,
+      "sha256": "48af6902cc6191c5607632c5a9e492ba0674e77cb323f8403202b7193cb32f10"
+    },
+    {
+      "path": "capturas/Remnant II/1.webp",
+      "size": 24318,
+      "sha256": "8c700d1f7164007ed7fc5e84f4086d12c356c2ea9e31cf9f3bf042f8e28dccd6"
+    },
+    {
+      "path": "capturas/Remnant II/2.webp",
+      "size": 19584,
+      "sha256": "8bbf0c341b482af5e02f3f22ec01cc49f6837f6da0d9e0973070008a54ce6c40"
+    },
+    {
+      "path": "capturas/Remnant II/3.webp",
+      "size": 26934,
+      "sha256": "3b1bf36b89ebdb6a8dfb75c63ec5f2cfd3fb7597de55227f6e97572a0c2c4843"
+    },
+    {
+      "path": "capturas/Remnant II/4.webp",
+      "size": 22434,
+      "sha256": "3e4575fef2353d2b451341b705558124893c2d9a07a7b7ddada135531892c7dc"
+    },
+    {
+      "path": "capturas/Remnant II/5.webp",
+      "size": 19022,
+      "sha256": "f2a9f22e0a87c9d75f2eb80cefeeca55dd792839be56bff3a382dfb6e02b0a57"
+    },
+    {
+      "path": "capturas/Remnant II/6.webp",
+      "size": 8060,
+      "sha256": "2907a2452879f43e82be574949cfb2fb30c4c0844b419734b2c5856d5b5aedd8"
+    },
+    {
       "path": "capturas/Remothered Red Nuns Legacy/1.webp",
       "size": 12788,
       "sha256": "5519802e54a1621802f936ca6ad4514b1f283d965fe4d368d0cceef923e00962"
@@ -15832,6 +15897,16 @@
       "sha256": "d48433bb609361536fcdf0d2286eaeac5f9c9daea9c0ffdfe53929757d8c87c0"
     },
     {
+      "path": "sinopsis/Remnant From the Ashes.txt",
+      "size": 436,
+      "sha256": "2e59af7206ca955d47e77bebbbdb49c14e801b66aeff1f1b5e17d7ebef321dbf"
+    },
+    {
+      "path": "sinopsis/Remnant II.txt",
+      "size": 975,
+      "sha256": "7d201e3581f5a788ae45233f9ef234ca75a1ac564cbee8bbecc8c1dcf145af6d"
+    },
+    {
       "path": "sinopsis/Remothered Red Nuns Legacy.txt",
       "size": 263,
       "sha256": "e1d9daecf8e401e23498caa7ad71ebc58db114d0ef5d863f2f70f0ee60e2d186"
@@ -17900,6 +17975,16 @@
       "path": "datos/Remember Me.txt",
       "size": 169,
       "sha256": "09735cdf516ddb85083185931ab18aaafa1c77eca78a24ad1781f7c97e51ce36"
+    },
+    {
+      "path": "datos/Remnant From the Ashes.txt",
+      "size": 237,
+      "sha256": "f41ca3feffbe9cc27f3568df11d3701cc696d6d916348481624d3f038a941f57"
+    },
+    {
+      "path": "datos/Remnant II.txt",
+      "size": 235,
+      "sha256": "3e33024020545e3d5df21d168a9ab757e5b0b7ab8bb2dfcf71db1a03ed51752c"
     },
     {
       "path": "datos/Remothered Red Nuns Legacy.txt",

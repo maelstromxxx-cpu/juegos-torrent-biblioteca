@@ -1567,6 +1567,16 @@
       "sha256": "567fec8184ac52686b3dc07b29be75391bf4df097c93c8a9ec0b036ba8b0ad15"
     },
     {
+      "path": "imagenes/Star Wars Battlefront II.webp",
+      "size": 72166,
+      "sha256": "adbd7fd8c94e75b9808dcf0f5d8a09841e3ce207a79ff0f0ba0537f1af58d4ce"
+    },
+    {
+      "path": "imagenes/Star Wars Battlefront.webp",
+      "size": 70340,
+      "sha256": "1e9f824d2585d34254e2be0fd20d3c0815eead7767fc33dce459f92a8b5d95ce"
+    },
+    {
       "path": "imagenes/Star Wars Galactic Racer Deluxe Edition.webp",
       "size": 38864,
       "sha256": "9357f7ccc27ed139380d26362c411f30ac5d7dc0650917161d13139a60d345f3"
@@ -11457,6 +11467,61 @@
       "sha256": "a3eb9e07ea1e89049f1cd0cf6e56fc612de7b26bba8ab201325294a42d23a6b2"
     },
     {
+      "path": "capturas/Star Wars Battlefront/1.webp",
+      "size": 24976,
+      "sha256": "6810dc557469950de5310980f1a0f2ece6c424c0cf011008143adb0bf009e349"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront/2.webp",
+      "size": 22894,
+      "sha256": "b8d7df75f62c14483487ccb2ed37b7ac3845c8acfd2474e8f66f74e704cd5e46"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront/3.webp",
+      "size": 33262,
+      "sha256": "e2ac15e18cca3a8a5ae7aadccfcd6c6f9ce1e1d1b9ae66039b0aab3dfa0b8ab1"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront/4.webp",
+      "size": 34888,
+      "sha256": "2602bcde08d8698a8a2a7633118201ea2bd77e3a12cc8c10076c70a1f05b251d"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront/5.webp",
+      "size": 24760,
+      "sha256": "b3904fadac547997bba720eaeae05beb91031f27fea97bc483f01a1c9cf1549f"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront II/1.webp",
+      "size": 5162,
+      "sha256": "ada90cea66dbaaaff51d0fe6c4d176bb3b33169123a28530c28d525008db7b25"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront II/2.webp",
+      "size": 18932,
+      "sha256": "4ed8fbd9c0da6f3bcfce65759f6368eacbc683f365b1663f2f5dbecdbc539060"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront II/3.webp",
+      "size": 25656,
+      "sha256": "ca011f4a0aa167f39b099454aa7fda66542d10fdfe4a6c06e2bd72a313caf0ac"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront II/4.webp",
+      "size": 21366,
+      "sha256": "b9a2a9bb68d82e2c1b4e06cc655a76f10624c6f22925ad9893498e2c22e83529"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront II/5.webp",
+      "size": 14832,
+      "sha256": "c1f571f4515941b6cb1c8869485779b193b883544bebfd0f56c59303803a5668"
+    },
+    {
+      "path": "capturas/Star Wars Battlefront II/6.webp",
+      "size": 27202,
+      "sha256": "27ca7717f33e813f1109e0acdfdff5e52e669de2651b793a717d1e08c04eabdd"
+    },
+    {
       "path": "capturas/Star Wars Galactic Racer Deluxe Edition/1.webp",
       "size": 9514,
       "sha256": "946ac6815dd8e629375629b1b4c31a2bb7f1b1f27f36571828e2aaf566183aee"
@@ -15707,6 +15772,16 @@
       "sha256": "712d7e0d9c20145671f6e336441488318bf5fd80d5c338de09062f37782642f5"
     },
     {
+      "path": "sinopsis/Star Wars Battlefront II.txt",
+      "size": 352,
+      "sha256": "e0f16f77eaeba92df5121d16227b8d9f57aa2d428639e05a435a3ee2c2a7a2a1"
+    },
+    {
+      "path": "sinopsis/Star Wars Battlefront.txt",
+      "size": 514,
+      "sha256": "385fe7e3bf22b0ad2b8c4e5886a2670b894828fcbc87a5d6716a401b7d572962"
+    },
+    {
       "path": "sinopsis/Star Wars Galactic Racer Deluxe Edition.txt",
       "size": 725,
       "sha256": "2bf7a896a70cf887fa4a742f56ed347c34fea2e92d84628eb4ff31158e1b6a58"
@@ -17730,6 +17805,16 @@
       "path": "datos/Star Fox.txt",
       "size": 374,
       "sha256": "f81c6f101ad367091c0eb6a2ceff0c4892b4ff2d4c118027892059367c6fb77c"
+    },
+    {
+      "path": "datos/Star Wars Battlefront II.txt",
+      "size": 236,
+      "sha256": "8d1e96e5e5ffb35d83eadc055fd45e649521b41c7f409b5c159a67f988e2ca77"
+    },
+    {
+      "path": "datos/Star Wars Battlefront.txt",
+      "size": 219,
+      "sha256": "5ef29ab2d2685ea96faecb06cae4f3773c11dbd619bab0b6eff8f1fb105ccb9f"
     },
     {
       "path": "datos/Star Wars Galactic Racer Deluxe Edition.txt",

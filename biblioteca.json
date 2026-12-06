@@ -142,6 +142,11 @@
       "sha256": "0d0b17fcc530c4a4e120b5ae9f835a8f3c0082041d8b88c2126f0bdf8ef00bbb"
     },
     {
+      "path": "imagenes/Assassin’s Creed Syndicate.webp",
+      "size": 50176,
+      "sha256": "d0bdb17591601680a3e427a802b20b54ebab3436c6d2f49686d7ee4ae4cf7911"
+    },
+    {
       "path": "imagenes/Astra Exodus.webp",
       "size": 36482,
       "sha256": "9686c6eb8e01462d2260de38ec24b44084ebc09c991c3c576fd980ef5ea5a63f"
@@ -1345,6 +1350,11 @@
       "path": "imagenes/Ravenswatch Year One Edition.webp",
       "size": 63460,
       "sha256": "267e28aeeb94de245397e09a19d27ed081a295382d3ac371453139e72cb9449c"
+    },
+    {
+      "path": "imagenes/Rayman Legends Retold.webp",
+      "size": 38138,
+      "sha256": "32fca78a0d79daab5c33de56ca521e9df0513a57e02618093c777038a047e70d"
     },
     {
       "path": "imagenes/Ready Or Not.webp",
@@ -2900,6 +2910,36 @@
       "path": "capturas/Assassins Creed Shadows Premium Edition/6.webp",
       "size": 26282,
       "sha256": "9c3a84f9c09152721b0128712d0d2cb0cb856fb123752ab97bc425dca418b0bb"
+    },
+    {
+      "path": "capturas/Assassin’s Creed Syndicate/1.webp",
+      "size": 27836,
+      "sha256": "dc83391b5b5eae9f9d2ed7ed3b93f1c1d98c795d8a2a81d85200de7cce2d3b22"
+    },
+    {
+      "path": "capturas/Assassin’s Creed Syndicate/2.webp",
+      "size": 34874,
+      "sha256": "44c115c02ab7cce51152383c7a805c2b2edcaefd27c6b5febeeee5261d2ac5e6"
+    },
+    {
+      "path": "capturas/Assassin’s Creed Syndicate/3.webp",
+      "size": 27390,
+      "sha256": "1d374f485d47f243e315f4c22c0c3613a7b0aa3d5c32db6696370b8e449336f2"
+    },
+    {
+      "path": "capturas/Assassin’s Creed Syndicate/4.webp",
+      "size": 24830,
+      "sha256": "6cdb7f11e5b1bf3b6a48c8f21503fc70bcec735906f5c21bd4182fecbb809cfe"
+    },
+    {
+      "path": "capturas/Assassin’s Creed Syndicate/5.webp",
+      "size": 26566,
+      "sha256": "cac0cd5e6b43a4c461d9e9a7b4657bc86a31b2b0ee4d817e348370b745aa97d8"
+    },
+    {
+      "path": "capturas/Assassin’s Creed Syndicate/6.webp",
+      "size": 16208,
+      "sha256": "a8ee5a98cf104182f4c1438521d3961d8e99668f1bf177032065dc429eb55731"
     },
     {
       "path": "capturas/Astra Exodus/1.webp",
@@ -10172,6 +10212,36 @@
       "sha256": "219c93c8f646dee9d2696a58a4dd9c69a8d73bdecff288aea9e13d72044d50fe"
     },
     {
+      "path": "capturas/Rayman Legends Retold/1.webp",
+      "size": 29542,
+      "sha256": "3b2c61166617658f50be45d5190f8a1156fce436b0961472049a6c8359c34a54"
+    },
+    {
+      "path": "capturas/Rayman Legends Retold/2.webp",
+      "size": 23422,
+      "sha256": "e9eda637150beb395e59c80678381c3946949d14225a0d218657179c74093630"
+    },
+    {
+      "path": "capturas/Rayman Legends Retold/3.webp",
+      "size": 24434,
+      "sha256": "f6de7fb7b69980f08745a1559a93d4d32c6397387b0e05caf3ce61dc15972cf5"
+    },
+    {
+      "path": "capturas/Rayman Legends Retold/4.webp",
+      "size": 22522,
+      "sha256": "0626e08c54b4bf1634a2f9b1599e7007ec119fab8965744e470314ea0c2cc7f0"
+    },
+    {
+      "path": "capturas/Rayman Legends Retold/5.webp",
+      "size": 25878,
+      "sha256": "ab6362ec4f0b95cb1d23907acb5794a9dfc31ecc50731833927816f1f72801a7"
+    },
+    {
+      "path": "capturas/Rayman Legends Retold/6.webp",
+      "size": 24176,
+      "sha256": "158ff509fa8cd510019d410d011a133b3dea56127398a851bdb2a13f53a54ebd"
+    },
+    {
       "path": "capturas/Ready Or Not/1.webp",
       "size": 17232,
       "sha256": "08ad30c0255c9f98999553403140208a3e0516156e5728cc47714e204eb976b5"
@@ -14662,6 +14732,11 @@
       "sha256": "d7548744591bf97a7e4cb7d03893fe55ee2f357b0f1bfd6b302afc61d25a6b4d"
     },
     {
+      "path": "sinopsis/Assassin’s Creed Syndicate.txt",
+      "size": 1124,
+      "sha256": "6e2c9ff9c68c02ea1de9cad6f1bb63610f915dddba7e9f67519f30cc370e78db"
+    },
+    {
       "path": "sinopsis/Astra Exodus.txt",
       "size": 722,
       "sha256": "aa90971ed0a5362b42e18ea55a1cc2c8c25f405a7f1bbf85c39911d04d457797"
@@ -15872,6 +15947,11 @@
       "sha256": "733de9c8fc2c35e18adac6436b7aa6505acc0ecbafe095758574842e2f2f8db4"
     },
     {
+      "path": "sinopsis/Rayman Legends Retold.txt",
+      "size": 1072,
+      "sha256": "5df0d7a36a5abd123a78624fac461b6c4c1a63881995b5b21885f09772a46f3a"
+    },
+    {
       "path": "sinopsis/Ready Or Not.txt",
       "size": 767,
       "sha256": "fefe1efa38a35449f1cc4c6477735128752ec5c7468393185a398acb964d40f9"
@@ -16735,6 +16815,11 @@
       "path": "datos/Assassins Creed Shadows Premium Edition.txt",
       "size": 221,
       "sha256": "c1052597e3ad7b61d1ec5211e5cd571dafbaf1cec61724b0e0d77278580f0857"
+    },
+    {
+      "path": "datos/Assassin’s Creed Syndicate.txt",
+      "size": 284,
+      "sha256": "380e8275fe40a6cdbdd1671e99d63db7d04ff543697e950aa5ce7b4437c87040"
     },
     {
       "path": "datos/Astra Exodus.txt",
@@ -17950,6 +18035,11 @@
       "path": "datos/Ravenswatch Year One Edition.txt",
       "size": 209,
       "sha256": "e62468cbedce55dffcca712856ce5e3da4f0944066091835a7d8fb8784e125f5"
+    },
+    {
+      "path": "datos/Rayman Legends Retold.txt",
+      "size": 245,
+      "sha256": "8f746571fd81febebc6b5742d1a7c3b9433cec564b5d33aba582459f3baa5ac8"
     },
     {
       "path": "datos/Ready Or Not.txt",

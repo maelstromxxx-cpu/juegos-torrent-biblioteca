@@ -7,5 +7,6 @@ Fecha de incorporación: 02/12/2026
 Puntuación: 9.4
 Metacritic: 94
 Repacker: FitGirl
+Port: PS5
 Aviso instrucciones: Sí
 Motivo instrucciones: Juego de PS5 Recompilado para PC. Leer Instrucciones!

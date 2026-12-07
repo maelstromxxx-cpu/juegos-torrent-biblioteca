@@ -357,6 +357,11 @@
       "sha256": "d6b9378027f443541afc2c3c95d718c44f9a4868bbd4182a78d2866f0cc8c681"
     },
     {
+      "path": "imagenes/Cities Skylines II.webp",
+      "size": 51862,
+      "sha256": "d79c0f42e4073b19ca0fa23664f2962302c469ede444f469cbc9f79265d28195"
+    },
+    {
       "path": "imagenes/Cities Skylines.webp",
       "size": 86508,
       "sha256": "fdc032cfac0473fef9001724fc81fe6aa6e65b715b243910bcb9fc335ecae301"
@@ -542,6 +547,11 @@
       "sha256": "393887878114d43f8c694608b30e2c47ba88aca3eaf3dff0957276e1f88d21c5"
     },
     {
+      "path": "imagenes/Dragon Quest Monsters The Withered World.webp",
+      "size": 51684,
+      "sha256": "c7494fc2854ff2048187d04308e4d6cb372024d95421a93bf78da64191000a3f"
+    },
+    {
       "path": "imagenes/Dragons Dogma 2 Deluxe Edition.webp",
       "size": 72432,
       "sha256": "e0695451d5f1e7390fc6f9eed73f525cf65feffd5bce883c33af1b94d40cabc9"
@@ -705,6 +715,11 @@
       "path": "imagenes/Forbidden Solitaire.webp",
       "size": 179984,
       "sha256": "63c36bd52f0c903e4481166cfe1bb8978c1372099a7aaef8469b5a65611f314d"
+    },
+    {
+      "path": "imagenes/Forever Skies.webp",
+      "size": 55906,
+      "sha256": "217ff4241b3405e1ec0e7021c359ec381674df6015a20863c0f242c09737130b"
     },
     {
       "path": "imagenes/Forgotton Anne.webp",
@@ -4262,6 +4277,36 @@
       "sha256": "4c2f7c58bb907e08fdf510de0e21aed83be7ad514aa00f15014e631a521e4d9d"
     },
     {
+      "path": "capturas/Cities Skylines II/1.webp",
+      "size": 39702,
+      "sha256": "28742100907f9caef5a7122a174a29ca2c6792309d75f40773db602fa013d06f"
+    },
+    {
+      "path": "capturas/Cities Skylines II/2.webp",
+      "size": 28394,
+      "sha256": "2d92fe6441118d667a41e4ded999482b24c1ed2bd29af3eecdcab6146c9e4845"
+    },
+    {
+      "path": "capturas/Cities Skylines II/3.webp",
+      "size": 33440,
+      "sha256": "f05ca152cbf49a4c02bdf7ff48d908612aa7ca14b4e6bd9cedb9c7b68a86fcea"
+    },
+    {
+      "path": "capturas/Cities Skylines II/4.webp",
+      "size": 26724,
+      "sha256": "bf8ebc381f705fb31fb211ef05247284b3cbd0e97dedd2c8071dd29a33dff919"
+    },
+    {
+      "path": "capturas/Cities Skylines II/5.webp",
+      "size": 38486,
+      "sha256": "13030e713fa2e122c817b9d86cea1d7f59a0415d0f99b8a248c17e1118ed487a"
+    },
+    {
+      "path": "capturas/Cities Skylines II/6.webp",
+      "size": 45148,
+      "sha256": "c1a42f1ebd770a93d7e3fbb2cabe75d49f01100e5a2a7f7ba94f83e96fc64525"
+    },
+    {
       "path": "capturas/Clair Obscur Expedition 33  Deluxe Edition/1.webp",
       "size": 31962,
       "sha256": "bb0cc2017bdcfcf8dacefc90fe87da110b9fdb247fb905b04d9276658267e894"
@@ -5362,6 +5407,36 @@
       "sha256": "b394fc79b3a80e8f2343ae49a80ad32e6055c43f79043cbb2a2be4a51a53e919"
     },
     {
+      "path": "capturas/Dragon Quest Monsters The Withered World/1.webp",
+      "size": 15192,
+      "sha256": "498c59c84b3dc77229f3f642dd18a4a856d427f02f7c76d0819d3bf4ec430e8b"
+    },
+    {
+      "path": "capturas/Dragon Quest Monsters The Withered World/2.webp",
+      "size": 14850,
+      "sha256": "63f1bee488fe9eaf6b1c6f2f3fc9c1e72c788fc446f4a28b77c8079872154d2b"
+    },
+    {
+      "path": "capturas/Dragon Quest Monsters The Withered World/3.webp",
+      "size": 45540,
+      "sha256": "f8b8fdaf27c1154e3df2dd8697100272071794ef740672a331576b6fcdde8d37"
+    },
+    {
+      "path": "capturas/Dragon Quest Monsters The Withered World/4.webp",
+      "size": 16508,
+      "sha256": "522e77ec40fdcbac2eb481c4f8890f7dc1648334c3999ecea8103b40f1407c43"
+    },
+    {
+      "path": "capturas/Dragon Quest Monsters The Withered World/5.webp",
+      "size": 23446,
+      "sha256": "98a0bc5381949803e1a42677f2df6317c470ff482bbf40934fef0fbcaa3f6b7a"
+    },
+    {
+      "path": "capturas/Dragon Quest Monsters The Withered World/6.webp",
+      "size": 21246,
+      "sha256": "beb6fef14af9ec3c6cdb627293bd6e8b2251002d51d87bff3573489d5cc49f7c"
+    },
+    {
       "path": "capturas/Dragons Dogma 2 Deluxe Edition/1.webp",
       "size": 39642,
       "sha256": "7ed031a0c59f3a5fd898217f28f8e40c3afe3ce478e081159398726e2ed46c76"
@@ -6350,6 +6425,36 @@
       "path": "capturas/Forbidden Solitaire/6.webp",
       "size": 32984,
       "sha256": "6b71ce8e345c844f53b571e2d40ff711c0ea70fac29c5552300e9b82085afb16"
+    },
+    {
+      "path": "capturas/Forever Skies/1.webp",
+      "size": 31134,
+      "sha256": "ca6fe0ff0ddd70682075727b2fae546b255763131769fbbdaa40d7376f83cf16"
+    },
+    {
+      "path": "capturas/Forever Skies/2.webp",
+      "size": 26698,
+      "sha256": "931ac3d89bef6b0d00a99662c85bfcf826196898227f4ab1cbc5fb7cc7f13317"
+    },
+    {
+      "path": "capturas/Forever Skies/3.webp",
+      "size": 7702,
+      "sha256": "793a5c28763c1845477b508d7f0f864f326607f20464f7299c1fd1d1770081db"
+    },
+    {
+      "path": "capturas/Forever Skies/4.webp",
+      "size": 26976,
+      "sha256": "88653b62959377b41a1866b19d708f0c036afb0553b7bf7c06b7db6f7f01da22"
+    },
+    {
+      "path": "capturas/Forever Skies/5.webp",
+      "size": 38502,
+      "sha256": "44662b3d21d5fdff535aa56b22bf9de7d3d90aa4d299f70df4bc7b365f6bbd01"
+    },
+    {
+      "path": "capturas/Forever Skies/6.webp",
+      "size": 21808,
+      "sha256": "5512d9b544d31bf7d7e77a9ea1da494226b812eb0f821d8a7298e542b64feb95"
     },
     {
       "path": "capturas/Forgotton Anne/1.webp",
@@ -15022,6 +15127,11 @@
       "sha256": "4aff0f6e9fd0fcf37446ba6538d7802bd97e9f2f7913fafb1389eddef08910a3"
     },
     {
+      "path": "sinopsis/Cities Skylines II.txt",
+      "size": 899,
+      "sha256": "818f032e658152194e48a4d19e42477a63ec550b94f37763a8b78cc68eaa72a5"
+    },
+    {
       "path": "sinopsis/Cities Skylines.txt",
       "size": 1607,
       "sha256": "124614568b1a55b2aa8403d4ed87cefd76ff2a14303edb96870cba523b5b3405"
@@ -15207,6 +15317,11 @@
       "sha256": "e1eb4fffd6c6e4a59224ea215c4755443e2ed56bd650dea43afde3299a574b89"
     },
     {
+      "path": "sinopsis/Dragon Quest Monsters The Withered World.txt",
+      "size": 891,
+      "sha256": "5458c11dceab4050747fe878715282224901afc8e477cb0d559f108f86926a9f"
+    },
+    {
       "path": "sinopsis/Dragons Dogma 2 Deluxe Edition.txt",
       "size": 287,
       "sha256": "808cbc56f74d839e82bbd20904dfe8957899f4d7664d389a34dd532e99a5dd03"
@@ -15370,6 +15485,11 @@
       "path": "sinopsis/Forbidden Solitaire.txt",
       "size": 623,
       "sha256": "e63847daacfbe6fcea5cf579e3d46a87fb15a69051544a28285c2f278a3a9333"
+    },
+    {
+      "path": "sinopsis/Forever Skies.txt",
+      "size": 542,
+      "sha256": "7bc4d04c8d6b1b01d49a6b6496bb9ff79b4f8562ecd2d4b04c879e176ada673f"
     },
     {
       "path": "sinopsis/Forgotton Anne.txt",
@@ -17122,6 +17242,11 @@
       "sha256": "1fe4e00e7e6d18b0390827b4fd4090469dde8748c44e282944e05f90d061690e"
     },
     {
+      "path": "datos/Cities Skylines II.txt",
+      "size": 204,
+      "sha256": "87a34a71de995b282b9a3c295b7805aceffd2caa3ecd2270b5bc51698055555d"
+    },
+    {
       "path": "datos/Cities Skylines.txt",
       "size": 180,
       "sha256": "a032cee3b9e4b8add9ea3fc75dc4a02873e31b8d4dfee34ee32d29bbc67d4720"
@@ -17307,6 +17432,11 @@
       "sha256": "9d4c940d15a1f6daea2b9e9b3a296b3183875246e00764340a7fce9f0a30afd5"
     },
     {
+      "path": "datos/Dragon Quest Monsters The Withered World.txt",
+      "size": 227,
+      "sha256": "94f51e8c2500880337acd3c9edae8a4e0c466cedadfd204371865ed24b9f807a"
+    },
+    {
       "path": "datos/Dragons Dogma 2 Deluxe Edition.txt",
       "size": 193,
       "sha256": "c9d04a42ac81a353a026fdf48d8a8c8f1a8b75cdfa92b459bf90382f2490b2a0"
@@ -17470,6 +17600,11 @@
       "path": "datos/Forbidden Solitaire.txt",
       "size": 208,
       "sha256": "9a3f47942eba56884286edaf75edf9ec5e51d750b2b2def54c3067dc2c9c671b"
+    },
+    {
+      "path": "datos/Forever Skies.txt",
+      "size": 237,
+      "sha256": "802038b86552e4bcb82cd136d6eee8f5c8d9f0a31bdafbe26a6db55ff8861ff7"
     },
     {
       "path": "datos/Forgotton Anne.txt",

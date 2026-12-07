@@ -1857,6 +1857,11 @@
       "sha256": "4c20420bcfa4a3b2b702884852c632c572ff0ded7f20938ccd01e70d9e62cd86"
     },
     {
+      "path": "imagenes/The Outer Worlds 2.webp",
+      "size": 66266,
+      "sha256": "8b6279e7ae4dcbd0ea05999d90ddafd2fa8cd71f81330b3f35b3221ba6be789f"
+    },
+    {
       "path": "imagenes/The Relic First Guardian.webp",
       "size": 44852,
       "sha256": "f03bba3c522ec3664351276c8e9d54581ec149265669d9e9c059ff0bd4129173"
@@ -13277,6 +13282,36 @@
       "sha256": "abb1e73e1805c1627ff4b7b24b178ed7ade3c9e8b757339f79d85e4a2f7ae153"
     },
     {
+      "path": "capturas/The Outer Worlds 2/1.webp",
+      "size": 23834,
+      "sha256": "8fd3452e3f94a0f952d17f0b036a19d261f52a0a2ee0841566b9ed40715fb392"
+    },
+    {
+      "path": "capturas/The Outer Worlds 2/2.webp",
+      "size": 8056,
+      "sha256": "ca9f3e995e9d4672b0ce8b9e81eb904a5d38c9c5bdbb516c8db170b2e3f4f92a"
+    },
+    {
+      "path": "capturas/The Outer Worlds 2/3.webp",
+      "size": 14348,
+      "sha256": "c849ec8c9c99b81e79980828a9c75b378ae5e2ba89921fa308f72816926e4af8"
+    },
+    {
+      "path": "capturas/The Outer Worlds 2/4.webp",
+      "size": 17966,
+      "sha256": "77e805ab3fa39af842052d09a2679a8030046276c001baa3b1d1a21ef969736c"
+    },
+    {
+      "path": "capturas/The Outer Worlds 2/5.webp",
+      "size": 23156,
+      "sha256": "3bbf678eab395a3e4629e53c8f7cd335e2e6729f799012a956be3af824af4c85"
+    },
+    {
+      "path": "capturas/The Outer Worlds 2/6.webp",
+      "size": 19254,
+      "sha256": "8f087a491bb567a3540c73a60b529ebf507ba87324ea69935081f1b53bec845b"
+    },
+    {
       "path": "capturas/The Relic First Guardian/1.webp",
       "size": 7608,
       "sha256": "a6df7268925942eaa2606429fecf8f760314212ae77a2202c1ff740b1250c6ac"
@@ -16627,6 +16662,11 @@
       "sha256": "e0e36f55027ee7aa0d4fc4233fb9b3d4d77f05bd156d25fbea1724d5366683d5"
     },
     {
+      "path": "sinopsis/The Outer Worlds 2.txt",
+      "size": 868,
+      "sha256": "4bb1bd94072f5554533b6235ee7f996ac6432f5ca03fdeb4b074ae49bf8f0720"
+    },
+    {
       "path": "sinopsis/The Relic First Guardian.txt",
       "size": 304,
       "sha256": "72128795967f9354cfd019f7fae89a39dbc218303e8492989d7874f058537cd7"
@@ -18740,6 +18780,11 @@
       "path": "datos/The Order 1886.txt",
       "size": 320,
       "sha256": "d497f2016601208582dce202369eb8c3f796eb831d0384aec3396e81792bb2b2"
+    },
+    {
+      "path": "datos/The Outer Worlds 2.txt",
+      "size": 221,
+      "sha256": "c9df90f723cba6a8c3603701a03398459a7e880c673102f2460528d2d944f910"
     },
     {
       "path": "datos/The Relic First Guardian.txt",

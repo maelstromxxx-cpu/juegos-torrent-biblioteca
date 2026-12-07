@@ -567,6 +567,11 @@
       "sha256": "762cd54b315bca186883da46e669e9d4a5172d30c3fc96443f93791f2f04f38e"
     },
     {
+      "path": "imagenes/Dredge.webp",
+      "size": 34766,
+      "sha256": "cc648cb5ba1a7982404b90f55ed004b87289036318277c0bbc49bab733804797"
+    },
+    {
       "path": "imagenes/Driveclub.webp",
       "size": 20784,
       "sha256": "cdd30254cc456659ef8fe16eae248220f8363c1d0abadc78c6558ee9a77cf568"
@@ -1245,6 +1250,11 @@
       "path": "imagenes/Need for Speed Unbound Ultimate Collection.webp",
       "size": 87314,
       "sha256": "c339365c1b63db6b0c3ae4b87765b1b8927409b92d65f1d6b1b9246f9309d982"
+    },
+    {
+      "path": "imagenes/Neon White.webp",
+      "size": 75548,
+      "sha256": "079674ebfc415335b5fca748ca0d889b149f9ea1649316d7cd40a1a346111a19"
     },
     {
       "path": "imagenes/NieR Automata Game of the YoRHa Edition.webp",
@@ -5532,6 +5542,36 @@
       "sha256": "ae4eefce67b291cb5edb8dde24d0a57caff5de6a9841d4408f73c9fffd766658"
     },
     {
+      "path": "capturas/Dredge/1.webp",
+      "size": 9260,
+      "sha256": "b344b8f5dfb3cc2e7fd589712c19fa18f561acb7c4d374b1b9852cff4632935e"
+    },
+    {
+      "path": "capturas/Dredge/2.webp",
+      "size": 14118,
+      "sha256": "dfccde8ccdcfef15cabafed9c9cbbe904992e9ab5bf9c62121fce008865dc509"
+    },
+    {
+      "path": "capturas/Dredge/3.webp",
+      "size": 13304,
+      "sha256": "157dc2898575defdc27d19cbd4313c99dd34e183e989466a0f6c3238d2ab1707"
+    },
+    {
+      "path": "capturas/Dredge/4.webp",
+      "size": 24250,
+      "sha256": "af105e9823bfae33b5306681fa4afbe025e1a318d92953b58a769f0cc804ac02"
+    },
+    {
+      "path": "capturas/Dredge/5.webp",
+      "size": 6128,
+      "sha256": "ff68e47681f8f62eea161b88952c122b91a287bb09a88b11564d0205342a57bb"
+    },
+    {
+      "path": "capturas/Dredge/6.webp",
+      "size": 6286,
+      "sha256": "d503212231637e0d2c8db38d7ab6971cf3d8654ac56aa2d50905a812d410fdf3"
+    },
+    {
       "path": "capturas/Driveclub/1.webp",
       "size": 19232,
       "sha256": "de55ff5e2c1beafb7fadb604b8e4c970e10aa78cbbc94ad4dad29221ac37e9fd"
@@ -9610,6 +9650,31 @@
       "path": "capturas/Need for Speed Unbound Ultimate Collection/6.webp",
       "size": 39488,
       "sha256": "9d42816f46d549963de37eea714c239851826ebb04097dd056a3202c1437ce89"
+    },
+    {
+      "path": "capturas/Neon White/1.webp",
+      "size": 28204,
+      "sha256": "34545336f3465df9f98f5690772754da0da386eb03b073a5e15ab927edd86c79"
+    },
+    {
+      "path": "capturas/Neon White/2.webp",
+      "size": 28588,
+      "sha256": "c165c78671795239335fd2585a3558c4ebe52c6757f4ec9fef75bca06edc9f01"
+    },
+    {
+      "path": "capturas/Neon White/3.webp",
+      "size": 25384,
+      "sha256": "91af32d43b154deefecf69e6003475379e32d1f5a31fc407423cb6abe5eb7acb"
+    },
+    {
+      "path": "capturas/Neon White/4.webp",
+      "size": 35978,
+      "sha256": "55383b4f1e3215bff5d6383d474d74f42f255920dd3e04f61118af3f7fb28c94"
+    },
+    {
+      "path": "capturas/Neon White/5.webp",
+      "size": 25574,
+      "sha256": "84f569ff5b2119b5145f58294e00f255f37d947507bb4b2c20671ea8d26c0a00"
     },
     {
       "path": "capturas/NieR Automata Game of the YoRHa Edition/1.webp",
@@ -15372,6 +15437,11 @@
       "sha256": "afa25b0b015be008e1b1f13fe8294ec9c41a690f1d4a2c28bce0fbe0ea2d56ff"
     },
     {
+      "path": "sinopsis/Dredge.txt",
+      "size": 831,
+      "sha256": "3a0794ae663e807d93c0870a0c9ef61cd5d9d900c2ce3cb939fa205eb5c3335e"
+    },
+    {
       "path": "sinopsis/Driveclub.txt",
       "size": 385,
       "sha256": "920300b93d796427a074df7e506c1d7d87b08ce1e7b392faedd32bdea13b8c97"
@@ -16050,6 +16120,11 @@
       "path": "sinopsis/Need for Speed Unbound Ultimate Collection.txt",
       "size": 377,
       "sha256": "ff8a2f020138511ce1b5eedb9883b9949ef13f0e41ac002127440bc8e6c4e6bb"
+    },
+    {
+      "path": "sinopsis/Neon White.txt",
+      "size": 848,
+      "sha256": "5519906d667ca4d15cc8da4af36429f7cfb16d2f13bd268db41331c741a42418"
     },
     {
       "path": "sinopsis/NieR Automata Game of the YoRHa Edition.txt",
@@ -17492,6 +17567,11 @@
       "sha256": "8cd2902333f9a09abe169bd18ec5ab29cc04f73a12e645cb0c841038c9b70abd"
     },
     {
+      "path": "datos/Dredge.txt",
+      "size": 190,
+      "sha256": "121b5e501eb695ef2d0f6a0e0e446899b3c81e6cf88c0ee546f06861672d3c0f"
+    },
+    {
       "path": "datos/Driveclub.txt",
       "size": 219,
       "sha256": "95e3b4f636481d3451af54696bf56aa8c7bb58f1a4b34a530710c452b092ddb0"
@@ -18170,6 +18250,11 @@
       "path": "datos/Need for Speed Unbound Ultimate Collection.txt",
       "size": 185,
       "sha256": "b8764692d5a3dd3c29c899daf4216927ec76ad3f45b85a93b77cbb24c07d46c8"
+    },
+    {
+      "path": "datos/Neon White.txt",
+      "size": 224,
+      "sha256": "11f75b6d71e40f7eaabb75dd5de14b6eab42d97709130ac02c004f373d50e946"
     },
     {
       "path": "datos/NieR Automata Game of the YoRHa Edition.txt",

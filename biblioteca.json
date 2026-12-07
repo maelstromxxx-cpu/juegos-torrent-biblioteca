@@ -1152,6 +1152,11 @@
       "sha256": "48d8842ebbce9a615e80ddafa00e2e99e218fdf856797c84d3504a00a909864e"
     },
     {
+      "path": "imagenes/Middle-Earth Shadow of Mordor.webp",
+      "size": 45728,
+      "sha256": "9c8cb4b48c6a5345a3ee32c13db273e7079eadf26599f2c9ba4129ab856c2d67"
+    },
+    {
       "path": "imagenes/Minecraft Dungeons II.webp",
       "size": 38144,
       "sha256": "722e9a7a84ec515097f6c919dcf85d5b63976e11bce500e23096a7195618599f"
@@ -1345,6 +1350,11 @@
       "path": "imagenes/Psycho-Sleuth Deluxe Edition.webp",
       "size": 32128,
       "sha256": "f40ba469929097093190897e0d08305a0f917217b680da7a2314fbe6f722a5aa"
+    },
+    {
+      "path": "imagenes/Psychonauts 2.webp",
+      "size": 64286,
+      "sha256": "e12c40f20bec7a767a6b2d3b6884e70d54e7841f3466ea3196c2bea8efb09cd1"
     },
     {
       "path": "imagenes/Quake Enhanced.webp",
@@ -1810,6 +1820,11 @@
       "path": "imagenes/The Boss Gangster Criminal Empire.webp",
       "size": 23268,
       "sha256": "4b8dfc94a5dcffdba2667e86771bee0b1c839a75bd25b4f3f3069ec4c709f967"
+    },
+    {
+      "path": "imagenes/The Callisto Protocol.webp",
+      "size": 43492,
+      "sha256": "fe1c3272b9cc8d378ee40d67a95c35c4b5745fcedaa830e131ec13bf95f73351"
     },
     {
       "path": "imagenes/The DioField Chronicle.webp",
@@ -9067,6 +9082,31 @@
       "sha256": "addc675f0612612eba7fd13780f11f4898a30166bc07b155965f4367275d96a5"
     },
     {
+      "path": "capturas/Middle-Earth Shadow of Mordor/1.webp",
+      "size": 24226,
+      "sha256": "7e9f9b2090e3fc8714acaba8dd4ef24171bdfc22e2915b1f8d406b04fedc94f9"
+    },
+    {
+      "path": "capturas/Middle-Earth Shadow of Mordor/2.webp",
+      "size": 27142,
+      "sha256": "016f1b0dbbf319ded5c4aff0b4427647f6ed3023c3f3e25c0d010162f51bd16e"
+    },
+    {
+      "path": "capturas/Middle-Earth Shadow of Mordor/3.webp",
+      "size": 24644,
+      "sha256": "668f1f7086342148fe54a40b7ac4507d6a69fb518364c18f51455ceaf6289587"
+    },
+    {
+      "path": "capturas/Middle-Earth Shadow of Mordor/4.webp",
+      "size": 26364,
+      "sha256": "8a519f64d2b17409bd69fae8b7e8daf14c044a342d66af3e5261557df80497af"
+    },
+    {
+      "path": "capturas/Middle-Earth Shadow of Mordor/5.webp",
+      "size": 18182,
+      "sha256": "561bc2960158a6e0a08cc7297460e0828fb76c46ac67e646f63f43c24879a28b"
+    },
+    {
       "path": "capturas/Minecraft Dungeons II/1.webp",
       "size": 18344,
       "sha256": "61f75c4b9541c4057a96e089907511aabeb9a6fe045d65c6e0e011535abdb95b"
@@ -10215,6 +10255,36 @@
       "path": "capturas/Psycho-Sleuth Deluxe Edition/6.webp",
       "size": 20624,
       "sha256": "cb871829e6911d0309c384d62b5e47bdc1fd2fe4b38bfe33a442dca05de655fb"
+    },
+    {
+      "path": "capturas/Psychonauts 2/1.webp",
+      "size": 12094,
+      "sha256": "10931ab9e70a48547e81e989ee96793c93a3357c845e0646ecdb19cb888ac1d1"
+    },
+    {
+      "path": "capturas/Psychonauts 2/2.webp",
+      "size": 37958,
+      "sha256": "d02633b5d869a99034b39501ed94ca39de63282cb6d465aa896018f75ddb2032"
+    },
+    {
+      "path": "capturas/Psychonauts 2/3.webp",
+      "size": 30470,
+      "sha256": "c21d8bc9db10cad05047ac1451d93d84a95f741bcdb5abade524d4f917be115c"
+    },
+    {
+      "path": "capturas/Psychonauts 2/4.webp",
+      "size": 21456,
+      "sha256": "16fc4009df7a89b710fd6562dec37005b659b4fc92c51d60815d84d22ddabd56"
+    },
+    {
+      "path": "capturas/Psychonauts 2/5.webp",
+      "size": 25818,
+      "sha256": "99e1444451b878d3331fbf42059b9cc53dfea91f5e5f94e7fb83216cd00de87c"
+    },
+    {
+      "path": "capturas/Psychonauts 2/6.webp",
+      "size": 12066,
+      "sha256": "92019ad38c6f603cd6fd873da56eac138a7f1544e783480d8a2cc5dd645d6e12"
     },
     {
       "path": "capturas/Quake Enhanced/1.webp",
@@ -13025,6 +13095,36 @@
       "path": "capturas/The Boss Gangster Criminal Empire/6.webp",
       "size": 21128,
       "sha256": "9ce67baf860ae98a5a13d3c176bc33180bde40fd8cb4d6fa67ae73130a554579"
+    },
+    {
+      "path": "capturas/The Callisto Protocol/1.webp",
+      "size": 6276,
+      "sha256": "b656744147914caa4c1d088162ef8c3919c1b1939be45db907a2fdc2d64485a8"
+    },
+    {
+      "path": "capturas/The Callisto Protocol/2.webp",
+      "size": 13102,
+      "sha256": "2c5a19c9049908e9a83d4ca32530ab1a3db1f486c7e2c469ee8d2a913e0e9f6d"
+    },
+    {
+      "path": "capturas/The Callisto Protocol/3.webp",
+      "size": 7032,
+      "sha256": "c3d319724174d1844a39b866a944895d697f45f87711f69d2d1ed025040dd63d"
+    },
+    {
+      "path": "capturas/The Callisto Protocol/4.webp",
+      "size": 18964,
+      "sha256": "465d735f6468177100ff14af937e7b155be772816dac5ff131de34138f9c6b10"
+    },
+    {
+      "path": "capturas/The Callisto Protocol/5.webp",
+      "size": 7562,
+      "sha256": "dee8fdfcf9d14ac520295b89f938cb5659c61160556448a83634817d8aee26e3"
+    },
+    {
+      "path": "capturas/The Callisto Protocol/6.webp",
+      "size": 14808,
+      "sha256": "41d5f365f2c302b3fdd2f624e834dc02412c781aa160ee162a378228d222f29b"
     },
     {
       "path": "capturas/The DioField Chronicle/1.webp",
@@ -16022,6 +16122,11 @@
       "sha256": "4ff514fd0e019266373b042d39e6d3676f918a4f76717d489870d8b0fd118443"
     },
     {
+      "path": "sinopsis/Middle-Earth Shadow of Mordor.txt",
+      "size": 648,
+      "sha256": "049d09e0cf2fdd147123e5434adbaa05dbe97dce0ea97fc39871a62dcb078b90"
+    },
+    {
       "path": "sinopsis/Minecraft Dungeons II.txt",
       "size": 675,
       "sha256": "e85936cfc2adae53a6a3c4a8cceb154ff776f492c2fa90eb46854468df596114"
@@ -16215,6 +16320,11 @@
       "path": "sinopsis/Psycho-Sleuth Deluxe Edition.txt",
       "size": 558,
       "sha256": "17430e166c24259348e36168823457e6d65a5157edf970b8e72ee0edf5390100"
+    },
+    {
+      "path": "sinopsis/Psychonauts 2.txt",
+      "size": 840,
+      "sha256": "3257769a228c0745454d127d10ac5736b3df77536863aaf7746043576cd142c4"
     },
     {
       "path": "sinopsis/Quake Enhanced.txt",
@@ -16680,6 +16790,11 @@
       "path": "sinopsis/The Boss Gangster Criminal Empire.txt",
       "size": 592,
       "sha256": "83dad3ccea1c089c7175f31f29dc3fe8a7a7afb1efd60ec9bec33b5342e4879e"
+    },
+    {
+      "path": "sinopsis/The Callisto Protocol.txt",
+      "size": 1238,
+      "sha256": "e8b0f86ec3763717bc143bc375491d8873d68e0a6bf2b44263daa08efd5588de"
     },
     {
       "path": "sinopsis/The DioField Chronicle.txt",
@@ -18152,6 +18267,11 @@
       "sha256": "c76472bacd2f32adfb08b94913b8cdd98941b0b402329467e236cc3c4c251bbd"
     },
     {
+      "path": "datos/Middle-Earth Shadow of Mordor.txt",
+      "size": 204,
+      "sha256": "a045a97f125b14a5fe51c0096c0a1d08c03ac169da1cf3e3fa97bb50b467bb80"
+    },
+    {
       "path": "datos/Minecraft Dungeons II.txt",
       "size": 210,
       "sha256": "0cbd243440407924e856c18ec746cf8981dcb549c25edc8a27765ae2d9878701"
@@ -18345,6 +18465,11 @@
       "path": "datos/Psycho-Sleuth Deluxe Edition.txt",
       "size": 189,
       "sha256": "ced537d883345e295375ec3acc5e07504146380441dd29c5f65d2687814ff3a7"
+    },
+    {
+      "path": "datos/Psychonauts 2.txt",
+      "size": 190,
+      "sha256": "9fb228e551ddfd48da9ba1621b77523edc0abf553098dc84dfcd33a89d992610"
     },
     {
       "path": "datos/Quake Enhanced.txt",
@@ -18810,6 +18935,11 @@
       "path": "datos/The Boss Gangster Criminal Empire.txt",
       "size": 200,
       "sha256": "0906990b2434bc30cbc8cf26a8edf2871388d70423f780768693a68f3ef36ed0"
+    },
+    {
+      "path": "datos/The Callisto Protocol.txt",
+      "size": 227,
+      "sha256": "233de1aa9b71b03676e204e7d0363d4c3d8d7418c21e1fc782c90b064360203a"
     },
     {
       "path": "datos/The DioField Chronicle.txt",

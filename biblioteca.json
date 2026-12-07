@@ -547,6 +547,11 @@
       "sha256": "e0695451d5f1e7390fc6f9eed73f525cf65feffd5bce883c33af1b94d40cabc9"
     },
     {
+      "path": "imagenes/Dreadful River.webp",
+      "size": 25902,
+      "sha256": "562a7d8b6ed468c9f5db3a539dd1772aa3844212f917a454e9082ce8f1f67ca0"
+    },
+    {
       "path": "imagenes/DreamWorks Shrek 2 Remastered.webp",
       "size": 29436,
       "sha256": "762cd54b315bca186883da46e669e9d4a5172d30c3fc96443f93791f2f04f38e"
@@ -595,6 +600,11 @@
       "path": "imagenes/Eastern Era.webp",
       "size": 38548,
       "sha256": "3f524064440361d813975ea5dc591650e585f82fade6b7d2531b7fc43c1f216f"
+    },
+    {
+      "path": "imagenes/Edge of Memories.webp",
+      "size": 33986,
+      "sha256": "fe81ab7a81d13b06491877d824b24a6c2640a3d6884b283fa4c8f90545631014"
     },
     {
       "path": "imagenes/El Loco Ryzen Hardware Obsession Simulator.webp",
@@ -5382,6 +5392,36 @@
       "sha256": "f3e5d87efb1918d6d572976861dd8cee5146f5172516b2fac9d9132f59675cf6"
     },
     {
+      "path": "capturas/Dreadful River/1.webp",
+      "size": 24214,
+      "sha256": "9a1ce45f91e5c6be96120a69096b613ee96c09a441ae882a82a643992f94ef17"
+    },
+    {
+      "path": "capturas/Dreadful River/2.webp",
+      "size": 21318,
+      "sha256": "bcbb660906a975d3a8ed69a81cde25e4ac615ee71f53aaa648f776d3b5e93851"
+    },
+    {
+      "path": "capturas/Dreadful River/3.webp",
+      "size": 17064,
+      "sha256": "c9464adc61c5f65c09069ecd477bcd7e4d38ac2dd554d14d8cf903ea089cf0e9"
+    },
+    {
+      "path": "capturas/Dreadful River/4.webp",
+      "size": 22978,
+      "sha256": "00185b6c09527bec2002f964706aaaf5d70a8877b29963e338fea3586340dc65"
+    },
+    {
+      "path": "capturas/Dreadful River/5.webp",
+      "size": 24006,
+      "sha256": "6776a70b7be1c28ee8b9d26653228bb8f6effd11d9e0af8a97908134065ce18a"
+    },
+    {
+      "path": "capturas/Dreadful River/6.webp",
+      "size": 22448,
+      "sha256": "dce34f662a9a6ed5bb4bb7cf0ef82f6b76d3f3f71833512824f69146489057b0"
+    },
+    {
       "path": "capturas/DreamWorks Shrek 2 Remastered/1.webp",
       "size": 16474,
       "sha256": "a389e2fb5cb2779b5e96243406915bc1e0f5d123c7100f34aa3a97ab96208985"
@@ -5680,6 +5720,36 @@
       "path": "capturas/Eastern Era/6.webp",
       "size": 30966,
       "sha256": "094021e00da86d510f6e2a186aa8aa927fa645289a0975ac8d7fc937d7a38068"
+    },
+    {
+      "path": "capturas/Edge of Memories/1.webp",
+      "size": 19916,
+      "sha256": "7c222154e4a7de8824e787faa5cc0f2eb1c59703c4e3a6dffe9f274fa42773de"
+    },
+    {
+      "path": "capturas/Edge of Memories/2.webp",
+      "size": 37044,
+      "sha256": "a2015a915180efe45f316c7f3b78195b6613613cb01ebe0d9f5e88e826c8b296"
+    },
+    {
+      "path": "capturas/Edge of Memories/3.webp",
+      "size": 32578,
+      "sha256": "1b82d45a2cf82a81b56a2a5653b4453b8d9a039e005a7a59775d5f3499cccc33"
+    },
+    {
+      "path": "capturas/Edge of Memories/4.webp",
+      "size": 27184,
+      "sha256": "c68713fe6aada86ed75f013c1b11dbffee3b4ee7bfc888a556c03649a7268de9"
+    },
+    {
+      "path": "capturas/Edge of Memories/5.webp",
+      "size": 45428,
+      "sha256": "d51433ef06811fb6e52b4dd5ce3d4ca0dbf7ade4bb299d659824a12a7b5187ce"
+    },
+    {
+      "path": "capturas/Edge of Memories/6.webp",
+      "size": 37666,
+      "sha256": "b5585aa7b086276ad31fcaa393f89b2b7b1fae83f50c4c68136d017cf4ad5be2"
     },
     {
       "path": "capturas/El Loco Ryzen Hardware Obsession Simulator/1.webp",
@@ -15142,6 +15212,11 @@
       "sha256": "808cbc56f74d839e82bbd20904dfe8957899f4d7664d389a34dd532e99a5dd03"
     },
     {
+      "path": "sinopsis/Dreadful River.txt",
+      "size": 769,
+      "sha256": "e26f50c4b7fa1eef5e6038aab385b48f6ad2b0d23a3b959582be9519c84ae00b"
+    },
+    {
       "path": "sinopsis/DreamWorks Shrek 2 Remastered.txt",
       "size": 758,
       "sha256": "afa25b0b015be008e1b1f13fe8294ec9c41a690f1d4a2c28bce0fbe0ea2d56ff"
@@ -15190,6 +15265,11 @@
       "path": "sinopsis/Eastern Era.txt",
       "size": 996,
       "sha256": "28a95430111316aecbe2c8f82a987ef5fb624e94f5e4e4547bbe526dcd726eee"
+    },
+    {
+      "path": "sinopsis/Edge of Memories.txt",
+      "size": 934,
+      "sha256": "8933328bbd36f2865e737a2423f5e4627f2dc62f0916869a2774bb27224c43dc"
     },
     {
       "path": "sinopsis/El Loco Ryzen Hardware Obsession Simulator.txt",
@@ -17232,6 +17312,11 @@
       "sha256": "c9d04a42ac81a353a026fdf48d8a8c8f1a8b75cdfa92b459bf90382f2490b2a0"
     },
     {
+      "path": "datos/Dreadful River.txt",
+      "size": 207,
+      "sha256": "7072690446b6d4d0e08fe84a774e78c2369e54ccbf5ed382707200326d0041e3"
+    },
+    {
       "path": "datos/DreamWorks Shrek 2 Remastered.txt",
       "size": 176,
       "sha256": "8cd2902333f9a09abe169bd18ec5ab29cc04f73a12e645cb0c841038c9b70abd"
@@ -17280,6 +17365,11 @@
       "path": "datos/Eastern Era.txt",
       "size": 204,
       "sha256": "565caf689e1af9f75a72467091f7847742de89b3e6fb529c03f574bef2f21a42"
+    },
+    {
+      "path": "datos/Edge of Memories.txt",
+      "size": 196,
+      "sha256": "e60d7c2cb70d40b3bdb129c441762988ea40be013fc36187a9fde82ce8d4cb9e"
     },
     {
       "path": "datos/El Loco Ryzen Hardware Obsession Simulator.txt",

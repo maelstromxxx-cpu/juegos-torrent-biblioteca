@@ -1407,6 +1407,11 @@
       "sha256": "32fca78a0d79daab5c33de56ca521e9df0513a57e02618093c777038a047e70d"
     },
     {
+      "path": "imagenes/Ready or Not.webp",
+      "size": 31240,
+      "sha256": "14ec0be1aa3df10bcdcfe24932038529e6b8111e62bbbb441e81b8f084993206"
+    },
+    {
       "path": "imagenes/REANIMAL.webp",
       "size": 21770,
       "sha256": "9d5424d432529659632347085c3bffecab9d1eb59bae9e5a51ccea6ebab7ae4f"
@@ -10587,6 +10592,36 @@
       "sha256": "158ff509fa8cd510019d410d011a133b3dea56127398a851bdb2a13f53a54ebd"
     },
     {
+      "path": "capturas/Ready Or Not/1.webp",
+      "size": 16740,
+      "sha256": "c942cbcabb801afa7110e0b5744bac7b942d712104cc559f4b24ce834d006470"
+    },
+    {
+      "path": "capturas/Ready Or Not/2.webp",
+      "size": 14626,
+      "sha256": "cc6168433c33bb41525a34546415bfdacbfa7ba03dbf21dc86d0e979106bdc9f"
+    },
+    {
+      "path": "capturas/Ready Or Not/3.webp",
+      "size": 14952,
+      "sha256": "ff3ee124c56794edd46604cfeb28c1f28ebd62499facc0fbbabea3812880dfc1"
+    },
+    {
+      "path": "capturas/Ready Or Not/4.webp",
+      "size": 11200,
+      "sha256": "43de351a3802a7f5ee6ef383467e2fbb8a1196b8a9dc36f01cc88af712bfc5e8"
+    },
+    {
+      "path": "capturas/Ready Or Not/5.webp",
+      "size": 21262,
+      "sha256": "8eb410300fd5ac7151ddf9a82c99b4f13875e3e5dc9e20d0bbf2c4e6d0762665"
+    },
+    {
+      "path": "capturas/Ready Or Not/6.webp",
+      "size": 12380,
+      "sha256": "6d5fe7fdebe179af3100c1fd755e9ac64354f58d34f3c31ae2d95b1298014f88"
+    },
+    {
       "path": "capturas/REANIMAL/1.webp",
       "size": 7174,
       "sha256": "0fdbed8845073fb8e5f6024868aa90a3e0f4c1606eb9b9b15a1b88b784f84290"
@@ -16377,6 +16412,11 @@
       "sha256": "5df0d7a36a5abd123a78624fac461b6c4c1a63881995b5b21885f09772a46f3a"
     },
     {
+      "path": "sinopsis/Ready or Not.txt",
+      "size": 603,
+      "sha256": "19c0c4f378de1de904524093477a94943041ba65eaa23c92a7c23aad50439ee9"
+    },
+    {
       "path": "sinopsis/REANIMAL.txt",
       "size": 471,
       "sha256": "c696144ffeeb90851304efea46562e3a34a085a5283c33f9da60157a127f34f3"
@@ -18520,6 +18560,11 @@
       "path": "datos/Rayman Legends Retold.txt",
       "size": 319,
       "sha256": "ee51a77c395c8aaedd56d74e2efa5ff8e7ce57e87ba8903733185651637598f6"
+    },
+    {
+      "path": "datos/Ready or Not.txt",
+      "size": 235,
+      "sha256": "fcbfa5ec269f84e90bfb5ca0946ac4c49a7e46a8a9cf7f1a7fdf464a498ec84d"
     },
     {
       "path": "datos/REANIMAL.txt",

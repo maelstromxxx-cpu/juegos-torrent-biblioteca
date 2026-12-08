@@ -8,6 +8,10 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
+import shutil
+import subprocess
+import sys
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
@@ -30,7 +34,61 @@ def bytes_publicados(archivo: Path) -> bytes:
     return datos
 
 
-def main() -> None:
+def rutas_git() -> list[str]:
+    candidatos = []
+    git = shutil.which('git')
+    if git:
+        candidatos.append(git)
+    local = os.environ.get('LOCALAPPDATA')
+    if local:
+        candidatos.extend(str(p) for p in sorted(
+            (Path(local) / 'GitHubDesktop').glob('app-*/resources/app/git/cmd/git.exe'),
+            reverse=True))
+    for git in candidatos:
+        try:
+            raiz = subprocess.check_output([git, 'rev-parse', '--show-toplevel'], cwd=BASE,
+                                           stderr=subprocess.PIPE, timeout=30).decode('utf-8').strip()
+            if Path(raiz).resolve() != BASE.resolve():
+                continue
+            salida = subprocess.check_output([git, 'ls-files', '-z'], cwd=BASE,
+                                              stderr=subprocess.PIPE, timeout=30)
+            return salida.decode('utf-8').split('\0')
+        except (OSError, subprocess.SubprocessError, UnicodeError):
+            continue
+    raise RuntimeError('No se pudo consultar Git en la raíz del repositorio. Comprueba GitHub Desktop o Git en PATH.')
+
+
+def validar_rutas(registros: list[dict], indexadas: list[str]) -> bool:
+    # Comparar también directorios: Git distingue sus mayúsculas.
+    def prefijos(ruta):
+        partes = ruta.split('/')
+        return ('/'.join(partes[:i]) for i in range(1, len(partes) + 1))
+
+    mapa = {}
+    for ruta in indexadas:
+        if ruta and ruta.split('/')[0].casefold() in CARPETAS:
+            for prefijo in prefijos(ruta):
+                mapa.setdefault(prefijo.casefold(), set()).add(prefijo)
+    conflictos = set()
+    locales = {}
+    for registro in registros:
+        for prefijo in prefijos(registro['path']):
+            clave = prefijo.casefold()
+            for otro in mapa.get(clave, set()) | locales.get(clave, set()):
+                if otro != prefijo:
+                    conflictos.add((prefijo, otro))
+            locales.setdefault(clave, set()).add(prefijo)
+    if conflictos:
+        print('ERROR: diferencias de mayúsculas/minúsculas detectadas:')
+        for local, otro in sorted(conflictos):
+            print(f'  Local: {local}\n  Git u otra ruta local: {otro}')
+        print('Corrige los nombres en Git (renombrado intermedio con git mv) y vuelve a ejecutar.')
+        print('No se modificó biblioteca.json.')
+        return False
+    return True
+
+
+def main() -> int:
     registros = []
     omitidos = 0
     for nombre, extensiones in CARPETAS.items():
@@ -71,7 +129,16 @@ def main() -> None:
 
     if not registros:
         print('ERROR: no encontré archivos válidos. No se modificó biblioteca.json.')
-        return
+        return 1
+
+    try:
+        indexadas = rutas_git()
+    except RuntimeError as error:
+        print(f'ERROR: {error} No se modificó biblioteca.json.')
+        return 1
+    if not validar_rutas(registros, indexadas):
+        return 1
+    print('Validación de nombres Git: correcta.')
 
     destino = BASE / 'biblioteca.json'
     contenido = json.dumps({'schema': 1, 'files': registros}, ensure_ascii=False, indent=2) + '\n'
@@ -85,7 +152,8 @@ def main() -> None:
     if omitidos:
         print(f'Archivos omitidos: {omitidos}.')
     print('Ahora abrí GitHub Desktop: Commit to main y Push origin.')
+    return 0
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

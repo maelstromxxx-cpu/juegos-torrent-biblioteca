@@ -167,6 +167,11 @@
       "sha256": "7a50d4d32944753da127023214fc82262753ba93da3f7ba45599c03562d42d62"
     },
     {
+      "path": "imagenes/Attack on Titan 3 - AOT 3.webp",
+      "size": 37936,
+      "sha256": "8f6f14614eb5df5ae217225b6e4a52feb6873bc2953a90a0c37de7565ed0be03"
+    },
+    {
       "path": "imagenes/Avatar Frontiers of Pandora Complete Edition.webp",
       "size": 36790,
       "sha256": "4e6ddfa742b3f1244905173496973f2db71675cec75dc7b6654a6d522ccd4daf"
@@ -1400,11 +1405,6 @@
       "path": "imagenes/Rayman Legends Retold.webp",
       "size": 38138,
       "sha256": "32fca78a0d79daab5c33de56ca521e9df0513a57e02618093c777038a047e70d"
-    },
-    {
-      "path": "imagenes/Ready Or Not.webp",
-      "size": 13080,
-      "sha256": "3a3cba786b78a3edf9e84a93d014d4814e6c32ff69bca85d30ce0f309b7004ae"
     },
     {
       "path": "imagenes/REANIMAL.webp",
@@ -3145,6 +3145,36 @@
       "path": "capturas/Atomic Heart Ultimate Edition/6.webp",
       "size": 25538,
       "sha256": "75c9090588913c79c8b28cb5b9f77d5a08c6c214f27456191e6f312d6dac9e5c"
+    },
+    {
+      "path": "capturas/Attack on Titan 3 - AOT 3/1.webp",
+      "size": 12746,
+      "sha256": "6b35ec64154b42c05793adb367f85cb1e30c2127ef75a82109d60afe0b1fcfb8"
+    },
+    {
+      "path": "capturas/Attack on Titan 3 - AOT 3/2.webp",
+      "size": 7842,
+      "sha256": "c97f39eaec7e63a133811e47a113ce94f3ec2378eeb10e4b7ecf938b71e78730"
+    },
+    {
+      "path": "capturas/Attack on Titan 3 - AOT 3/3.webp",
+      "size": 5184,
+      "sha256": "b35f4a5d5a17bac13d15ec29397b52999f192de7a5ca79e83c266c5375d05982"
+    },
+    {
+      "path": "capturas/Attack on Titan 3 - AOT 3/4.webp",
+      "size": 9912,
+      "sha256": "f523d20076edaab4f8fe62072771759972cc2a96427a8125740f8287e5122750"
+    },
+    {
+      "path": "capturas/Attack on Titan 3 - AOT 3/5.webp",
+      "size": 11988,
+      "sha256": "237520a39e298e5aa7960e07550fd69dd1ef0515fc2933c2bee3e4cf77de140b"
+    },
+    {
+      "path": "capturas/Attack on Titan 3 - AOT 3/6.webp",
+      "size": 21900,
+      "sha256": "0519eafe075eed6c86b5130d16a1fbbf6d1e677627bfc93183887d2e100a5057"
     },
     {
       "path": "capturas/Avatar Frontiers of Pandora Complete Edition/1.webp",
@@ -10557,36 +10587,6 @@
       "sha256": "158ff509fa8cd510019d410d011a133b3dea56127398a851bdb2a13f53a54ebd"
     },
     {
-      "path": "capturas/Ready Or Not/1.webp",
-      "size": 17232,
-      "sha256": "08ad30c0255c9f98999553403140208a3e0516156e5728cc47714e204eb976b5"
-    },
-    {
-      "path": "capturas/Ready Or Not/2.webp",
-      "size": 14278,
-      "sha256": "c4a994edeb3b65f5064869d218ad5e1254093aed8a35bf6b487fee7b2a15aa13"
-    },
-    {
-      "path": "capturas/Ready Or Not/3.webp",
-      "size": 12512,
-      "sha256": "6d1a1c60a256228849d1219f634129f579079ae558071d79b371b2fe2456bb66"
-    },
-    {
-      "path": "capturas/Ready Or Not/4.webp",
-      "size": 14346,
-      "sha256": "517e9b1aae00eb571ed2002d5f2e5312273bc01c3eebbe0e9903e609b09d4549"
-    },
-    {
-      "path": "capturas/Ready Or Not/5.webp",
-      "size": 21318,
-      "sha256": "969c0ab5be39e95fedcbdaf602ab5edf143a83a277706f02ebb17b30055bfe86"
-    },
-    {
-      "path": "capturas/Ready Or Not/6.webp",
-      "size": 9648,
-      "sha256": "57227f3b26fd69d241be11b45a770c4657bb7f3358862dc4d2aeffa89dd54243"
-    },
-    {
       "path": "capturas/REANIMAL/1.webp",
       "size": 7174,
       "sha256": "0fdbed8845073fb8e5f6024868aa90a3e0f4c1606eb9b9b15a1b88b784f84290"
@@ -15137,6 +15137,11 @@
       "sha256": "c7a7de17cf894abcba0e87061840431ba0a4d049aafa35700829df91628ab02c"
     },
     {
+      "path": "sinopsis/Attack on Titan 3 - AOT 3.txt",
+      "size": 1417,
+      "sha256": "a9972937bd8f20ae76a221aaa7da943e3a7e568a1f0eec33fc640f9ffa2cebea"
+    },
+    {
       "path": "sinopsis/Avatar Frontiers of Pandora Complete Edition.txt",
       "size": 2090,
       "sha256": "99e1b3ef7013f355c5ce0ed5ecb33bef491a3e0251dc82fdcbf521bcac5bc14b"
@@ -16372,11 +16377,6 @@
       "sha256": "5df0d7a36a5abd123a78624fac461b6c4c1a63881995b5b21885f09772a46f3a"
     },
     {
-      "path": "sinopsis/Ready Or Not.txt",
-      "size": 767,
-      "sha256": "fefe1efa38a35449f1cc4c6477735128752ec5c7468393185a398acb964d40f9"
-    },
-    {
       "path": "sinopsis/REANIMAL.txt",
       "size": 471,
       "sha256": "c696144ffeeb90851304efea46562e3a34a085a5283c33f9da60157a127f34f3"
@@ -17275,6 +17275,11 @@
       "path": "datos/Atomic Heart.txt",
       "size": 197,
       "sha256": "6dd9ad7492239e0b108f7d29e6c021f2211258d4bd34169b853fcd4d9b7cc33e"
+    },
+    {
+      "path": "datos/Attack on Titan 3 - AOT 3.txt",
+      "size": 198,
+      "sha256": "8956ec9097bb507a864c33d2b90447bb4702ae4bc9ed4103aab9643b917063f7"
     },
     {
       "path": "datos/Avatar Frontiers of Pandora Complete Edition.txt",
@@ -18515,11 +18520,6 @@
       "path": "datos/Rayman Legends Retold.txt",
       "size": 319,
       "sha256": "ee51a77c395c8aaedd56d74e2efa5ff8e7ce57e87ba8903733185651637598f6"
-    },
-    {
-      "path": "datos/Ready Or Not.txt",
-      "size": 230,
-      "sha256": "eeb8e669adcf6a922c7d0c2a0fbdfcc6d72caccc8f3640ca2fccb97303eb37b6"
     },
     {
       "path": "datos/REANIMAL.txt",

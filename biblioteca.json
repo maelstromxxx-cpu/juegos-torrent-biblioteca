@@ -887,6 +887,11 @@
       "sha256": "38a652f9e57f3ed17b2c80fd3fdd12cc9481f8a351ffd54cc7b44c530d25e124"
     },
     {
+      "path": "imagenes/Gunman Chronicles.webp",
+      "size": 53346,
+      "sha256": "ff053ff733eca48d947b3b3e3cfe01a66e52828a6efce19f4851ccd8f644e1d4"
+    },
+    {
       "path": "imagenes/Gym Manager.webp",
       "size": 15474,
       "sha256": "0131b91df2d3752d75ac472d4c3284dd1e24f35ebe021a35c4c10ce82d9f0c21"
@@ -7480,6 +7485,36 @@
       "path": "capturas/GTA V Grand Theft Auto V Enhanced/6.webp",
       "size": 28310,
       "sha256": "96d1c954fe7d80f87a2057d6ba710e520f9666bc0af00b5e93da9837f2256200"
+    },
+    {
+      "path": "capturas/Gunman Chronicles/1.webp",
+      "size": 32684,
+      "sha256": "4c9adb5d7fdb22f05dc4ebb2698a6b81139c07e8b91ebb7262c064a6ba03ef90"
+    },
+    {
+      "path": "capturas/Gunman Chronicles/2.webp",
+      "size": 27874,
+      "sha256": "51edcad8e71c3d3efe378345a26b0f23ff058b564eef2c156e7e9c943b18a298"
+    },
+    {
+      "path": "capturas/Gunman Chronicles/3.webp",
+      "size": 34544,
+      "sha256": "08fce38c16b06a643d0058bb69afec2ccca84d1a9efe25387d1a45f13b6a471d"
+    },
+    {
+      "path": "capturas/Gunman Chronicles/4.webp",
+      "size": 36058,
+      "sha256": "80a04a214d8115acc8d455532bfef416feff21c221dab322ce5020e870c5a78e"
+    },
+    {
+      "path": "capturas/Gunman Chronicles/5.webp",
+      "size": 32506,
+      "sha256": "a3212620e5a7b0fb956ae0a5155182dbab1fd9a5f26001548f9dfbb396f53055"
+    },
+    {
+      "path": "capturas/Gunman Chronicles/6.webp",
+      "size": 31872,
+      "sha256": "533be49fb8733682d4f3630eeb58cf38ec809b35f4990428d17c34334d6a114a"
     },
     {
       "path": "capturas/Gym Manager/1.webp",
@@ -15912,6 +15947,11 @@
       "sha256": "a8078271e6794bb5d834bc0c677bd5b0af558e2bccff34e0d41bc01c764d0aaf"
     },
     {
+      "path": "sinopsis/Gunman Chronicles.txt",
+      "size": 487,
+      "sha256": "67a9556ad35f5b7c451fe6eaf9d55ca27df627df87662da1d21fa781b58718e5"
+    },
+    {
       "path": "sinopsis/Gym Manager.txt",
       "size": 1169,
       "sha256": "4d279037a914eb857d7d8fcaa1f7135980dbc0cab919ca7e5dd3755d5cca6cc8"
@@ -18060,6 +18100,11 @@
       "path": "datos/GTA V Grand Theft Auto V Enhanced.txt",
       "size": 223,
       "sha256": "eccf5499bf9ff36679f68f3e5eb12964c34346f5361f9cecdec5ee40f1767fb5"
+    },
+    {
+      "path": "datos/Gunman Chronicles.txt",
+      "size": 218,
+      "sha256": "fed3121b31d28c197d18ae866bad4270ba972d5ec6c4c46761b92e90c2912100"
     },
     {
       "path": "datos/Gym Manager.txt",

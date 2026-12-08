@@ -1857,14 +1857,14 @@
       "sha256": "291acceaf2f38b7a628d3ecd530fb8ccf46c7066e65072f561dac9a678480aa0"
     },
     {
-      "path": "imagenes/The Last Of Us Part I.webp",
-      "size": 34872,
-      "sha256": "3b3863a109ffa9a8857723084d15c5f0b780dfd351b62a38dce13a66c41e1c88"
+      "path": "imagenes/The Last of Us Part I.webp",
+      "size": 49202,
+      "sha256": "a44d7c2e7ae8b6e85b0d534b4738d69647c065bd5a25b7852639868c10dde807"
     },
     {
-      "path": "imagenes/The Last Of Us Part II Remastered.webp",
-      "size": 44008,
-      "sha256": "3de16c2787345a1a22881787076c8c0ece7f27a88aa30aa1bf0c1f1a40efc7ba"
+      "path": "imagenes/The Last of Us Part II.webp",
+      "size": 53726,
+      "sha256": "17fe57e7d8f04b1258e57a650d575e0ef5d32c06fe7684ce2db81b156d55dcb4"
     },
     {
       "path": "imagenes/The Legend of Zelda Tears of the Kingdom.webp",
@@ -13313,63 +13313,83 @@
     },
     {
       "path": "capturas/The Last Of Us Part I/1.webp",
-      "size": 8494,
-      "sha256": "3c831b9247d994e6d52c5d39e1e44a3d3e7a4bc32239c24cbc438ecb6dff9d2f"
+      "size": 31164,
+      "sha256": "92f7e46fdae74d1e93488f46598a5a7916d5027a8be939eb9141369eb0c78ddb"
     },
     {
       "path": "capturas/The Last Of Us Part I/2.webp",
-      "size": 14268,
-      "sha256": "171962c41e7cafdc74a20e9da37fd8aad4a016f05b9e7ac044e361318a3850b4"
+      "size": 23886,
+      "sha256": "77251468fcd90f31a1d7cfc47293aadf1878a85db2ae3843d190536ff0486464"
     },
     {
       "path": "capturas/The Last Of Us Part I/3.webp",
-      "size": 19370,
-      "sha256": "373b2a6fa7aa97e09040fb7c67df502a6413cf428f75f98819bfaa6750e9ff87"
+      "size": 36678,
+      "sha256": "bebfee0f413371a74976130aa96f04c364fcae4c8e5d4befc1aa9ed2ddc59431"
     },
     {
       "path": "capturas/The Last Of Us Part I/4.webp",
-      "size": 20214,
-      "sha256": "7f33974d2853e225861e6cc73ec313ee1f950bb9381b868d4f85b65ebab1976f"
+      "size": 7890,
+      "sha256": "646a139b9154b6428364f36332598d4923c2c507e88a9233dcb0fbd0724bcd25"
     },
     {
       "path": "capturas/The Last Of Us Part I/5.webp",
-      "size": 7326,
-      "sha256": "3cbd70db7eba496f56bbe038fa94b81bde37601496cfacb0c9dfa74ca25be300"
+      "size": 13606,
+      "sha256": "622b474865c3987383dfd462a5dc641a7270be8a19cd5878e4e98ababf859ff9"
     },
     {
       "path": "capturas/The Last Of Us Part I/6.webp",
-      "size": 7482,
-      "sha256": "ff79ee89f413466acc56df22b4fac840d49eb2b2f8277012d35ff38946b88d34"
+      "size": 8842,
+      "sha256": "2b9a6976b7a92e858842892b69e7369ecde36c1bea44c60f74a6314adc300b45"
     },
     {
-      "path": "capturas/The Last Of Us Part II Remastered/1.webp",
-      "size": 32844,
-      "sha256": "cb0e1aad4b6bdd68839347e4067274bb686d3b80720dde95247da9bf5da28ac6"
+      "path": "capturas/The Last Of Us Part I/7.webp",
+      "size": 11278,
+      "sha256": "0efd451fd0cb07b928354930efe83a4fcb7f8ec8904df72324cd66ad6666621b"
     },
     {
-      "path": "capturas/The Last Of Us Part II Remastered/2.webp",
-      "size": 33274,
-      "sha256": "ffa208e8321fd6098974ae6f7725755c61ba7499c80d346203ed2f00e4ea0002"
+      "path": "capturas/The Last Of Us Part I/8.webp",
+      "size": 22896,
+      "sha256": "c3d48998ea55bc01763b8e46a6d59c2e9730015c6236ed2a9e12900ea33b1d37"
     },
     {
-      "path": "capturas/The Last Of Us Part II Remastered/3.webp",
-      "size": 19712,
-      "sha256": "515f0efe4a2b94f9a329a441e170b19a388ed317d2d51b73795b0e0a247768cc"
+      "path": "capturas/The Last of Us Part II/1.webp",
+      "size": 7256,
+      "sha256": "e1dbe44728c6cbd49bf3520ad304df3058317a4e52d2d7b3a434d1d56c8b911d"
     },
     {
-      "path": "capturas/The Last Of Us Part II Remastered/4.webp",
-      "size": 14166,
-      "sha256": "319a48f14bc118c52392346cf86f4919843574c2dca8ebdf79b77a744c32aa7f"
+      "path": "capturas/The Last of Us Part II/2.webp",
+      "size": 6686,
+      "sha256": "01a3b47e5668558d49b38ffc59ab5897459a5bc3977968cd6768ad8b961025c1"
     },
     {
-      "path": "capturas/The Last Of Us Part II Remastered/5.webp",
-      "size": 19858,
-      "sha256": "ca04a0a09acaf13f04a20af29472c930f03e657aec168b7a7f919138d4bb248b"
+      "path": "capturas/The Last of Us Part II/3.webp",
+      "size": 8992,
+      "sha256": "f90b7cb0482b7725b10be9b00c50f9f47501dada964408ae06f0521aa8f3525a"
     },
     {
-      "path": "capturas/The Last Of Us Part II Remastered/6.webp",
-      "size": 6434,
-      "sha256": "6aa59fed9477ebb061c4fa7220678dd2931992ac53729d68cac666b5ff3896a5"
+      "path": "capturas/The Last of Us Part II/4.webp",
+      "size": 3842,
+      "sha256": "14e6c81d1bbb3365f54ef8307d903f8e5651feeb21bbd35791b162da41c6a37b"
+    },
+    {
+      "path": "capturas/The Last of Us Part II/5.webp",
+      "size": 7148,
+      "sha256": "35e18b81dfc273a464bd7bf21134efe0eb1482322091e74b04a282b68dc6407c"
+    },
+    {
+      "path": "capturas/The Last of Us Part II/6.webp",
+      "size": 7334,
+      "sha256": "4168466757bc92c3ae5ee5fd7340b89269799c73d10fe6c412f4308529911d41"
+    },
+    {
+      "path": "capturas/The Last of Us Part II/7.webp",
+      "size": 7896,
+      "sha256": "85e8d7eb70e318e7fdd60551b8c6d27374a2dab008ecb49ad9631941a6689181"
+    },
+    {
+      "path": "capturas/The Last of Us Part II/8.webp",
+      "size": 29902,
+      "sha256": "9f6f504704b2eb9c2345d39ba14a6806e1a717b17dd7c6f1ebb5b14aa4641f80"
     },
     {
       "path": "capturas/The Legend of Zelda Tears of the Kingdom/1.webp",
@@ -16862,14 +16882,14 @@
       "sha256": "cd7fb24ec19153f11fb662885c57ff6b77d8e63191af9e0f826daf54630e5a03"
     },
     {
-      "path": "sinopsis/The Last Of Us Part I.txt",
-      "size": 844,
-      "sha256": "44b9e6350dd3b757d91a8cf8e9253e70b0da9f535f30f2b955148b3737359c27"
+      "path": "sinopsis/The Last of Us Part I.txt",
+      "size": 1275,
+      "sha256": "a4f2fcb39fff82ee63b40a0bb6994546dba2b6130358354890dd5fb7bcd0069b"
     },
     {
-      "path": "sinopsis/The Last Of Us Part II Remastered.txt",
-      "size": 846,
-      "sha256": "9bbf42ed3023f4168d7c7bcf5ec5f5f278d886e75bb91f16bb7bdb4e4b7ba660"
+      "path": "sinopsis/The Last of Us Part II.txt",
+      "size": 695,
+      "sha256": "f5b54182a96870b64ffffac55e171dd9374ace709a00b6e873c5864ff68da781"
     },
     {
       "path": "sinopsis/The Legend of Zelda Tears of the Kingdom.txt",
@@ -19012,14 +19032,14 @@
       "sha256": "475b82a01a8edd8542c03d048df81c1b9a455afdad5c7318b80c63c0763277fc"
     },
     {
-      "path": "datos/The Last Of Us Part I.txt",
-      "size": 193,
-      "sha256": "26af8d2b1da84d729d0f388fbf0b6b0695a91cb97ada934d37406854d1eaafe6"
+      "path": "datos/The Last of Us Part I.txt",
+      "size": 223,
+      "sha256": "0631b67e7790335046ac85a4dfb85fb4075c5f5820b41fae240fa3799d335d6d"
     },
     {
-      "path": "datos/The Last Of Us Part II Remastered.txt",
-      "size": 215,
-      "sha256": "8473c4a55abe7032e3bcc5f84e455535bfd09d6adbd8a37f2942b859eccf5c2c"
+      "path": "datos/The Last of Us Part II.txt",
+      "size": 223,
+      "sha256": "e7ebd937fefc9d5033d802c6f2cc57243e3ddaa3003c47d3b741f3f295badd42"
     },
     {
       "path": "datos/The Legend of Zelda Tears of the Kingdom.txt",

@@ -1,9 +1,9 @@
 Año: 2023
-Género: Acción / Aventura / Survival Horror
-Tamaño: 68GB
+Género: Acción / Aventura / Disparos / Sigilo / Third-person / Terror / TPS
+Tamaño: 38.8 GB
 Modo: Singleplayer
-Idioma: Español
-Fecha de incorporación: 25/10/2026
-Puntuación: 9,2
-Metacritic: 88
-Repacker: ElAmigos
+Idioma: MULTI
+Fecha de incorporación: 08/12/2026
+Puntuación: 8,5
+Metacritic: 
+Repacker: FitGirl

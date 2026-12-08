@@ -1317,6 +1317,11 @@
       "sha256": "7f31419974d37ebeb370ccfd85a912415eb5da53154398db77caffea496ce14e"
     },
     {
+      "path": "imagenes/Pariah.webp",
+      "size": 37200,
+      "sha256": "1d48fdc4c72fb57a7de444f582b6b00e3036781b8f89d02b9c647d0d6abc77b2"
+    },
+    {
       "path": "imagenes/Phantom Blade Zero Deluxe Edition.webp",
       "size": 81076,
       "sha256": "70698bff88f944e125bcd3f23b5aa36819a546f6a7e0bfdc5c9390d8b6e23388"
@@ -10062,6 +10067,36 @@
       "sha256": "1b03d5deca3377e325bb550e17e44beaec1f42f0e2ac8c2c537746258453584d"
     },
     {
+      "path": "capturas/Pariah/1.webp",
+      "size": 29178,
+      "sha256": "c791aa60e690fba36c0801d4521d017bd7dfe6afde710a1502a1d5c5a688ea16"
+    },
+    {
+      "path": "capturas/Pariah/2.webp",
+      "size": 25322,
+      "sha256": "88ae6bccf527c2795376bd254ac79d838b79d437016c6ff5850b536f995e08ab"
+    },
+    {
+      "path": "capturas/Pariah/3.webp",
+      "size": 45544,
+      "sha256": "b710f4252acb4ba96ede2bfb9f79aae01011ecae8482e6dd2ea01083203fe823"
+    },
+    {
+      "path": "capturas/Pariah/4.webp",
+      "size": 25368,
+      "sha256": "0456ae0f08d9740a7e24514de64a3c1debe4a5a0119c0dcad9714031906f16c3"
+    },
+    {
+      "path": "capturas/Pariah/5.webp",
+      "size": 26966,
+      "sha256": "7cc9de168c9e52d8cbf175006b79ec996863cc7e48e0abff4aeb247ab37341fb"
+    },
+    {
+      "path": "capturas/Pariah/6.webp",
+      "size": 26904,
+      "sha256": "d781ca8383052b20e13ff6459ff27346c986fd1d769b516b2b75a603d02753ec"
+    },
+    {
       "path": "capturas/Phantom Blade Zero Deluxe Edition/1.webp",
       "size": 23098,
       "sha256": "526f333af19df9e77596005eeaf8b701c33a464d8e4e708cb173f46835212590"
@@ -16377,6 +16412,11 @@
       "sha256": "1213394cc5d4aa75b387fcd753088813b60f427e6611d435d8f8a3d10de21e17"
     },
     {
+      "path": "sinopsis/Pariah.txt",
+      "size": 491,
+      "sha256": "4609c4a5a16d8bc9ee4da6eb3c30d4ca3eb5bf460a156fd623c4d8bc24e57ec2"
+    },
+    {
       "path": "sinopsis/Phantom Blade Zero Deluxe Edition.txt",
       "size": 1444,
       "sha256": "afbf92b005ef9c723b7256f050a49936885f0edbdb7f1c448071cc96c62370da"
@@ -18530,6 +18570,11 @@
       "path": "datos/Papetura.txt",
       "size": 181,
       "sha256": "a337dfe028a2001660c09d0642f2de8a67b86d6e582181288a194d51f2fae144"
+    },
+    {
+      "path": "datos/Pariah.txt",
+      "size": 216,
+      "sha256": "bcee6b0cce174309d254a4aa6868ab8f1555147d063ce202e8db86385b42e7af"
     },
     {
       "path": "datos/Phantom Blade Zero Deluxe Edition.txt",

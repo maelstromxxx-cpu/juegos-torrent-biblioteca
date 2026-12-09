@@ -1372,6 +1372,11 @@
       "sha256": "5205dd89941137e32166858e523e3a51631e4e94ad174eaf2bd78cad24d3bd37"
     },
     {
+      "path": "imagenes/Prince of Persia The Lost Crown.webp",
+      "size": 65152,
+      "sha256": "34aaed0544f42bcb097e0485287f5895c4d39f3273ea6c4a7052074be8030d76"
+    },
+    {
       "path": "imagenes/Project Hunt Maps & Weapons Bundle.webp",
       "size": 14344,
       "sha256": "88c5a0696151cef56ed1bba11e5c7696c908902badeda6cf5c4d8f076a21716b"
@@ -10407,6 +10412,31 @@
       "sha256": "a6d9cf5038c6dfe717fb271e58b3e15fe9f48f939100106c4e149049676d13ce"
     },
     {
+      "path": "capturas/Prince of Persia The Lost Crown/1.webp",
+      "size": 22136,
+      "sha256": "f28e10f1a9a54b4eafd643cd03a4f484bfc29d0439c0f680b8ea68dcd1f64892"
+    },
+    {
+      "path": "capturas/Prince of Persia The Lost Crown/2.webp",
+      "size": 16724,
+      "sha256": "0d39e763f186f91c8cd6ddd3eb419f42a0328f53a212d77ca9323a9bb5f17b3c"
+    },
+    {
+      "path": "capturas/Prince of Persia The Lost Crown/3.webp",
+      "size": 20756,
+      "sha256": "4e618ea57c607e06c34281b88c51890b62106c07f9b90bd9aa69e1e1983bc01a"
+    },
+    {
+      "path": "capturas/Prince of Persia The Lost Crown/4.webp",
+      "size": 29776,
+      "sha256": "b1d6ddb5305a370893b799c4720b5c3856e63dbc476a7c84ab7a8a72aed22ee6"
+    },
+    {
+      "path": "capturas/Prince of Persia The Lost Crown/5.webp",
+      "size": 20278,
+      "sha256": "7f08bdea1b3c7ab50b5344eeb4806ccf4478bbbf140f0be5900f5da05ea5c6af"
+    },
+    {
       "path": "capturas/Project Hunt Maps & Weapons Bundle/1.webp",
       "size": 15134,
       "sha256": "f2a1465ffd5d3a55efd366090069746054fb4cbf3a16bbc49f072d4f2906c9ec"
@@ -16602,6 +16632,11 @@
       "sha256": "521656d3f8699dc42f152d3600e5a57b347ccbceadb672a443b1b68cd9f49295"
     },
     {
+      "path": "sinopsis/Prince of Persia The Lost Crown.txt",
+      "size": 1033,
+      "sha256": "ac577da0676c0817834c31559bc17eb3781820752d0e039a5cdb0ecaf28f541e"
+    },
+    {
       "path": "sinopsis/Project Hunt Maps & Weapons Bundle.txt",
       "size": 760,
       "sha256": "48c3217558560e50a4cd4f18ebbbed7255c0a6ad6322c7fe2fe5bc98da6aac82"
@@ -18780,6 +18815,11 @@
       "path": "datos/Prey Digital Deluxe Edition.txt",
       "size": 207,
       "sha256": "9d2d86b81a3fe0e3a2549b4e485395551b6db4598f116da454f9419cd8be40a4"
+    },
+    {
+      "path": "datos/Prince of Persia The Lost Crown.txt",
+      "size": 206,
+      "sha256": "e7df56aa5e9b278ef6f43ee985b59718a1e1490b779805ef9f4ccfff84c389b9"
     },
     {
       "path": "datos/Project Hunt Maps & Weapons Bundle.txt",

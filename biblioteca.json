@@ -1337,6 +1337,11 @@
       "sha256": "71e4754e51e5fe0ca421c84a8464451cec576b05eec9963cc2fcb4470b170b07"
     },
     {
+      "path": "imagenes/Plants vs. Zombies Replanted.webp",
+      "size": 83026,
+      "sha256": "fdc31039f3681de1f7a6bc446d835d28e77d1f5e1d4f3e293119f2e9ebeec7b7"
+    },
+    {
       "path": "imagenes/Pokémon Pokopia.webp",
       "size": 41424,
       "sha256": "4ab80069e076f7e5aad8ce721a6f628a20ca041018c11439636eae3797bd8f1f"
@@ -10187,6 +10192,31 @@
       "sha256": "b389643a3b1083276309c93a34fd069347cd2172329eefd9244ec879ca6605e7"
     },
     {
+      "path": "capturas/Plants vs. Zombies Replanted/1.webp",
+      "size": 56896,
+      "sha256": "a5af0920fade4c48bb36e35797f65c9f1e15c6587955104c8499aa5978c87e23"
+    },
+    {
+      "path": "capturas/Plants vs. Zombies Replanted/2.webp",
+      "size": 40460,
+      "sha256": "b14e95ce9404e74f232c5782b2cfeac2cc7de11b9fc9c21ad1f8cb062a69709c"
+    },
+    {
+      "path": "capturas/Plants vs. Zombies Replanted/3.webp",
+      "size": 49004,
+      "sha256": "921bc94cda069858450a8bfba9ef74aa37e29b8ec9474ee896cb020338f8a1a5"
+    },
+    {
+      "path": "capturas/Plants vs. Zombies Replanted/4.webp",
+      "size": 25572,
+      "sha256": "96b6bb1150d8c7402b4653a47c780a75473bdffc964ab89f29b95574ff7969c1"
+    },
+    {
+      "path": "capturas/Plants vs. Zombies Replanted/5.webp",
+      "size": 55332,
+      "sha256": "8a01cdbe5fa792f645ef1e4d430bc843c669dd8cb2c8f7688c34e03e90886046"
+    },
+    {
       "path": "capturas/Pokémon Pokopia/1.webp",
       "size": 25960,
       "sha256": "99ae32ab221aec12e56ab9b076c7882a8356e02e9e3685de7dbf4853fa06418c"
@@ -16432,6 +16462,11 @@
       "sha256": "5965c77f29de6bbfe9c4f509ebfd6f0741f0c2684f4aeb1e099d6351caf2023c"
     },
     {
+      "path": "sinopsis/Plants vs. Zombies Replanted.txt",
+      "size": 764,
+      "sha256": "aa05731558f66be8c70c8a3dcb5f8ec5da75e57141aaa376549dd17e8e776dbb"
+    },
+    {
       "path": "sinopsis/Pokémon Pokopia.txt",
       "size": 424,
       "sha256": "fa80865670b6052bc9ce7d30bfca5ec2aef00886e7956de1b30dc855da569884"
@@ -18590,6 +18625,11 @@
       "path": "datos/Planet of Lana.txt",
       "size": 210,
       "sha256": "07e83cd07760427a1c615ac2ba6ff50fb68a25c805521aea3743c655fcb3183d"
+    },
+    {
+      "path": "datos/Plants vs. Zombies Replanted.txt",
+      "size": 178,
+      "sha256": "dd2f85fb1f163826e96db39ae8549594fcc5563e617b83c5188b6dcfec490426"
     },
     {
       "path": "datos/Pokémon Pokopia.txt",

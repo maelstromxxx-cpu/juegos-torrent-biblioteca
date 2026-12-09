@@ -22,6 +22,11 @@
       "sha256": "c980702bac78bb01b25a7c40bcdce136f5151c28e4d01c1f34a3c265003705f5"
     },
     {
+      "path": "imagenes/Aeterna Lucis.webp",
+      "size": 33162,
+      "sha256": "21b1727bd9592b55e5f77a3bcbbf512fc11a654b8d8b7159e2c42ccdbf7e95e6"
+    },
+    {
       "path": "imagenes/Aeterna Noctis Ultimate Edition.webp",
       "size": 39160,
       "sha256": "abff01625a53368355852375651297cfe50fd0f61b1048ea48513d7fcb23f7b6"
@@ -2275,6 +2280,36 @@
       "path": "capturas/Ace Combat 8 Wings Of Theve/6.webp",
       "size": 17982,
       "sha256": "04692a4e9c291deff4925c9a17524ec30e645255a232f98e779f1b6be942e1c7"
+    },
+    {
+      "path": "capturas/Aeterna Lucis/1.webp",
+      "size": 28732,
+      "sha256": "ba018b98cfe945cd80397e44f678c0ebe07af119aa8f86beb96ac5ffab8c7f9b"
+    },
+    {
+      "path": "capturas/Aeterna Lucis/2.webp",
+      "size": 27982,
+      "sha256": "ea51298de86c11dabae4776cd3f4f2e702dfd7cda6d63c961c5e68336b5fba2a"
+    },
+    {
+      "path": "capturas/Aeterna Lucis/3.webp",
+      "size": 25340,
+      "sha256": "d0ef7209f900f08cca5908c629f4c213bd165e06984cfc5b01bff57f0a306e85"
+    },
+    {
+      "path": "capturas/Aeterna Lucis/4.webp",
+      "size": 36848,
+      "sha256": "edb79706a891b3b44976a8aa4fa3e72a6f2f3ef2bddfbaaa7bc0729ce75b4b7b"
+    },
+    {
+      "path": "capturas/Aeterna Lucis/5.webp",
+      "size": 21854,
+      "sha256": "9d6a0551ad7b5d105decbd350995849a895af7452fae6939540add4cc1437789"
+    },
+    {
+      "path": "capturas/Aeterna Lucis/6.webp",
+      "size": 20432,
+      "sha256": "0b739d3538f3eb71ddcfcd8d1714131340809872b253f264aa04134789279787"
     },
     {
       "path": "capturas/Aeterna Noctis Ultimate Edition/1.webp",
@@ -15142,6 +15177,11 @@
       "sha256": "1ee02951b2e93ccdba06cd8f270adf190a5c59e1b17c806973a20f718d87245d"
     },
     {
+      "path": "sinopsis/Aeterna Lucis.txt",
+      "size": 749,
+      "sha256": "9837c4362e7afa5fac986d6f354db1ee46527921292ff9fad5256c8e1a73c3de"
+    },
+    {
       "path": "sinopsis/Aeterna Noctis Ultimate Edition.txt",
       "size": 925,
       "sha256": "6806e647cda732e05f9492c85f39840ff8a7275ddd2b82247502d4f348deb821"
@@ -17300,6 +17340,11 @@
       "path": "datos/Ace Combat 8 Wings Of Theve.txt",
       "size": 224,
       "sha256": "23340862b72ab677b20bb9b7b134891c2779c695f9933fd0e2c51698e1f06865"
+    },
+    {
+      "path": "datos/Aeterna Lucis.txt",
+      "size": 219,
+      "sha256": "aac57fec8b763bbd8cbe61d6870ad4f032736b50f672f944796ba3e04130bbab"
     },
     {
       "path": "datos/Aeterna Noctis Ultimate Edition.txt",

@@ -1177,6 +1177,11 @@
       "sha256": "9c8cb4b48c6a5345a3ee32c13db273e7079eadf26599f2c9ba4129ab856c2d67"
     },
     {
+      "path": "imagenes/Midtown Madness 2.webp",
+      "size": 65772,
+      "sha256": "74ba81affd38a89251e8e8e2a764cf7b8c3034ce032a780afe217b1915f1f8f6"
+    },
+    {
       "path": "imagenes/Minecraft Dungeons II.webp",
       "size": 38144,
       "sha256": "722e9a7a84ec515097f6c919dcf85d5b63976e11bce500e23096a7195618599f"
@@ -9257,6 +9262,36 @@
       "sha256": "561bc2960158a6e0a08cc7297460e0828fb76c46ac67e646f63f43c24879a28b"
     },
     {
+      "path": "capturas/Midtown Madness 2/1.webp",
+      "size": 24932,
+      "sha256": "999a401d78fdb42d8b8cc7eedd5ef0b8e0a8c5816e21bf69e9fbb35537053063"
+    },
+    {
+      "path": "capturas/Midtown Madness 2/2.webp",
+      "size": 28408,
+      "sha256": "d3313fb1864f500ad33d2d894ca4548f69b3df54eac58de35a435ee42bfe747b"
+    },
+    {
+      "path": "capturas/Midtown Madness 2/3.webp",
+      "size": 16758,
+      "sha256": "89b0d294a054e1a7bdb987b85b1c6f98e4ebfadb96e9ff0e767fa8df8cd53084"
+    },
+    {
+      "path": "capturas/Midtown Madness 2/4.webp",
+      "size": 25318,
+      "sha256": "1dde38509fe282c0be4410e0c96e1ec04d2d1cfa2e813e3b641ceb9dae651916"
+    },
+    {
+      "path": "capturas/Midtown Madness 2/5.webp",
+      "size": 19278,
+      "sha256": "33e15bb835a99a973ab8fb2171189fd5362ebf612ee0cf99db61a28899aeb1a3"
+    },
+    {
+      "path": "capturas/Midtown Madness 2/6.webp",
+      "size": 27202,
+      "sha256": "19ab18bda14e439062583085f740192aa65ef8d2bac3041b0588d8ef849c2166"
+    },
+    {
       "path": "capturas/Minecraft Dungeons II/1.webp",
       "size": 18344,
       "sha256": "61f75c4b9541c4057a96e089907511aabeb9a6fe045d65c6e0e011535abdb95b"
@@ -16372,6 +16407,11 @@
       "sha256": "049d09e0cf2fdd147123e5434adbaa05dbe97dce0ea97fc39871a62dcb078b90"
     },
     {
+      "path": "sinopsis/Midtown Madness 2.txt",
+      "size": 523,
+      "sha256": "f625578ac4b8f78a3fed4c14857c06234be717c0e04a96340afeb52991075c3d"
+    },
+    {
       "path": "sinopsis/Minecraft Dungeons II.txt",
       "size": 675,
       "sha256": "e85936cfc2adae53a6a3c4a8cceb154ff776f492c2fa90eb46854468df596114"
@@ -18545,6 +18585,11 @@
       "path": "datos/Middle-Earth Shadow of Mordor.txt",
       "size": 204,
       "sha256": "a045a97f125b14a5fe51c0096c0a1d08c03ac169da1cf3e3fa97bb50b467bb80"
+    },
+    {
+      "path": "datos/Midtown Madness 2.txt",
+      "size": 215,
+      "sha256": "39a5d77dc015463561bcbf076dbbeb06d0ed41c7984797e5e7b5bf383f8454e6"
     },
     {
       "path": "datos/Minecraft Dungeons II.txt",

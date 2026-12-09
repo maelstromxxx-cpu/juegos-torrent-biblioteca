@@ -812,6 +812,11 @@
       "sha256": "042e1e4be417938a41bc1464dcd3072123d26c40138d36f9d9bd33a098452e27"
     },
     {
+      "path": "imagenes/Gears of War Judgment.webp",
+      "size": 109934,
+      "sha256": "864f1f55a9f39493d6117e34a09b1d3436c26fc3a1f7524890b3efc8db8f6a30"
+    },
+    {
       "path": "imagenes/Ghost Of Tsushima.webp",
       "size": 75112,
       "sha256": "3115bcaa28fd98fecd866bf849eaafba90a975acaf0d264bcc6c9ae6e76845f8"
@@ -7065,6 +7070,36 @@
       "path": "capturas/Gears Of War E-Days Online/06.webp",
       "size": 56470,
       "sha256": "c280a89da9f88dde7774d00055e787329d477ca8e6b55b6fd10e41a090024c5b"
+    },
+    {
+      "path": "capturas/Gears of War Judgment/1.webp",
+      "size": 14356,
+      "sha256": "e33b5193e072a469fe17c08dca40ad8cd38b74ab4034b3c5c6c2fdfcb8832c5e"
+    },
+    {
+      "path": "capturas/Gears of War Judgment/2.webp",
+      "size": 19688,
+      "sha256": "65dd601271971b6f9d3b16ee1470081bf0de3923b30a5bde2d554f651cdeea2e"
+    },
+    {
+      "path": "capturas/Gears of War Judgment/3.webp",
+      "size": 20456,
+      "sha256": "d2724528754b719526477f924492b74551fb401a658a0e2de05a0281bbf502ad"
+    },
+    {
+      "path": "capturas/Gears of War Judgment/4.webp",
+      "size": 20844,
+      "sha256": "319ae4c1b2bb9e6e00203be8d56e102c8882e9d8d61a8481c3f6b939f2707e5a"
+    },
+    {
+      "path": "capturas/Gears of War Judgment/5.webp",
+      "size": 23892,
+      "sha256": "06b332fca79cd82be2afaa8ba8118ceb32652cb858111546d3759215a5e6cfad"
+    },
+    {
+      "path": "capturas/Gears of War Judgment/6.webp",
+      "size": 11070,
+      "sha256": "b28601a77e1769788e1db21c17a4d5280c26145774d573193befd66d9591c412"
     },
     {
       "path": "capturas/Ghost Of Tsushima/1.webp",
@@ -16072,6 +16107,11 @@
       "sha256": "945a62f8df8e35435d3dbaba805ab46f896d9e75313fa40fb91b5acfe7ec66cd"
     },
     {
+      "path": "sinopsis/Gears of War Judgment.txt",
+      "size": 559,
+      "sha256": "dfd73dffe6a1d2b2030029f355c5b67e63716915cf2a526c5b8aaa53f9157889"
+    },
+    {
       "path": "sinopsis/Ghost Of Tsushima.txt",
       "size": 910,
       "sha256": "8d5cfe6c5c4ea4363c4973c3ebf3432fe35b987d951b17ab40cf0fb76470d00e"
@@ -18255,6 +18295,11 @@
       "path": "datos/Gears Of War E-Days.txt",
       "size": 195,
       "sha256": "3a68ecfae25c185b6c1e3e68734e5bbbb585c3ce5514af43b162304061c4e82f"
+    },
+    {
+      "path": "datos/Gears of War Judgment.txt",
+      "size": 313,
+      "sha256": "163685d90b808a77e751b0b4fdc2e5180ef780e3f52ac8637bd88ac9e5337ba1"
     },
     {
       "path": "datos/Ghost Of Tsushima.txt",

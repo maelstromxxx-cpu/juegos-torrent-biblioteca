@@ -427,6 +427,11 @@
       "sha256": "a2960707b9b4607d4dcc38e82967d77c28a05ed1622846baaac7f2c75952ff43"
     },
     {
+      "path": "imagenes/Cronos The New Dawn.webp",
+      "size": 31954,
+      "sha256": "bbb3e6113cab4f332a520b43e35c840c1a67dd6135803b7807d34b04d18c2c7a"
+    },
+    {
       "path": "imagenes/Crown and Adventure.webp",
       "size": 45752,
       "sha256": "506238022544f2920ed927a533483a0b13f8215c06d82ef98d4993cf2e5a43e0"
@@ -4730,6 +4735,36 @@
       "path": "capturas/Croc 2 Kingdom of the Gobbos/6.webp",
       "size": 13102,
       "sha256": "e120d244f51c9bd47795eff197d76a67d2022dba7202ae84e21555cc212afa76"
+    },
+    {
+      "path": "capturas/Cronos The New Dawn/1.webp",
+      "size": 10106,
+      "sha256": "bfd0bab57dff134afdb6c0d9ec27e241dfac9e56612dc0238e5fea9d5ab6b656"
+    },
+    {
+      "path": "capturas/Cronos The New Dawn/2.webp",
+      "size": 7236,
+      "sha256": "20bd700dcad94a16394c8aa1f0a95ab3fae8643f18a9b9e83315a8c20dde3b2a"
+    },
+    {
+      "path": "capturas/Cronos The New Dawn/3.webp",
+      "size": 9898,
+      "sha256": "d7a59c48e8851f0f51eb88c0893ca1de84b99cf7ff2d282951fdff2379491263"
+    },
+    {
+      "path": "capturas/Cronos The New Dawn/4.webp",
+      "size": 18904,
+      "sha256": "2259180f3af2ff9f0deff3ea43ad7e4b3410d610828f7f4d0d1de233a8efa821"
+    },
+    {
+      "path": "capturas/Cronos The New Dawn/5.webp",
+      "size": 8662,
+      "sha256": "4ab7a9ab9f9550b5bd7affad33ebf9cdbc50be5fc83b823decd15fc36bd4ed60"
+    },
+    {
+      "path": "capturas/Cronos The New Dawn/6.webp",
+      "size": 11658,
+      "sha256": "a171748c9b2ce16d33c98ea32a83366eafa6a161edb9ed1ee02c215cbf3bdf78"
     },
     {
       "path": "capturas/Crown and Adventure/1.webp",
@@ -15587,6 +15622,11 @@
       "sha256": "3df4d85835ae23ecde330a9f26de59c044437d719bdde410215771f6f5a552f4"
     },
     {
+      "path": "sinopsis/Cronos The New Dawn.txt",
+      "size": 1239,
+      "sha256": "a3863b7e62e986008d010c9d43462e8cb5d74265a45af76a6c3ed8f96181a173"
+    },
+    {
       "path": "sinopsis/Crown and Adventure.txt",
       "size": 1065,
       "sha256": "c11bd181dd1e8fe3fdce49a3238fbf040c63bc0614da535b8fd017de4d921fff"
@@ -17755,6 +17795,11 @@
       "path": "datos/Croc 2 Kingdom of the Gobbos.txt",
       "size": 172,
       "sha256": "cfc8b31ffe0fa4825d9b2014b969a28253015d99975a61987dc7ef612946eae2"
+    },
+    {
+      "path": "datos/Cronos The New Dawn.txt",
+      "size": 222,
+      "sha256": "4f10aa5a58d0f6126c3f072def2b0466a3a44f95ef5315052763f8f4e63f3287"
     },
     {
       "path": "datos/Crown and Adventure.txt",

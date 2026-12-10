@@ -702,6 +702,11 @@
       "sha256": "4a37a7edbe5dcf1bf20a5c70a52e293540105f45f3ab25eda27b357246de7f8e"
     },
     {
+      "path": "imagenes/Factorio.webp",
+      "size": 46906,
+      "sha256": "4c3bd0b42e10b81c48ce3956e481987d21d6e3485bef3bc30319aa5c2f403cdf"
+    },
+    {
       "path": "imagenes/Far Cry 3 Digital Deluxe Edition + Blood Dragon.webp",
       "size": 118688,
       "sha256": "6391850700f5cb5ee5a003fe9ff0c2dcea61011ab278533fd5739da35ca90b5a"
@@ -730,6 +735,11 @@
       "path": "imagenes/FIFA EA SPORTS FC 27.webp",
       "size": 35976,
       "sha256": "848342663f871dd77436f4b3bb08acdf2bfb1efacc29113263079fff5c487998"
+    },
+    {
+      "path": "imagenes/Final Fantasy Resonance.webp",
+      "size": 88106,
+      "sha256": "144506dda149e6e57338c4a566488a7e7aeb20d2633d3c37204a6b1673425c36"
     },
     {
       "path": "imagenes/Flick.webp",
@@ -915,6 +925,11 @@
       "path": "imagenes/Gunman Chronicles.webp",
       "size": 53346,
       "sha256": "ff053ff733eca48d947b3b3e3cfe01a66e52828a6efce19f4851ccd8f644e1d4"
+    },
+    {
+      "path": "imagenes/Guns of Eschaton.webp",
+      "size": 49992,
+      "sha256": "26cef25add0f5b64a169be32a4212b711e96665ccc9afc3d0418f05a58126950"
     },
     {
       "path": "imagenes/Gym Manager.webp",
@@ -1900,6 +1915,11 @@
       "path": "imagenes/The Genesis Order.webp",
       "size": 16848,
       "sha256": "0e7a2d103266b46589f9be2378d158a992626f11634a3e4c7a2c0bdced14d97f"
+    },
+    {
+      "path": "imagenes/The Journey Home.webp",
+      "size": 29000,
+      "sha256": "a135f05e6b3049ed321e5dac261c4f00e5c41bb725e0f4fdf2d403dc3e11291e"
     },
     {
       "path": "imagenes/The Killing Stone.webp",
@@ -6422,6 +6442,36 @@
       "sha256": "d4a112b8304f11a3ecd6ac69c2a7d9a29e36a443716261ffb5af3eca9ab645d3"
     },
     {
+      "path": "capturas/Factorio/1.webp",
+      "size": 39138,
+      "sha256": "3d9dd671b517f418491e824cc5f52c50e550043ed35c1aee597db116b80b6a37"
+    },
+    {
+      "path": "capturas/Factorio/2.webp",
+      "size": 47616,
+      "sha256": "615cb622e7fa6484e3945c4e2bf9e358765364a98035849f21c34a28237f0d74"
+    },
+    {
+      "path": "capturas/Factorio/3.webp",
+      "size": 18534,
+      "sha256": "e28c823c523efd51d7c9010b283df50f5f4c2211f709bc8b569919e78ebb4401"
+    },
+    {
+      "path": "capturas/Factorio/4.webp",
+      "size": 75318,
+      "sha256": "21d2610e57df033e042b67d7946f9d4f3794962e317251d6c90ed5dd5bb56315"
+    },
+    {
+      "path": "capturas/Factorio/5.webp",
+      "size": 66942,
+      "sha256": "37a14d544e9d0f99333e21e3566542e0ca6ba48c985ac69c354ce1a9d2b0c18a"
+    },
+    {
+      "path": "capturas/Factorio/6.webp",
+      "size": 52940,
+      "sha256": "e70df7bd92dba7a449dc8b13d6b7ca248cdaa045afa57e687b090de6271853de"
+    },
+    {
       "path": "capturas/Far Cry 3 Digital Deluxe Edition + Blood Dragon/1.webp",
       "size": 32648,
       "sha256": "fd728b4ddad8d226acc6dc778e0466d9fc68890f62bbfa2b4a0d4f96b3e16d32"
@@ -6595,6 +6645,36 @@
       "path": "capturas/FIFA EA SPORTS FC 27/6.webp",
       "size": 19700,
       "sha256": "8195392da932c0ddff86806d7edbd49de9c3df5954053a4de4f1d3a24131a1a0"
+    },
+    {
+      "path": "capturas/Final Fantasy Resonance/1.webp",
+      "size": 7632,
+      "sha256": "d49f21d7c1f0a7c71a172505687b2258950614d58ec7c7f5d6fcbe4fb5046cdb"
+    },
+    {
+      "path": "capturas/Final Fantasy Resonance/2.webp",
+      "size": 16078,
+      "sha256": "b02a42cb924d1e22a1292de74a5d9a81d247d166b792f07b5f0b435c6536081a"
+    },
+    {
+      "path": "capturas/Final Fantasy Resonance/3.webp",
+      "size": 25488,
+      "sha256": "019d04e66d39a4023435b98188118b4669c9f97ca7357c82cc858589ea26ded5"
+    },
+    {
+      "path": "capturas/Final Fantasy Resonance/4.webp",
+      "size": 25398,
+      "sha256": "b748ada17b80b70031fbb2584fac971b952084ffff9134a09d194d2fd2ceb312"
+    },
+    {
+      "path": "capturas/Final Fantasy Resonance/5.webp",
+      "size": 19118,
+      "sha256": "d8935d3dbcc673be8b92f2897900b67bdf40c2cd820408a55aee505bf4f2cce7"
+    },
+    {
+      "path": "capturas/Final Fantasy Resonance/6.webp",
+      "size": 37214,
+      "sha256": "fd7a5ab3f1fac5abcb5405599ef9822a5f4b8602c0c5218eb90104910c3dcd04"
     },
     {
       "path": "capturas/Flick/1.webp",
@@ -7710,6 +7790,36 @@
       "path": "capturas/Gunman Chronicles/6.webp",
       "size": 31872,
       "sha256": "533be49fb8733682d4f3630eeb58cf38ec809b35f4990428d17c34334d6a114a"
+    },
+    {
+      "path": "capturas/Guns of Eschaton/1.webp",
+      "size": 23490,
+      "sha256": "fbed8ba2a9c5be2f4d4f8ffa8d08885d55af64e8655340954307b0af7b5b780a"
+    },
+    {
+      "path": "capturas/Guns of Eschaton/2.webp",
+      "size": 15906,
+      "sha256": "92cac3adf8444bf5db576939991e82a267dd2916158f198db7a0bbe237cdeb01"
+    },
+    {
+      "path": "capturas/Guns of Eschaton/3.webp",
+      "size": 14462,
+      "sha256": "675ff7077085c65c8a721d4bc3fe337bd08bea60e148e9f3b0353f3dd0824bae"
+    },
+    {
+      "path": "capturas/Guns of Eschaton/4.webp",
+      "size": 15070,
+      "sha256": "76a0739b2ec14af6a6f982b99fb03472cca7587dbc03770c25423c7405392da1"
+    },
+    {
+      "path": "capturas/Guns of Eschaton/5.webp",
+      "size": 18156,
+      "sha256": "f8cb489feeca15ccd854b60dfb2a2fe35a4e636ca182f6989d8c026557a20b8b"
+    },
+    {
+      "path": "capturas/Guns of Eschaton/6.webp",
+      "size": 22072,
+      "sha256": "0ba109f1ae0df79c1058d8f1cb0007f9661fc1419eefa025542eab8ddb6b1f19"
     },
     {
       "path": "capturas/Gym Manager/1.webp",
@@ -13622,6 +13732,36 @@
       "sha256": "943ac459d3122a53b146d333ba8ec5cb108ac66fe7006bdee991a5a3de66fe82"
     },
     {
+      "path": "capturas/The Journey Home/1.webp",
+      "size": 3366,
+      "sha256": "9e129da5322c34b2ab5057be4dc5bc317905cee0bf096df812555314b97dea50"
+    },
+    {
+      "path": "capturas/The Journey Home/2.webp",
+      "size": 7230,
+      "sha256": "6d7cc43a843f4659fde23c51ad71e996fa509549e0ac45e18aec3155fdc501f5"
+    },
+    {
+      "path": "capturas/The Journey Home/3.webp",
+      "size": 5480,
+      "sha256": "4ecfcfc120b69ba95537e63123a8f61416361826632ea1413b0596ec8817723d"
+    },
+    {
+      "path": "capturas/The Journey Home/4.webp",
+      "size": 8294,
+      "sha256": "2eaf9903f3e41ba2c97e9fbdaa7323250bab6892e4cb05a3133a0ea21fd1491e"
+    },
+    {
+      "path": "capturas/The Journey Home/5.webp",
+      "size": 15062,
+      "sha256": "8c662e473d1c42463316843257ce6ee8766a01210c11e056a1a8c800e0f58648"
+    },
+    {
+      "path": "capturas/The Journey Home/6.webp",
+      "size": 28798,
+      "sha256": "e489aebd6982c27c09264f58163b849a1f0f9302abe5fb34df02352f6ad3ba39"
+    },
+    {
       "path": "capturas/The Killing Stone/1.webp",
       "size": 14924,
       "sha256": "ed00c131c3ce6a6a74a40da0f29a323f2fb7aafe3fec088269718b9177232149"
@@ -16067,6 +16207,11 @@
       "sha256": "154bf8b31dbed1da7e6a27e1c3461fe46c5f5b5d238b0c3ef5cd92a7749d115e"
     },
     {
+      "path": "sinopsis/Factorio.txt",
+      "size": 943,
+      "sha256": "2dc37d2f72264e71d56bec91e3dc3b124500721607400cd24d03036fdac40d0b"
+    },
+    {
       "path": "sinopsis/Far Cry 3 Digital Deluxe Edition + Blood Dragon.txt",
       "size": 517,
       "sha256": "727af25c88ad678749c3a9ea73d440ae48776ddde1183ae1b4ff9ae5d41b4562"
@@ -16095,6 +16240,11 @@
       "path": "sinopsis/FIFA EA SPORTS FC 27.txt",
       "size": 769,
       "sha256": "e7ca0d1f9cce76c81e6373ffa4aca4d16ea7f14b9246e9b105a5d163e42d812a"
+    },
+    {
+      "path": "sinopsis/Final Fantasy Resonance.txt",
+      "size": 899,
+      "sha256": "5bc8b57a333edd3e9d30af12d85f492f07eff337af3beace809e02545b2a85d1"
     },
     {
       "path": "sinopsis/Flick.txt",
@@ -16280,6 +16430,11 @@
       "path": "sinopsis/Gunman Chronicles.txt",
       "size": 487,
       "sha256": "67a9556ad35f5b7c451fe6eaf9d55ca27df627df87662da1d21fa781b58718e5"
+    },
+    {
+      "path": "sinopsis/Guns of Eschaton.txt",
+      "size": 1004,
+      "sha256": "b0adadbaf377862678c888f6a1a2fb0b0464b9f1cdac6bfb43f9264ec23ef955"
     },
     {
       "path": "sinopsis/Gym Manager.txt",
@@ -17265,6 +17420,11 @@
       "path": "sinopsis/The Genesis Order.txt",
       "size": 1176,
       "sha256": "bb3ed0df3a8ae21725474c0ded0eaf75b7abcba63f2a7ee5689c15db3bcc11cb"
+    },
+    {
+      "path": "sinopsis/The Journey Home.txt",
+      "size": 202,
+      "sha256": "aeb036032eb89495031e5b1be4fde6ec7649cd0938ddf07eaf4434895d7be93e"
     },
     {
       "path": "sinopsis/The Killing Stone.txt",
@@ -18267,6 +18427,11 @@
       "sha256": "878532fb4b3540261d5fc4255a660807ffda21d3dcc39b539aad51f4dde466b8"
     },
     {
+      "path": "datos/Factorio.txt",
+      "size": 224,
+      "sha256": "33a0d5826d62dd4badb0b2b3d21932dbb3a3967f4592b500fdc22fa82f4d8be1"
+    },
+    {
       "path": "datos/Far Cry 3 Digital Deluxe Edition + Blood Dragon.txt",
       "size": 186,
       "sha256": "b381b4fe6dbe473b4e7b9e9d0694c63d3411d59c6734b41ddadd830457443086"
@@ -18295,6 +18460,11 @@
       "path": "datos/FIFA EA SPORTS FC 27.txt",
       "size": 189,
       "sha256": "3aed9d081c4e3d0ec9c0434082520102bd68f778c5d4fc96e515c50d16b5a9c4"
+    },
+    {
+      "path": "datos/Final Fantasy Resonance.txt",
+      "size": 200,
+      "sha256": "a6c8537b290c2d78faff1f5dec8881fadc1ec977b59d0df6c14661b9ae8ec6cb"
     },
     {
       "path": "datos/Flick.txt",
@@ -18480,6 +18650,11 @@
       "path": "datos/Gunman Chronicles.txt",
       "size": 218,
       "sha256": "fed3121b31d28c197d18ae866bad4270ba972d5ec6c4c46761b92e90c2912100"
+    },
+    {
+      "path": "datos/Guns of Eschaton.txt",
+      "size": 243,
+      "sha256": "390c73537d75f24bdf9d03d430cdd32330c960f42585970c48572b4c23489e6f"
     },
     {
       "path": "datos/Gym Manager.txt",
@@ -19465,6 +19640,11 @@
       "path": "datos/The Genesis Order.txt",
       "size": 176,
       "sha256": "dd91d751be5c60664d5e490f4a620ae02b60f7d6b7983690266e0c421b5c7797"
+    },
+    {
+      "path": "datos/The Journey Home.txt",
+      "size": 214,
+      "sha256": "942df1b7a3f158fde45ad552a1f2c92087bcc6ceb50ff666877685db94503729"
     },
     {
       "path": "datos/The Killing Stone.txt",

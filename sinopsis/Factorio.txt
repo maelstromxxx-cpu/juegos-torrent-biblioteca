@@ -1,0 +1,9 @@
+Factorio es un juego en el cual construyes y mantienes fábricas.
+
+Tendrás que extraer recursos, investigar tecnologías, construir infraestructuras, automatizar la producción y luchar contra enemigos.
+
+Comenzarás cortando arboles y extrayendo minerales, construyendo cintas transportadoras y brazos mecánicos a mano, pero en poco tiempo tu fábrica puede llegar a convertirse en una megaindustria, con gigantes plantas solares, refinando y craqueando petróleo, produciendo y desplegando ejércitos de robots logísticos y de construcción, todo esto para satisfacer tus necesidades de recursos.
+
+Sin embargo, esta dura explotación del los recursos del planeta no les va a sentar nada bien a los nativos locales, por lo que deberás estar preparado para defender tu vida y tu imperio mecánico.
+
+Une fuerzas con otros jugadores en el modo cooperativo Multijugador, crea enormes fábricas, colabora y delega tareas entre tú y tus amigos.

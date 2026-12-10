@@ -482,6 +482,16 @@
       "sha256": "6e69165670c2f1e8af03f06b0f16c6a96b4eb72818344da29a21bfeb10e7a787"
     },
     {
+      "path": "imagenes/Dead Island 2.webp",
+      "size": 83632,
+      "sha256": "2265af2bda4b047c6d234c4016ab16e07aab746dde77a295d81f17a4c26b5441"
+    },
+    {
+      "path": "imagenes/Dead Island.webp",
+      "size": 76640,
+      "sha256": "f87a5e4c123f2b0398655f2e8f9d994f7548837abb5b2274ec4efaa548788b57"
+    },
+    {
       "path": "imagenes/Deadly Days Roadtrip.webp",
       "size": 69626,
       "sha256": "adea3a09f24cea49c079db4285bf09e12265eb2013a12d4e259fc02e25574ea4"
@@ -5080,6 +5090,66 @@
       "path": "capturas/Days Gone/6.webp",
       "size": 15876,
       "sha256": "12018cc3eef754f91fa818e52f4157ffff62677dcd571d3f048283d803ea173a"
+    },
+    {
+      "path": "capturas/Dead Island/1.webp",
+      "size": 28184,
+      "sha256": "ca8aa07b7fb4fce4c3c93ae0e4dd84d5ef729dabce1f12656ec990f552f14f07"
+    },
+    {
+      "path": "capturas/Dead Island/2.webp",
+      "size": 31472,
+      "sha256": "ffac2a8fa341c16d2478f2085d5a4a65f5d79e02aa7d26d47b87bb2104c4a62d"
+    },
+    {
+      "path": "capturas/Dead Island/3.webp",
+      "size": 22010,
+      "sha256": "fe29bd98c427ceff6e09ebab801a012040069633fb23177f93d94eaae81e0ba0"
+    },
+    {
+      "path": "capturas/Dead Island/4.webp",
+      "size": 40126,
+      "sha256": "99605e5873731280d1a358dc9234f096461aadf7eaadd43944c389743f6909ec"
+    },
+    {
+      "path": "capturas/Dead Island/5.webp",
+      "size": 17302,
+      "sha256": "09db21b1a8b99720ee2230c6480aa470e076de6fcff3e3a00cea1beaaa258b19"
+    },
+    {
+      "path": "capturas/Dead Island/6.webp",
+      "size": 29824,
+      "sha256": "1bc9b452d4be38c17edc5eebca244a3c3a6c3e5979a42bbacc4f9eccd1835a06"
+    },
+    {
+      "path": "capturas/Dead Island 2/1.webp",
+      "size": 33768,
+      "sha256": "83a18982ee9973b31611188ebf0c3bafb93a34566cbd3f3c6eb6d21274d595c0"
+    },
+    {
+      "path": "capturas/Dead Island 2/2.webp",
+      "size": 27996,
+      "sha256": "627f2e4b3a7d610c0eb0de6bc3abb184846f311218c46210b1262b95e4cf932d"
+    },
+    {
+      "path": "capturas/Dead Island 2/3.webp",
+      "size": 20890,
+      "sha256": "1d8fedf130a8e3e5cf70a8393e3b7ce4174f96bf42eecefd5ad6748af4672f5e"
+    },
+    {
+      "path": "capturas/Dead Island 2/4.webp",
+      "size": 40126,
+      "sha256": "4612bb0d7a25a1a42d5925ac9010efb76338c703872183659e12941e2c281275"
+    },
+    {
+      "path": "capturas/Dead Island 2/5.webp",
+      "size": 32044,
+      "sha256": "8c66933a919e0369b3d2ad008649e67eba7068449ff2ca167a7ce66061a28a27"
+    },
+    {
+      "path": "capturas/Dead Island 2/6.webp",
+      "size": 20046,
+      "sha256": "7f99560d7ca0645aa65c6a8db6e53da5eabdc357321005df1d36ac10a3cfb777"
     },
     {
       "path": "capturas/Deadly Days Roadtrip/1.webp",
@@ -15777,6 +15847,16 @@
       "sha256": "9f5422b905f328c892c2a8bd79db5c4ee9ecf6ca7550b9788aee8b22deb52dce"
     },
     {
+      "path": "sinopsis/Dead Island 2.txt",
+      "size": 516,
+      "sha256": "2e20097d9bbb044418a9a2db98ade16c1188b8bb0dd9db9134f59c114724f402"
+    },
+    {
+      "path": "sinopsis/Dead Island.txt",
+      "size": 449,
+      "sha256": "4fd6481e3658ac9b78a4395a1289d5c204c0ee3dee893f8344e419d75110518d"
+    },
+    {
       "path": "sinopsis/Deadly Days Roadtrip.txt",
       "size": 851,
       "sha256": "0ad9abeb844df2131e46271d0ed15cb803a296db8f4b9c5b4bb61137844c4852"
@@ -17965,6 +18045,16 @@
       "path": "datos/Days Gone.txt",
       "size": 173,
       "sha256": "67448b1bd57c4e32c6e85d47813b15188b7febeecd5da77a77e191259eb6df89"
+    },
+    {
+      "path": "datos/Dead Island 2.txt",
+      "size": 255,
+      "sha256": "1e4f4018201183b7027eaf2a5bf9028e69d0d1e9e4d599332c8921de7159f703"
+    },
+    {
+      "path": "datos/Dead Island.txt",
+      "size": 255,
+      "sha256": "0cd96e2621e9dd05b84a7e6b9b1fa02ff0b6a06766bf9b97f74df983f42a6dba"
     },
     {
       "path": "datos/Deadly Days Roadtrip.txt",

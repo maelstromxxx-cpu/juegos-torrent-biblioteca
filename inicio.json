@@ -33,7 +33,12 @@
       "sha256": "cb1732aa32f55037058f288300e27f9c568a048beb5b9c08ca72f2c2362c06cf"
     },
     {
-      "juego": "Singularity"
+      "juego": "Bloodborne Game Of The Year Edition [All DLCs+Online]",
+      "texto": "Adentrate en las calles góticas de Yharnam y enfrentá pesadillas letales en este desafío implacable con su expansión incluida. Ahora en PC.",
+      "logo": "inicio/logo_8cc5f2471103bd542505.png",
+      "logo_sha256": "8cc5f2471103bd5425051233e0560263db3f295c3e97d3c331f58e760e20f4df",
+      "imagen": "inicio/destacado_739029d897476d8e1915.webp",
+      "sha256": "739029d897476d8e1915e0b85748cfb255a008215e887e506c1db6cd10882e7b"
     }
   ]
 }

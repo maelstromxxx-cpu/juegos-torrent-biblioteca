@@ -1172,6 +1172,11 @@
       "sha256": "e6e726d72e861359e4447a85bfd1bc047682dc5ab93e7df690e29c42bd361fe1"
     },
     {
+      "path": "imagenes/Marvel’s Guardians of the Galaxy.webp",
+      "size": 62912,
+      "sha256": "662f111220cd3f8948cfd680db90f83fcd7047ec5d7ccb9dd451b61dab484a98"
+    },
+    {
       "path": "imagenes/Max Payne 3 Complete Edition.webp",
       "size": 55470,
       "sha256": "b3f26a7ac9bfbb7796a0d63144d031590651cf71a4bab2b20ade038d76149e3d"
@@ -1670,6 +1675,11 @@
       "path": "imagenes/Slime Rancher 2.webp",
       "size": 55804,
       "sha256": "c43dddd3060a2bd377147fe46000cae7094450cc38ee2cbdb6601b28465f3b40"
+    },
+    {
+      "path": "imagenes/Slitterhead.webp",
+      "size": 45192,
+      "sha256": "c71a689bb927d9a4e4b4923928b31066ed63ed376c039721051310d0751608b5"
     },
     {
       "path": "imagenes/Sniper Elite 3.webp",
@@ -9277,6 +9287,36 @@
       "sha256": "0289e51ee92ef9a3f41f2bc29ea714f98d34bf3cfd3056a2e705a096d8baf08f"
     },
     {
+      "path": "capturas/Marvel’s Guardians of the Galaxy/1.webp",
+      "size": 24534,
+      "sha256": "8fbc4385f54904810948a8556789358a36acb3706aac9a22e2f21d516fae73ad"
+    },
+    {
+      "path": "capturas/Marvel’s Guardians of the Galaxy/2.webp",
+      "size": 22328,
+      "sha256": "3c915f57ff5de53906dad1107317b21c03174d0246a6eed7a07460a9e293962c"
+    },
+    {
+      "path": "capturas/Marvel’s Guardians of the Galaxy/3.webp",
+      "size": 14318,
+      "sha256": "f559e7437ccae0c6671122b47620a8984a49d903540e66bbeed03996aa4ceec4"
+    },
+    {
+      "path": "capturas/Marvel’s Guardians of the Galaxy/4.webp",
+      "size": 34150,
+      "sha256": "3536aab01ea9afcc2fb26e7a107202d1ed0aa5da83ba3732215a9d1ba2618756"
+    },
+    {
+      "path": "capturas/Marvel’s Guardians of the Galaxy/5.webp",
+      "size": 18536,
+      "sha256": "bf3eec709e8ab7660fb212fd7cb9548a36e71f179327abaa505b0c2e7d21d052"
+    },
+    {
+      "path": "capturas/Marvel’s Guardians of the Galaxy/6.webp",
+      "size": 24702,
+      "sha256": "83eecec5c4d725a14e47c57a88216962a2dc6584400421f07440e0b6a86e240f"
+    },
+    {
       "path": "capturas/Max Payne 3 Complete Edition/1.webp",
       "size": 22896,
       "sha256": "ee1b73d997192e8f19e9c75e46f750c17b0c9a1ab1f5b957e7a1cdc9e56221ae"
@@ -12235,6 +12275,31 @@
       "path": "capturas/Slime Rancher 2/6.webp",
       "size": 30748,
       "sha256": "9fadbfa6e2626dacc40dce94578ef3d4856dd08540c396215161da68708a201f"
+    },
+    {
+      "path": "capturas/Slitterhead/1.webp",
+      "size": 18626,
+      "sha256": "a8ff7e6f4e2131f1269c4b7424509b86807f44036aa1669c23633a9a6d1fc212"
+    },
+    {
+      "path": "capturas/Slitterhead/2.webp",
+      "size": 14302,
+      "sha256": "f2bb26bc3d637f8dfbf09f69b5fbea1ac61a115f00cb4063fa20a6312c962b46"
+    },
+    {
+      "path": "capturas/Slitterhead/3.webp",
+      "size": 11988,
+      "sha256": "f7ed79e11fc428af25eb48c196b4c6b255fe5b3b9e3b84ce8dd10e3a1cdd548b"
+    },
+    {
+      "path": "capturas/Slitterhead/4.webp",
+      "size": 19108,
+      "sha256": "0988fab9db17a1a9d1beb9fc2dcc696f50e151a7d91aa39e310d0194087dd837"
+    },
+    {
+      "path": "capturas/Slitterhead/5.webp",
+      "size": 11976,
+      "sha256": "1ed369c1fcc3f65e585a54890ce8eb5b6b9e2433658346a61774b120810dbb7f"
     },
     {
       "path": "capturas/Sniper Elite 3/1.webp",
@@ -16677,6 +16742,11 @@
       "sha256": "2ab6e83a36f8751e2771c4ddb8401e60895fe3a92985bcef56f201aa3cc04179"
     },
     {
+      "path": "sinopsis/Marvel’s Guardians of the Galaxy.txt",
+      "size": 813,
+      "sha256": "7971b1e51ea07c28f3bdd2bf31e0fe415be9eae0b4dca718a2482b85530c9527"
+    },
+    {
       "path": "sinopsis/Max Payne 3 Complete Edition.txt",
       "size": 1087,
       "sha256": "ea940dfb439a469d09c23a60c345155ef6232985c2fde604524f97b9c50cf01b"
@@ -17175,6 +17245,11 @@
       "path": "sinopsis/Slime Rancher 2.txt",
       "size": 672,
       "sha256": "a94287a2ea661f95c90af37db31ce0bd7db785f456174f306830f5bae5e184d8"
+    },
+    {
+      "path": "sinopsis/Slitterhead.txt",
+      "size": 1710,
+      "sha256": "a88452a65e35793a0aae2e51275f2691adb6f63ee5b2896c9e902645f47f3755"
     },
     {
       "path": "sinopsis/Sniper Elite 3.txt",
@@ -18897,6 +18972,11 @@
       "sha256": "3df2e4af9507713d7ee459ab86fd3ccee23136c4d8759efe86d8780a7211ccee"
     },
     {
+      "path": "datos/Marvel’s Guardians of the Galaxy.txt",
+      "size": 178,
+      "sha256": "ccb8ba35b0a4db6136c769264d627948c0cb397389ef529b540af7ebff1b48f0"
+    },
+    {
       "path": "datos/Max Payne 3 Complete Edition.txt",
       "size": 192,
       "sha256": "00114428dcf19fe38a955d77afc93b799d124e43f23b9c0a85863bd67e09c49e"
@@ -19395,6 +19475,11 @@
       "path": "datos/Slime Rancher 2.txt",
       "size": 203,
       "sha256": "fceff95858d757236bd99a7e0e059f58c8e9e44e9f8c17dacad667cec2ffb64a"
+    },
+    {
+      "path": "datos/Slitterhead.txt",
+      "size": 197,
+      "sha256": "ca89a11fd71ac2d168cd9eba79f19b6678c065149ab57baea49be144bed5e068"
     },
     {
       "path": "datos/Sniper Elite 3.txt",

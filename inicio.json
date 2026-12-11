@@ -1,19 +1,28 @@
 {
   "version": 1,
   "destacado": {
-    "juego": "Astro Bot [v1.019.000 (Recompiled for PC v1.2.33)]",
-    "texto": "Saltá por galaxias llenas de color, desafíos ingeniosos y pura nostalgia gamer en una aventura de plataformas inolvidable.",
-    "subtitulo_visual": "Ahora en PC.",
-    "logo": "inicio/logo_0c4047ec1f9e53e35c52.png",
-    "logo_sha256": "0c4047ec1f9e53e35c5278f30cfb954df8e9fafe98900fc6505db76d636c89db",
-    "imagen": "inicio/destacado_ea0b00d68fcfae95745d.webp",
-    "sha256": "ea0b00d68fcfae95745d9e40178ee6dd3c8ac1dc352b00eb1830858c631d3459"
+    "juego": "Legend of Zelda Ocarina of Time [v1.1.1 + Switch 2 Emulator]",
+    "texto": "Redescubrí la leyenda de Hyrule con gráficos reconstruidos y jugabilidad renovada en este brillante remake de 2026.",
+    "subtitulo_visual": "Ahora en PC",
+    "logo": "inicio/logo_97a727d49ace73c80b3c.png",
+    "logo_sha256": "97a727d49ace73c80b3c9fefe3d798b798a361f8a182232b3076d1bccba91903",
+    "imagen": "inicio/destacado_bc4f67804bb122efd920.webp",
+    "sha256": "bc4f67804bb122efd92003d67cefe4cf9271cff35478418158012918bdba6e5f"
   },
   "recomendado": {
     "juego": "Crisol Theater of Idols",
     "texto": "Sobreviví a una España retorcida y pesadillesca usando tu propia sangre como munición en este inquietante FPS de terror."
   },
   "destacados": [
+    {
+      "juego": "Legend of Zelda Ocarina of Time [v1.1.1 + Switch 2 Emulator]",
+      "texto": "Redescubrí la leyenda de Hyrule con gráficos reconstruidos y jugabilidad renovada en este brillante remake de 2026.",
+      "subtitulo_visual": "Ahora en PC",
+      "logo": "inicio/logo_97a727d49ace73c80b3c.png",
+      "logo_sha256": "97a727d49ace73c80b3c9fefe3d798b798a361f8a182232b3076d1bccba91903",
+      "imagen": "inicio/destacado_bc4f67804bb122efd920.webp",
+      "sha256": "bc4f67804bb122efd92003d67cefe4cf9271cff35478418158012918bdba6e5f"
+    },
     {
       "juego": "Astro Bot [v1.019.000 (Recompiled for PC v1.2.33)]",
       "texto": "Saltá por galaxias llenas de color, desafíos ingeniosos y pura nostalgia gamer en una aventura de plataformas inolvidable.",
@@ -31,15 +40,6 @@
       "logo_sha256": "c71c48be9c8806c41b33653c2996cf8760c81d21fcc83a44b5ec4e7e0038095e",
       "imagen": "inicio/destacado_cb1732aa32f55037058f.webp",
       "sha256": "cb1732aa32f55037058f288300e27f9c568a048beb5b9c08ca72f2c2362c06cf"
-    },
-    {
-      "juego": "Legend of Zelda Ocarina of Time [v1.1.1 + Switch 2 Emulator]",
-      "texto": "Redescubrí la leyenda de Hyrule con gráficos reconstruidos y jugabilidad renovada en este brillante remake de 2026.",
-      "subtitulo_visual": "Ahora en PC",
-      "logo": "inicio/logo_97a727d49ace73c80b3c.png",
-      "logo_sha256": "97a727d49ace73c80b3c9fefe3d798b798a361f8a182232b3076d1bccba91903",
-      "imagen": "inicio/destacado_bc4f67804bb122efd920.webp",
-      "sha256": "bc4f67804bb122efd92003d67cefe4cf9271cff35478418158012918bdba6e5f"
     }
   ]
 }

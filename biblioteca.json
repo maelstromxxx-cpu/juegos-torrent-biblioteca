@@ -1072,6 +1072,11 @@
       "sha256": "559d3f1f3d94487a8345f4b07efcf56c39722aaee9690e991e75d9cb58170521"
     },
     {
+      "path": "imagenes/Kingdom Two Crowns.webp",
+      "size": 62236,
+      "sha256": "adbdf875e9f065e6092ac35bb8f8f6ee98aaa601580c3aa311a6f9e02da3aebe"
+    },
+    {
       "path": "imagenes/Knights of Honor II Sovereign.webp",
       "size": 51472,
       "sha256": "eda701514827a0d4603d86faf36c577a8e9a05aad12aa20e8adf1e69cd553794"
@@ -1200,6 +1205,11 @@
       "path": "imagenes/Metal Gear Solid 5 The Phantom Pain.webp",
       "size": 29630,
       "sha256": "8379efd2ab3bd4a5752c76bf3e1fe83851681db270e2dccb990b75ebad28d602"
+    },
+    {
+      "path": "imagenes/Metaphor ReFantazio.webp",
+      "size": 80906,
+      "sha256": "3c69e0ad94905be241652c895118fa9d3d560f31da168b8b1f756d74d0cafab9"
     },
     {
       "path": "imagenes/Metro Redux.webp",
@@ -1410,6 +1420,11 @@
       "path": "imagenes/Prince of Persia The Lost Crown.webp",
       "size": 65152,
       "sha256": "34aaed0544f42bcb097e0485287f5895c4d39f3273ea6c4a7052074be8030d76"
+    },
+    {
+      "path": "imagenes/Professor Layton and the New World of Steam.webp",
+      "size": 47496,
+      "sha256": "209ecd5a0c202d78c6dd8bf6af7570ad6dd5e91c9700fbd5f6dac0e5b3621a24"
     },
     {
       "path": "imagenes/Project Hunt Maps & Weapons Bundle.webp",
@@ -8682,6 +8697,36 @@
       "sha256": "cd93a16f6b45304b9eb2fe4d66084e9ae4a11a788d35d6cd5cfb6ef02035ea9b"
     },
     {
+      "path": "capturas/Kingdom Two Crowns/1.webp",
+      "size": 15478,
+      "sha256": "2c9f0d7128ac15652a2ad39d50dc2dc554a08240b37eed33f55ba75485d3b323"
+    },
+    {
+      "path": "capturas/Kingdom Two Crowns/2.webp",
+      "size": 21628,
+      "sha256": "7dc3e034262849ba5e2303e754acb790b2f2c6a81f7b058f5f2219cb288d5f56"
+    },
+    {
+      "path": "capturas/Kingdom Two Crowns/3.webp",
+      "size": 21382,
+      "sha256": "d183ec27a4a84e9a94f35735ed1cfb0c85220a26f5d502e5e85ec95dac7ff7c5"
+    },
+    {
+      "path": "capturas/Kingdom Two Crowns/4.webp",
+      "size": 21170,
+      "sha256": "5ad6fefac096b36c1f4e223be709c30038fdfa9031acc71734590b9b231368f3"
+    },
+    {
+      "path": "capturas/Kingdom Two Crowns/5.webp",
+      "size": 18408,
+      "sha256": "333d85e07c69b6fe95cb6ad08ccb7e8f27fa6ceb1d9c7639309e8fcd7d6926d0"
+    },
+    {
+      "path": "capturas/Kingdom Two Crowns/6.webp",
+      "size": 13648,
+      "sha256": "c705daa2c99a4c473d46a21074064b66eb0cb7614425a7ceb2e9b3f7fa8045e5"
+    },
+    {
       "path": "capturas/Knights of Honor II Sovereign/1.webp",
       "size": 48802,
       "sha256": "b8ff73c2ddaf471717e0071286341f116838955703620bbb30f1e1deecd1509c"
@@ -9465,6 +9510,36 @@
       "path": "capturas/Metal Gear Solid 5 The Phantom Pain/6.webp",
       "size": 10748,
       "sha256": "37b4d6055a90eee9c9cf2b0b58ad3037961a5bbc4af84473086c386cfc891ff5"
+    },
+    {
+      "path": "capturas/Metaphor ReFantazio/1.webp",
+      "size": 52480,
+      "sha256": "2ad05200d5b0c586a5c0d5c56cc5c42f6b2ad489bfd26f08cbed9a112e44b0e5"
+    },
+    {
+      "path": "capturas/Metaphor ReFantazio/2.webp",
+      "size": 52350,
+      "sha256": "2791a4f6e411a322f924a25fe5819049afbd98c65cf6c71fead807d8335542ad"
+    },
+    {
+      "path": "capturas/Metaphor ReFantazio/3.webp",
+      "size": 40746,
+      "sha256": "0ea3bb03d46228b05ba758fffcdf65e82337e6077a90fa8d396d351918d4a5f4"
+    },
+    {
+      "path": "capturas/Metaphor ReFantazio/4.webp",
+      "size": 35000,
+      "sha256": "935ab03205c0936f113e58fc35e3f0faa1207083e2310ff5a1640481e8e513d1"
+    },
+    {
+      "path": "capturas/Metaphor ReFantazio/5.webp",
+      "size": 35152,
+      "sha256": "bd5bff2ed1908c045831143e2d02678bca314087bb34d17a2710e919592e7081"
+    },
+    {
+      "path": "capturas/Metaphor ReFantazio/6.webp",
+      "size": 39198,
+      "sha256": "d15cee63a8a0fafdfc3cdfc5a82981bde403237cf0a915d5814bfdbcb12be3ee"
     },
     {
       "path": "capturas/Metro Redux/1.webp",
@@ -10690,6 +10765,36 @@
       "path": "capturas/Prince of Persia The Lost Crown/5.webp",
       "size": 20278,
       "sha256": "7f08bdea1b3c7ab50b5344eeb4806ccf4478bbbf140f0be5900f5da05ea5c6af"
+    },
+    {
+      "path": "capturas/Professor Layton and the New World of Steam/1.webp",
+      "size": 41990,
+      "sha256": "ad0d9e18bcc883e9e68507d3c8a22be37cb442030432b887e6565caaa3bf1738"
+    },
+    {
+      "path": "capturas/Professor Layton and the New World of Steam/2.webp",
+      "size": 36702,
+      "sha256": "b3f82639b0df6188b0b25a229a6b99c6ea45f4e530f3f1f503550007f16d48bf"
+    },
+    {
+      "path": "capturas/Professor Layton and the New World of Steam/3.webp",
+      "size": 29908,
+      "sha256": "4c06ebc507e32496461c5dfd4330bcc2bc9021810aac138e48a0944b09485fec"
+    },
+    {
+      "path": "capturas/Professor Layton and the New World of Steam/4.webp",
+      "size": 16552,
+      "sha256": "6e99b8cea974e3a6854d2a32b2fde66533edfbafdb2bac19e23a28f64426857d"
+    },
+    {
+      "path": "capturas/Professor Layton and the New World of Steam/5.webp",
+      "size": 39298,
+      "sha256": "8ce4cc9ff47bc215c4d22c16ed3bf9c843409b8fe786f9eb8b07bbeea2b03e8e"
+    },
+    {
+      "path": "capturas/Professor Layton and the New World of Steam/6.webp",
+      "size": 17418,
+      "sha256": "63336f2adfef6c97e42cc561f77685bf53c2e8079994b50e3af18d38d7424537"
     },
     {
       "path": "capturas/Project Hunt Maps & Weapons Bundle/1.webp",
@@ -16642,6 +16747,11 @@
       "sha256": "6114d3064d106c1d5b521634ad08674c0f8bbd7d7c3b956fa26f3e40af60bc6b"
     },
     {
+      "path": "sinopsis/Kingdom Two Crowns.txt",
+      "size": 1718,
+      "sha256": "df6ba1c2e544d0576f7c295a0c7efb5e4fc6da9650a85c550a29fad6cc7791e4"
+    },
+    {
       "path": "sinopsis/Knights of Honor II Sovereign.txt",
       "size": 697,
       "sha256": "82a47fe9e3b1fc860dcfc40da7053d078bfb83b6a966ad189f28cb5117cb6bf4"
@@ -16770,6 +16880,11 @@
       "path": "sinopsis/Metal Gear Solid 5 The Phantom Pain.txt",
       "size": 727,
       "sha256": "2748f4ee7cb2f17ddc8bc3ba7fbcaeb08b3f1ba0862371038a2028fcf3c1dbfb"
+    },
+    {
+      "path": "sinopsis/Metaphor ReFantazio.txt",
+      "size": 712,
+      "sha256": "ea5e615b05d97bf52b2575abd58ec5cc9c96574dfb6400f91fe0bd4424812aba"
     },
     {
       "path": "sinopsis/Metro Redux.txt",
@@ -16980,6 +17095,11 @@
       "path": "sinopsis/Prince of Persia The Lost Crown.txt",
       "size": 1033,
       "sha256": "ac577da0676c0817834c31559bc17eb3781820752d0e039a5cdb0ecaf28f541e"
+    },
+    {
+      "path": "sinopsis/Professor Layton and the New World of Steam.txt",
+      "size": 1000,
+      "sha256": "efc1f83c570f4325100577f1904a3b63cbce59619a07a9b1af91895da5c85895"
     },
     {
       "path": "sinopsis/Project Hunt Maps & Weapons Bundle.txt",
@@ -18872,6 +18992,11 @@
       "sha256": "21c053df736c4e5250dc70fc19c5fd99b196d1460e853ae63645dc47918e3b6d"
     },
     {
+      "path": "datos/Kingdom Two Crowns.txt",
+      "size": 242,
+      "sha256": "f85fe6bc556f0d86f4d0eaf7fc1716af926a8d17c7c0b409145fda92904d3c4f"
+    },
+    {
       "path": "datos/Knights of Honor II Sovereign.txt",
       "size": 194,
       "sha256": "fb8e0fa8da37444f1602cf40008b81be2e293deef4303733a9f5bd49a343eee6"
@@ -19000,6 +19125,11 @@
       "path": "datos/Metal Gear Solid 5 The Phantom Pain.txt",
       "size": 249,
       "sha256": "75bacfe9163a466417c74163a73a4a91ca45c8c7d364c1006e3acbfdcee22431"
+    },
+    {
+      "path": "datos/Metaphor ReFantazio.txt",
+      "size": 231,
+      "sha256": "0c40dbc5c40062d62db2c6dc5a75cfbc1cceae9d2803a6984c457aab7a3af4e0"
     },
     {
       "path": "datos/Metro Redux.txt",
@@ -19210,6 +19340,11 @@
       "path": "datos/Prince of Persia The Lost Crown.txt",
       "size": 206,
       "sha256": "e7df56aa5e9b278ef6f43ee985b59718a1e1490b779805ef9f4ccfff84c389b9"
+    },
+    {
+      "path": "datos/Professor Layton and the New World of Steam.txt",
+      "size": 210,
+      "sha256": "98eaa4c38718c2dc442f6139c1a2aedeea84fdfabe4506be46296ba5505befde"
     },
     {
       "path": "datos/Project Hunt Maps & Weapons Bundle.txt",

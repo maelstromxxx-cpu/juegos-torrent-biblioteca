@@ -1147,6 +1147,11 @@
       "sha256": "b7b9791230f3a38dd9a3e633af265b653461ea829be7a5b6b0c88887a6ea053b"
     },
     {
+      "path": "imagenes/Mafia II.webp",
+      "size": 48722,
+      "sha256": "713fc768453ca4da748589d5207f300f37c5ed985fd632904151938a8e0628dd"
+    },
+    {
       "path": "imagenes/Mafia The Old Country Definitive Edition.webp",
       "size": 32458,
       "sha256": "e11df64f1f917b44b824d28cb79127945e625fbf4f4567d57a3e7d7fce297ea3"
@@ -1155,6 +1160,11 @@
       "path": "imagenes/Mafia The Old Country.webp",
       "size": 48902,
       "sha256": "96966867af7e97cd8d4c37498fcf388879d3f2cf52a52069f06ddd9cad419e8c"
+    },
+    {
+      "path": "imagenes/Mafia.webp",
+      "size": 37566,
+      "sha256": "1fb333a0b263f6f7eeef6f1aa59a0b73ec74417cca45e1b69c320d6bf67984ea"
     },
     {
       "path": "imagenes/Magenta Horizon Neverending Harvest.webp",
@@ -9127,6 +9137,36 @@
       "sha256": "ec96341a166e7c57396a915212d09958eba9a0b3d5a13b939a1690b144089dc9"
     },
     {
+      "path": "capturas/Mafia/1.webp",
+      "size": 25436,
+      "sha256": "a9592e72f861c2f345f9ba4cd08d44f3fc3ef768a4ba74c15d4238eaa26450be"
+    },
+    {
+      "path": "capturas/Mafia/2.webp",
+      "size": 16642,
+      "sha256": "908a01407484382f78da4e56d31decd40b37c387e0de970d92eccd3fdbbaa51c"
+    },
+    {
+      "path": "capturas/Mafia/3.webp",
+      "size": 20800,
+      "sha256": "a3febb0f17f11ef4915e4d5186eb9c4e2e816acd5b6327165b64405b8929675c"
+    },
+    {
+      "path": "capturas/Mafia/4.webp",
+      "size": 20008,
+      "sha256": "fcfd871f4bfa44c9d952deaae9ddabde74ed8057b1b01609fd9d11af40f092fe"
+    },
+    {
+      "path": "capturas/Mafia/5.webp",
+      "size": 14544,
+      "sha256": "c0e7d961b114359c69962a3e4a356a654ae52be875caf1e7d16cfcaa4dc05c6f"
+    },
+    {
+      "path": "capturas/Mafia/6.webp",
+      "size": 16882,
+      "sha256": "c3cb0b09527fffded735f1613fa4e20db219b6695fe2340bfd3a964379838ee3"
+    },
+    {
       "path": "capturas/Mafia 3/1.webp",
       "size": 15138,
       "sha256": "881174dfcffed876df055e2dec1d240615e7e43ebc9d3c73977fd62ad93e70a7"
@@ -9155,6 +9195,36 @@
       "path": "capturas/Mafia 3/6.webp",
       "size": 29070,
       "sha256": "25606ebd7ff9b223344594efea06faa39ab1b54a600cdb3958abd27628f43882"
+    },
+    {
+      "path": "capturas/Mafia II/1.webp",
+      "size": 30740,
+      "sha256": "57eb79150d326c8c4eb45d818931d911c8de24ac62b187b682af8b965857be8c"
+    },
+    {
+      "path": "capturas/Mafia II/2.webp",
+      "size": 15840,
+      "sha256": "03ce9400706d5c92de07c539c428db98e1b326be10da37f01ec12ff1c9d1a130"
+    },
+    {
+      "path": "capturas/Mafia II/3.webp",
+      "size": 14532,
+      "sha256": "45f9a517a5882b13e043241f1504cd710728cef1da869c60745dada3e211af7e"
+    },
+    {
+      "path": "capturas/Mafia II/4.webp",
+      "size": 31696,
+      "sha256": "eec06b04b3a458d9bf84dcd4f84eda45d24fe62e583a8b6cbbada8457282cce2"
+    },
+    {
+      "path": "capturas/Mafia II/5.webp",
+      "size": 19286,
+      "sha256": "76fe9d804e65aa541d1a3e665357cb80a625d6ec9b14ecf9eb5cb26c845056f5"
+    },
+    {
+      "path": "capturas/Mafia II/6.webp",
+      "size": 12932,
+      "sha256": "4b3f939893b1798360ce482b7b6a596976e1e69f6ae603770a9a1091a1dcdece"
     },
     {
       "path": "capturas/Mafia The Old Country/1.webp",
@@ -16857,6 +16927,11 @@
       "sha256": "8fab1e0f6c67c6c5f9c29bd2dfe81f424c984f1e4ba27a5f7918f9880c56d051"
     },
     {
+      "path": "sinopsis/Mafia II.txt",
+      "size": 886,
+      "sha256": "9403bbbc18bca9a53d716456ba9e11b69b9a71f96bd0bf431d406d299146549b"
+    },
+    {
       "path": "sinopsis/Mafia The Old Country Definitive Edition.txt",
       "size": 295,
       "sha256": "7fc349c80aebfda4d3df5a52cfcd6e0c51d86ab624f66c098e4f6f6ce31faaf5"
@@ -16865,6 +16940,11 @@
       "path": "sinopsis/Mafia The Old Country.txt",
       "size": 571,
       "sha256": "b9ac5308b5602e52967fab25d46cb89d4ef370cb1aa1a033a71ada14e62b0da2"
+    },
+    {
+      "path": "sinopsis/Mafia.txt",
+      "size": 783,
+      "sha256": "238d3be74cf23a3830d56475ea0300d8a871423d555b6940dadd806c321949b6"
     },
     {
       "path": "sinopsis/Magenta Horizon Neverending Harvest.txt",
@@ -19107,6 +19187,11 @@
       "sha256": "dbe3df5dcf7199ef9e936ce72ea97abbcfcfadcb08c2670b0ee0c729d974ce0c"
     },
     {
+      "path": "datos/Mafia II.txt",
+      "size": 219,
+      "sha256": "2e3a49017fe0588cbe055ed973acac95315b62972be9cca875b6af8ae9cf07b3"
+    },
+    {
       "path": "datos/Mafia The Old Country Definitive Edition.txt",
       "size": 252,
       "sha256": "1340b660d3be2060daaf3f11930d7bd288cf5a78f3910db95f746a8f4bb6ade2"
@@ -19115,6 +19200,11 @@
       "path": "datos/Mafia The Old Country.txt",
       "size": 320,
       "sha256": "5f0e670285586540bdf8eb00898ada4606304519e90718b4df25fc4519fdb419"
+    },
+    {
+      "path": "datos/Mafia.txt",
+      "size": 237,
+      "sha256": "8bbcc1ea5fe8991d66d3a3c258265f85dc608fccef2ac295266978133fa94547"
     },
     {
       "path": "datos/Magenta Horizon Neverending Harvest.txt",

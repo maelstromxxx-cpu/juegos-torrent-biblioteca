@@ -1142,6 +1142,11 @@
       "sha256": "afbc54fa71823ca4355eb45a8578b08d489efda0d9c6673fc0a0332ac7a698c3"
     },
     {
+      "path": "imagenes/Mafia 3.webp",
+      "size": 63854,
+      "sha256": "b7b9791230f3a38dd9a3e633af265b653461ea829be7a5b6b0c88887a6ea053b"
+    },
+    {
       "path": "imagenes/Mafia The Old Country Definitive Edition.webp",
       "size": 32458,
       "sha256": "e11df64f1f917b44b824d28cb79127945e625fbf4f4567d57a3e7d7fce297ea3"
@@ -9122,6 +9127,36 @@
       "sha256": "ec96341a166e7c57396a915212d09958eba9a0b3d5a13b939a1690b144089dc9"
     },
     {
+      "path": "capturas/Mafia 3/1.webp",
+      "size": 15138,
+      "sha256": "881174dfcffed876df055e2dec1d240615e7e43ebc9d3c73977fd62ad93e70a7"
+    },
+    {
+      "path": "capturas/Mafia 3/2.webp",
+      "size": 17712,
+      "sha256": "f74f3f490d9ec2e516c3fb25004e903449ec8ae86d4a4d50d4ac02d751e35eaa"
+    },
+    {
+      "path": "capturas/Mafia 3/3.webp",
+      "size": 26866,
+      "sha256": "8640a05752cf467d98ed0b3eb8de536ce2526084d930b85be5d581e133ddf6ba"
+    },
+    {
+      "path": "capturas/Mafia 3/4.webp",
+      "size": 9690,
+      "sha256": "2c8f0d42cfdce5db07e527b471ee8de70fe6d92203d9e38cc3572755efb91dca"
+    },
+    {
+      "path": "capturas/Mafia 3/5.webp",
+      "size": 10512,
+      "sha256": "671fde057fa22e9a315aca3b9a18f3f283764fcb917fe2dad69c283dd4cd0fd3"
+    },
+    {
+      "path": "capturas/Mafia 3/6.webp",
+      "size": 29070,
+      "sha256": "25606ebd7ff9b223344594efea06faa39ab1b54a600cdb3958abd27628f43882"
+    },
+    {
       "path": "capturas/Mafia The Old Country/1.webp",
       "size": 12470,
       "sha256": "ced68927bd637c820bf22e32f1f2824542e341eed250ca0ae58bf0d3037f934b"
@@ -16817,6 +16852,11 @@
       "sha256": "845dbab5256a06c36e661e4ae1a53d2cc9a93b749239467a8243338c65b4d557"
     },
     {
+      "path": "sinopsis/Mafia 3.txt",
+      "size": 825,
+      "sha256": "8fab1e0f6c67c6c5f9c29bd2dfe81f424c984f1e4ba27a5f7918f9880c56d051"
+    },
+    {
       "path": "sinopsis/Mafia The Old Country Definitive Edition.txt",
       "size": 295,
       "sha256": "7fc349c80aebfda4d3df5a52cfcd6e0c51d86ab624f66c098e4f6f6ce31faaf5"
@@ -19060,6 +19100,11 @@
       "path": "datos/Mad Max.txt",
       "size": 218,
       "sha256": "b6e29357d04f9cdc17495972f34274381ab14fa3844e74637404014a5337393c"
+    },
+    {
+      "path": "datos/Mafia 3.txt",
+      "size": 230,
+      "sha256": "dbe3df5dcf7199ef9e936ce72ea97abbcfcfadcb08c2670b0ee0c729d974ce0c"
     },
     {
       "path": "datos/Mafia The Old Country Definitive Edition.txt",

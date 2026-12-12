@@ -1,28 +1,19 @@
 {
   "version": 1,
   "destacado": {
-    "juego": "Legend of Zelda Ocarina of Time [v1.1.1 + Switch 2 Emulator]",
-    "texto": "Redescubrí la leyenda de Hyrule con gráficos reconstruidos y jugabilidad renovada en este brillante remake de 2026.",
-    "subtitulo_visual": "Ahora en PC",
-    "logo": "inicio/logo_97a727d49ace73c80b3c.png",
-    "logo_sha256": "97a727d49ace73c80b3c9fefe3d798b798a361f8a182232b3076d1bccba91903",
-    "imagen": "inicio/destacado_bc4f67804bb122efd920.webp",
-    "sha256": "bc4f67804bb122efd92003d67cefe4cf9271cff35478418158012918bdba6e5f"
+    "juego": "Grand Theft Auto VI GTA 6 [v1.0.2.1 Xbox Series Recompile]",
+    "texto": "Conquistá las calles de Vice City junto a Jason y Lucía en la entrega más ambiciosa y salvaje de mundo abierto de Rockstar.",
+    "subtitulo_visual": "Ya en PC",
+    "logo": "inicio/logo_ec271f738cedb0dad924.png",
+    "logo_sha256": "ec271f738cedb0dad924b720f6b18117bbc57ca9c401c336bf47e324cb02ac0d",
+    "imagen": "inicio/destacado_5f9c3155f527cd3a3aa0.webp",
+    "sha256": "5f9c3155f527cd3a3aa039dbae57ae199e559e8f33497eca8babdbec2796d5fc"
   },
   "recomendado": {
     "juego": "Crisol Theater of Idols",
     "texto": "Sobreviví a una España retorcida y pesadillesca usando tu propia sangre como munición en este inquietante FPS de terror."
   },
   "destacados": [
-    {
-      "juego": "Legend of Zelda Ocarina of Time [v1.1.1 + Switch 2 Emulator]",
-      "texto": "Redescubrí la leyenda de Hyrule con gráficos reconstruidos y jugabilidad renovada en este brillante remake de 2026.",
-      "subtitulo_visual": "Ahora en PC",
-      "logo": "inicio/logo_97a727d49ace73c80b3c.png",
-      "logo_sha256": "97a727d49ace73c80b3c9fefe3d798b798a361f8a182232b3076d1bccba91903",
-      "imagen": "inicio/destacado_bc4f67804bb122efd920.webp",
-      "sha256": "bc4f67804bb122efd92003d67cefe4cf9271cff35478418158012918bdba6e5f"
-    },
     {
       "juego": "Grand Theft Auto VI GTA 6 [v1.0.2.1 Xbox Series Recompile]",
       "texto": "Conquistá las calles de Vice City junto a Jason y Lucía en la entrega más ambiciosa y salvaje de mundo abierto de Rockstar.",
@@ -31,6 +22,15 @@
       "logo_sha256": "ec271f738cedb0dad924b720f6b18117bbc57ca9c401c336bf47e324cb02ac0d",
       "imagen": "inicio/destacado_5f9c3155f527cd3a3aa0.webp",
       "sha256": "5f9c3155f527cd3a3aa039dbae57ae199e559e8f33497eca8babdbec2796d5fc"
+    },
+    {
+      "juego": "Legend of Zelda Ocarina of Time [v1.1.1 + Switch 2 Emulator]",
+      "texto": "Redescubrí la leyenda de Hyrule con gráficos reconstruidos y jugabilidad renovada en este brillante remake de 2026.",
+      "subtitulo_visual": "Ahora en PC",
+      "logo": "inicio/logo_97a727d49ace73c80b3c.png",
+      "logo_sha256": "97a727d49ace73c80b3c9fefe3d798b798a361f8a182232b3076d1bccba91903",
+      "imagen": "inicio/destacado_bc4f67804bb122efd920.webp",
+      "sha256": "bc4f67804bb122efd92003d67cefe4cf9271cff35478418158012918bdba6e5f"
     },
     {
       "juego": "John Carpenter’s Toxic Commando [Blood Edition, v4.0 + 3 DLCs]",

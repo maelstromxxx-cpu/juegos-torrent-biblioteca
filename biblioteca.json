@@ -242,9 +242,9 @@
       "sha256": "e1519faa6945a63ef3a09603110b75c4b10c94d9e3108974816081ac0135496f"
     },
     {
-      "path": "imagenes/BioShock 2 Remastered.webp",
-      "size": 56026,
-      "sha256": "614813a4d583926f6efc0c6f3b32505ba1ce1fcad723b0878ff1d8fd72fc9a2e"
+      "path": "imagenes/BioShock 2.webp",
+      "size": 33352,
+      "sha256": "45a73171fef918ff948c6e47d8e5c3db87166cbb1d00cf7ccfb34dfc2669643c"
     },
     {
       "path": "imagenes/BioShock Infinite The Complete Edition.webp",
@@ -3762,32 +3762,32 @@
       "sha256": "db217019ec0bf7a5620bc83493f7fac9698c8640bf04d7d9444fcc1d6e4ea798"
     },
     {
-      "path": "capturas/BioShock 2 Remastered/1.webp",
+      "path": "capturas/BioShock 2/1.webp",
       "size": 8956,
       "sha256": "9de06f89c5e26869e3d5e8d2670353f65e6fa67c601d2d751469ffdcd8b7201c"
     },
     {
-      "path": "capturas/BioShock 2 Remastered/2.webp",
+      "path": "capturas/BioShock 2/2.webp",
       "size": 9034,
       "sha256": "0395e86702679aa3be86ff9763feb617c8152492fcdb36dbd911a24d75a3a8a1"
     },
     {
-      "path": "capturas/BioShock 2 Remastered/3.webp",
+      "path": "capturas/BioShock 2/3.webp",
       "size": 24094,
       "sha256": "23aa404d9171d0953596f2cbcda7af51b01219b4dc3fe9419a833093a1d47e9f"
     },
     {
-      "path": "capturas/BioShock 2 Remastered/4.webp",
+      "path": "capturas/BioShock 2/4.webp",
       "size": 22042,
       "sha256": "2053d51a47c68acb6f3d4026f77de2d4e040f6cbbbdae0f8506e015c654fa149"
     },
     {
-      "path": "capturas/BioShock 2 Remastered/5.webp",
+      "path": "capturas/BioShock 2/5.webp",
       "size": 21002,
       "sha256": "b4589dfa0e54aacf4ae4e21cfeca4baaeaa433e003337b38272f4b777921ffb4"
     },
     {
-      "path": "capturas/BioShock 2 Remastered/6.webp",
+      "path": "capturas/BioShock 2/6.webp",
       "size": 26304,
       "sha256": "d4cd982b3ef215667df0b2b71621c18e55869ffce0beefc1b890120a10cea2dc"
     },
@@ -16307,9 +16307,9 @@
       "sha256": "50bd808633db07988c59386f4177b275d95ccaee9a2e74a03347d4190b96dcba"
     },
     {
-      "path": "sinopsis/BioShock 2 Remastered.txt",
-      "size": 1254,
-      "sha256": "9e27c8562e6febed5f4616030c193231c015f47add738efeb91f6e3e92d27256"
+      "path": "sinopsis/BioShock 2.txt",
+      "size": 1228,
+      "sha256": "bc2aed2307a7f6edb3d2e02a4fb9765d2bb3cf2e7bb55f8af5d4d295a9525102"
     },
     {
       "path": "sinopsis/BioShock Infinite The Complete Edition.txt",
@@ -18607,7 +18607,7 @@
       "sha256": "ed92b315bf3f890176932c2b345007d8abc2f4706e15ec71932d9ccff22d4f41"
     },
     {
-      "path": "datos/BioShock 2 Remastered.txt",
+      "path": "datos/BioShock 2.txt",
       "size": 193,
       "sha256": "54f0fa303fefceae29fe109f07a2e963a56c66bb9d3e99be45f8366abb2faf42"
     },

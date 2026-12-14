@@ -2192,6 +2192,16 @@
       "sha256": "655267753c748808b25a9797235ef7bd3d33635786f5b8010bde787ca982d1a2"
     },
     {
+      "path": "imagenes/Warhammer 40,000 Boltgun 2.webp",
+      "size": 70670,
+      "sha256": "b4d0ee7bb09fd06465adddfc017b4a6868cca55dbf800f3694078f2208a3e02f"
+    },
+    {
+      "path": "imagenes/Warhammer 40,000 Boltgun.webp",
+      "size": 53776,
+      "sha256": "96b1d64d09414f536be742d8e2455629405343c91ee0465d72396889d9ddb9c1"
+    },
+    {
       "path": "imagenes/Warhammer 40,000 Rogue Trader.webp",
       "size": 78916,
       "sha256": "e84b4d022c26adff3a3f346b06ea82f4b3fd9e7a14922f057a8a4fe5bb61acab"
@@ -15487,6 +15497,66 @@
       "sha256": "3a2157cb7b6f8ddd4bdc70397239882a603617e4a14f310482da17f5064433d7"
     },
     {
+      "path": "capturas/Warhammer 40,000 Boltgun/1.webp",
+      "size": 39928,
+      "sha256": "d6d4fe176e62f3ad9713a6fa3b1ecef9e2daee35b60ccc1d9b1ea6d2f6dc6982"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Boltgun/2.webp",
+      "size": 22288,
+      "sha256": "2ed36a0256ccfe18f49eac1d1a79a881078ff3496c79a27d4e4f34c102242f44"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Boltgun/3.webp",
+      "size": 27268,
+      "sha256": "9b49b22ca93aa6f3f6deae5d2205a434fc2008564e546a6fd5c94794ee929ea4"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Boltgun/4.webp",
+      "size": 25594,
+      "sha256": "79c11ebaea64fdaaecf10963a83627561d2a7d8d0dade99e65b17fc1e9d883da"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Boltgun/5.webp",
+      "size": 25530,
+      "sha256": "44ae2ac1c29dce81ebb8bcd8eff824da959d8c58be57317cfb4c39e2a79811f8"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Boltgun/6.webp",
+      "size": 26020,
+      "sha256": "98099cc857d63722ada8fd8beff01f1116585e4ccba31a091ec708a2f560d54c"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Boltgun 2/1.webp",
+      "size": 30096,
+      "sha256": "16705c99c41647507569d60c75361c303326672143d9009871219bdfce04564c"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Boltgun 2/2.webp",
+      "size": 32300,
+      "sha256": "98041c3f6899fcefffbeaed6280e3b395399aff4b4f0e6ce1e144c6c71ad1399"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Boltgun 2/3.webp",
+      "size": 23126,
+      "sha256": "0d1169d671e8cdfc7c03d7ce4fc74a51e8dede0932b635a5539c4cb255fb9b4c"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Boltgun 2/4.webp",
+      "size": 23942,
+      "sha256": "d9f5d8081721c83c14b1249074885a7461a1d3484acc5eb550e7b64bd4169bc9"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Boltgun 2/5.webp",
+      "size": 26510,
+      "sha256": "023698b1530f82bbb3ae2b3231f7ab1db7dcd43b32d1b8ebd3b87f35ba163086"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Boltgun 2/6.webp",
+      "size": 21318,
+      "sha256": "c327bdd474b6c84116a5b4c6a6064020ca063330677f9b24cbf77cd35a4b5940"
+    },
+    {
       "path": "capturas/Warhammer 40,000 Rogue Trader/1.webp",
       "size": 25100,
       "sha256": "19bb0383b8dc88c2d57e7b111889e851a8a5205ef3975d9f4c87a0f7aaf7d0da"
@@ -18397,6 +18467,16 @@
       "sha256": "a280ab10179fd32c91fd3eb2363af29d83a0a72322e4ce4c6447ac2739a1bed4"
     },
     {
+      "path": "sinopsis/Warhammer 40,000 Boltgun 2.txt",
+      "size": 1000,
+      "sha256": "a5527a76f14dd338ac2f587d156d8d9ec09cdff778703b646946221328423600"
+    },
+    {
+      "path": "sinopsis/Warhammer 40,000 Boltgun.txt",
+      "size": 1598,
+      "sha256": "ffa3b2a3f0cc2349f388aedfcf65d5c56c0d80d668c8bd0635def378e4bc1968"
+    },
+    {
       "path": "sinopsis/Warhammer 40,000 Rogue Trader.txt",
       "size": 1378,
       "sha256": "a870770528ed9bf3e0fa9ff4182ea5941d69c04f0ffe946affbe60b84ac15ef5"
@@ -20715,6 +20795,16 @@
       "path": "datos/Waltz and Jam.txt",
       "size": 213,
       "sha256": "e223b139347406ad5622f14c4840ccf2a1ad396a9bf6d9e712d46a35980d1e61"
+    },
+    {
+      "path": "datos/Warhammer 40,000 Boltgun 2.txt",
+      "size": 224,
+      "sha256": "e52b59cf5a77b4f41d9cfc938b72b32feeac2ebc8486cf7d58c5c526fd056296"
+    },
+    {
+      "path": "datos/Warhammer 40,000 Boltgun.txt",
+      "size": 216,
+      "sha256": "7970ec02bfb705add9cf66cb38902a2ebef4a11e9d975c0844b95809f7c05749"
     },
     {
       "path": "datos/Warhammer 40,000 Rogue Trader.txt",

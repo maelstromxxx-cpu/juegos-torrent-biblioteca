@@ -1047,6 +1047,11 @@
       "sha256": "021900d89b6ee922c542622074d0266f9899d131aee1b930f8760daefee25375"
     },
     {
+      "path": "imagenes/InFAMOUS Second Son.webp",
+      "size": 99666,
+      "sha256": "6b29cfd812dc26dc36706d993424312c1ee8fc221ede7b6f9622793809cd47b0"
+    },
+    {
       "path": "imagenes/Invincible VS.webp",
       "size": 51496,
       "sha256": "ba7b90fa71526e8cde729f626f8249699fbe44a20fcf5051c5e0bcfe31bb6007"
@@ -8575,6 +8580,36 @@
       "path": "capturas/Indiana Jones And The Great Circle/6.webp",
       "size": 34540,
       "sha256": "c946da04994b60c25c88c04652dd5e8f78a3ac9e0abd6fc5ca1381d80594b5eb"
+    },
+    {
+      "path": "capturas/InFAMOUS Second Son/1.webp",
+      "size": 24294,
+      "sha256": "373d1417b2262e9951f3b6e6924dffef188cb5fe8911c08f0eeb754b804fa431"
+    },
+    {
+      "path": "capturas/InFAMOUS Second Son/2.webp",
+      "size": 28826,
+      "sha256": "0d0478ac94df520cc3f1387656ca9308fcd3385a5297643f0c9808d09e4b4622"
+    },
+    {
+      "path": "capturas/InFAMOUS Second Son/3.webp",
+      "size": 12212,
+      "sha256": "0c748fe2bea383b9bdcf7512ff53521ff3aa7759ef1ccfa1512aa3732452bea3"
+    },
+    {
+      "path": "capturas/InFAMOUS Second Son/4.webp",
+      "size": 22000,
+      "sha256": "8e1e49aca68a15135f022bca47224d0d2f28f6ffff4be16138388799f677e9af"
+    },
+    {
+      "path": "capturas/InFAMOUS Second Son/5.webp",
+      "size": 27686,
+      "sha256": "4c5fdea49070305869727dc5b2681ee8462b7cf25843680ed7b9cf19b86eb7f1"
+    },
+    {
+      "path": "capturas/InFAMOUS Second Son/6.webp",
+      "size": 14938,
+      "sha256": "b0edaad60c834f58ab327e5b3d9e95670500de0e1b1ae3f5df592ac8bd8dc426"
     },
     {
       "path": "capturas/Invincible VS/1.webp",
@@ -16872,6 +16907,11 @@
       "sha256": "989f5b6086dcc3cb99d42e302ee49525ddf658a852365badc1136078a81e4eed"
     },
     {
+      "path": "sinopsis/InFAMOUS Second Son.txt",
+      "size": 500,
+      "sha256": "1e7ab3e0d4d67ad2448d83ae5efe319ee2793c523013c3b5e22d2e796e541c67"
+    },
+    {
       "path": "sinopsis/Invincible VS.txt",
       "size": 1067,
       "sha256": "ab21083eaad479a85150be857e1bb84d84c3b92625def49fdc677685ba5832e7"
@@ -19135,6 +19175,11 @@
       "path": "datos/Indiana Jones And The Great Circle.txt",
       "size": 213,
       "sha256": "d64c67f3e378b624d7f38331ae625a36b5a1b16b47891e6fd6a57a6f012ed0d6"
+    },
+    {
+      "path": "datos/InFAMOUS Second Son.txt",
+      "size": 192,
+      "sha256": "2141880a026dd80e38b8e965d46632423fb09912fa97a244ec8521ce6bae69b5"
     },
     {
       "path": "datos/Invincible VS.txt",

@@ -582,6 +582,11 @@
       "sha256": "e0695451d5f1e7390fc6f9eed73f525cf65feffd5bce883c33af1b94d40cabc9"
     },
     {
+      "path": "imagenes/DragonSword Awakening.webp",
+      "size": 73616,
+      "sha256": "720f9dbaca21a259962a17e20e24096b6e53154b506b5b5447b5c26edce5ebbe"
+    },
+    {
       "path": "imagenes/Dreadful River.webp",
       "size": 25902,
       "sha256": "562a7d8b6ed468c9f5db3a539dd1772aa3844212f917a454e9082ce8f1f67ca0"
@@ -872,6 +877,11 @@
       "sha256": "162e5a688d3df9739b49865c7e9fb9a79d1020f26c00114eaeb0f4bae0c46a7b"
     },
     {
+      "path": "imagenes/Goldilock One The Mists of Jakaira.webp",
+      "size": 24972,
+      "sha256": "b4f1385d9740ae983f7b349e6e5fb07925ec1d2bc1cc76c810d247a13e8ccfe6"
+    },
+    {
       "path": "imagenes/Gothic 1 Remake.webp",
       "size": 21472,
       "sha256": "abc5795a189e1ac949dcdf808a72d8e36b2bae7108f98ff7a6b957f432348366"
@@ -1090,6 +1100,11 @@
       "path": "imagenes/Knights of Honor II Sovereign.webp",
       "size": 51472,
       "sha256": "eda701514827a0d4603d86faf36c577a8e9a05aad12aa20e8adf1e69cd553794"
+    },
+    {
+      "path": "imagenes/Le Mans Ultimate.webp",
+      "size": 69354,
+      "sha256": "39b03aa33c98c74613bd23b846c165e3e69c4cf30b30f3ec31b0f9546e178dee"
     },
     {
       "path": "imagenes/Legend of Zelda Ocarina of Time.webp",
@@ -1852,6 +1867,11 @@
       "sha256": "7f8213e5b6e30c42642cb162f99b11bf55b70f4f2413beb5c546bb7b346e5100"
     },
     {
+      "path": "imagenes/Surviving Mars Relaunched.webp",
+      "size": 63634,
+      "sha256": "97905d38ed1ae2b6ac48ebdbaec6639c54dbe77862fb280af9963b466d813bb3"
+    },
+    {
       "path": "imagenes/Taboo Trial.webp",
       "size": 55588,
       "sha256": "9a39ce73dbd5d84f388067ec4a677e84233a9b858645a80743f6eb2407f2d880"
@@ -2150,6 +2170,11 @@
       "path": "imagenes/Wall World Strategy.webp",
       "size": 34480,
       "sha256": "e6dbaee2337c55caa7531dd5e0ce731953ce859fb33f2df4e362b184e4df95b1"
+    },
+    {
+      "path": "imagenes/Waltz and Jam.webp",
+      "size": 40616,
+      "sha256": "655267753c748808b25a9797235ef7bd3d33635786f5b8010bde787ca982d1a2"
     },
     {
       "path": "imagenes/Warhammer 40.000 Dawn of War IV.webp",
@@ -5772,6 +5797,36 @@
       "sha256": "f3e5d87efb1918d6d572976861dd8cee5146f5172516b2fac9d9132f59675cf6"
     },
     {
+      "path": "capturas/DragonSword Awakening/1.webp",
+      "size": 42210,
+      "sha256": "b544e60d65a058f08e714a13cb700002326edee34906f20f09ac4af9bb4f75ea"
+    },
+    {
+      "path": "capturas/DragonSword Awakening/2.webp",
+      "size": 16712,
+      "sha256": "63d5e6f79ba51e0a63a647ff6c63fed244b28a876ebdfe9fa783b765441ed94a"
+    },
+    {
+      "path": "capturas/DragonSword Awakening/3.webp",
+      "size": 26256,
+      "sha256": "5f87d4e1b651a1944f96a741c002a7cf8eb568510b43cf64c62ee4bd86a64f69"
+    },
+    {
+      "path": "capturas/DragonSword Awakening/4.webp",
+      "size": 31330,
+      "sha256": "2f6f832adbf1ea5757879374f2c8673afabfa2842cbd24600e5fc18935e75307"
+    },
+    {
+      "path": "capturas/DragonSword Awakening/5.webp",
+      "size": 31622,
+      "sha256": "39dcc7551502660bf24ade067792bfe2908826bdb6ce3b16d64492c0ef6b4730"
+    },
+    {
+      "path": "capturas/DragonSword Awakening/6.webp",
+      "size": 24280,
+      "sha256": "ae8a30f1bd8c43515e4656c031906174da5dc92fd2521c68c3b8da67ed72aa19"
+    },
+    {
       "path": "capturas/Dreadful River/1.webp",
       "size": 24214,
       "sha256": "9a1ce45f91e5c6be96120a69096b613ee96c09a441ae882a82a643992f94ef17"
@@ -7512,6 +7567,36 @@
       "sha256": "204194105b7083b19cba87bb56179ff62e7085f110ef63f2743b290c0b83a64e"
     },
     {
+      "path": "capturas/Goldilock One The Mists of Jakaira/1.webp",
+      "size": 11088,
+      "sha256": "c61b91085494df05ab39470260fd6f57b869ead59281c48328c95d691b9e9aef"
+    },
+    {
+      "path": "capturas/Goldilock One The Mists of Jakaira/2.webp",
+      "size": 35806,
+      "sha256": "a166010e7069e7612e36ff12da3db809ca4a45cb274f54cac381c3ce1f3665ca"
+    },
+    {
+      "path": "capturas/Goldilock One The Mists of Jakaira/3.webp",
+      "size": 15188,
+      "sha256": "b2e92d78332f0f3f5abcd369f02bc10d76d0f5d32d0221e0114c7e877002e8f8"
+    },
+    {
+      "path": "capturas/Goldilock One The Mists of Jakaira/4.webp",
+      "size": 14676,
+      "sha256": "eb586e547f21e5ea6e3023c64eb6b1d3534d5f0a17e0dff6a8951e2cce3a903b"
+    },
+    {
+      "path": "capturas/Goldilock One The Mists of Jakaira/5.webp",
+      "size": 22082,
+      "sha256": "0cf3c61b03016792502d0908c82cd228957462bef273023473eaa6738b6bef5e"
+    },
+    {
+      "path": "capturas/Goldilock One The Mists of Jakaira/6.webp",
+      "size": 22142,
+      "sha256": "a03993804e50d2b874ec475a6c953c0e390e9f36af476e6449b4f75d07cb0880"
+    },
+    {
       "path": "capturas/Gothic 1 Remake/1.webp",
       "size": 34648,
       "sha256": "94dd6e8451821383fe22423f6212f6aa8040cce0aeb3f86b5a20b70e4bc24fbe"
@@ -8850,6 +8935,36 @@
       "path": "capturas/Knights of Honor II Sovereign/6.webp",
       "size": 40414,
       "sha256": "aec66fae0540dc8528f31cfca8d852f62756a6702ade2dffba4fae8052b01870"
+    },
+    {
+      "path": "capturas/Le Mans Ultimate/1.webp",
+      "size": 21440,
+      "sha256": "d643162381f93dc011b37dae2211b5e1df85b016c02635b1dcf25232f56908f1"
+    },
+    {
+      "path": "capturas/Le Mans Ultimate/2.webp",
+      "size": 25846,
+      "sha256": "cd5a3bd1e11ca85a1629040fda5f28e727d210a1491c0c8442f9fb8a56074bb4"
+    },
+    {
+      "path": "capturas/Le Mans Ultimate/3.webp",
+      "size": 36742,
+      "sha256": "6afe9bb33de83d8ea737d1b77732f25df9f083e6e258ca270aabb8e0e01b60b2"
+    },
+    {
+      "path": "capturas/Le Mans Ultimate/4.webp",
+      "size": 25362,
+      "sha256": "d0a3d8cd4004a573175c712d743df27633428f24b931356accea91e017807d8f"
+    },
+    {
+      "path": "capturas/Le Mans Ultimate/5.webp",
+      "size": 16306,
+      "sha256": "3ab38261555a78f68bed6d25b91d48222e86218cf22f6561991e29b70e2b0268"
+    },
+    {
+      "path": "capturas/Le Mans Ultimate/6.webp",
+      "size": 20740,
+      "sha256": "ae678d51f04f2bf52832caf60e21336dd7ad11d2fb1ea697ebad3fd2925f529c"
     },
     {
       "path": "capturas/Legend of Zelda Ocarina of Time/1.webp",
@@ -13397,6 +13512,36 @@
       "sha256": "45f7fd427e07e2e77c2eda4c16b8749e6742fad26462ac4943acd3df764d8360"
     },
     {
+      "path": "capturas/Surviving Mars Relaunched/1.webp",
+      "size": 27892,
+      "sha256": "e0028527b750d950cd49c6c1737f48ff0e154694db0d4c9fe84190e2e256349c"
+    },
+    {
+      "path": "capturas/Surviving Mars Relaunched/2.webp",
+      "size": 28888,
+      "sha256": "eb9a32ddd9adb68191f461edf383a51d36ce409b058c256eb4b0795c2276615d"
+    },
+    {
+      "path": "capturas/Surviving Mars Relaunched/3.webp",
+      "size": 16444,
+      "sha256": "3b0c810cb7a29263a8bc3d82866be6137b755d193f19cb86d3ee3e1efffc1681"
+    },
+    {
+      "path": "capturas/Surviving Mars Relaunched/4.webp",
+      "size": 30870,
+      "sha256": "f10d5a8ae1af2d13a5f80f531d0570250b28ba763f1a53d7925edd34f52d8abc"
+    },
+    {
+      "path": "capturas/Surviving Mars Relaunched/5.webp",
+      "size": 19324,
+      "sha256": "0b15992fd06546b27e65c0efdea08847fba332219ea9c490ec4383e51a1696b6"
+    },
+    {
+      "path": "capturas/Surviving Mars Relaunched/6.webp",
+      "size": 20340,
+      "sha256": "afc4044cf4b5669aa5266975452179ad25e6ebd295b298859a46770f00c25236"
+    },
+    {
       "path": "capturas/Taboo Trial/1.webp",
       "size": 26066,
       "sha256": "dfc2281123f288f344c35d4e76a8671c070f68797488d6cd686362e681e6e0a6"
@@ -15202,6 +15347,36 @@
       "sha256": "f6d6a93112cb67acb1fbad2c78f2c696e76598df9a62e2fc69b50ae318d51fd0"
     },
     {
+      "path": "capturas/Waltz and Jam/1.webp",
+      "size": 5756,
+      "sha256": "a58122a139d5653758c487c65ca234442caf04c7a5945d05bae5ee2a33a41380"
+    },
+    {
+      "path": "capturas/Waltz and Jam/2.webp",
+      "size": 31918,
+      "sha256": "6340b33e20972b192f0375b28da1aaa496b9db1cce5e2d2f57f94e3b9505c470"
+    },
+    {
+      "path": "capturas/Waltz and Jam/3.webp",
+      "size": 9096,
+      "sha256": "855926fd132adf9874f11f38288ac852676d9058483de3f9a033007e4a3e5d1f"
+    },
+    {
+      "path": "capturas/Waltz and Jam/4.webp",
+      "size": 12114,
+      "sha256": "e16c64f6485f3086e4429d1e1ec4c967fa14801722c859342494435623b028f9"
+    },
+    {
+      "path": "capturas/Waltz and Jam/5.webp",
+      "size": 15664,
+      "sha256": "32e0d3927ad087f2043de38eaceef2514479830ae3f2f4dfd486572365d3c8bf"
+    },
+    {
+      "path": "capturas/Waltz and Jam/6.webp",
+      "size": 6870,
+      "sha256": "3a2157cb7b6f8ddd4bdc70397239882a603617e4a14f310482da17f5064433d7"
+    },
+    {
       "path": "capturas/Warhammer 40.000 Dawn of War IV/1.webp",
       "size": 24782,
       "sha256": "086c974a5731bcf235d21fe43a0bddea6c7b3c3c98f324fe5ad1e95caafad21d"
@@ -16442,6 +16617,11 @@
       "sha256": "808cbc56f74d839e82bbd20904dfe8957899f4d7664d389a34dd532e99a5dd03"
     },
     {
+      "path": "sinopsis/DragonSword Awakening.txt",
+      "size": 560,
+      "sha256": "854630a76fe04e22a35425d3a17f5430c271b0244b4557db5334e7553279a0c9"
+    },
+    {
       "path": "sinopsis/Dreadful River.txt",
       "size": 769,
       "sha256": "e26f50c4b7fa1eef5e6038aab385b48f6ad2b0d23a3b959582be9519c84ae00b"
@@ -16732,6 +16912,11 @@
       "sha256": "f77814bc1b72aee05af53fce10f22e1c208a13e440df8d97aedf194345e3ebe0"
     },
     {
+      "path": "sinopsis/Goldilock One The Mists of Jakaira.txt",
+      "size": 1338,
+      "sha256": "6bfc5e551ea9e555331a9c9477afcc543524f40181041304a8f6c7a173d38936"
+    },
+    {
       "path": "sinopsis/Gothic 1 Remake.txt",
       "size": 765,
       "sha256": "0f12f3c8a14067e1126424fe03922e92613dd4343b64633a58ea7966bcf07d9b"
@@ -16950,6 +17135,11 @@
       "path": "sinopsis/Knights of Honor II Sovereign.txt",
       "size": 697,
       "sha256": "82a47fe9e3b1fc860dcfc40da7053d078bfb83b6a966ad189f28cb5117cb6bf4"
+    },
+    {
+      "path": "sinopsis/Le Mans Ultimate.txt",
+      "size": 1974,
+      "sha256": "1c300ee68b50b4e6f7ca17e87269fe10b2185d67522fdc1886a186fc340a3443"
     },
     {
       "path": "sinopsis/Legend of Zelda Ocarina of Time.txt",
@@ -17712,6 +17902,11 @@
       "sha256": "6811f93554fd1daad23797424993cc8734966217a7c6329b1ecb30c90f3de0a5"
     },
     {
+      "path": "sinopsis/Surviving Mars Relaunched.txt",
+      "size": 1319,
+      "sha256": "bfa15d244e5b0ddadf93da801fabe19153056ea48afd0c2ec47bc554b750b7f3"
+    },
+    {
       "path": "sinopsis/Taboo Trial.txt",
       "size": 385,
       "sha256": "e8f626b80b064bd8913a3033620577eab82eb048902d88534a36c31d287e7ab7"
@@ -18010,6 +18205,11 @@
       "path": "sinopsis/Wall World Strategy.txt",
       "size": 919,
       "sha256": "bb5d927edf5824949073143af1b7a86a72a519e44e5bc17be46d7a9b5a4a27be"
+    },
+    {
+      "path": "sinopsis/Waltz and Jam.txt",
+      "size": 964,
+      "sha256": "a280ab10179fd32c91fd3eb2363af29d83a0a72322e4ce4c6447ac2739a1bed4"
     },
     {
       "path": "sinopsis/Warhammer 40.000 Dawn of War IV.txt",
@@ -18712,6 +18912,11 @@
       "sha256": "c9d04a42ac81a353a026fdf48d8a8c8f1a8b75cdfa92b459bf90382f2490b2a0"
     },
     {
+      "path": "datos/DragonSword Awakening.txt",
+      "size": 245,
+      "sha256": "5c79945d580110d3f0ae444cce3f799a1405c36469c0eabcd85b4c8b143be66e"
+    },
+    {
       "path": "datos/Dreadful River.txt",
       "size": 207,
       "sha256": "7072690446b6d4d0e08fe84a774e78c2369e54ccbf5ed382707200326d0041e3"
@@ -19002,6 +19207,11 @@
       "sha256": "82f893d15efadb2a02a982887e94f34c99a508de6328ac283cbbe7854e9d8445"
     },
     {
+      "path": "datos/Goldilock One The Mists of Jakaira.txt",
+      "size": 227,
+      "sha256": "465c310ea282638baa46001d85056ea46e828708ff1bad70edaa8c1122d03cf3"
+    },
+    {
       "path": "datos/Gothic 1 Remake.txt",
       "size": 190,
       "sha256": "3ef9e409580bd3ad9361232339f9d88f9ba673c79fc552f6e84327cfc48aa2b4"
@@ -19220,6 +19430,11 @@
       "path": "datos/Knights of Honor II Sovereign.txt",
       "size": 194,
       "sha256": "fb8e0fa8da37444f1602cf40008b81be2e293deef4303733a9f5bd49a343eee6"
+    },
+    {
+      "path": "datos/Le Mans Ultimate.txt",
+      "size": 260,
+      "sha256": "2de1cbdfd1a8e1d43d0dd93eb7c56615ad7cc28ca7f0dae4970ed89f91c40f5f"
     },
     {
       "path": "datos/Legend of Zelda Ocarina of Time.txt",
@@ -19982,6 +20197,11 @@
       "sha256": "21c227c58150138a3eca43e33b5725d0364e2d36fc31159edbcd29dbe44194d4"
     },
     {
+      "path": "datos/Surviving Mars Relaunched.txt",
+      "size": 206,
+      "sha256": "c8eca573e87b98a3437d8e496fa03bb4442cf7a0f888cea4207c2e8ee613560d"
+    },
+    {
       "path": "datos/Taboo Trial.txt",
       "size": 186,
       "sha256": "e7df8dc6ea004776d33b415a873e52b9e41d6aa9b1375d50eaf7afa769336eca"
@@ -20280,6 +20500,11 @@
       "path": "datos/Wall World Strategy.txt",
       "size": 191,
       "sha256": "a058d05fd07a2c11feda25bb22e2cca1af2802ea46b7ee166d55884477df985c"
+    },
+    {
+      "path": "datos/Waltz and Jam.txt",
+      "size": 213,
+      "sha256": "e223b139347406ad5622f14c4840ccf2a1ad396a9bf6d9e712d46a35980d1e61"
     },
     {
       "path": "datos/Warhammer 40.000 Dawn of War IV.txt",

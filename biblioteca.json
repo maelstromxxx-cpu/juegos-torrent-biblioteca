@@ -62,6 +62,11 @@
       "sha256": "826e4677eaaa0c27900d8200004d0581de5680e65356a8da8e3b671c5df3dddd"
     },
     {
+      "path": "imagenes/Aliens Dark Descent.webp",
+      "size": 42326,
+      "sha256": "6e319d55762aef971576799acceff9d19eec2dd7cd7df0248f4f154b19f4c9d8"
+    },
+    {
       "path": "imagenes/Angry Birds Ultimate Collection.webp",
       "size": 55706,
       "sha256": "9e275b5cb811d0539c7fde787b6f535ed36eaf4d66a4752f60a9bda3a6964f0f"
@@ -365,6 +370,11 @@
       "path": "imagenes/Chained Together.webp",
       "size": 50964,
       "sha256": "d6b9378027f443541afc2c3c95d718c44f9a4868bbd4182a78d2866f0cc8c681"
+    },
+    {
+      "path": "imagenes/Chernobylite.webp",
+      "size": 28840,
+      "sha256": "42e5b20c883dba27e5fa5245442afdc772a8f305524fe8b4b0a78f91a93f5b56"
     },
     {
       "path": "imagenes/Cities Skylines II.webp",
@@ -1082,6 +1092,11 @@
       "sha256": "8bf81212a319a9a1cfb9aaf9afccbd0ca60949a4e196329c0fb06f7a9028d745"
     },
     {
+      "path": "imagenes/Jusant.webp",
+      "size": 39096,
+      "sha256": "f527deb4fb518d888658a8c154843db8d60e9a0cc39f7880fb68b56ba27bb6a0"
+    },
+    {
       "path": "imagenes/Keep Driving.webp",
       "size": 75852,
       "sha256": "cfb1bd5c41f321072550580861a36f0d80bd0f71222ae80b8b900a103e25c7ef"
@@ -1105,6 +1120,11 @@
       "path": "imagenes/Knights of Honor II Sovereign.webp",
       "size": 51472,
       "sha256": "eda701514827a0d4603d86faf36c577a8e9a05aad12aa20e8adf1e69cd553794"
+    },
+    {
+      "path": "imagenes/Kunitsu-Gami Path of the Goddess.webp",
+      "size": 195472,
+      "sha256": "357f1c2c1848602aaf8b937b23aca9ace7241eee2f9ce12c09ff47715eef7e4d"
     },
     {
       "path": "imagenes/Le Mans Ultimate.webp",
@@ -1205,6 +1225,11 @@
       "path": "imagenes/Mario Kart World.webp",
       "size": 52312,
       "sha256": "a007d377eebba3702293d0a0f576fe4dc371aa238638b248f4e283fc1ad55964"
+    },
+    {
+      "path": "imagenes/Martha Is Dead.webp",
+      "size": 16966,
+      "sha256": "4f3c3c85671112e23fa28dfd9d61e53c51528b20038689eb055d682bb152960f"
     },
     {
       "path": "imagenes/Marvels Spider-Man 2 Digital Deluxe Edition.webp",
@@ -1380,6 +1405,11 @@
       "path": "imagenes/NieR Automata Game of the YoRHa Edition.webp",
       "size": 51260,
       "sha256": "776cc397d0d9dc9a31e52440dd5bda5321eaabbc9c97ec75b7442c2ccdf26634"
+    },
+    {
+      "path": "imagenes/Nine Sols.webp",
+      "size": 51492,
+      "sha256": "d7d24a44df1668381c4782f598b03e6ac4213b83840ed797353ee6e3d8dd0eb4"
     },
     {
       "path": "imagenes/Nocturnal 2.webp",
@@ -1667,6 +1697,11 @@
       "sha256": "8ba34eb345c18827ed8835cfa2f958d99642912e2b0f5905b2a70afa207eb686"
     },
     {
+      "path": "imagenes/Sable.webp",
+      "size": 40000,
+      "sha256": "df91ee74657594e2e8e67b03fb6f4d878b82f6826264fbcc1fa395fa6804fa67"
+    },
+    {
       "path": "imagenes/Save Amani.webp",
       "size": 15306,
       "sha256": "f1f24aea26d8982c69f41a18c8d63cdabdced44b05aa9748e57eabbc61147202"
@@ -1685,6 +1720,11 @@
       "path": "imagenes/Sexnatural MILFs Must Be Filled.webp",
       "size": 31190,
       "sha256": "3d798d08bbadf66b8ee1a1a0986405d6d51b07558888b237a1dde9bd85774f6a"
+    },
+    {
+      "path": "imagenes/Shadows of Doubt.webp",
+      "size": 102936,
+      "sha256": "4d7013fcc64ad8c0d8d7115ca1f5529865b0e9dc1d2e808e2ae2ec2b51dc89e2"
     },
     {
       "path": "imagenes/Shady Part of Me.webp",
@@ -2675,6 +2715,36 @@
       "path": "capturas/Alan Wake Remastered/6.webp",
       "size": 6918,
       "sha256": "f8ca81169ed8aec41c5470c80a0f6795e0b7e191faa108a0a111a7779018750f"
+    },
+    {
+      "path": "capturas/Aliens Dark Descent/1.webp",
+      "size": 25754,
+      "sha256": "da782e58faa7920a294d04e16e7875f07e91060e8a3f968362a8117bcb59b7d0"
+    },
+    {
+      "path": "capturas/Aliens Dark Descent/2.webp",
+      "size": 14910,
+      "sha256": "eef4ce157d4bfc647ea65bd39d97068152e70d801a21b0721d57ef70de017c03"
+    },
+    {
+      "path": "capturas/Aliens Dark Descent/3.webp",
+      "size": 14984,
+      "sha256": "25f5ac8c5f5e2c20fbc60c57c7b1ea9c5c8f1cb85a9351f47d847fda848cfc69"
+    },
+    {
+      "path": "capturas/Aliens Dark Descent/4.webp",
+      "size": 17700,
+      "sha256": "d8c223a0f149057a240d22145e6d6409b1368b5cf69c838dc2079a60c3b8bc91"
+    },
+    {
+      "path": "capturas/Aliens Dark Descent/5.webp",
+      "size": 15686,
+      "sha256": "28c3dc32a6bd4395b3d72077006f886154238e7c5dd55e9247a80300eb129ebb"
+    },
+    {
+      "path": "capturas/Aliens Dark Descent/6.webp",
+      "size": 20262,
+      "sha256": "73e5f060b7dbc77caab868be2b945376699cdcd81a15ad260d67cf6e4032bf17"
     },
     {
       "path": "capturas/Angry Birds Ultimate Collection/1.webp",
@@ -4520,6 +4590,36 @@
       "path": "capturas/Chained Together/6.webp",
       "size": 14484,
       "sha256": "4015b7a54fcdad948ec2604b256235a89c347b1d63dcb5d7814d0b1193ae335b"
+    },
+    {
+      "path": "capturas/Chernobylite/1.webp",
+      "size": 41168,
+      "sha256": "1579d04ee85afa8d68378e6240380cbf9d1210557d85095b47d12936766125f6"
+    },
+    {
+      "path": "capturas/Chernobylite/2.webp",
+      "size": 21222,
+      "sha256": "0e0a8bc2b39e04d2c2c108bf465842cccde355107790b3184a8582840f9a6139"
+    },
+    {
+      "path": "capturas/Chernobylite/3.webp",
+      "size": 26478,
+      "sha256": "a7122b4c38a5681240fff00561d752eddbb745c475770605fe198c9b3c3a67cc"
+    },
+    {
+      "path": "capturas/Chernobylite/4.webp",
+      "size": 15760,
+      "sha256": "f5efe1deeb8672487a51bf76de443df196cc343110a6ae58ae88c9f7c245acc2"
+    },
+    {
+      "path": "capturas/Chernobylite/5.webp",
+      "size": 32548,
+      "sha256": "8e439a4c3ed59678b4fcb6c82d1fd71b8b202fd22dd7a26dae8a44eae483ea59"
+    },
+    {
+      "path": "capturas/Chernobylite/6.webp",
+      "size": 16894,
+      "sha256": "d188dda90d157cff9c6df5b5ccceb28390075eed698c10b85ee7ba36a6125c3c"
     },
     {
       "path": "capturas/Cities Skylines/1.webp",
@@ -8852,6 +8952,36 @@
       "sha256": "fd819c3a92c0424e8c8e6bdc180b7c2adbb994ae782acd827b0a12b9cbd09b2f"
     },
     {
+      "path": "capturas/Jusant/1.webp",
+      "size": 16862,
+      "sha256": "f6c4f46a50348db68d6e9d4e4c4936f0824bcfaf9200fdf5d8d5e29780fc167d"
+    },
+    {
+      "path": "capturas/Jusant/2.webp",
+      "size": 11260,
+      "sha256": "88378085b7b783d7c1055b5b02cfd5fcee9cc5bfde6c7d06734a7e2348b34937"
+    },
+    {
+      "path": "capturas/Jusant/3.webp",
+      "size": 12252,
+      "sha256": "961d13fc1bc2f96268bd5ec4859f758fefda60c5965a73434557cb5bfca90e87"
+    },
+    {
+      "path": "capturas/Jusant/4.webp",
+      "size": 7612,
+      "sha256": "0ac64a4dcd96f3cf6ffdbf9abf70cca33ca637c75c38a32ca68a7deef604d37b"
+    },
+    {
+      "path": "capturas/Jusant/5.webp",
+      "size": 12828,
+      "sha256": "66783ab7253bb7c5eb07641c34c78966c57389309022dbf38d692d96b9686cc0"
+    },
+    {
+      "path": "capturas/Jusant/6.webp",
+      "size": 37448,
+      "sha256": "d3132270159235b05055aee4fd3841e1bbf9fc40631e3127977fea2158fe28e7"
+    },
+    {
       "path": "capturas/Keep Driving/1.webp",
       "size": 17940,
       "sha256": "791cc421934aa6e0c5e744a57fb2a3a662b1b67c9f99d1dcd461e7a3dfd4b2dd"
@@ -9000,6 +9130,36 @@
       "path": "capturas/Knights of Honor II Sovereign/6.webp",
       "size": 40414,
       "sha256": "aec66fae0540dc8528f31cfca8d852f62756a6702ade2dffba4fae8052b01870"
+    },
+    {
+      "path": "capturas/Kunitsu-Gami Path of the Goddess/1.webp",
+      "size": 17972,
+      "sha256": "067d3171adeed21dff324700caa82cc3155371dad77849be2a5a9df859425530"
+    },
+    {
+      "path": "capturas/Kunitsu-Gami Path of the Goddess/2.webp",
+      "size": 45098,
+      "sha256": "de5e1334e7c326987cd71ab7b379c41f966f62ad423e2d56446bb33dce59f01a"
+    },
+    {
+      "path": "capturas/Kunitsu-Gami Path of the Goddess/3.webp",
+      "size": 38032,
+      "sha256": "3c59ae2b713a1cc12bb9a25e701d97160f1b474468062a1456125ccc3eab3a75"
+    },
+    {
+      "path": "capturas/Kunitsu-Gami Path of the Goddess/4.webp",
+      "size": 39964,
+      "sha256": "838afda8b84db4963dd0cf5a6b55476c375b1ff2db81aad6e88e60222be1c69d"
+    },
+    {
+      "path": "capturas/Kunitsu-Gami Path of the Goddess/5.webp",
+      "size": 21392,
+      "sha256": "a28d6769f560fdd88ac750b237a279f5a1085ab1493ed1d307db41d532814f7b"
+    },
+    {
+      "path": "capturas/Kunitsu-Gami Path of the Goddess/6.webp",
+      "size": 22066,
+      "sha256": "b0333c50d7a4cbae164d6aaa8ab5c2f4524829de86403c93aa669e8938b634a6"
     },
     {
       "path": "capturas/Le Mans Ultimate/1.webp",
@@ -9605,6 +9765,36 @@
       "path": "capturas/Mario Kart World/6.webp",
       "size": 30950,
       "sha256": "6d0385035eee3265638a14f84bd2af2b50b31baac7f29ff7aeeb953b58b33b1b"
+    },
+    {
+      "path": "capturas/Martha Is Dead/1.webp",
+      "size": 12970,
+      "sha256": "30f8cef201a21c37ecf1fc56a37e134969050789bae7f124093375acdfb0b701"
+    },
+    {
+      "path": "capturas/Martha Is Dead/2.webp",
+      "size": 10802,
+      "sha256": "146a20ecd8408ba560c55002348b4e002ce161b980e29d5ba49dc5c60bd01591"
+    },
+    {
+      "path": "capturas/Martha Is Dead/3.webp",
+      "size": 6014,
+      "sha256": "010cb25aba7570277ecd018ec2d013aee993e87cce6612a8bc3ef629f0ba7ab9"
+    },
+    {
+      "path": "capturas/Martha Is Dead/4.webp",
+      "size": 20960,
+      "sha256": "756e56341b27af1e697d369676b36f87861b7de63e6c841f3fd5cf53055cc7ef"
+    },
+    {
+      "path": "capturas/Martha Is Dead/5.webp",
+      "size": 7408,
+      "sha256": "d578169ab54f5c2f90d82f9741ac442b1b12d55b7044a45fc1b519a14ccc8e8d"
+    },
+    {
+      "path": "capturas/Martha Is Dead/6.webp",
+      "size": 44174,
+      "sha256": "1eceba93a72f67947afab1857b1ff27f2ae28098df5891b0d70c41141c8869e8"
     },
     {
       "path": "capturas/Marvels Spider-Man 2 Digital Deluxe Edition/1.webp",
@@ -10635,6 +10825,36 @@
       "path": "capturas/NieR Automata Game of the YoRHa Edition/7.webp",
       "size": 33294,
       "sha256": "1e2d5a5c9b231f159cbec640e7dbfa267a095c33bf9c657595ae5ccaee8d71ca"
+    },
+    {
+      "path": "capturas/Nine Sols/1.webp",
+      "size": 16086,
+      "sha256": "052b1b73cd9579a7392ca22d9965aec3fbf8a5ae8ae59b54c4b9664844703eaf"
+    },
+    {
+      "path": "capturas/Nine Sols/2.webp",
+      "size": 11366,
+      "sha256": "ce7f902af7e7a2ebd2eba6cb33389978849d695b448029ee69b5f65655bd0806"
+    },
+    {
+      "path": "capturas/Nine Sols/3.webp",
+      "size": 14704,
+      "sha256": "5dc1a3b8fcf1735e995c0fbf4dbd74178fa2785f946c58b8629dd28281828b62"
+    },
+    {
+      "path": "capturas/Nine Sols/4.webp",
+      "size": 12944,
+      "sha256": "e6e837bd197b1571e694c87fffb7bdc8444da45cf3c47fe97c18a5d0b5398361"
+    },
+    {
+      "path": "capturas/Nine Sols/5.webp",
+      "size": 8026,
+      "sha256": "54a30ee9eeee0a88d97ee10e0688d4c6054c5e1f036252b732a17f3710884df3"
+    },
+    {
+      "path": "capturas/Nine Sols/6.webp",
+      "size": 20566,
+      "sha256": "c9337c0001499b024bd394d691e6baeedf488f25060a96dbd1775f920c28fea4"
     },
     {
       "path": "capturas/Nocturnal 2/1.webp",
@@ -12327,6 +12547,36 @@
       "sha256": "77a1a82cb433a59f3095480c4de5fdc97dde442797003143a7aebdc03a60fb5c"
     },
     {
+      "path": "capturas/Sable/1.webp",
+      "size": 27526,
+      "sha256": "5e83b3765c482ae3390c38938026d92420263970a43c8628c1b638c6947bc98a"
+    },
+    {
+      "path": "capturas/Sable/2.webp",
+      "size": 9506,
+      "sha256": "ff77438bb4e0b19c48f19ed9d26c6cf83f29233a1c91fbd743b138fed1caa0e4"
+    },
+    {
+      "path": "capturas/Sable/3.webp",
+      "size": 10044,
+      "sha256": "a6040d715226ca89dc61667e81424168dc1db2b324501ab80ce0911dd2e3cf9a"
+    },
+    {
+      "path": "capturas/Sable/4.webp",
+      "size": 15612,
+      "sha256": "8088c79e500c2d9fbef7fb9ca0c30e97efe497f8a41321beea34c5e959d02814"
+    },
+    {
+      "path": "capturas/Sable/5.webp",
+      "size": 19270,
+      "sha256": "20bb9d883c133756ce1959af2b34938c5df932e5b187e4cac9b88ae987d4e0a5"
+    },
+    {
+      "path": "capturas/Sable/6.webp",
+      "size": 8022,
+      "sha256": "0c4ea623a02f084715ba1bdab108844c32dd15c2888ae3715ff387c607639e70"
+    },
+    {
       "path": "capturas/Save Amani/1.webp",
       "size": 9674,
       "sha256": "35621eea3b7098031e8c22f5a83bb34670dc6117e43e1f3a9da4ed95476e9268"
@@ -12445,6 +12695,36 @@
       "path": "capturas/Sexnatural MILFs Must Be Filled/6.webp",
       "size": 15834,
       "sha256": "16f5045a07f6de8154e08ed6b6a9c271ebf5cd2a190c5e3888b9fdb7cbd488a8"
+    },
+    {
+      "path": "capturas/Shadows of Doubt/1.webp",
+      "size": 35390,
+      "sha256": "51cf8005daf0b0fea9aeff235728c7c91ba1c8923ea4bfe330d849b3076c5c7f"
+    },
+    {
+      "path": "capturas/Shadows of Doubt/2.webp",
+      "size": 19512,
+      "sha256": "af2e29da878b913c441a811435947e7341735a6e3ea8aa122c5a30ef7cbd1763"
+    },
+    {
+      "path": "capturas/Shadows of Doubt/3.webp",
+      "size": 24964,
+      "sha256": "5df188ed9e6a8bbe2961a265716a82998377ec31411c1bb68198bf004ccd6636"
+    },
+    {
+      "path": "capturas/Shadows of Doubt/4.webp",
+      "size": 30318,
+      "sha256": "257963008856a1b4e057d987e1073b2bb04058a41d330fe57184ba3ac995ea0c"
+    },
+    {
+      "path": "capturas/Shadows of Doubt/5.webp",
+      "size": 28050,
+      "sha256": "38d34145154c11edef963cad8dcceb9226b283e1985ae7eaf90cf6b068348a9e"
+    },
+    {
+      "path": "capturas/Shadows of Doubt/6.webp",
+      "size": 22800,
+      "sha256": "51da0ea57d87e31f07ce192696e3a597749f86aa818f8c233b08e4073c3befd6"
     },
     {
       "path": "capturas/Shady Part of Me/1.webp",
@@ -16332,6 +16612,11 @@
       "sha256": "625fa492cfb87d7c134c163f4a9a901123e3fb05e131cda4c893c22e9db3cac1"
     },
     {
+      "path": "sinopsis/Aliens Dark Descent.txt",
+      "size": 804,
+      "sha256": "93a0545c1f50fe131dddef9b3df27fc6460bd47b6fd5011f73150e5ff303f876"
+    },
+    {
       "path": "sinopsis/Angry Birds Ultimate Collection.txt",
       "size": 395,
       "sha256": "0349560042fb515c0f17477245c6e5d6dc159619b3948d3a77fbf19c4cd73277"
@@ -16640,6 +16925,11 @@
       "path": "sinopsis/Chained Together.txt",
       "size": 451,
       "sha256": "4aff0f6e9fd0fcf37446ba6538d7802bd97e9f2f7913fafb1389eddef08910a3"
+    },
+    {
+      "path": "sinopsis/Chernobylite.txt",
+      "size": 701,
+      "sha256": "72e0f382ae8e9f985f815ec5ce8cf95b85f726f8c5a1a013e2f2cff21224eb37"
     },
     {
       "path": "sinopsis/Cities Skylines II.txt",
@@ -17357,6 +17647,11 @@
       "sha256": "86d9c88ad95138b7ef38ef254a510984698af964bec0ccd319be5263c7e81dec"
     },
     {
+      "path": "sinopsis/Jusant.txt",
+      "size": 1218,
+      "sha256": "fb0d2e9113ad978bd0187d2f09d7aa7edb5d2d5bab572dd32e69236b86d95c15"
+    },
+    {
       "path": "sinopsis/Keep Driving.txt",
       "size": 609,
       "sha256": "86c4e9221ce9014a76d5a571290b95dd6526866c62b706bb9676f30632264673"
@@ -17380,6 +17675,11 @@
       "path": "sinopsis/Knights of Honor II Sovereign.txt",
       "size": 697,
       "sha256": "82a47fe9e3b1fc860dcfc40da7053d078bfb83b6a966ad189f28cb5117cb6bf4"
+    },
+    {
+      "path": "sinopsis/Kunitsu-Gami Path of the Goddess.txt",
+      "size": 1388,
+      "sha256": "ce847bab5397187ed79fc0b19c045d69f61f0e51df35c769a5d0d7bb21296219"
     },
     {
       "path": "sinopsis/Le Mans Ultimate.txt",
@@ -17480,6 +17780,11 @@
       "path": "sinopsis/Mario Kart World.txt",
       "size": 468,
       "sha256": "07edc4e5a92aecbefa99d4c5f9c97a33b2265163f28bb0418133cdbcf8696de6"
+    },
+    {
+      "path": "sinopsis/Martha Is Dead.txt",
+      "size": 652,
+      "sha256": "3179d49e1ab83ba2ca02b52f448fe32b05ff102d7583984430eaaba472e95edb"
     },
     {
       "path": "sinopsis/Marvels Spider-Man 2 Digital Deluxe Edition.txt",
@@ -17655,6 +17960,11 @@
       "path": "sinopsis/NieR Automata Game of the YoRHa Edition.txt",
       "size": 1058,
       "sha256": "65a7292b7abcaa585049d6089f5004518e36bfb44d090c96cebd764c79f510ad"
+    },
+    {
+      "path": "sinopsis/Nine Sols.txt",
+      "size": 1446,
+      "sha256": "dffd1db5450d39d0f26d71d4f911581db154b6a41e5383c4293d7ad4ded77fb8"
     },
     {
       "path": "sinopsis/Nocturnal 2.txt",
@@ -17942,6 +18252,11 @@
       "sha256": "5391ae654a7d842f9fd5e16dfd1e8e710d85474b2fa2e44c5e2dfc2a5a0014dd"
     },
     {
+      "path": "sinopsis/Sable.txt",
+      "size": 716,
+      "sha256": "3ce53ece52146129180867afe6226fbdeff889dc1c2b9c7933234bff3e45f9bc"
+    },
+    {
       "path": "sinopsis/Save Amani.txt",
       "size": 762,
       "sha256": "78814284926513e0fe2c2df93dcb14e97f53fb1195d70a334d87253411f92d29"
@@ -17960,6 +18275,11 @@
       "path": "sinopsis/Sexnatural MILFs Must Be Filled.txt",
       "size": 1896,
       "sha256": "f3ed473848931bd796acb0e6c6b286581f7806dd9146af7224a8498662eecfe4"
+    },
+    {
+      "path": "sinopsis/Shadows of Doubt.txt",
+      "size": 784,
+      "sha256": "ed95704553cc9e6ad513b767da7c0a4cdf3c69a55f7bc5821d28119616184d78"
     },
     {
       "path": "sinopsis/Shady Part of Me.txt",
@@ -18657,6 +18977,11 @@
       "sha256": "a3bf5c1dea363e3572a1ad5581de51dd69e093d353e6e580d8240adbc64dfe1e"
     },
     {
+      "path": "datos/Aliens Dark Descent.txt",
+      "size": 205,
+      "sha256": "1590cad13e8a9468de48eb603cd5b091478efa87ba24802ba0e08ba7eecad49b"
+    },
+    {
       "path": "datos/Angry Birds Ultimate Collection.txt",
       "size": 187,
       "sha256": "5ffee417d59653d7e5d1ee35f6fea2fa1ff0304115dfc8eac6fb4410089b876d"
@@ -18970,6 +19295,11 @@
       "path": "datos/Chained Together.txt",
       "size": 207,
       "sha256": "1fe4e00e7e6d18b0390827b4fd4090469dde8748c44e282944e05f90d061690e"
+    },
+    {
+      "path": "datos/Chernobylite.txt",
+      "size": 270,
+      "sha256": "7ce6b3415934d0f667daf20b948718a23b4d3e9119f0584cd7414e0009d966f3"
     },
     {
       "path": "datos/Cities Skylines II.txt",
@@ -19687,6 +20017,11 @@
       "sha256": "85d1f662196f777ee938e5060d745aeab1fc608867d4ed14d2da17e110068dda"
     },
     {
+      "path": "datos/Jusant.txt",
+      "size": 214,
+      "sha256": "534e76fca9f77b129555a7b053a32ee9dedec7c0fa090714549baafaca36ba71"
+    },
+    {
       "path": "datos/Keep Driving.txt",
       "size": 208,
       "sha256": "7f6b7a11c8f4b4114f7d6ba68929d5c5e20682016deecf3b7551b7440134ef00"
@@ -19710,6 +20045,11 @@
       "path": "datos/Knights of Honor II Sovereign.txt",
       "size": 194,
       "sha256": "fb8e0fa8da37444f1602cf40008b81be2e293deef4303733a9f5bd49a343eee6"
+    },
+    {
+      "path": "datos/Kunitsu-Gami Path of the Goddess.txt",
+      "size": 215,
+      "sha256": "7b3d622600098201dbb953e71e6439956783521d66cc703f422f84036883a314"
     },
     {
       "path": "datos/Le Mans Ultimate.txt",
@@ -19810,6 +20150,11 @@
       "path": "datos/Mario Kart World.txt",
       "size": 258,
       "sha256": "ee8c9777055260012eecc9beb16336ec6456c27e0ff03289c864ff42634b9dc7"
+    },
+    {
+      "path": "datos/Martha Is Dead.txt",
+      "size": 216,
+      "sha256": "0ebe046af75363e6d951b95c94a05c99e8ee5ffb704298dc6d3d55648ca7c8ee"
     },
     {
       "path": "datos/Marvels Spider-Man 2 Digital Deluxe Edition.txt",
@@ -19985,6 +20330,11 @@
       "path": "datos/NieR Automata Game of the YoRHa Edition.txt",
       "size": 199,
       "sha256": "dfc0165d06d91baad008f1bef031ec8f5a876cc7f53d0f069f28190b3053b307"
+    },
+    {
+      "path": "datos/Nine Sols.txt",
+      "size": 211,
+      "sha256": "c98976aa919483f28a733a190c361377670295aa28b3f1a6844aa8b3c4b4ae86"
     },
     {
       "path": "datos/Nocturnal 2.txt",
@@ -20272,6 +20622,11 @@
       "sha256": "8d77794e3ac5b4a8cffa101476d13621375d5f3235f0ad24748ad4d207ad709e"
     },
     {
+      "path": "datos/Sable.txt",
+      "size": 252,
+      "sha256": "d0c0edc31aa3ca50851c8e518c62a3f37e2e5689718f30d193a96f202e42bffb"
+    },
+    {
       "path": "datos/Save Amani.txt",
       "size": 231,
       "sha256": "24a70e33d78df0dff2d5bce8a35f672270784658757ba011a4653c203ddf1a75"
@@ -20290,6 +20645,11 @@
       "path": "datos/Sexnatural MILFs Must Be Filled.txt",
       "size": 191,
       "sha256": "c9f016ab4ab4c57889406e5d8d8375b136a8c8d3382b559727ccbb53e0194582"
+    },
+    {
+      "path": "datos/Shadows of Doubt.txt",
+      "size": 231,
+      "sha256": "38fc5261feefb172ac1b829f9bdc90c19deb5ddb8698a82a3c58e1ec6e502283"
     },
     {
       "path": "datos/Shady Part of Me.txt",

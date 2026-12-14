@@ -252,9 +252,9 @@
       "sha256": "205b43a7f18d8368eb0aaeab961e2bb7221255a19810021e69182a2d6b02180d"
     },
     {
-      "path": "imagenes/BioShock Remastered.webp",
-      "size": 56816,
-      "sha256": "f35a8ece7c0105b7bfcf828b8b4da72660768e5de4365551381a13d8ba135a9a"
+      "path": "imagenes/BioShock.webp",
+      "size": 30630,
+      "sha256": "529a8aa8d30f1fe2de87d99d949324921911d86457d105314ea15c04ecbabf0d"
     },
     {
       "path": "imagenes/Black Mesa Definitive Edition.webp",
@@ -2087,6 +2087,11 @@
       "sha256": "ea0756581122def8376086648cb3bc534a529227cdad781a5bfb3a2f9f6ce8e9"
     },
     {
+      "path": "imagenes/Theatre of War Rearmed.webp",
+      "size": 97768,
+      "sha256": "d09038a29586dae078381828f825ddc7161e84afbde70fedecc9e2fd800418a9"
+    },
+    {
       "path": "imagenes/Titanfall 2.webp",
       "size": 86640,
       "sha256": "41baba3b44992a4d6211be1838f4947aa48a4c2048de816fcd24c027371cbeff"
@@ -3732,6 +3737,31 @@
       "sha256": "da8edd344963ee9699fddc6ee29f863dfcc100e261515b6871dd782fa3b30bce"
     },
     {
+      "path": "capturas/BioShock/1.webp",
+      "size": 5964,
+      "sha256": "f8dbb855f63339ba54e2e7fb10aa9fa02b8d22e609af9ac1cf3a84acc75584ae"
+    },
+    {
+      "path": "capturas/BioShock/2.webp",
+      "size": 9870,
+      "sha256": "207ac389541a25001bfc4beac8e41830e7d1c5e64e9fc01e82a53884ffe104c5"
+    },
+    {
+      "path": "capturas/BioShock/3.webp",
+      "size": 16312,
+      "sha256": "be284d52c79fa3dd16c35f3504a95400e34a82e448a95697a050959aa85ed601"
+    },
+    {
+      "path": "capturas/BioShock/4.webp",
+      "size": 18144,
+      "sha256": "70c81e2cc76e02385d8560142430e2a66246b250ebf18314f6a9d65689775183"
+    },
+    {
+      "path": "capturas/BioShock/5.webp",
+      "size": 12238,
+      "sha256": "db217019ec0bf7a5620bc83493f7fac9698c8640bf04d7d9444fcc1d6e4ea798"
+    },
+    {
       "path": "capturas/BioShock 2 Remastered/1.webp",
       "size": 8956,
       "sha256": "9de06f89c5e26869e3d5e8d2670353f65e6fa67c601d2d751469ffdcd8b7201c"
@@ -3790,31 +3820,6 @@
       "path": "capturas/BioShock Infinite The Complete Edition/6.webp",
       "size": 18612,
       "sha256": "81730788cdf579e633da3c27946fc9b1cadf4c8a27b45b54514e6b0037879ff8"
-    },
-    {
-      "path": "capturas/BioShock Remastered/1.webp",
-      "size": 5964,
-      "sha256": "f8dbb855f63339ba54e2e7fb10aa9fa02b8d22e609af9ac1cf3a84acc75584ae"
-    },
-    {
-      "path": "capturas/BioShock Remastered/2.webp",
-      "size": 9870,
-      "sha256": "207ac389541a25001bfc4beac8e41830e7d1c5e64e9fc01e82a53884ffe104c5"
-    },
-    {
-      "path": "capturas/BioShock Remastered/3.webp",
-      "size": 16312,
-      "sha256": "be284d52c79fa3dd16c35f3504a95400e34a82e448a95697a050959aa85ed601"
-    },
-    {
-      "path": "capturas/BioShock Remastered/4.webp",
-      "size": 18144,
-      "sha256": "70c81e2cc76e02385d8560142430e2a66246b250ebf18314f6a9d65689775183"
-    },
-    {
-      "path": "capturas/BioShock Remastered/5.webp",
-      "size": 12238,
-      "sha256": "db217019ec0bf7a5620bc83493f7fac9698c8640bf04d7d9444fcc1d6e4ea798"
     },
     {
       "path": "capturas/Black Mesa Definitive Edition/1.webp",
@@ -14837,6 +14842,31 @@
       "sha256": "366199031fb63082b668e404deaf1efdc6c82b404703964867adb13794b23cfb"
     },
     {
+      "path": "capturas/Theatre of War Rearmed/1.webp",
+      "size": 29676,
+      "sha256": "e5a71c00d2e7cd6e8e6316252c03771a14fab4342347052f44c169e3d56ebfff"
+    },
+    {
+      "path": "capturas/Theatre of War Rearmed/2.webp",
+      "size": 36104,
+      "sha256": "2930846a7e35c782a178cdf8b159c778e8a984bf8e240a900c6a9b2153dc2eac"
+    },
+    {
+      "path": "capturas/Theatre of War Rearmed/3.webp",
+      "size": 26622,
+      "sha256": "dbd0b01b6136242dd7d98d72c029064adee4e6b8ac2abb091cbe6f2c2e56a906"
+    },
+    {
+      "path": "capturas/Theatre of War Rearmed/4.webp",
+      "size": 27468,
+      "sha256": "e207fecf0a170ff3709429c922594293a5d03b8977e0d76a0b5b5ed82e65bef3"
+    },
+    {
+      "path": "capturas/Theatre of War Rearmed/5.webp",
+      "size": 42744,
+      "sha256": "80066c057357e18281f889a25b63bcc618ca2c437666d2cbee4b34d5ca057eaa"
+    },
+    {
       "path": "capturas/Titanfall 2/1.webp",
       "size": 30244,
       "sha256": "15083d08dd3581ee86b8d6bdf1e20d3beb064c069f889f28db490d4fe9cfae89"
@@ -16287,9 +16317,9 @@
       "sha256": "984f66a4cdd76860ff1ace25500609790d167fb59542a0094596393e85009131"
     },
     {
-      "path": "sinopsis/BioShock Remastered.txt",
-      "size": 602,
-      "sha256": "dd132aa788bdb4a875773a24c2d7bdbed5616c601205cc67b438eadf10353dbf"
+      "path": "sinopsis/BioShock.txt",
+      "size": 1337,
+      "sha256": "b09bb3e7b45f914bb9fa4f436870cc2888ce493ca3032df6132b213dea3f70fe"
     },
     {
       "path": "sinopsis/Black Mesa Definitive Edition.txt",
@@ -18122,6 +18152,11 @@
       "sha256": "1e1cebfa7d2b9c68a53405b0186d5e527c6bcf7fc89de1751df4790e9f5be982"
     },
     {
+      "path": "sinopsis/Theatre of War Rearmed.txt",
+      "size": 1265,
+      "sha256": "39978c97725c5c62710d0b0f898c2642c2d65b42fea96da51f95980885c61d59"
+    },
+    {
       "path": "sinopsis/Titanfall 2.txt",
       "size": 581,
       "sha256": "9ecd4ecf2c5232ccc8702a781fe548019567d12e2ac3c03dc347320490f718b9"
@@ -18582,9 +18617,9 @@
       "sha256": "ad829a0bf1e6954614fb76475406a2e2b6e5de52069d12afb47f59f575fd0a8e"
     },
     {
-      "path": "datos/BioShock Remastered.txt",
-      "size": 206,
-      "sha256": "b50734f522bb4526afd0204266987b03c8e1f5ac91c4c24f3a415fb041746b0d"
+      "path": "datos/BioShock.txt",
+      "size": 211,
+      "sha256": "73d0dc763d411384a18bc571db92075b27c24241465510c8011b683767024e59"
     },
     {
       "path": "datos/Black Mesa Definitive Edition.txt",
@@ -20415,6 +20450,11 @@
       "path": "datos/The Wolf Among Us Remastered.txt",
       "size": 201,
       "sha256": "27319eb850fda700d674cd49f33e053377a567073cc1e82003de624af6f8d221"
+    },
+    {
+      "path": "datos/Theatre of War Rearmed.txt",
+      "size": 215,
+      "sha256": "432e167264511e8446c997172505b54331319151ceda4210634e6dba5aa39932"
     },
     {
       "path": "datos/Titanfall 2.txt",

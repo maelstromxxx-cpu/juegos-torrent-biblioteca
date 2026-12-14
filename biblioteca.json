@@ -407,6 +407,11 @@
       "sha256": "4d506ed8adda0bc942c77fae119e7c4e70b7b405dc91b7dbd4b1e3699ec8fb24"
     },
     {
+      "path": "imagenes/Cozy Game Restoration.webp",
+      "size": 47170,
+      "sha256": "aef85b7f70756abf610aa9331dd3697250b12e8ad66360f6a3cafd035cd9522a"
+    },
+    {
       "path": "imagenes/Crackdown 3 Ultimate Edition.webp",
       "size": 75380,
       "sha256": "c7c37f4857ef99d1f472ac34cf6aa14c0002fa15fc96b75cccd4ab14121244aa"
@@ -1422,6 +1427,11 @@
       "sha256": "1d48fdc4c72fb57a7de444f582b6b00e3036781b8f89d02b9c647d0d6abc77b2"
     },
     {
+      "path": "imagenes/Persona 4 Golden.webp",
+      "size": 87524,
+      "sha256": "944bc0e8aa2d35a8ea5e3d2b49e945955f3b0456356d2080a06c9b841f0ad075"
+    },
+    {
       "path": "imagenes/Phantom Blade Zero Deluxe Edition.webp",
       "size": 81076,
       "sha256": "70698bff88f944e125bcd3f23b5aa36819a546f6a7e0bfdc5c9390d8b6e23388"
@@ -2182,6 +2192,11 @@
       "sha256": "655267753c748808b25a9797235ef7bd3d33635786f5b8010bde787ca982d1a2"
     },
     {
+      "path": "imagenes/Warhammer 40,000 Rogue Trader.webp",
+      "size": 78916,
+      "sha256": "e84b4d022c26adff3a3f346b06ea82f4b3fd9e7a14922f057a8a4fe5bb61acab"
+    },
+    {
       "path": "imagenes/Warhammer 40.000 Dawn of War IV.webp",
       "size": 106486,
       "sha256": "90206d39f789dee4040dda90f06197d4bd9315e10f6731a36bd23dc61bd9ed25"
@@ -2205,6 +2220,11 @@
       "path": "imagenes/Warrior Cats Clans of the Forest.webp",
       "size": 35496,
       "sha256": "a6aab1e5567fa70421dc8fb324485d2ded37a402f339a85bf78419f3df92897e"
+    },
+    {
+      "path": "imagenes/Wartales.webp",
+      "size": 36256,
+      "sha256": "9ad0a54380a0b44d035cbc333cce0ae4da63bff0d7af3874505dfaaf95ad4934"
     },
     {
       "path": "imagenes/Watch Dogs 2.webp",
@@ -4740,6 +4760,36 @@
       "path": "capturas/Cop Bastard/6.webp",
       "size": 19610,
       "sha256": "11bb0f7167ad67358aa1540d003a97611147e9fd0a4e066ca4de80df03130bb5"
+    },
+    {
+      "path": "capturas/Cozy Game Restoration/1.webp",
+      "size": 27946,
+      "sha256": "40a66569179fcbb9744675e4b0edd1fc5ba27cdc19f38a5d7ad92d5e9d280dab"
+    },
+    {
+      "path": "capturas/Cozy Game Restoration/2.webp",
+      "size": 30182,
+      "sha256": "fbf974e3f6935c16a76387a298d65af95c743624505241e6f8b9d116acd7cb09"
+    },
+    {
+      "path": "capturas/Cozy Game Restoration/3.webp",
+      "size": 37644,
+      "sha256": "1b7f25665e16b729b13ff1a54477097a6061b48199f45fa404db64d028950066"
+    },
+    {
+      "path": "capturas/Cozy Game Restoration/4.webp",
+      "size": 23852,
+      "sha256": "96c33821cb05e85fa50bb267c6ec41ef7d2d6bac712745553e77dfeefb403790"
+    },
+    {
+      "path": "capturas/Cozy Game Restoration/5.webp",
+      "size": 29742,
+      "sha256": "37a8d2a93a5aef1f82f25c2623cfe2291855c820a5736f65b12d26f3421e4633"
+    },
+    {
+      "path": "capturas/Cozy Game Restoration/6.webp",
+      "size": 30466,
+      "sha256": "603041a7f514c943f1c08c723de4820b474ffc7c9f5da92bd6d2cc80c9b58301"
     },
     {
       "path": "capturas/Crackdown 3 Ultimate Edition/1.webp",
@@ -10847,6 +10897,36 @@
       "sha256": "d781ca8383052b20e13ff6459ff27346c986fd1d769b516b2b75a603d02753ec"
     },
     {
+      "path": "capturas/Persona 4 Golden/1.webp",
+      "size": 5138,
+      "sha256": "ed1efbdc286acab389ad2d7262258cbd52bca9adaeea2f347f9cb2cc4eb95035"
+    },
+    {
+      "path": "capturas/Persona 4 Golden/2.webp",
+      "size": 27836,
+      "sha256": "a226dc664749bd4223cd0a0ae95ceb7ff9da1078044b375225308a0940317b8d"
+    },
+    {
+      "path": "capturas/Persona 4 Golden/3.webp",
+      "size": 38740,
+      "sha256": "4f6445ea9d08fea0e61485c700e4a05867717e9b2849fd42a3b4cf34065e3a61"
+    },
+    {
+      "path": "capturas/Persona 4 Golden/4.webp",
+      "size": 44294,
+      "sha256": "a6f249dd4e64c5ba6945a62825f2ecbac28494f166ff2dd462f163654a513653"
+    },
+    {
+      "path": "capturas/Persona 4 Golden/5.webp",
+      "size": 44832,
+      "sha256": "bc46cebfc7ef72c4727c4b409d24afff9aee0ca4fbf74ea1da4158e03e772524"
+    },
+    {
+      "path": "capturas/Persona 4 Golden/6.webp",
+      "size": 25538,
+      "sha256": "1474c013e7f739cc220f66dca080459204a82aed34b29fdaf84fa3f92b84f8bc"
+    },
+    {
       "path": "capturas/Phantom Blade Zero Deluxe Edition/1.webp",
       "size": 23098,
       "sha256": "526f333af19df9e77596005eeaf8b701c33a464d8e4e708cb173f46835212590"
@@ -15407,6 +15487,36 @@
       "sha256": "3a2157cb7b6f8ddd4bdc70397239882a603617e4a14f310482da17f5064433d7"
     },
     {
+      "path": "capturas/Warhammer 40,000 Rogue Trader/1.webp",
+      "size": 25100,
+      "sha256": "19bb0383b8dc88c2d57e7b111889e851a8a5205ef3975d9f4c87a0f7aaf7d0da"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Rogue Trader/2.webp",
+      "size": 27090,
+      "sha256": "7973cc3d5140a12cc3e20f3cda7b22567009af1690b82cf5c95a3d71b91b6a8a"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Rogue Trader/3.webp",
+      "size": 20438,
+      "sha256": "93c8e7a4515ee3131fdcee42cb78b698fb68426d5b696f9807c4853d901bfe05"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Rogue Trader/4.webp",
+      "size": 32856,
+      "sha256": "0ebf6e6036c76e932a9815b2ae47d06e0634c44032bdc8c18f337c87b8b700c3"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Rogue Trader/5.webp",
+      "size": 36010,
+      "sha256": "4b01e44a484d65e605f76efb5d035a1386d19ee4ce5d12c4c3831976584ebdc2"
+    },
+    {
+      "path": "capturas/Warhammer 40,000 Rogue Trader/6.webp",
+      "size": 21790,
+      "sha256": "10f5e687ff7a8d7a277be72ff31986f87301e79468986ace6464f1eac28d928f"
+    },
+    {
       "path": "capturas/Warhammer 40.000 Dawn of War IV/1.webp",
       "size": 24782,
       "sha256": "086c974a5731bcf235d21fe43a0bddea6c7b3c3c98f324fe5ad1e95caafad21d"
@@ -15555,6 +15665,36 @@
       "path": "capturas/Warrior Cats Clans of the Forest/6.webp",
       "size": 20284,
       "sha256": "ecdaabc0a8440088aaefbd188236393c711c09a1837cf90e92a67a25cb561fb4"
+    },
+    {
+      "path": "capturas/Wartales/1.webp",
+      "size": 36812,
+      "sha256": "f53a9851617e2ec4d19a652607922aa031a4d87cd10015a2112a7b2e6cb65946"
+    },
+    {
+      "path": "capturas/Wartales/2.webp",
+      "size": 19676,
+      "sha256": "acc9b2b59fc856d7e7f38384f9a17c1be3391cb05b9f4a219aa85f9bad7fdca5"
+    },
+    {
+      "path": "capturas/Wartales/3.webp",
+      "size": 15496,
+      "sha256": "fcfe426b02b581719446ec440097f204bc2627eb0edd89e7d1f2b5a1206cf7aa"
+    },
+    {
+      "path": "capturas/Wartales/4.webp",
+      "size": 25108,
+      "sha256": "afc8c65c9034a4b96b016f7eaac4782529a902471d802422539bb5b8d25fa39a"
+    },
+    {
+      "path": "capturas/Wartales/5.webp",
+      "size": 23204,
+      "sha256": "cdaf82a7f0059ac570e874f54f5fe8d753025f9deb75321884911366b4b9f4b8"
+    },
+    {
+      "path": "capturas/Wartales/6.webp",
+      "size": 11144,
+      "sha256": "55ee2dc44ad36c20c00cebc04115080dc610c54b992b34270aabdc96eb6ffdf0"
     },
     {
       "path": "capturas/Watch Dogs/1.webp",
@@ -16470,6 +16610,11 @@
       "path": "sinopsis/Cop Bastard.txt",
       "size": 933,
       "sha256": "666562f2a35bcfaa1d119d4beb862504e1a44f9bbd4ee81f77a1e9de58cbcc6c"
+    },
+    {
+      "path": "sinopsis/Cozy Game Restoration.txt",
+      "size": 913,
+      "sha256": "1f986e080794fa883723b2b2201b9f6af842e805d761be0ffa85f08adf306995"
     },
     {
       "path": "sinopsis/Crackdown 3 Ultimate Edition.txt",
@@ -17487,6 +17632,11 @@
       "sha256": "4609c4a5a16d8bc9ee4da6eb3c30d4ca3eb5bf460a156fd623c4d8bc24e57ec2"
     },
     {
+      "path": "sinopsis/Persona 4 Golden.txt",
+      "size": 671,
+      "sha256": "fccac60ed6b767c194b6d0ca05c7b1c8eaa04ee727e750861e19e8fe4caddb41"
+    },
+    {
       "path": "sinopsis/Phantom Blade Zero Deluxe Edition.txt",
       "size": 1444,
       "sha256": "afbf92b005ef9c723b7256f050a49936885f0edbdb7f1c448071cc96c62370da"
@@ -18247,6 +18397,11 @@
       "sha256": "a280ab10179fd32c91fd3eb2363af29d83a0a72322e4ce4c6447ac2739a1bed4"
     },
     {
+      "path": "sinopsis/Warhammer 40,000 Rogue Trader.txt",
+      "size": 1378,
+      "sha256": "a870770528ed9bf3e0fa9ff4182ea5941d69c04f0ffe946affbe60b84ac15ef5"
+    },
+    {
       "path": "sinopsis/Warhammer 40.000 Dawn of War IV.txt",
       "size": 554,
       "sha256": "e4025201f655954f933eb3508598a6f5a60b2eb0944c8a91283f7c4e3fd1a214"
@@ -18270,6 +18425,11 @@
       "path": "sinopsis/Warrior Cats Clans of the Forest.txt",
       "size": 683,
       "sha256": "b34a54dcd7443b3b593fafebab9f71b16690054a9d10910be34728c68c922e27"
+    },
+    {
+      "path": "sinopsis/Wartales.txt",
+      "size": 964,
+      "sha256": "48c977bde32ccb5f896353714bdcba48e51aee96703e68e2568bcf495ce16f10"
     },
     {
       "path": "sinopsis/Watch Dogs 2.txt",
@@ -18770,6 +18930,11 @@
       "path": "datos/Cop Bastard.txt",
       "size": 169,
       "sha256": "79f7b42cc404daf55fad2d9df7b4845744fc8d9ad8dda902a13e72e39a17e979"
+    },
+    {
+      "path": "datos/Cozy Game Restoration.txt",
+      "size": 201,
+      "sha256": "4514a62c2e2faabed1c8776c99d27f569f08fe665b599d324043432aa9ffbde4"
     },
     {
       "path": "datos/Crackdown 3 Ultimate Edition.txt",
@@ -19787,6 +19952,11 @@
       "sha256": "bcee6b0cce174309d254a4aa6868ab8f1555147d063ce202e8db86385b42e7af"
     },
     {
+      "path": "datos/Persona 4 Golden.txt",
+      "size": 218,
+      "sha256": "98574881ee56361902976a4bb31b7cd916b73900b30e6e2e1c719d9b96abce30"
+    },
+    {
       "path": "datos/Phantom Blade Zero Deluxe Edition.txt",
       "size": 209,
       "sha256": "8d22c2431ff70190b0cdecb4a036d073dc26c414085554fbb3799f6a5335c110"
@@ -20547,6 +20717,11 @@
       "sha256": "e223b139347406ad5622f14c4840ccf2a1ad396a9bf6d9e712d46a35980d1e61"
     },
     {
+      "path": "datos/Warhammer 40,000 Rogue Trader.txt",
+      "size": 233,
+      "sha256": "7cd90a32c6cb12fdb9d14ec5afc77ac085432f92f7e9c839703f20cc3f8c858e"
+    },
+    {
       "path": "datos/Warhammer 40.000 Dawn of War IV.txt",
       "size": 215,
       "sha256": "686ca3db55fc77a220874992fe839b5d4dea0356c988066bba369bff556d5d5b"
@@ -20570,6 +20745,11 @@
       "path": "datos/Warrior Cats Clans of the Forest.txt",
       "size": 184,
       "sha256": "48587ed78715c3149d530387102572c47d3083cdb0226ec07e3ab604c38a7785"
+    },
+    {
+      "path": "datos/Wartales.txt",
+      "size": 240,
+      "sha256": "a33cf1b1f932b8a0d26849087cc9b27daf395d930ab205f08d7e1fa8fae2eaa2"
     },
     {
       "path": "datos/Watch Dogs 2.txt",

@@ -77,6 +77,11 @@
       "sha256": "9727664ee5ffccbe5da38e999086689d213ed9d7ec796d5add6432c62d5eb149"
     },
     {
+      "path": "imagenes/Amber Alert.webp",
+      "size": 93748,
+      "sha256": "207481eca721d9d4ff0f16ca0977ab360de5fe0f688760b58df9f317c1f658a5"
+    },
+    {
       "path": "imagenes/Angry Birds Ultimate Collection.webp",
       "size": 55706,
       "sha256": "9e275b5cb811d0539c7fde787b6f535ed36eaf4d66a4752f60a9bda3a6964f0f"
@@ -530,6 +535,11 @@
       "path": "imagenes/Death Stranding 2 On The Beach Digital Deluxe Edition.webp",
       "size": 46460,
       "sha256": "616c4047fd2ae40f0f915074dee498ad225fcfe25dc912b37d57bcec8c35ae6e"
+    },
+    {
+      "path": "imagenes/Death Stream.webp",
+      "size": 17494,
+      "sha256": "053ffa9259d9eca9ba079f997f72902d23a4b9ce07bfb58b67c54b1858ec350a"
     },
     {
       "path": "imagenes/Deep Rock Galactic Deluxe Edition.webp",
@@ -1017,6 +1027,11 @@
       "sha256": "9f10f2f4358725318aac46c0160b16ca949a4f7a3b7ef1d94e4d032e6128b8df"
     },
     {
+      "path": "imagenes/Hell is Us.webp",
+      "size": 52730,
+      "sha256": "70e6f86d128049fa52ac5e7a63fc5c172f568eccc341419b5f7a02b0191840a5"
+    },
+    {
       "path": "imagenes/Highway Police Simulator S.W.A.T. Edition.webp",
       "size": 22380,
       "sha256": "7d775106a1a7d9046b596c712da1cdcb55bf2c27a5e9d05dfcb5f0271616386e"
@@ -1070,6 +1085,11 @@
       "path": "imagenes/Hunting Simulator 3 Apex Predator Edition.jpg",
       "size": 43218,
       "sha256": "760e6b63f7067aa8e7a35ee231870d6bd384d56d3f8d8193590f3c852e71e0fd"
+    },
+    {
+      "path": "imagenes/I Am Alive.webp",
+      "size": 50920,
+      "sha256": "9ea409665afbeed5a4534e064f0ab66b04b84b7fc683928f3c70be3cdd4827e2"
     },
     {
       "path": "imagenes/I Am Jesus Christ.webp",
@@ -1765,6 +1785,11 @@
       "path": "imagenes/Save Amani.webp",
       "size": 15306,
       "sha256": "f1f24aea26d8982c69f41a18c8d63cdabdced44b05aa9748e57eabbc61147202"
+    },
+    {
+      "path": "imagenes/Screamer.webp",
+      "size": 48880,
+      "sha256": "90f7ba0fb62635f8dcd425f3cc466504aad7c92c1e721c6b93a661a5570f6d5c"
     },
     {
       "path": "imagenes/Serious Sam Fusion.webp",
@@ -2900,6 +2925,36 @@
       "path": "capturas/Alisa/6.webp",
       "size": 8242,
       "sha256": "1341eb1fd2197c13418ccddf5c5ab0cd4668231aa161bbb337f989596cd149a5"
+    },
+    {
+      "path": "capturas/Amber Alert/1.webp",
+      "size": 9448,
+      "sha256": "d3164bd4cf19a9499470bc2f5e1bfe6f36069a9da712610fd8bd14fefbf85339"
+    },
+    {
+      "path": "capturas/Amber Alert/2.webp",
+      "size": 11196,
+      "sha256": "1df1aa6d7afbe2622408ddc2ce6e0913783e5f3bcb27713e32bd785fd74e1781"
+    },
+    {
+      "path": "capturas/Amber Alert/3.webp",
+      "size": 6536,
+      "sha256": "1892ec4003a43466cc3ed9594947bdbda5b55433aefc245484ad8dd38e85dedd"
+    },
+    {
+      "path": "capturas/Amber Alert/4.webp",
+      "size": 3686,
+      "sha256": "8a4ba66bfcb685ee85b7eb7b8577e16026fe017209834cfd8f6f1765c416be65"
+    },
+    {
+      "path": "capturas/Amber Alert/5.webp",
+      "size": 8760,
+      "sha256": "5085c91433dfaf9e083acaf78624a66aadb0043660241ab2536cd328491694ed"
+    },
+    {
+      "path": "capturas/Amber Alert/6.webp",
+      "size": 4444,
+      "sha256": "9514addc2a1ff40fa2f7ac1d2f5eecd59212cc3781fe555f98c54744f16821a6"
     },
     {
       "path": "capturas/Angry Birds Ultimate Collection/1.webp",
@@ -5665,6 +5720,36 @@
       "path": "capturas/Death Stranding 2 On The Beach Digital Deluxe Edition/6.webp",
       "size": 9388,
       "sha256": "9ef8a9af3ba8b62f75bf6f2b46a11e979f5df5a668971767bfb2caa4b3462aa2"
+    },
+    {
+      "path": "capturas/Death Stream/1.webp",
+      "size": 14810,
+      "sha256": "1b78a1b650e8978f4dac00b450e9750c9fea3d9c72883e3e10d43e8b65f20853"
+    },
+    {
+      "path": "capturas/Death Stream/2.webp",
+      "size": 10390,
+      "sha256": "684ee84bf89100cdb40a049a151e1e76f0e618ecacee9be476354cbe1e02ee7e"
+    },
+    {
+      "path": "capturas/Death Stream/3.webp",
+      "size": 11102,
+      "sha256": "8d8574cde38efc77a2d6fa77073c121206aa1e2156acee749ffab990f1aff646"
+    },
+    {
+      "path": "capturas/Death Stream/4.webp",
+      "size": 15694,
+      "sha256": "25c839a18f95b5b7c8a3f0d1665a5c39e8a985c77a6e71cca8e211123712b978"
+    },
+    {
+      "path": "capturas/Death Stream/5.webp",
+      "size": 11482,
+      "sha256": "e0f5f8084095206f98e731cbeb2ecfbe131c7cea6ca6763a74cf69b1d5b70c60"
+    },
+    {
+      "path": "capturas/Death Stream/6.webp",
+      "size": 11232,
+      "sha256": "c88db2187f76f6d8dda0c1844155bf6720c367f8d2e2594b85db69e907c1f8c2"
     },
     {
       "path": "capturas/Deep Rock Galactic Deluxe Edition/1.webp",
@@ -8595,6 +8680,36 @@
       "path": "capturas/Halo Wars 2 Complete Edition/6.webp",
       "size": 27510,
       "sha256": "6609a1d52c18fec74c321cac9e85f954ee1404b19e574260fabffd89446ba047"
+    },
+    {
+      "path": "capturas/Hell is Us/1.webp",
+      "size": 20452,
+      "sha256": "db0f62f8d3d8d8ad862c10bef8e88f0094928d975694682102b9c892451d9676"
+    },
+    {
+      "path": "capturas/Hell is Us/2.webp",
+      "size": 15158,
+      "sha256": "9220f2849e48e6366d78c2ca6a2baa8c3476347fbc0fc0260332fe36461daa92"
+    },
+    {
+      "path": "capturas/Hell is Us/3.webp",
+      "size": 19292,
+      "sha256": "0489fe0d387de9f2c276d29dd885c53385214dafe59519d2c94566f8eac4eebf"
+    },
+    {
+      "path": "capturas/Hell is Us/4.webp",
+      "size": 11592,
+      "sha256": "760715c86fc500bf275659217ba5f1d627360388e70927eccf0b0b4d74f0712d"
+    },
+    {
+      "path": "capturas/Hell is Us/5.webp",
+      "size": 16722,
+      "sha256": "e3f95bf537bc83d4eb82f629af0c2723eb7b42ffc7508a47977ca604025ba7e0"
+    },
+    {
+      "path": "capturas/Hell is Us/6.webp",
+      "size": 16698,
+      "sha256": "5a64a1eaa688a7466931e344d2c6bd542a4f2f05de5e7dd2b3f531937076da27"
     },
     {
       "path": "capturas/Highway Police Simulator S.W.A.T. Edition/1.webp",
@@ -13032,6 +13147,36 @@
       "sha256": "57407fd5b5f40953cb8b7a1e61851ed7d4768fb5f68dfb370eefa4c953b498b7"
     },
     {
+      "path": "capturas/Screamer/1.webp",
+      "size": 20220,
+      "sha256": "cc02f9c26353fe7eaaa5a3ae07b3e680962d60a419b580ab1c6cf2ec4480d9db"
+    },
+    {
+      "path": "capturas/Screamer/2.webp",
+      "size": 20844,
+      "sha256": "58d1fedcd8f4f748fe78c284b237cddda99e233dcc320b6a5395128ac0aab7be"
+    },
+    {
+      "path": "capturas/Screamer/3.webp",
+      "size": 12996,
+      "sha256": "e5c9f71fe36857253e9df52cd2ba60f5cdaea4469c0615451081141d32d8eb38"
+    },
+    {
+      "path": "capturas/Screamer/4.webp",
+      "size": 26426,
+      "sha256": "761ece1ad87270ee00e0e3b76008f66158b94bca5998be6280683d6e23315bdf"
+    },
+    {
+      "path": "capturas/Screamer/5.webp",
+      "size": 19770,
+      "sha256": "cc60461da960fca0dd5784bdef524138898d67d198f1fbe365aa75dc8499813f"
+    },
+    {
+      "path": "capturas/Screamer/6.webp",
+      "size": 30284,
+      "sha256": "74dec4f62cbfc9683980c7fdc38813b818b16de1767ed406c8f30bb4aceaf064"
+    },
+    {
       "path": "capturas/Serious Sam Fusion/1.webp",
       "size": 32396,
       "sha256": "ab4dd57e8c35340f18fdca4ec94d4e1255316dfcaae19501d45a62c4696f94d0"
@@ -17262,6 +17407,11 @@
       "sha256": "2130642cd4931d14450683a8f15c2a0ef04d90b1ec0eae6299441aacd6a3df72"
     },
     {
+      "path": "sinopsis/Amber Alert.txt",
+      "size": 1899,
+      "sha256": "df7f68c020a3ac4c82cf5653ea4267c01a7798f2d41899313006a7782076b8d2"
+    },
+    {
       "path": "sinopsis/Angry Birds Ultimate Collection.txt",
       "size": 395,
       "sha256": "0349560042fb515c0f17477245c6e5d6dc159619b3948d3a77fbf19c4cd73277"
@@ -17720,6 +17870,11 @@
       "path": "sinopsis/Death Stranding 2 On The Beach Digital Deluxe Edition.txt",
       "size": 944,
       "sha256": "bdb083c2fd508d2cf3d814df504c87d4449edfdcf3e233ca0420db594517bd8e"
+    },
+    {
+      "path": "sinopsis/Death Stream.txt",
+      "size": 703,
+      "sha256": "991867c8db8210c30aa4412a25617d241b4cc352106fb378e133ebac8928147a"
     },
     {
       "path": "sinopsis/Deep Rock Galactic Deluxe Edition.txt",
@@ -18207,6 +18362,11 @@
       "sha256": "6c119e0db17c63568663429077bcc972c9e5072cd945c95d6e3bdad5749e5695"
     },
     {
+      "path": "sinopsis/Hell is Us.txt",
+      "size": 1453,
+      "sha256": "3d24478bf7fc4c2481bd7ae3ea23c3ddc550579e7eb4ecc38113ed624aab2b26"
+    },
+    {
       "path": "sinopsis/Highway Police Simulator S.W.A.T. Edition.txt",
       "size": 1088,
       "sha256": "57f7a1573f7d53baab18ae4927dca38c818efa0e38b44f3cf9025c67d9568b39"
@@ -18260,6 +18420,11 @@
       "path": "sinopsis/Hunting Simulator 3 Apex Predator Edition.txt",
       "size": 834,
       "sha256": "692eea391e78988db976855d1512942acfc6e4109e555118550fec7b792e59ea"
+    },
+    {
+      "path": "sinopsis/I Am Alive.txt",
+      "size": 537,
+      "sha256": "7bf046e37766ebdc4c8897766f3289bc0c85570c5104a5c4256a19c69023966f"
     },
     {
       "path": "sinopsis/I Am Jesus Christ.txt",
@@ -18955,6 +19120,11 @@
       "path": "sinopsis/Save Amani.txt",
       "size": 762,
       "sha256": "78814284926513e0fe2c2df93dcb14e97f53fb1195d70a334d87253411f92d29"
+    },
+    {
+      "path": "sinopsis/Screamer.txt",
+      "size": 1670,
+      "sha256": "2fb9e97a8bbaa4a9cb097e0fece2b8c9fb90e36b329d2193e29e4b71fb0b866c"
     },
     {
       "path": "sinopsis/Serious Sam Fusion.txt",
@@ -19722,6 +19892,11 @@
       "sha256": "9e56a20854ae4872ad6a6b6707f7c58f2fb148ca1dba903cb0be8c30bd650be9"
     },
     {
+      "path": "datos/Amber Alert.txt",
+      "size": 196,
+      "sha256": "801a62995a214b92d39da7ddb475d9b4b4a2d96bc31b6fdb283a3f9e69d2818e"
+    },
+    {
       "path": "datos/Angry Birds Ultimate Collection.txt",
       "size": 187,
       "sha256": "5ffee417d59653d7e5d1ee35f6fea2fa1ff0304115dfc8eac6fb4410089b876d"
@@ -20185,6 +20360,11 @@
       "path": "datos/Death Stranding 2 On The Beach Digital Deluxe Edition.txt",
       "size": 193,
       "sha256": "85294fe93d12ea73971bafee002c3690b53e76ce867496ff9fbfdc940c395ce6"
+    },
+    {
+      "path": "datos/Death Stream.txt",
+      "size": 231,
+      "sha256": "871711f7236698fa775e25bc41729b49e86f06761fbc5f2e6963432200b809a6"
     },
     {
       "path": "datos/Deep Rock Galactic Deluxe Edition.txt",
@@ -20672,6 +20852,11 @@
       "sha256": "7496bf28b4e6d048c0c896f195325483999138e72dfd0fb0e0d8fe98eb0505ab"
     },
     {
+      "path": "datos/Hell is Us.txt",
+      "size": 204,
+      "sha256": "b83f92eedccd8cd6cd1d11ba75ec1c9a8dda1d459e4efaeb46a88406fac6a4bd"
+    },
+    {
       "path": "datos/Highway Police Simulator S.W.A.T. Edition.txt",
       "size": 285,
       "sha256": "0b5b5d2ff3e13cd651f7ad703accf505718661491460835ba8efc72ed032b81e"
@@ -20725,6 +20910,11 @@
       "path": "datos/Hunting Simulator 3 Apex Predator Edition.txt",
       "size": 199,
       "sha256": "ecc882267f5f6c48be2fa2cb5f882bedaf2ef52f57ad682f6d6a274401c44950"
+    },
+    {
+      "path": "datos/I Am Alive.txt",
+      "size": 226,
+      "sha256": "328d0a87f44daaecdaf061c27cdf0a023d356f898e4eecd456ce5c4ee56a60b1"
     },
     {
       "path": "datos/I Am Jesus Christ.txt",
@@ -21420,6 +21610,11 @@
       "path": "datos/Save Amani.txt",
       "size": 231,
       "sha256": "24a70e33d78df0dff2d5bce8a35f672270784658757ba011a4653c203ddf1a75"
+    },
+    {
+      "path": "datos/Screamer.txt",
+      "size": 220,
+      "sha256": "ba975b46196e313afd1d48724aa243bf5c0bf3d674cb84a085d063f0a4241de6"
     },
     {
       "path": "datos/Serious Sam Fusion.txt",

@@ -7,6 +7,11 @@
       "sha256": "d65254eda6368e693ee831987a9e8859cc1c9c56f241c4b4d3180fc65f3d32bc"
     },
     {
+      "path": "imagenes/4 AM.webp",
+      "size": 13136,
+      "sha256": "ab627986b709ad687cecea0dd6439daaaf043979619ed58d6516c7a988e7f65f"
+    },
+    {
       "path": "imagenes/A Plague Tale Requiem.webp",
       "size": 31982,
       "sha256": "313b2ea7214d88059b81e2bd428491dd4de7acb29bdb31cd079f52243f713f55"
@@ -2510,6 +2515,36 @@
       "path": "capturas/007 First Light/6.webp",
       "size": 15970,
       "sha256": "24efe879767cc47c185cc475375ed5f12cbe38a8d8bb5ed9a837a54226597d5e"
+    },
+    {
+      "path": "capturas/4 AM/1.webp",
+      "size": 5066,
+      "sha256": "d06e7f3167ac679204ed094ba3b50e7c2fdd0702c579fb0ae76d38be330bc06f"
+    },
+    {
+      "path": "capturas/4 AM/2.webp",
+      "size": 4268,
+      "sha256": "e2b23c110d2e1d0ba14328e9aec8e73a8a2859d36f9e6c5e58d8605796235552"
+    },
+    {
+      "path": "capturas/4 AM/3.webp",
+      "size": 5666,
+      "sha256": "feaaeb5ed8cf0eca54dbdd3943c597cbd81ac4f116ac88cfbf80affa8d3cf4b8"
+    },
+    {
+      "path": "capturas/4 AM/4.webp",
+      "size": 11404,
+      "sha256": "9744a8a8595a910129bcdf53869edc54b20c9622cecf839f7435b9e2b2d096b9"
+    },
+    {
+      "path": "capturas/4 AM/5.webp",
+      "size": 5232,
+      "sha256": "a23d18ab8b7f1fdfc1473b1f456940c0c701ee00af5260e4cd46545bb40a7e75"
+    },
+    {
+      "path": "capturas/4 AM/6.webp",
+      "size": 11998,
+      "sha256": "2b78ccf995fc6331669d92596d564ce6f10f6779bc4c979da4ce0f9e0f481852"
     },
     {
       "path": "capturas/A Plague Tale Requiem/1.webp",
@@ -17337,6 +17372,11 @@
       "sha256": "6c31a2ca7d3c0efa94e4af16fafcb4f6d5d8009fe12800b0602825f152609a0a"
     },
     {
+      "path": "sinopsis/4 AM.txt",
+      "size": 1071,
+      "sha256": "b6d588fad3e07fcdf7929d36c85727533e2fc73a89c86db9d6103ebcdaf88e46"
+    },
+    {
       "path": "sinopsis/A Plague Tale Requiem.txt",
       "size": 963,
       "sha256": "bd3855fbea41aed3ead3d2d82d3b9cca690de77528c1db2fa199f0ceb67ff80e"
@@ -19820,6 +19860,11 @@
       "path": "datos/007 First Light.txt",
       "size": 219,
       "sha256": "8d5a63c3cb8d121b05329973f3f3b4f450ed1ac4d2fc608ae7a5af07a00a024b"
+    },
+    {
+      "path": "datos/4 AM.txt",
+      "size": 212,
+      "sha256": "05f3639f6d02e68eeff34dde779f82d251d5ade8b7159cadfe966dd088097028"
     },
     {
       "path": "datos/A Plague Tale Requiem.txt",

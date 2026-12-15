@@ -882,11 +882,6 @@
       "sha256": "81ebbdceab07068ee47f61a9a2bce8fdc14c42ec21757d2b6f7407679da378a6"
     },
     {
-      "path": "imagenes/Gears Of War E-Days.webp",
-      "size": 67602,
-      "sha256": "042e1e4be417938a41bc1464dcd3072123d26c40138d36f9d9bd33a098452e27"
-    },
-    {
       "path": "imagenes/Gears of War Judgment.webp",
       "size": 109934,
       "sha256": "864f1f55a9f39493d6117e34a09b1d3436c26fc3a1f7524890b3efc8db8f6a30"
@@ -7790,36 +7785,6 @@
       "path": "capturas/Full Metal Schoolgirl/6.webp",
       "size": 29782,
       "sha256": "0ea40a40d4832e9423a752b90bdc3c7184503e3c195c4a0cf5a5bf5b1667b0b8"
-    },
-    {
-      "path": "capturas/Gears Of War E-Days/01.webp",
-      "size": 36580,
-      "sha256": "8c58c0117523f58e03c086ee3ceb9790b184ba746c8031620a6621af274ded33"
-    },
-    {
-      "path": "capturas/Gears Of War E-Days/02.webp",
-      "size": 32136,
-      "sha256": "45ba9183e50b614a29adb2c988db793f0541c5323aef23345c2bd1e13dd814b9"
-    },
-    {
-      "path": "capturas/Gears Of War E-Days/03.webp",
-      "size": 28500,
-      "sha256": "ef40790aee68273f553b0c4e4cb9c7adac8d5390005274b7c60a2c5439424e5a"
-    },
-    {
-      "path": "capturas/Gears Of War E-Days/04.webp",
-      "size": 19104,
-      "sha256": "e8e18472f4d87d99a9400fbb90f487e50fafb43138abc90ea3bb0e91371b3c64"
-    },
-    {
-      "path": "capturas/Gears Of War E-Days/05.webp",
-      "size": 22594,
-      "sha256": "45f3e6bd590dcec7a4f9c73364a2929ed1d42e19ac3cab58ea911fb9e64907e1"
-    },
-    {
-      "path": "capturas/Gears Of War E-Days/06.webp",
-      "size": 56470,
-      "sha256": "c280a89da9f88dde7774d00055e787329d477ca8e6b55b6fd10e41a090024c5b"
     },
     {
       "path": "capturas/Gears Of War E-Days Online/01.webp",
@@ -18437,11 +18402,6 @@
       "sha256": "945a62f8df8e35435d3dbaba805ab46f896d9e75313fa40fb91b5acfe7ec66cd"
     },
     {
-      "path": "sinopsis/Gears Of War E-Days.txt",
-      "size": 500,
-      "sha256": "945a62f8df8e35435d3dbaba805ab46f896d9e75313fa40fb91b5acfe7ec66cd"
-    },
-    {
       "path": "sinopsis/Gears of War Judgment.txt",
       "size": 559,
       "sha256": "dfd73dffe6a1d2b2030029f355c5b67e63716915cf2a526c5b8aaa53f9157889"
@@ -20955,11 +20915,6 @@
       "path": "datos/Gears Of War E-Days Online.txt",
       "size": 195,
       "sha256": "1077b49e8b7a0d480f82e4ccc1912a2e82bbbda5884f521c1c69d2daf29c90c8"
-    },
-    {
-      "path": "datos/Gears Of War E-Days.txt",
-      "size": 195,
-      "sha256": "3a68ecfae25c185b6c1e3e68734e5bbbb585c3ce5514af43b162304061c4e82f"
     },
     {
       "path": "datos/Gears of War Judgment.txt",

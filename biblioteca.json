@@ -12,6 +12,11 @@
       "sha256": "313b2ea7214d88059b81e2bd428491dd4de7acb29bdb31cd079f52243f713f55"
     },
     {
+      "path": "imagenes/A Quiet Place The Road Ahead.webp",
+      "size": 41902,
+      "sha256": "805a1e003566825c96821fd1337dcf5af6439dec3c24116d6b3be3d51dd8542e"
+    },
+    {
       "path": "imagenes/Absolutely Nothing Good.webp",
       "size": 70326,
       "sha256": "71fcf988d955eae2a320d4751984303028f87fbed1479ece4fa08e70e2045551"
@@ -2425,6 +2430,36 @@
       "path": "capturas/A Plague Tale Requiem/6.webp",
       "size": 27264,
       "sha256": "03087b98a0d6b121fc5c3a0ed508bb7f1520e82210a230ac5730d9f15f3d17a2"
+    },
+    {
+      "path": "capturas/A Quiet Place The Road Ahead/1.webp",
+      "size": 5228,
+      "sha256": "fba007f988853bb0e433cd03dea1265592595a25831ea277543c13003f20dd37"
+    },
+    {
+      "path": "capturas/A Quiet Place The Road Ahead/2.webp",
+      "size": 9002,
+      "sha256": "343fd6c484dcc49b143fb3039c2fbdf231b17f9df99d3488cf543bdff25af225"
+    },
+    {
+      "path": "capturas/A Quiet Place The Road Ahead/3.webp",
+      "size": 14272,
+      "sha256": "e066647866ea74b59ab8d2962d65b3e9423f4fe8cf5de71b0279366d48c92059"
+    },
+    {
+      "path": "capturas/A Quiet Place The Road Ahead/4.webp",
+      "size": 13986,
+      "sha256": "e0f6545595ededf3219ac502c999ba86e9947bcbc1990656fea354b755967e8a"
+    },
+    {
+      "path": "capturas/A Quiet Place The Road Ahead/5.webp",
+      "size": 5708,
+      "sha256": "8255c91d3f21accdfd606802bbdb270040fd30271166d2a82ac17ec5988c5be1"
+    },
+    {
+      "path": "capturas/A Quiet Place The Road Ahead/6.webp",
+      "size": 7736,
+      "sha256": "b9c0b9d25483ebb30b941d118da3d2afb482922bab175b12b31b259f718bc120"
     },
     {
       "path": "capturas/Absolutely Nothing Good/1.webp",
@@ -16597,6 +16632,11 @@
       "sha256": "bd3855fbea41aed3ead3d2d82d3b9cca690de77528c1db2fa199f0ceb67ff80e"
     },
     {
+      "path": "sinopsis/A Quiet Place The Road Ahead.txt",
+      "size": 1217,
+      "sha256": "3511a326959d77f5ba6300a843ab131335193509a5e22dfb3ecf4190a9849729"
+    },
+    {
       "path": "sinopsis/Absolutely Nothing Good.txt",
       "size": 683,
       "sha256": "decece845732a1b5ca358f5c90720ce439bce32e5d3f3daafed35e2fe360e0a6"
@@ -18965,6 +19005,11 @@
       "path": "datos/A Plague Tale Requiem.txt",
       "size": 244,
       "sha256": "d8c9981bd8ac9a3d4303e786875f479341d9d65220963b5aefc7b28f8b06409a"
+    },
+    {
+      "path": "datos/A Quiet Place The Road Ahead.txt",
+      "size": 218,
+      "sha256": "3c4c51410bd560e81542944ad266b97808937b85d2ad2fe5c96bf1f2e313b554"
     },
     {
       "path": "datos/Absolutely Nothing Good.txt",

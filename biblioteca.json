@@ -877,6 +877,11 @@
       "sha256": "b929bae7c295eee3b5a1b4faaaed6d9f677976e9195fd966558d14de6f077a22"
     },
     {
+      "path": "imagenes/Gears of War E-Day.webp",
+      "size": 62174,
+      "sha256": "4019374ad4604fde08fd31a01b3b48c95110ee63d3a2586fbbf860a01ca890a7"
+    },
+    {
       "path": "imagenes/Gears Of War E-Days Online.webp",
       "size": 61216,
       "sha256": "81ebbdceab07068ee47f61a9a2bce8fdc14c42ec21757d2b6f7407679da378a6"
@@ -7785,6 +7790,36 @@
       "path": "capturas/Full Metal Schoolgirl/6.webp",
       "size": 29782,
       "sha256": "0ea40a40d4832e9423a752b90bdc3c7184503e3c195c4a0cf5a5bf5b1667b0b8"
+    },
+    {
+      "path": "capturas/Gears of War E-Day/1.webp",
+      "size": 20562,
+      "sha256": "d2a1a37c9bab14e8c3ebccffd3ee9cdf28d6e88ffa21171822e05ae7b7febb7a"
+    },
+    {
+      "path": "capturas/Gears of War E-Day/2.webp",
+      "size": 15938,
+      "sha256": "9b652a2a9d0ba212a553270e580d8f15d4c2af6b5a325a65ee02a18dd1503227"
+    },
+    {
+      "path": "capturas/Gears of War E-Day/3.webp",
+      "size": 22152,
+      "sha256": "d4f83f428c81b5020c54f66f0e7559a08c7924c78ab9d1804dd2ee75a18f845d"
+    },
+    {
+      "path": "capturas/Gears of War E-Day/4.webp",
+      "size": 18514,
+      "sha256": "6cbd7702e8f70137a3455a2079372a9a9581dde8f7463e0bf8920d8a75d8ef6c"
+    },
+    {
+      "path": "capturas/Gears of War E-Day/5.webp",
+      "size": 18302,
+      "sha256": "5ec13198009e7c7fca99048fcc726fe7df7d2c00e41515a458ddadc373e26e77"
+    },
+    {
+      "path": "capturas/Gears of War E-Day/6.webp",
+      "size": 12002,
+      "sha256": "cf170f1fc280cb5cdd150d3b71f230bd3268bc0a044239330da13f9e5a735913"
     },
     {
       "path": "capturas/Gears Of War E-Days Online/01.webp",
@@ -18397,6 +18432,11 @@
       "sha256": "43d40cf6c6e9b18fd0f30835dc08cf8ad3b1b12bd75b36c6c65ceeec464c6b92"
     },
     {
+      "path": "sinopsis/Gears of War E-Day.txt",
+      "size": 633,
+      "sha256": "80e525fc3a97224831c6ed26d6dd9342b53e027e6a9157d2b5f6c231d70e4b7c"
+    },
+    {
       "path": "sinopsis/Gears Of War E-Days Online.txt",
       "size": 500,
       "sha256": "945a62f8df8e35435d3dbaba805ab46f896d9e75313fa40fb91b5acfe7ec66cd"
@@ -20910,6 +20950,11 @@
       "path": "datos/Full Metal Schoolgirl.txt",
       "size": 187,
       "sha256": "91ab2541f55f84b32e622ecfb46c7b2c7932c5134dd8d071732f530d0883bd0e"
+    },
+    {
+      "path": "datos/Gears of War E-Day.txt",
+      "size": 323,
+      "sha256": "85b16be170bd38fc342cd3f8f2faaac52ecd250d647152b4a5a1285007c080f8"
     },
     {
       "path": "datos/Gears Of War E-Days Online.txt",

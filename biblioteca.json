@@ -1802,6 +1802,11 @@
       "sha256": "f1f24aea26d8982c69f41a18c8d63cdabdced44b05aa9748e57eabbc61147202"
     },
     {
+      "path": "imagenes/Scar-Lead Salvation.webp",
+      "size": 77346,
+      "sha256": "1dcf7f6880f1b19a50153892743b2fbf8c8e17d0632dd8156a9fdeb7a8a00d31"
+    },
+    {
       "path": "imagenes/Screamer.webp",
       "size": 48880,
       "sha256": "90f7ba0fb62635f8dcd425f3cc466504aad7c92c1e721c6b93a661a5570f6d5c"
@@ -2300,6 +2305,11 @@
       "path": "imagenes/Uncharted The Nathan Drake Collection.webp",
       "size": 57180,
       "sha256": "93acbec514b478f682849f97b9de0015be70278f2d0bdef696445ce0ecafb2dd"
+    },
+    {
+      "path": "imagenes/Unknown 9 Awakening.webp",
+      "size": 40252,
+      "sha256": "625c242b473b3c48fbec940187ee48098103c48bfad814a81c594cda5bc4c35b"
     },
     {
       "path": "imagenes/Until Then Deluxe Edition.webp",
@@ -13262,6 +13272,36 @@
       "sha256": "57407fd5b5f40953cb8b7a1e61851ed7d4768fb5f68dfb370eefa4c953b498b7"
     },
     {
+      "path": "capturas/Scar-Lead Salvation/1.webp",
+      "size": 12312,
+      "sha256": "0190ebf192987b283e36e88202fe9543ddc3e72e2fd99c7cbb5f4e4c2bcc4676"
+    },
+    {
+      "path": "capturas/Scar-Lead Salvation/2.webp",
+      "size": 13694,
+      "sha256": "7adf885be63f783954c5098fdf5c6ecdb3546df4b52b552dd4172ed51d565c75"
+    },
+    {
+      "path": "capturas/Scar-Lead Salvation/3.webp",
+      "size": 7838,
+      "sha256": "4459cd0faba465b6239ce408d1cefa1e330068c4b9ac22c2aa65164b926527e4"
+    },
+    {
+      "path": "capturas/Scar-Lead Salvation/4.webp",
+      "size": 22072,
+      "sha256": "2c25376403ec407bcaba9c184904d3487c2b0afdc03e4326deba9968a39158d9"
+    },
+    {
+      "path": "capturas/Scar-Lead Salvation/5.webp",
+      "size": 13426,
+      "sha256": "5a9fb056ad8a1caafb88df48057df052cc3e17a19d1a8472b3798e4ddf8c31e1"
+    },
+    {
+      "path": "capturas/Scar-Lead Salvation/6.webp",
+      "size": 16638,
+      "sha256": "7a2cabac364b58951c65d370dd1b37c6a362e995dcf84a5386914b7aaf3d9c9c"
+    },
+    {
       "path": "capturas/Screamer/1.webp",
       "size": 20220,
       "sha256": "cc02f9c26353fe7eaaa5a3ae07b3e680962d60a419b580ab1c6cf2ec4480d9db"
@@ -16277,6 +16317,36 @@
       "sha256": "37be151215e4d0b829c3c60d9ae7f128f463a7e1677366731ec420d595ca709f"
     },
     {
+      "path": "capturas/Unknown 9 Awakening/1.webp",
+      "size": 22890,
+      "sha256": "09b1b5338bf819ec33f3f115a15815bddf0149ea69f0bbb9cd8ede2c2e7473ae"
+    },
+    {
+      "path": "capturas/Unknown 9 Awakening/2.webp",
+      "size": 9980,
+      "sha256": "1ae7a637f31416dc4f68747c9048813f733a0268c8effb35084d80bdc28b51e5"
+    },
+    {
+      "path": "capturas/Unknown 9 Awakening/3.webp",
+      "size": 18244,
+      "sha256": "6e054cc274dd0f2644f12aa9dc7a48bc91b65178e551f95dae484814097fc2a5"
+    },
+    {
+      "path": "capturas/Unknown 9 Awakening/4.webp",
+      "size": 28298,
+      "sha256": "61f21f75968ce79bb09083d2d9c91c78e526bc27d1862188880a7a85b959416d"
+    },
+    {
+      "path": "capturas/Unknown 9 Awakening/5.webp",
+      "size": 17194,
+      "sha256": "efa9bc0264624cc9e7ed2a2bb21645429a2657207358d27e8a12162c95641a94"
+    },
+    {
+      "path": "capturas/Unknown 9 Awakening/6.webp",
+      "size": 27968,
+      "sha256": "a00c5cfa37a7ff4900ee66c92b32936feddf677aa10833f380c08192fe7d35d3"
+    },
+    {
       "path": "capturas/Until Then Deluxe Edition/1.webp",
       "size": 32094,
       "sha256": "67fa28cabfeee9a9ac87b56de58a8399f124633f06df339e08a57dab42cbbc0e"
@@ -19252,6 +19322,11 @@
       "sha256": "78814284926513e0fe2c2df93dcb14e97f53fb1195d70a334d87253411f92d29"
     },
     {
+      "path": "sinopsis/Scar-Lead Salvation.txt",
+      "size": 1423,
+      "sha256": "fe551b024dfdf7b17ba01f3f1507304549aae646e8be39b4a29090360b50e04c"
+    },
+    {
       "path": "sinopsis/Screamer.txt",
       "size": 1670,
       "sha256": "2fb9e97a8bbaa4a9cb097e0fece2b8c9fb90e36b329d2193e29e4b71fb0b866c"
@@ -19750,6 +19825,11 @@
       "path": "sinopsis/Uncharted The Nathan Drake Collection.txt",
       "size": 445,
       "sha256": "b0c013f33235ef60f6122816510757d9b0668622a40f8e408988d68da4b6171f"
+    },
+    {
+      "path": "sinopsis/Unknown 9 Awakening.txt",
+      "size": 1434,
+      "sha256": "88c113f19c547a1dad544d50110c5b330bc2bf096a3488da1cd50d0df4d00319"
     },
     {
       "path": "sinopsis/Until Then Deluxe Edition.txt",
@@ -21757,6 +21837,11 @@
       "sha256": "24a70e33d78df0dff2d5bce8a35f672270784658757ba011a4653c203ddf1a75"
     },
     {
+      "path": "datos/Scar-Lead Salvation.txt",
+      "size": 209,
+      "sha256": "3264be529f8b4440c35d6dafc4f674a54bdf6410c984a82ebc963bf7f3409d14"
+    },
+    {
       "path": "datos/Screamer.txt",
       "size": 220,
       "sha256": "ba975b46196e313afd1d48724aa243bf5c0bf3d674cb84a085d063f0a4241de6"
@@ -22255,6 +22340,11 @@
       "path": "datos/Uncharted The Nathan Drake Collection.txt",
       "size": 223,
       "sha256": "5fa25caa6f54df0ee3ef266ab25d9f6c09f21ac797af6bd9312499fe18fa8e2a"
+    },
+    {
+      "path": "datos/Unknown 9 Awakening.txt",
+      "size": 215,
+      "sha256": "8d1571a9521af8a693d67f4f5cb948194567406748c9d78452315f4d7fc31db6"
     },
     {
       "path": "datos/Until Then Deluxe Edition.txt",

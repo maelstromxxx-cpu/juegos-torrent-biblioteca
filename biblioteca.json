@@ -1182,6 +1182,16 @@
       "sha256": "f45021ae2908445f6ef7bf00133db772d4aab866835070c1b4f1ca22ecd89248"
     },
     {
+      "path": "imagenes/Lost in Random The Eternal Die.webp",
+      "size": 46694,
+      "sha256": "288ce7e9948b2c7be4803c84f06fb9a67bf0efb2b9ae13dd1aea3a182300c1cb"
+    },
+    {
+      "path": "imagenes/Lost in Random.webp",
+      "size": 59074,
+      "sha256": "6d9804c222ad68c9d6d36b393cc8e41e4514ccc13f46eb48b09293382fdf2b1c"
+    },
+    {
       "path": "imagenes/Lost In Vivo.webp",
       "size": 63152,
       "sha256": "c6dce95e729d067b4bef924b00405e413a0c536e3bb8204166b2ae66fe528aa0"
@@ -1437,9 +1447,34 @@
       "sha256": "c755ce0f837c31340b132532c46e90e75f5a5d8885e545b30cd6baf23d2a7103"
     },
     {
+      "path": "imagenes/Onechanbara Z2 Chaos.webp",
+      "size": 104014,
+      "sha256": "af3a7b0e71c9303c52097b9f7f23becd45bb449d7c8ca3a6bee81e0b9a8e5d99"
+    },
+    {
       "path": "imagenes/Onimusha Way of the Sword Premium Deluxe Edition.webp",
       "size": 65376,
       "sha256": "a12a34ef68188b038db67a8becc1a372688c35fa6c9c4c4bb9ed742ea36afb9d"
+    },
+    {
+      "path": "imagenes/Overlord Fellowship of Evil.webp",
+      "size": 105244,
+      "sha256": "9dca0902c79cdfde0345298e44bb25a521e039e2ca27d4aabb4c2f4aa20de889"
+    },
+    {
+      "path": "imagenes/Overlord II.webp",
+      "size": 42982,
+      "sha256": "c23871c480157a841a4f865807f9de699dd89fd6196344306628fb1d09e1857e"
+    },
+    {
+      "path": "imagenes/Overlord Raising Hell.webp",
+      "size": 59366,
+      "sha256": "476c2b4be629536d5527c794e491a88ffd6875464ac449d3f781140e1aad003b"
+    },
+    {
+      "path": "imagenes/Overlord Ultimate Evil Collection PC.webp",
+      "size": 48996,
+      "sha256": "14cc39a9e6e97718b048e4484ec4ada3f9fc028828320a2f30ab2db19391dad3"
     },
     {
       "path": "imagenes/Painkiller Complete Pack.webp",
@@ -2050,6 +2085,11 @@
       "path": "imagenes/The Genesis Order.webp",
       "size": 16848,
       "sha256": "0e7a2d103266b46589f9be2378d158a992626f11634a3e4c7a2c0bdced14d97f"
+    },
+    {
+      "path": "imagenes/The Inquisitor.webp",
+      "size": 33910,
+      "sha256": "2ade189b193448d4bafc0cd26c58edd98a901658b056c68a5644310831d9b512"
     },
     {
       "path": "imagenes/The Journey Home.webp",
@@ -9512,6 +9552,66 @@
       "sha256": "e4cab163358360bc6a7d053c8391d4eedd58ffe5ff53b633e53768028d4bcb20"
     },
     {
+      "path": "capturas/Lost in Random/1.webp",
+      "size": 16366,
+      "sha256": "432ddb90488c980ae0ef582ded76ba0432c20ed551afcb9633cc0bd0355d09bc"
+    },
+    {
+      "path": "capturas/Lost in Random/2.webp",
+      "size": 8772,
+      "sha256": "0f240a72d50f858daa6a0f6c9284ad3836f99e87ebf59909f64e8bc3588371b8"
+    },
+    {
+      "path": "capturas/Lost in Random/3.webp",
+      "size": 12048,
+      "sha256": "728cc2243dfdb40ad3d4272c8a1ae4327e3f354d93b665aab8d221fc6a92e222"
+    },
+    {
+      "path": "capturas/Lost in Random/4.webp",
+      "size": 11162,
+      "sha256": "aab3bc07abe1fbfea46345c685eb588a3f22e7eba24476bf3ffa032abc84e15d"
+    },
+    {
+      "path": "capturas/Lost in Random/5.webp",
+      "size": 16706,
+      "sha256": "2bcb18c2fb9eccf22c871376d12253e42daf73cabaf97a0159a23327178dbb4a"
+    },
+    {
+      "path": "capturas/Lost in Random/6.webp",
+      "size": 20956,
+      "sha256": "c908480515a4129e3e9485e6d2c293e7a59645446018364f67a539c38f5c926a"
+    },
+    {
+      "path": "capturas/Lost in Random The Eternal Die/1.webp",
+      "size": 30398,
+      "sha256": "07460b81c9192eaa3b898d9ea5cc0ef1c2e1985c45c2a702a6eee80b6f93f917"
+    },
+    {
+      "path": "capturas/Lost in Random The Eternal Die/2.webp",
+      "size": 17558,
+      "sha256": "d2386191236fd5d46a52c065a348632fd3a3b2a1e1e435953d75d2a278c0558e"
+    },
+    {
+      "path": "capturas/Lost in Random The Eternal Die/3.webp",
+      "size": 24400,
+      "sha256": "c9fa6fe81ea324a0fa2744114f2f13be60aeabaaa290fd1e3c934738bc761cd2"
+    },
+    {
+      "path": "capturas/Lost in Random The Eternal Die/4.webp",
+      "size": 19466,
+      "sha256": "87dc562fd5126749c777881f496a4ee0c8ba229559006c089b158b8e3c05ff8d"
+    },
+    {
+      "path": "capturas/Lost in Random The Eternal Die/5.webp",
+      "size": 17232,
+      "sha256": "e87bfbe44cfb2f0ca4988ce1c34f81af823b1361515e4600ddc6894ee3b7cb60"
+    },
+    {
+      "path": "capturas/Lost in Random The Eternal Die/6.webp",
+      "size": 20060,
+      "sha256": "2ae9febecfa7f8be0664a703e2b538d787498eb74038d21144ebbd79cbe5ce6b"
+    },
+    {
       "path": "capturas/Lost In Vivo/1.webp",
       "size": 6714,
       "sha256": "c8173151e0c725e1fc90a9a9dcd8ff3959bb63a328cc1ac3d43677f630eec8d7"
@@ -11022,6 +11122,36 @@
       "sha256": "06f6608ddd591ed5b70fe339106040ee15acd0326a7e5db03ced8e8dcf06f4d6"
     },
     {
+      "path": "capturas/Onechanbara Z2 Chaos/1.webp",
+      "size": 40148,
+      "sha256": "c7f7f60aa8eee95d58d2ba8ac51301f4166495c8e08cfd14145398e51f4da291"
+    },
+    {
+      "path": "capturas/Onechanbara Z2 Chaos/2.webp",
+      "size": 22728,
+      "sha256": "a36a950a64549424fb20b34b2a2b4d4751f034b11f280f977510c4bf4cb770bb"
+    },
+    {
+      "path": "capturas/Onechanbara Z2 Chaos/3.webp",
+      "size": 39800,
+      "sha256": "23acc6761c51dd0d1a20375a5d9ef75e19250faf9a1c75332a701e897f6e5539"
+    },
+    {
+      "path": "capturas/Onechanbara Z2 Chaos/4.webp",
+      "size": 35312,
+      "sha256": "94ef44758f1a1ffa766c7a99d462b2e22b7fe3041fa0635f941e19c6eae969f6"
+    },
+    {
+      "path": "capturas/Onechanbara Z2 Chaos/5.webp",
+      "size": 35286,
+      "sha256": "ef5278a9cc1b366c932f64ce065e4ec706b830983080a384cd4f72ad47b18efd"
+    },
+    {
+      "path": "capturas/Onechanbara Z2 Chaos/6.webp",
+      "size": 38642,
+      "sha256": "e9bae3126d33fbe83fe9272bc0f4fe282ae9c8d7346641de1a6b6026a9e1953a"
+    },
+    {
       "path": "capturas/Onimusha Way of the Sword Premium Deluxe Edition/1.webp",
       "size": 43240,
       "sha256": "e1855c679ab2d30cfd5966e0b64335f7a3904a713ceb75cf3fdb618a95294ff2"
@@ -11050,6 +11180,96 @@
       "path": "capturas/Onimusha Way of the Sword Premium Deluxe Edition/6.webp",
       "size": 26092,
       "sha256": "8a187a3897298f65354104cbc247cae19be0346d791e73436c4f086fcc9b960e"
+    },
+    {
+      "path": "capturas/Overlord Fellowship of Evil/1.webp",
+      "size": 25130,
+      "sha256": "c2aacfaeaf39daab1fd532b1c064c6e28481b3845380d9ec6c5fe83ca179fda5"
+    },
+    {
+      "path": "capturas/Overlord Fellowship of Evil/2.webp",
+      "size": 34354,
+      "sha256": "9c4c8c27941fa9f3b81a25249ffcbb6c36979323ba069d85310a36006eba0d36"
+    },
+    {
+      "path": "capturas/Overlord Fellowship of Evil/3.webp",
+      "size": 25900,
+      "sha256": "963d46e7c6dc250b758586981d46ea587a8cefb4d8c6d3562f63f5359391c032"
+    },
+    {
+      "path": "capturas/Overlord Fellowship of Evil/4.webp",
+      "size": 27440,
+      "sha256": "7cf546915cb1b32f6fcdc3104861b2a0618bffa2a49340f8689383c7f84a2e1a"
+    },
+    {
+      "path": "capturas/Overlord Fellowship of Evil/5.webp",
+      "size": 34134,
+      "sha256": "96a0705d34a57773776eef3bcb3a3174addcf01f6a5a2209eca369a3664f126d"
+    },
+    {
+      "path": "capturas/Overlord Fellowship of Evil/6.webp",
+      "size": 35042,
+      "sha256": "eaca1a27967830cad0cee51b79cb1631f86b27775926deb25638d2b52307eabe"
+    },
+    {
+      "path": "capturas/Overlord II/1.webp",
+      "size": 32508,
+      "sha256": "4cd57f77595079b01fd767f8684e7d5f5513e4b4d35df677e75567995b93ce1c"
+    },
+    {
+      "path": "capturas/Overlord II/2.webp",
+      "size": 54872,
+      "sha256": "f8f8b57bb36498c3d20267a3e0f8891834f8de7738a030b941511a185fc21c78"
+    },
+    {
+      "path": "capturas/Overlord II/3.webp",
+      "size": 43802,
+      "sha256": "c434f5626571ea981d3008045a819b833f75f99e7229f41a1020bd7057ba23d3"
+    },
+    {
+      "path": "capturas/Overlord II/4.webp",
+      "size": 58110,
+      "sha256": "632f1dc33358418e9f6a44f5644cf62973fb3ce5d814c8e52cb46d6da6ba7bcd"
+    },
+    {
+      "path": "capturas/Overlord II/5.webp",
+      "size": 52112,
+      "sha256": "8c03bc3cbce3027a4d29ea1cdfefee515c7d4a94bacd67a5b026cbb97cff55c6"
+    },
+    {
+      "path": "capturas/Overlord II/6.webp",
+      "size": 39740,
+      "sha256": "945cbf0ecf739670a4ed850237e931eb57a66b48fac0b8b09f25e1df67d428a4"
+    },
+    {
+      "path": "capturas/Overlord Raising Hell/1.webp",
+      "size": 10222,
+      "sha256": "764c70bc65658e88ed4068459d7b2cf6342c2415db1abcbe962bf89aab568f92"
+    },
+    {
+      "path": "capturas/Overlord Raising Hell/2.webp",
+      "size": 19498,
+      "sha256": "01357e3aab2524c26a4dbfbef5ae2d431eab2b58f205ce02522b8637fd341899"
+    },
+    {
+      "path": "capturas/Overlord Raising Hell/3.webp",
+      "size": 30872,
+      "sha256": "7dedd1a6733f93c98a3873f58316c049001721a32bcea72334c06b3c05b3c388"
+    },
+    {
+      "path": "capturas/Overlord Raising Hell/4.webp",
+      "size": 15554,
+      "sha256": "702b0e6c03e619fda7106d95f3becb64aaf62cc08acad6ad4c6c1f0962ddddb2"
+    },
+    {
+      "path": "capturas/Overlord Raising Hell/5.webp",
+      "size": 30240,
+      "sha256": "7c77417d5e7c9692e07bf13fa7e20c30ab41d9673e007bbc940e29e36fa5a5e4"
+    },
+    {
+      "path": "capturas/Overlord Raising Hell/6.webp",
+      "size": 41880,
+      "sha256": "277b644af0ea00370fc5d0ec17d788eb724c341eac63286d22985e5a6f36ce33"
     },
     {
       "path": "capturas/Painkiller/1.webp",
@@ -14712,6 +14932,36 @@
       "sha256": "943ac459d3122a53b146d333ba8ec5cb108ac66fe7006bdee991a5a3de66fe82"
     },
     {
+      "path": "capturas/The Inquisitor/1.webp",
+      "size": 25042,
+      "sha256": "a45d51342746a154d520d5a409e835785791e024d34a5b622a6eb2026fb5636b"
+    },
+    {
+      "path": "capturas/The Inquisitor/2.webp",
+      "size": 23656,
+      "sha256": "8416def0e57a5451b5496ccf4b308225832f2cfc47d9fdb6696c6b15f17da95a"
+    },
+    {
+      "path": "capturas/The Inquisitor/3.webp",
+      "size": 19512,
+      "sha256": "7732957d9ba8950dae849b275896f2bfb37c6ec56dd418aedc41a83f7b571bb5"
+    },
+    {
+      "path": "capturas/The Inquisitor/4.webp",
+      "size": 19898,
+      "sha256": "dbf756dcb0a9f1e3fa1f419aee1b3c71a2e0569e68749fa5b8c28f931fb24ee5"
+    },
+    {
+      "path": "capturas/The Inquisitor/5.webp",
+      "size": 23322,
+      "sha256": "d243d6482ece6515625a2122c04f01280d424ac42e0904d268660151419a4efb"
+    },
+    {
+      "path": "capturas/The Inquisitor/6.webp",
+      "size": 24890,
+      "sha256": "97415c3056e7bdb1fc7d599ccf49f86fb872b8bd312cdd583f5d98c8caad0486"
+    },
+    {
       "path": "capturas/The Journey Home/1.webp",
       "size": 3366,
       "sha256": "9e129da5322c34b2ab5057be4dc5bc317905cee0bf096df812555314b97dea50"
@@ -17842,6 +18092,16 @@
       "sha256": "8db79117a77e3d96e3c825d3df8230bac8f1cd54d8d1522ec8f80bdcb14bb0f0"
     },
     {
+      "path": "sinopsis/Lost in Random The Eternal Die.txt",
+      "size": 698,
+      "sha256": "3bda466a780f24b6c3690923aa42c5628dd5943e5a20db98972b8aecc02730db"
+    },
+    {
+      "path": "sinopsis/Lost in Random.txt",
+      "size": 1254,
+      "sha256": "9bbfd54f35ec74c51a27d22c57831ced0ba247fa4685c5bea764a36a22c17033"
+    },
+    {
       "path": "sinopsis/Lost In Vivo.txt",
       "size": 814,
       "sha256": "fa9d30440cd81263e89725d56fd5641558ad30d8dddda2b358d22cf9059b9ea2"
@@ -18097,9 +18357,34 @@
       "sha256": "2618fc1bf4962587c71c87bd376d76e31fd44cd29e17d42f134485b91f126fe1"
     },
     {
+      "path": "sinopsis/Onechanbara Z2 Chaos.txt",
+      "size": 508,
+      "sha256": "0192bb901aae4e88edc8a8ed7cabed244a3b6a642daf2b6f59e30a3fe04f8fe7"
+    },
+    {
       "path": "sinopsis/Onimusha Way of the Sword Premium Deluxe Edition.txt",
       "size": 959,
       "sha256": "68c6423c84eedac29a797e9b12b627f1813c925215cdc7bb9036db6cdccd6fb5"
+    },
+    {
+      "path": "sinopsis/Overlord Fellowship of Evil.txt",
+      "size": 810,
+      "sha256": "cec2947a8adca52745aa5488c5cb52854b7daa1fbb77684e07a2b43582756be7"
+    },
+    {
+      "path": "sinopsis/Overlord II.txt",
+      "size": 1352,
+      "sha256": "37f0773e266ddeb69c1758c2b61aa202afa325c77f201d52b28a4bc40c0308fa"
+    },
+    {
+      "path": "sinopsis/Overlord Raising Hell.txt",
+      "size": 1634,
+      "sha256": "921b44b4deea8f992c35ea2a8c03a46b98283ceaafedec76ed633a213dbff829"
+    },
+    {
+      "path": "sinopsis/Overlord Ultimate Evil Collection PC.txt",
+      "size": 512,
+      "sha256": "a7067bcbcf1b264e50afbf8d54754d81046713d915ec664ec09bc481907c05d6"
     },
     {
       "path": "sinopsis/Painkiller Complete Pack.txt",
@@ -18710,6 +18995,11 @@
       "path": "sinopsis/The Genesis Order.txt",
       "size": 1176,
       "sha256": "bb3ed0df3a8ae21725474c0ded0eaf75b7abcba63f2a7ee5689c15db3bcc11cb"
+    },
+    {
+      "path": "sinopsis/The Inquisitor.txt",
+      "size": 1389,
+      "sha256": "c24899cd00158fdedb87293d6f661e0307e0481240b1b1161526ff7b87947189"
     },
     {
       "path": "sinopsis/The Journey Home.txt",
@@ -20227,6 +20517,16 @@
       "sha256": "bc058aa4dfc8e516fcedf31bd3d11ab5e868c2fc2d96ad0d7c044a301829daca"
     },
     {
+      "path": "datos/Lost in Random The Eternal Die.txt",
+      "size": 178,
+      "sha256": "6b4ccacefc7ee19779ba43261bde87bf95f068994461d704c6ef66c0df6272ec"
+    },
+    {
+      "path": "datos/Lost in Random.txt",
+      "size": 197,
+      "sha256": "27e7f486a6f98d9bb6a6255d807a89ea533de321306e6994dfb2739d87bd667c"
+    },
+    {
       "path": "datos/Lost In Vivo.txt",
       "size": 176,
       "sha256": "e9a4e68d28c85a44b8e3e3034258e46bbccebc45733c7d3fd340743bbc1e1927"
@@ -20482,9 +20782,34 @@
       "sha256": "8055b4fd71c6cd88b35b0f31ce055521c1efd8d68d59acb2abeb21260013965d"
     },
     {
+      "path": "datos/Onechanbara Z2 Chaos.txt",
+      "size": 199,
+      "sha256": "8846216fe40a42f2ebe1ca12eed0275a0c0f363469c31d4c9be515b81f81d4d6"
+    },
+    {
       "path": "datos/Onimusha Way of the Sword Premium Deluxe Edition.txt",
       "size": 187,
       "sha256": "885b4061557eb9ecabf48b6d035f9d1d4a8ec2eae48ccb7ffa5899d7b356d279"
+    },
+    {
+      "path": "datos/Overlord Fellowship of Evil.txt",
+      "size": 186,
+      "sha256": "87250303aa2b0103389a724d8dcbfebd1b1a71fc340cff9c14f79357be75e099"
+    },
+    {
+      "path": "datos/Overlord II.txt",
+      "size": 219,
+      "sha256": "c65be8dcc495e80f6fee84cf2186f89fdce35041dee69b6f6470921a85eb35bd"
+    },
+    {
+      "path": "datos/Overlord Raising Hell.txt",
+      "size": 217,
+      "sha256": "37aa4c7ea9de44150f95837bb8fabc3833b57ede596170569b0cd762f9c97128"
+    },
+    {
+      "path": "datos/Overlord Ultimate Evil Collection PC.txt",
+      "size": 217,
+      "sha256": "96cfc83e8ce55dc3364ff5c2a06a4745fbbf83ea28a045c211fddf2b8633dfdf"
     },
     {
       "path": "datos/Painkiller Complete Pack.txt",
@@ -21095,6 +21420,11 @@
       "path": "datos/The Genesis Order.txt",
       "size": 176,
       "sha256": "dd91d751be5c60664d5e490f4a620ae02b60f7d6b7983690266e0c421b5c7797"
+    },
+    {
+      "path": "datos/The Inquisitor.txt",
+      "size": 187,
+      "sha256": "2270268882b9eaec01ff630aa24828e82ddb2d6fc3ffa8fc644e35ba2df0c8ba"
     },
     {
       "path": "datos/The Journey Home.txt",

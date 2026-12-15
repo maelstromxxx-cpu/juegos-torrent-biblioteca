@@ -2267,6 +2267,36 @@
       "sha256": "335e3d0663d91285cca17b4d9bedf2ab2d9d34040a7b5470a4a1666bda0ab4d4"
     },
     {
+      "path": "imagenes/Vampire The Masquerade Bloodlines 2.webp",
+      "size": 36588,
+      "sha256": "a4f16730840b0dc80e502e62f81cf31906045a3d593c112833a5832444161e43"
+    },
+    {
+      "path": "imagenes/Vampire The Masquerade Bloodlines.webp",
+      "size": 53328,
+      "sha256": "5ce1d47e39e2bc8bef3f23fa21610c46fd0ed51108e662bd3d2154b96cef02d9"
+    },
+    {
+      "path": "imagenes/Vampire The Masquerade Coteries of New York.webp",
+      "size": 33186,
+      "sha256": "8b3bcf5532ca8e58762ea03c265216b3bd6db13072d26f6777cf0f94968610d5"
+    },
+    {
+      "path": "imagenes/Vampire The Masquerade Reckoning of New York.webp",
+      "size": 26616,
+      "sha256": "6c1316e0bb2a88c40293fb12b0b931f49642b0a6d463f3c957906266369cd934"
+    },
+    {
+      "path": "imagenes/Vampire The Masquerade Shadows of New York.webp",
+      "size": 31384,
+      "sha256": "08ea9973c878a080799a4baa2dbe627a385df17f55523f1640b883ba6234dda3"
+    },
+    {
+      "path": "imagenes/Vampire The Masquerade Swansong.webp",
+      "size": 40866,
+      "sha256": "9b18d92558c59b1ce0fff45ed81df07f6f6500e0dda092e55002945522a42970"
+    },
+    {
       "path": "imagenes/Vampyr.webp",
       "size": 25892,
       "sha256": "aaedc833d4402810258e28ff079406d7979f8b3280c576b6a87d27210877d143"
@@ -16017,6 +16047,186 @@
       "sha256": "61663de1a552ef24d67a00b1ae22e5f36099fa1d2ef22e6cc94cb9b98c1a2022"
     },
     {
+      "path": "capturas/Vampire The Masquerade Bloodlines/1.webp",
+      "size": 13918,
+      "sha256": "56e4ad8acc6de0507e70eb37d32a3ad8f18562c5a87cef3fb1cafadec710c75e"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Bloodlines/2.webp",
+      "size": 36388,
+      "sha256": "fd0dd22069f5d834501ab93f7d07a46db8bd82fecb8400ea2728026e69be7f2a"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Bloodlines/3.webp",
+      "size": 22464,
+      "sha256": "9bbc6270d6a5a0caf0fdc6ba87dc7444d6599d5afde2d76a26e681da5d991a1f"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Bloodlines/4.webp",
+      "size": 22046,
+      "sha256": "3c7ecb94a6e29dd0a51cd085437beb6b8151fea67186867c569e5621f7ebecb2"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Bloodlines/5.webp",
+      "size": 19958,
+      "sha256": "1c7892daa69e8dc882ec05ae7917f611b4815b99f77395bf1efbc72d128c0c88"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Bloodlines/6.webp",
+      "size": 35474,
+      "sha256": "df127f35a307cdf67308b62e0b51f8ae60b3d5a2cae843f330564cbc6ac7db90"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Bloodlines 2/1.webp",
+      "size": 11122,
+      "sha256": "743adfc3ef980041165cdc4a39953e9b58b8a1c827ceb5fe629a4cc4d0130fbe"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Bloodlines 2/2.webp",
+      "size": 7532,
+      "sha256": "a9d52c24c5afcb6412c442d8c4f7681c79edb734750b787248aba5d99ba3af92"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Bloodlines 2/3.webp",
+      "size": 17430,
+      "sha256": "818c5bac11e88478bd57e4bef81ffa0fc184772bbcf30f1804798b3f985207da"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Bloodlines 2/4.webp",
+      "size": 18366,
+      "sha256": "876ae0f959e7487f62a3b9f9276474f29cde9ec40bd4548d4f7b9f31c6b5acf8"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Bloodlines 2/5.webp",
+      "size": 12322,
+      "sha256": "a95adf218df32cd86eb3d453eca9f9c341b36342d164f457946d0029bf570b02"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Bloodlines 2/6.webp",
+      "size": 20142,
+      "sha256": "c6fc7d232c6b555f921a072a9906a305af59ef51a77d8d1b69dbc33fde742fa2"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Coteries of New York/1.webp",
+      "size": 11856,
+      "sha256": "a31c2f896a16016843642734decc8c52324fcf3e02ca9cb283a42a49587b8fb9"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Coteries of New York/2.webp",
+      "size": 13054,
+      "sha256": "53f75cebb009f2b69642321c5263c19cffc298f56b36fca639d89f7ae5411192"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Coteries of New York/3.webp",
+      "size": 14154,
+      "sha256": "c99442811e6aeae97610e6f08d6a7e1e091ca13f37db3d3892b4cbadab01c634"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Coteries of New York/4.webp",
+      "size": 7404,
+      "sha256": "79d264c13566a1a0ce4225ff78d1a3796895c49125b76a01b98b29b47a4bbcc2"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Coteries of New York/5.webp",
+      "size": 15220,
+      "sha256": "c93e0355b324953d9769c1ea5ec920817fcdbca149a603825bdefdf1fbea1e05"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Coteries of New York/6.webp",
+      "size": 22276,
+      "sha256": "64c71038c1e76649d5ae4bc5f7c469e9a871e4c03ffbcf6755279a0c61fb4de5"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Reckoning of New York/1.webp",
+      "size": 13240,
+      "sha256": "7cea74860dff9ab5eb9f8621e90277b344a18c51cdd03c85c754ff895d7b595c"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Reckoning of New York/2.webp",
+      "size": 15282,
+      "sha256": "0bdd046ee647aae65b3eff87e2bce7bcc5d0982b966adaf0b12f2e3fad3916f0"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Reckoning of New York/3.webp",
+      "size": 9888,
+      "sha256": "05a88cec835c3db921f73bc65f2dd96fb58f894f81ff23f3c63f7ab6fbf72659"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Reckoning of New York/4.webp",
+      "size": 18336,
+      "sha256": "eac64cb0883114086c77c50937ed32864e4203dba9722ddf41567320e81bae6d"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Reckoning of New York/5.webp",
+      "size": 21494,
+      "sha256": "a6429cb8a8238718ab25a5f4fa7c06765269f8ab4acdd9d020bd1f51cb9c34a8"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Reckoning of New York/6.webp",
+      "size": 17356,
+      "sha256": "72ab2bdb85ec1b354eda825e32cfcb5a15b429cef64ded8c74a288598b67c172"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Shadows of New York/1.webp",
+      "size": 11928,
+      "sha256": "ee8400e2e120cc567191d589a8733359d1b4e20db8f1eda1c1910d2b651a2f6b"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Shadows of New York/2.webp",
+      "size": 19256,
+      "sha256": "7ca8804e1731746e590ddbf199fa1ed078981d7b6b9c69e06e90dc7419c79f0d"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Shadows of New York/3.webp",
+      "size": 15246,
+      "sha256": "5202a4da9287bce4ea1742d35ba5062689d41c791413cdd2906c2f631646eb4d"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Shadows of New York/4.webp",
+      "size": 15230,
+      "sha256": "0d5aec7936baa94e91364c93b96d4cc6f69245ab0ad86e5607fef43466ef5394"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Shadows of New York/5.webp",
+      "size": 16780,
+      "sha256": "22ef8e3d3ef985c2bac40074d1be9c3629315180baa3dc4083b83ffe3d8c996b"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Shadows of New York/6.webp",
+      "size": 18026,
+      "sha256": "1962a7423747a0cfb0568497172583fcc0cc3dafb9631314b7199ff70774a595"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Swansong/1.webp",
+      "size": 28188,
+      "sha256": "65c976fa411704d8ad82cbc5dd8e0a0df95b23a32873757cb2429d8ce4e1bc25"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Swansong/2.webp",
+      "size": 13056,
+      "sha256": "edd63b8d2e9b620298f4616e04198998e01a17bf345fa68dd56974a6a22e1709"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Swansong/3.webp",
+      "size": 10648,
+      "sha256": "c7e4c8ab0bec28b67ce3283bf05e105763dec427b9b8b8c85b28df58ebebe2c2"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Swansong/4.webp",
+      "size": 8178,
+      "sha256": "82cd69e3da05803a28819f81dcf069f0e53ca5151f608839bc1e09fc746a25d3"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Swansong/5.webp",
+      "size": 7340,
+      "sha256": "74c4d893159eccdfbddd3c625af93051a62a0e0928b5dcaed7a99bcb179941f9"
+    },
+    {
+      "path": "capturas/Vampire The Masquerade Swansong/6.webp",
+      "size": 11994,
+      "sha256": "fcab1ffbc56bcd72f4b12e0a06cc6cb4f64d210b962cf5bb98ac51b8965b127b"
+    },
+    {
       "path": "capturas/Vampyr/1.webp",
       "size": 12070,
       "sha256": "992a036df1b0c3116a3b1027e7786b82ad8fb634eeb0e8eaee09ad36a210e402"
@@ -19247,6 +19457,36 @@
       "sha256": "99fedbb2f3a0af4b0ae01a17e6cb906ed7f864f95c68ec72dd5507c95887ce22"
     },
     {
+      "path": "sinopsis/Vampire The Masquerade Bloodlines 2.txt",
+      "size": 1185,
+      "sha256": "0cee5c23c2ccfd0e9b4c5652dfbd6c374546d06e3df01dc30cfcf733f11cd99b"
+    },
+    {
+      "path": "sinopsis/Vampire The Masquerade Bloodlines.txt",
+      "size": 526,
+      "sha256": "42e04488ce035417bdd8d1a691751ff4847fa03b553c6b6b13e1cdb450a022cf"
+    },
+    {
+      "path": "sinopsis/Vampire The Masquerade Coteries of New York.txt",
+      "size": 508,
+      "sha256": "7b014b056533d9289b5c47cd4752913f24f86992178d4e9b3d5ae35ae1c725f1"
+    },
+    {
+      "path": "sinopsis/Vampire The Masquerade Reckoning of New York.txt",
+      "size": 489,
+      "sha256": "4a25c4d2b5e0fe22641487ef9c338ec2a67d9a273d3405954acd359220079405"
+    },
+    {
+      "path": "sinopsis/Vampire The Masquerade Shadows of New York.txt",
+      "size": 477,
+      "sha256": "437b11b2f39e2146ed536a0e39b673e1f88c922551f2125f864223938af2a157"
+    },
+    {
+      "path": "sinopsis/Vampire The Masquerade Swansong.txt",
+      "size": 1757,
+      "sha256": "6f9376ed860be83efe6dbcf1d8f51b1e2b64b32a33716bd546ae1ad9ca7afaa9"
+    },
+    {
       "path": "sinopsis/Vampyr.txt",
       "size": 588,
       "sha256": "d188518d74584d13c21f25841aff90248e6a0382b27e1ae9d8fe1848cf0b5f1b"
@@ -21680,6 +21920,36 @@
       "path": "datos/Until Then Deluxe Edition.txt",
       "size": 179,
       "sha256": "09e36f5677dbc6f5f53beedf65f83b54093397cbfab980f84eb4d10e5cabb607"
+    },
+    {
+      "path": "datos/Vampire The Masquerade Bloodlines 2.txt",
+      "size": 205,
+      "sha256": "914342917d579f5ab5c7cf13383c12d7b3a2154259229045650918ed2cfd3c27"
+    },
+    {
+      "path": "datos/Vampire The Masquerade Bloodlines.txt",
+      "size": 209,
+      "sha256": "f22270198a9d9ca6f5d9b40ee743151a2ff059736e07b22ef0d8eae1e92d7cdc"
+    },
+    {
+      "path": "datos/Vampire The Masquerade Coteries of New York.txt",
+      "size": 157,
+      "sha256": "719e28d98d867cb957111241910cf737090ab627df27f134938302f197b95ea5"
+    },
+    {
+      "path": "datos/Vampire The Masquerade Reckoning of New York.txt",
+      "size": 226,
+      "sha256": "e95a2da36d5125d62481405284cbf49e417c838fec5ce40211f0bce8c98bbfdc"
+    },
+    {
+      "path": "datos/Vampire The Masquerade Shadows of New York.txt",
+      "size": 230,
+      "sha256": "baa77757df3fdf8886f456aefcf1bffeb6c336fb20cc1d18c402af683a73d39e"
+    },
+    {
+      "path": "datos/Vampire The Masquerade Swansong.txt",
+      "size": 201,
+      "sha256": "1dcb24ab7c61b366390374c50ed1d634955a7725fd7aa3d442d199995640069d"
     },
     {
       "path": "datos/Vampyr.txt",

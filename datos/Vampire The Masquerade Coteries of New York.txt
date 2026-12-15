@@ -1,0 +1,9 @@
+Año: 2019
+Género: Indie
+Tamaño: 1.6 GB
+Modo: Singleplayer
+Idioma: MULTI
+Fecha de incorporación: 15/12/2026
+Puntuación: 7,4
+Metacritic: 70
+Repacker: gog

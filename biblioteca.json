@@ -1527,6 +1527,11 @@
       "sha256": "e12c40f20bec7a767a6b2d3b6884e70d54e7841f3466ea3196c2bea8efb09cd1"
     },
     {
+      "path": "imagenes/Pumpkin Jack.webp",
+      "size": 41540,
+      "sha256": "08153ab0b44134fd7e94d957b1bdd32e1248635713baea6e71f1568aea7cc0db"
+    },
+    {
       "path": "imagenes/Quake Enhanced.webp",
       "size": 60420,
       "sha256": "3f57ddb2e5520c50a2fb70e7a51cfa253d2f33cb6780ccb9bc352ccc17288508"
@@ -11532,6 +11537,36 @@
       "sha256": "92019ad38c6f603cd6fd873da56eac138a7f1544e783480d8a2cc5dd645d6e12"
     },
     {
+      "path": "capturas/Pumpkin Jack/1.webp",
+      "size": 19012,
+      "sha256": "5ab3c086fdc588c236165c6f6621d382e3cb11a28743efd40d6e49d0a18acfab"
+    },
+    {
+      "path": "capturas/Pumpkin Jack/2.webp",
+      "size": 21230,
+      "sha256": "ce21ac26e4a8528598075f87ef4f58f21d86abd2f66f92c48517c01f2d116942"
+    },
+    {
+      "path": "capturas/Pumpkin Jack/3.webp",
+      "size": 18820,
+      "sha256": "a8b6e1973c008e0e3a23606ecc1418ac43d92fb6ebb59bad7147594a9adf3d75"
+    },
+    {
+      "path": "capturas/Pumpkin Jack/4.webp",
+      "size": 10646,
+      "sha256": "ca1a12454943a49c8fe5de13a49ac2615201cbe2fa9bbd2649e4910ac0f88253"
+    },
+    {
+      "path": "capturas/Pumpkin Jack/5.webp",
+      "size": 17104,
+      "sha256": "e44e1085b1df088b319c6e2ab177b3262366caa6e5f6dcb63d2b60ecddd91abc"
+    },
+    {
+      "path": "capturas/Pumpkin Jack/6.webp",
+      "size": 18002,
+      "sha256": "9917cc790354584bd9a29b63b9ba64d3508c44d2969e67863d99d659f68b53f5"
+    },
+    {
       "path": "capturas/Quake Enhanced/1.webp",
       "size": 37492,
       "sha256": "cc1f4288663dee877012ec2f1323c50ee8403a04ec64e3cde670bb7a708132d7"
@@ -18082,6 +18117,11 @@
       "sha256": "3257769a228c0745454d127d10ac5736b3df77536863aaf7746043576cd142c4"
     },
     {
+      "path": "sinopsis/Pumpkin Jack.txt",
+      "size": 1442,
+      "sha256": "dfaa96c2238cf87fe70118606c504ae8480cf3742e6385f73a8f84347e0a10d3"
+    },
+    {
       "path": "sinopsis/Quake Enhanced.txt",
       "size": 1197,
       "sha256": "430299aad43b05e0fd668837fa33a8cdf881b4e6c6e5416619475027a9d2d960"
@@ -20450,6 +20490,11 @@
       "path": "datos/Psychonauts 2.txt",
       "size": 190,
       "sha256": "9fb228e551ddfd48da9ba1621b77523edc0abf553098dc84dfcd33a89d992610"
+    },
+    {
+      "path": "datos/Pumpkin Jack.txt",
+      "size": 176,
+      "sha256": "d5c864f537eb3038051d1fdcd8d0d2c152ede9e6e58533fe3bbf1d1e8cef43aa"
     },
     {
       "path": "datos/Quake Enhanced.txt",

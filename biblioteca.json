@@ -1127,6 +1127,11 @@
       "sha256": "ba7b90fa71526e8cde729f626f8249699fbe44a20fcf5051c5e0bcfe31bb6007"
     },
     {
+      "path": "imagenes/It Takes Two.webp",
+      "size": 57468,
+      "sha256": "72aed4583616f8165997ffc92b41dd9d7104059d769bc6215806e247989ebe86"
+    },
+    {
       "path": "imagenes/John Carpenter’s Toxic Commando.webp",
       "size": 123980,
       "sha256": "6b3b214c6bb96c92d508e74b62f3e3943afe62698a6e14f67da9d72752023805"
@@ -1465,6 +1470,11 @@
       "path": "imagenes/Nine Sols.webp",
       "size": 51492,
       "sha256": "d7d24a44df1668381c4782f598b03e6ac4213b83840ed797353ee6e3d8dd0eb4"
+    },
+    {
+      "path": "imagenes/No Man’s Sky.webp",
+      "size": 60594,
+      "sha256": "03bf81d6a9a72949a411c140c7a13c4f70b6bb896352ca0835a4f019a2348e71"
     },
     {
       "path": "imagenes/Nocturnal 2.webp",
@@ -9257,6 +9267,36 @@
       "sha256": "bd12257d8a0ac20bc660788f21c204c32ed10fcac84824110f4ae9a034242b9d"
     },
     {
+      "path": "capturas/It Takes Two/1.webp",
+      "size": 20208,
+      "sha256": "0140860715f40e1829c04a2f0a32a9c66be39ce4038e4e87a407622b38bcd459"
+    },
+    {
+      "path": "capturas/It Takes Two/2.webp",
+      "size": 17982,
+      "sha256": "db29f9024b7107027cb9c9a2a59bdc03c1c42d6cdacf104d3587847674c558bd"
+    },
+    {
+      "path": "capturas/It Takes Two/3.webp",
+      "size": 30338,
+      "sha256": "186cd1d5bfe2d198035ffdd7288efe119b7a3039c027b678d1cf12f63e77ed48"
+    },
+    {
+      "path": "capturas/It Takes Two/4.webp",
+      "size": 20874,
+      "sha256": "796b791a30fa33d9eaad3835358248001791dc4a7595690cf445dd7dc5092dc3"
+    },
+    {
+      "path": "capturas/It Takes Two/5.webp",
+      "size": 28074,
+      "sha256": "1a349ad8c9d79fd26246b7b7706e9004d7157dd2efd7f1b9f8388ce1da586a67"
+    },
+    {
+      "path": "capturas/It Takes Two/6.webp",
+      "size": 26950,
+      "sha256": "b07fc611c300741f324f0b21f3c85d82c309d2f21688ab008a32e23a1111c208"
+    },
+    {
       "path": "capturas/John Carpenter’s Toxic Commando/1.webp",
       "size": 35562,
       "sha256": "3efc3eae4a49089f35c32781efb336b5755a1c46cc03fd7d0e77cfc52ba50b1b"
@@ -11280,6 +11320,46 @@
       "path": "capturas/Nine Sols/6.webp",
       "size": 20566,
       "sha256": "c9337c0001499b024bd394d691e6baeedf488f25060a96dbd1775f920c28fea4"
+    },
+    {
+      "path": "capturas/No Man’s Sky/1.webp",
+      "size": 19470,
+      "sha256": "bdef1e0812b639dea908a8c96c58857c7aa5e92fb753dde89c7abdc3b26c3fd1"
+    },
+    {
+      "path": "capturas/No Man’s Sky/2.webp",
+      "size": 22384,
+      "sha256": "7860312b4d5b6e0a6204a199bde796179e679d64fa91c9874c44e780df328302"
+    },
+    {
+      "path": "capturas/No Man’s Sky/3.webp",
+      "size": 37562,
+      "sha256": "226899b72e9890ab1c974c58bd8e9b0471fd93016b09df7ca0986f296a640c8d"
+    },
+    {
+      "path": "capturas/No Man’s Sky/4.webp",
+      "size": 19440,
+      "sha256": "0fa14d774433130875cd4016e6b33ded12316f177c810f5684306f480220f9e7"
+    },
+    {
+      "path": "capturas/No Man’s Sky/5.webp",
+      "size": 26330,
+      "sha256": "ffb11667b3db591e1bc34e70826caa1ab54ad305dce190a82f1283c78ea34095"
+    },
+    {
+      "path": "capturas/No Man’s Sky/6.webp",
+      "size": 10856,
+      "sha256": "63c3c54282a7643ed7034df31e581d10dce0ec24c2b10a184d94a05bdbdda921"
+    },
+    {
+      "path": "capturas/No Man’s Sky/7.webp",
+      "size": 13794,
+      "sha256": "bab73834a2cf9f6fd4ac3a27d253e5f3a8b337b852bf944a8dce7c557b53280b"
+    },
+    {
+      "path": "capturas/No Man’s Sky/8.webp",
+      "size": 25846,
+      "sha256": "f2e3620ba9c700d9e6804aba7fbdda062d3c1fccb2884a6b64851e6683e2a78d"
     },
     {
       "path": "capturas/Nocturnal 2/1.webp",
@@ -18497,6 +18577,11 @@
       "sha256": "ab21083eaad479a85150be857e1bb84d84c3b92625def49fdc677685ba5832e7"
     },
     {
+      "path": "sinopsis/It Takes Two.txt",
+      "size": 1206,
+      "sha256": "b2f4cf22e02ad726bb454141f206e0f30829ba6082816b133765a22545af1d8d"
+    },
+    {
       "path": "sinopsis/John Carpenter’s Toxic Commando.txt",
       "size": 1260,
       "sha256": "336bfb81d104871f40e4db0569802abb392e8fba2708c2e4f3816bef373e9fe8"
@@ -18835,6 +18920,11 @@
       "path": "sinopsis/Nine Sols.txt",
       "size": 1446,
       "sha256": "dffd1db5450d39d0f26d71d4f911581db154b6a41e5383c4293d7ad4ded77fb8"
+    },
+    {
+      "path": "sinopsis/No Man’s Sky.txt",
+      "size": 1775,
+      "sha256": "2da40f59d39f6a0b43934264abc37ecd72be5cc64ca18e50de711cd9edc93469"
     },
     {
       "path": "sinopsis/Nocturnal 2.txt",
@@ -20992,6 +21082,11 @@
       "sha256": "236754a2693ff413615064236cca31e25025f635c41ebbcdd4d0f06a0556700f"
     },
     {
+      "path": "datos/It Takes Two.txt",
+      "size": 223,
+      "sha256": "6184a5e7a3c2f69cf9c84ff5586f40448eb722c7db03d842ec40a2c3e2510d35"
+    },
+    {
       "path": "datos/John Carpenter’s Toxic Commando.txt",
       "size": 223,
       "sha256": "b87d11dc38f6ad909b6eba9c181781fa08f10dd7d12068fc65946b52491383cc"
@@ -21330,6 +21425,11 @@
       "path": "datos/Nine Sols.txt",
       "size": 211,
       "sha256": "c98976aa919483f28a733a190c361377670295aa28b3f1a6844aa8b3c4b4ae86"
+    },
+    {
+      "path": "datos/No Man’s Sky.txt",
+      "size": 189,
+      "sha256": "b93d36963f4636ab4378680b24fae73434d724986fca68c7a8db51511e1a0a6d"
     },
     {
       "path": "datos/Nocturnal 2.txt",

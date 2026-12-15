@@ -377,6 +377,11 @@
       "sha256": "7f8221708f7193e14866406f5c0eebb0bbfd6599ea21652488cac07b4b339efa"
     },
     {
+      "path": "imagenes/Catherine Classic.webp",
+      "size": 50532,
+      "sha256": "e5941d2da04c6a056307aeddf0c33c7808cc9e8f4ede7fa65a65f99096301620"
+    },
+    {
       "path": "imagenes/Chained Together.webp",
       "size": 50964,
       "sha256": "d6b9378027f443541afc2c3c95d718c44f9a4868bbd4182a78d2866f0cc8c681"
@@ -1075,6 +1080,11 @@
       "path": "imagenes/I Am Your Beast Complete Edition.webp",
       "size": 73874,
       "sha256": "44cac273f28e904e3472e9bd24ae4ead6388e1e5da54cda6fc735dbce3a123d1"
+    },
+    {
+      "path": "imagenes/Immortals of Aveum.webp",
+      "size": 104110,
+      "sha256": "2e79aa47e30061fa921dc4dedbbd8921b8f79c8a12e23c41798e64d091871620"
     },
     {
       "path": "imagenes/Indiana Jones And The Great Circle.webp",
@@ -4675,6 +4685,36 @@
       "path": "capturas/Castlevania Belmonts Curse Midnight Edition/6.webp",
       "size": 22010,
       "sha256": "74a4c2a392b43333dc321521e053b899d1ed6baff49ab29bdecb2cbb1310fe72"
+    },
+    {
+      "path": "capturas/Catherine Classic/1.webp",
+      "size": 7788,
+      "sha256": "1d85971916ca8d92fe3033c3b596b8e1c8717c98565f0abf445aac73f7685c6b"
+    },
+    {
+      "path": "capturas/Catherine Classic/2.webp",
+      "size": 11150,
+      "sha256": "357cee44519897554458c287f9512a6e798852754ba4226cd0741b308d90033c"
+    },
+    {
+      "path": "capturas/Catherine Classic/3.webp",
+      "size": 8522,
+      "sha256": "995d0ba4c54cc4b855c1b4d7803456c98fbef318b2ef24ec66688ed2aaa60676"
+    },
+    {
+      "path": "capturas/Catherine Classic/4.webp",
+      "size": 22586,
+      "sha256": "8420f540a76863ec9995d898cc65b6693fc164e1db5ddd818a2886f4cf236e5b"
+    },
+    {
+      "path": "capturas/Catherine Classic/5.webp",
+      "size": 7806,
+      "sha256": "f4d76ae1e1b16a94f07e07dd3e720e5592877ed6b8f6845f99834e8f48af8311"
+    },
+    {
+      "path": "capturas/Catherine Classic/6.webp",
+      "size": 8808,
+      "sha256": "c9753d81267b93b788ae9271fbfe9e7011a6cc50e8d91e1f08b453f51dafe078"
     },
     {
       "path": "capturas/Chained Together/1.webp",
@@ -8915,6 +8955,36 @@
       "path": "capturas/I Am Your Beast Complete Edition/6.webp",
       "size": 12094,
       "sha256": "07a2ddf9965f29c91554392e13b3e43ae98d3f732913d6ba72bcebf60406638d"
+    },
+    {
+      "path": "capturas/Immortals of Aveum/1.webp",
+      "size": 31708,
+      "sha256": "bed92f0522f234c55f88c8cc52dc40172e890b9aacda0209643944bcd6ba2116"
+    },
+    {
+      "path": "capturas/Immortals of Aveum/2.webp",
+      "size": 36556,
+      "sha256": "633331ed1f33ac327b454b2a2ed4acd4ac53131ff4208e9f119a236e77fb1633"
+    },
+    {
+      "path": "capturas/Immortals of Aveum/3.webp",
+      "size": 26556,
+      "sha256": "31af9c36f87e0c112970a562867bbda09177399857165d86a65b8520e3e57d6b"
+    },
+    {
+      "path": "capturas/Immortals of Aveum/4.webp",
+      "size": 29974,
+      "sha256": "ac8e6601eafa43cc95c75c0dd0a5d43c60915f47fd3761b846a6a97d6db45bcf"
+    },
+    {
+      "path": "capturas/Immortals of Aveum/5.webp",
+      "size": 30702,
+      "sha256": "04706211f791dfbbd922fa5741e1eabfb06a20e458da5bed2d80016278b09b76"
+    },
+    {
+      "path": "capturas/Immortals of Aveum/6.webp",
+      "size": 51144,
+      "sha256": "71dbb70aab22f25cff9f929796be5fa0f29c6e2fae02aa40429adc536a7aa27b"
     },
     {
       "path": "capturas/Indiana Jones And The Great Circle/1.webp",
@@ -17287,6 +17357,11 @@
       "sha256": "1354253191f3562dbccbb0f90f923f25c592597c2fe22cb4fbd3a6fb4c64f1c0"
     },
     {
+      "path": "sinopsis/Catherine Classic.txt",
+      "size": 733,
+      "sha256": "1ff3a56c84b979847d21c772fd25601a103493a21f6210d5176655952713f13e"
+    },
+    {
       "path": "sinopsis/Chained Together.txt",
       "size": 451,
       "sha256": "4aff0f6e9fd0fcf37446ba6538d7802bd97e9f2f7913fafb1389eddef08910a3"
@@ -17985,6 +18060,11 @@
       "path": "sinopsis/I Am Your Beast Complete Edition.txt",
       "size": 754,
       "sha256": "61432934a1c731e47e9d61ae1edfa96741a47f4a978f7c951aaa9c633411335e"
+    },
+    {
+      "path": "sinopsis/Immortals of Aveum.txt",
+      "size": 501,
+      "sha256": "ecdeb5c1fcba9538dfc880d64069debfe1520a4f223c6579b636ade29446a6a8"
     },
     {
       "path": "sinopsis/Indiana Jones And The Great Circle.txt",
@@ -19712,6 +19792,11 @@
       "sha256": "9beb820631bd8ac6fa8fe6bc6ef4ff0ee089c59d5ecbe09ffc9d202b98d4bade"
     },
     {
+      "path": "datos/Catherine Classic.txt",
+      "size": 226,
+      "sha256": "1b1d5a09e078b3b75124fa1b716e67d4aa3c23e69476f3d06c90973629b98da2"
+    },
+    {
       "path": "datos/Chained Together.txt",
       "size": 207,
       "sha256": "1fe4e00e7e6d18b0390827b4fd4090469dde8748c44e282944e05f90d061690e"
@@ -20410,6 +20495,11 @@
       "path": "datos/I Am Your Beast Complete Edition.txt",
       "size": 161,
       "sha256": "422a7be4af7e0c01c24b89416a2a10417dfd0b9e82834be6032a9d0f110a6377"
+    },
+    {
+      "path": "datos/Immortals of Aveum.txt",
+      "size": 214,
+      "sha256": "001050f7febab2a25d9ea43ed8d3f4b2ff2a79add576ab4a5985ed6ca36f91df"
     },
     {
       "path": "datos/Indiana Jones And The Great Circle.txt",

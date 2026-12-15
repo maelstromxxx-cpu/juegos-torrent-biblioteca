@@ -582,6 +582,11 @@
       "sha256": "5158c5b938a454d88015e0c299b245b7907ab281ce38e4775a02443c0686923a"
     },
     {
+      "path": "imagenes/Dishonored Complete Collection.webp",
+      "size": 26740,
+      "sha256": "7fdc5477f2614da4da18da7eb724c3e9d6c6d4381f471acf74266c41824173a1"
+    },
+    {
       "path": "imagenes/Disney Pixar Toy Story 3 Complete Edition.webp",
       "size": 42484,
       "sha256": "e359d72c08eb7b5f6e1082a2d5fca9743aaff72306f1f3fab41c8cbd9b1376d3"
@@ -6015,6 +6020,36 @@
       "path": "capturas/Directive 8020 Deluxe Edition/6.webp",
       "size": 11826,
       "sha256": "4dc1eb2b6ac96a5075d56424977801ef1f931a24b3639f0f5e70ed0a10930966"
+    },
+    {
+      "path": "capturas/Dishonored Complete Collection/1.webp",
+      "size": 24626,
+      "sha256": "c480472c618bfba64884bd35a4b8ba86ffca853ff7e4d9612f82299b1a0088ce"
+    },
+    {
+      "path": "capturas/Dishonored Complete Collection/2.webp",
+      "size": 24090,
+      "sha256": "869634fb9fc045408175bff692db2d3b3e117a84a8ddc0c9009f9795192b55e7"
+    },
+    {
+      "path": "capturas/Dishonored Complete Collection/3.webp",
+      "size": 19176,
+      "sha256": "bceea01d8570a3397d80c6529413303a8bdd048d99d8a16ceb00c6b0af2e7a9a"
+    },
+    {
+      "path": "capturas/Dishonored Complete Collection/4.webp",
+      "size": 26680,
+      "sha256": "da0e5b9fb6ef25d60e3f9436f732fe0c5a447ab99692c29cb6533d9a5ce5ced5"
+    },
+    {
+      "path": "capturas/Dishonored Complete Collection/5.webp",
+      "size": 17762,
+      "sha256": "aea02f38416436e694bab09736a1fd068d89fe85e6aac852eb3dc22ca5a78a12"
+    },
+    {
+      "path": "capturas/Dishonored Complete Collection/6.webp",
+      "size": 19044,
+      "sha256": "ad07dacbec77853938aff05725684b2395dd75a19a6afa5e06c0c3b19bfe3d40"
     },
     {
       "path": "capturas/Disney Pixar Toy Story 3 Complete Edition/01.webp",
@@ -18102,6 +18137,11 @@
       "sha256": "214588aaa3e2790ce5ffeb8bec657e73b085f1841c16badc911665ab9eb8595b"
     },
     {
+      "path": "sinopsis/Dishonored Complete Collection.txt",
+      "size": 517,
+      "sha256": "82f5c3aa4c12ad3e1f229ebec186570b31ac07af490ed12ffee23284dba5379f"
+    },
+    {
       "path": "sinopsis/Disney Pixar Toy Story 3 Complete Edition.txt",
       "size": 468,
       "sha256": "2202660e30fe15926e0870e26361e2b40f3fab11fe98b7059030490d7966760c"
@@ -20615,6 +20655,11 @@
       "path": "datos/Directive 8020 Deluxe Edition.txt",
       "size": 187,
       "sha256": "3705d536c7b5001f0c2f10feb0ea1660e100aae179ef37ca5ec9026dc9a2b2ee"
+    },
+    {
+      "path": "datos/Dishonored Complete Collection.txt",
+      "size": 305,
+      "sha256": "500c6a2e9e44a6ee05d93c67367ea78dfe10567044139fa26e9a6816e89988be"
     },
     {
       "path": "datos/Disney Pixar Toy Story 3 Complete Edition.txt",

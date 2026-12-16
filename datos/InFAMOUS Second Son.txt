@@ -7,3 +7,4 @@ Fecha de incorporación: 13/12/2026
 Puntuación: 8.0
 Metacritic: 80
 Repacker: Dodi
+Port: PS4

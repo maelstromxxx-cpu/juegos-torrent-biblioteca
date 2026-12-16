@@ -1947,6 +1947,11 @@
       "sha256": "7c2bbb7dd99bae52419a42d2cf8bd189213d0a2e6f9d68284e90ef7165f73d07"
     },
     {
+      "path": "imagenes/Sombras Negative Frames.webp",
+      "size": 23660,
+      "sha256": "06b3ede74c901b388ee768ba8c1f63ac11225f8434e5625d52a810abbeec74b7"
+    },
+    {
       "path": "imagenes/Sonic Frontiers Digital Deluxe Edition.webp",
       "size": 46012,
       "sha256": "7480ee59930b7016a494552330024274793f16ce4bc48e30fd29549c6e630795"
@@ -2305,6 +2310,11 @@
       "path": "imagenes/Toto’s Journey.webp",
       "size": 15308,
       "sha256": "cde5e124d79ed2e5115b2bd36d8581a8e9342967576ae17a94c51e74d01d8189"
+    },
+    {
+      "path": "imagenes/Town to City.webp",
+      "size": 56384,
+      "sha256": "0e05375d38f0dbc11bb4c93ab1c2d85176a52f4918d8c0e88bed36dffffd3ebf"
     },
     {
       "path": "imagenes/Toy Shire.webp",
@@ -14217,6 +14227,36 @@
       "sha256": "6f231ca0b2f21098662b28c3418dee5a89811823bada6444a0e1c2e704337ecd"
     },
     {
+      "path": "capturas/Sombras Negative Frames/1.webp",
+      "size": 11090,
+      "sha256": "21c1d3b5b2d720f16ed2799af7a677e2fd4cec6de0b930661fe5018be9a9a41b"
+    },
+    {
+      "path": "capturas/Sombras Negative Frames/2.webp",
+      "size": 11908,
+      "sha256": "515f37f668b2b166b8d30c33085be750e7ba95566b9c49ce3549f82ef46b4475"
+    },
+    {
+      "path": "capturas/Sombras Negative Frames/3.webp",
+      "size": 9520,
+      "sha256": "e8f1faeda6d7b833837d221709882652576eb19d34af1f56c39460969a8365b3"
+    },
+    {
+      "path": "capturas/Sombras Negative Frames/4.webp",
+      "size": 10970,
+      "sha256": "d5f8727ba7a587f1f14c21cc3d28be3a69714faede65f4c9551ccce0f958549b"
+    },
+    {
+      "path": "capturas/Sombras Negative Frames/5.webp",
+      "size": 20162,
+      "sha256": "4cece118bdf6ca2ae0b3065399c7ca1ada635e4215aede8d0e328119a34b6e82"
+    },
+    {
+      "path": "capturas/Sombras Negative Frames/6.webp",
+      "size": 6930,
+      "sha256": "603098d8bdff8873303457f8370f372092b0d194b11118be304ef7e055d76e62"
+    },
+    {
       "path": "capturas/Sonic Frontiers Digital Deluxe Edition/1.webp",
       "size": 29002,
       "sha256": "511082eca74373aa2026472be521a2a4200aca768b6ea36a0f18da5f73b82810"
@@ -16365,6 +16405,36 @@
       "path": "capturas/Toto’s Journey/6.webp",
       "size": 25422,
       "sha256": "1286f115134f75101f35bf495d6f6efbec6054290a38502e03f0cfdfe23cdec8"
+    },
+    {
+      "path": "capturas/Town to City/1.webp",
+      "size": 33360,
+      "sha256": "e3ad0d06dd70b2a9a2a720a337fa03e3103611e0f347a5cbd33089c3af76695f"
+    },
+    {
+      "path": "capturas/Town to City/2.webp",
+      "size": 24820,
+      "sha256": "24f573d9a2dd4ad616d4063478f2b0b0a4b8f32fb35af146c62431a777c9e9a7"
+    },
+    {
+      "path": "capturas/Town to City/3.webp",
+      "size": 40086,
+      "sha256": "e90f4886054b7559e1824b284380fa5ef2f250cb2587629e9a852a325e5e1baa"
+    },
+    {
+      "path": "capturas/Town to City/4.webp",
+      "size": 50512,
+      "sha256": "33bfcb7e7cb5faa51d6ba1058231b59f5de56e350173c13c4d514ecdfc98dc3b"
+    },
+    {
+      "path": "capturas/Town to City/5.webp",
+      "size": 11842,
+      "sha256": "e5d9eb580dde296b2d3f3f2f148f8b00e6f9a94e62deeef062e0f79cf4f516a6"
+    },
+    {
+      "path": "capturas/Town to City/6.webp",
+      "size": 30452,
+      "sha256": "5432ab0d60b7df98de42f99b124015a2f13d42d306ddf049e085e0c10359993a"
     },
     {
       "path": "capturas/Toy Shire/1.webp",
@@ -19632,6 +19702,11 @@
       "sha256": "82c6ab73a1a7efbb5fd43b8daf110bc86518c7653e84da6856e55ab443f82897"
     },
     {
+      "path": "sinopsis/Sombras Negative Frames.txt",
+      "size": 1433,
+      "sha256": "52ee245c5df06114ad919c92632a91a65867b05eb46fb4cab68a90b4065429ad"
+    },
+    {
       "path": "sinopsis/Sonic Frontiers Digital Deluxe Edition.txt",
       "size": 395,
       "sha256": "b1628fdaa707369420674adc86d24c5c8db55972eea3ba7cd4b5fa1c098c8c14"
@@ -19990,6 +20065,11 @@
       "path": "sinopsis/Toto’s Journey.txt",
       "size": 977,
       "sha256": "cfe57873702d8d3d284e43fb5e1aba5930aedff87544d32778f857b6471e826a"
+    },
+    {
+      "path": "sinopsis/Town to City.txt",
+      "size": 1589,
+      "sha256": "720fa95879ceb1c9bbf9aeec24850f6b12b85d02d809cf42ad29e7c193541365"
     },
     {
       "path": "sinopsis/Toy Shire.txt",
@@ -20458,8 +20538,8 @@
     },
     {
       "path": "datos/Battlefield V.txt",
-      "size": 214,
-      "sha256": "019ec8d2e4ce66344ab251264b6e9ea0a6999ab9e7f9ff6d69a9112223d88787"
+      "size": 211,
+      "sha256": "98b9fb249b37de71613077233b0646f54b2a3b6492ad52695f99ff0610a273fd"
     },
     {
       "path": "datos/Beast of Reincarnation Deluxe Edition.txt",
@@ -22157,6 +22237,11 @@
       "sha256": "b0f7aeaa0c2687f916f7a5be2f066e75b284c8b43eb571a48da587469eb83edc"
     },
     {
+      "path": "datos/Sombras Negative Frames.txt",
+      "size": 198,
+      "sha256": "83de0490d9243280cf6898bde0d4dd5162c197b520d9f9f27c4410cf950bd463"
+    },
+    {
       "path": "datos/Sonic Frontiers Digital Deluxe Edition.txt",
       "size": 171,
       "sha256": "706686d0f2a13b477d8c67fcbd7cc85051da05d86324cc7b34e529adf3ef1a01"
@@ -22515,6 +22600,11 @@
       "path": "datos/Toto’s Journey.txt",
       "size": 202,
       "sha256": "f8a3d2b49e6c62ce04972b6bd3078799de78d449b2c87e1065f3113837b7ac68"
+    },
+    {
+      "path": "datos/Town to City.txt",
+      "size": 210,
+      "sha256": "360ecb2c3c3be763d48790fe008ae4b5b99929d439159030e88f4c477897a1d2"
     },
     {
       "path": "datos/Toy Shire.txt",

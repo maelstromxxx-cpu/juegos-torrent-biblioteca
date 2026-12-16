@@ -1,9 +1,9 @@
 Año: 2018
 Género: Acción / Shooter / FPS / Bélico / Militar
-Tamaño: 42GB
+Tamaño: 55 GB
 Modo: Singleplayer / Multiplayer
-Idioma: Español
+Idioma: MULTI
 Fecha de incorporación: 25/10/2026
 Puntuación: 7,5
 Metacritic: 73
-Repacker: ElAmigos
+Repacker: Fitgirl

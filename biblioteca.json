@@ -77,6 +77,11 @@
       "sha256": "6e319d55762aef971576799acceff9d19eec2dd7cd7df0248f4f154b19f4c9d8"
     },
     {
+      "path": "imagenes/Alisa.webp",
+      "size": 24178,
+      "sha256": "9727664ee5ffccbe5da38e999086689d213ed9d7ec796d5add6432c62d5eb149"
+    },
+    {
       "path": "imagenes/Amber Alert.webp",
       "size": 93748,
       "sha256": "207481eca721d9d4ff0f16ca0977ab360de5fe0f688760b58df9f317c1f658a5"
@@ -2960,6 +2965,36 @@
       "path": "capturas/Aliens Dark Descent/6.webp",
       "size": 20262,
       "sha256": "73e5f060b7dbc77caab868be2b945376699cdcd81a15ad260d67cf6e4032bf17"
+    },
+    {
+      "path": "capturas/Alisa/1.webp",
+      "size": 8214,
+      "sha256": "31d44a3127bedf11a58386dbcfb333d976c0f9b23bd3b1a6e1d90c96c6bb9045"
+    },
+    {
+      "path": "capturas/Alisa/2.webp",
+      "size": 9826,
+      "sha256": "db0b8de86c79df9a32fbfbefec57d75492133d465ea9c91190d40a37fee8109c"
+    },
+    {
+      "path": "capturas/Alisa/3.webp",
+      "size": 4430,
+      "sha256": "82c61cecbe171c3af61671731adcd9b95107520ee5bfc6ecfa993ca9c94df689"
+    },
+    {
+      "path": "capturas/Alisa/4.webp",
+      "size": 6162,
+      "sha256": "ea9e68c97e02e817ac4f4eac83871e1a197f89b74e59a34160dacf5017614f93"
+    },
+    {
+      "path": "capturas/Alisa/5.webp",
+      "size": 5304,
+      "sha256": "f5e3a74759e419868ae8fb427cc0ad5052e4536fce98c3816cf0a6534dca265f"
+    },
+    {
+      "path": "capturas/Alisa/6.webp",
+      "size": 8242,
+      "sha256": "1341eb1fd2197c13418ccddf5c5ab0cd4668231aa161bbb337f989596cd149a5"
     },
     {
       "path": "capturas/Amber Alert/1.webp",
@@ -17722,6 +17757,11 @@
       "sha256": "93a0545c1f50fe131dddef9b3df27fc6460bd47b6fd5011f73150e5ff303f876"
     },
     {
+      "path": "sinopsis/Alisa.txt",
+      "size": 937,
+      "sha256": "2130642cd4931d14450683a8f15c2a0ef04d90b1ec0eae6299441aacd6a3df72"
+    },
+    {
       "path": "sinopsis/Amber Alert.txt",
       "size": 1899,
       "sha256": "df7f68c020a3ac4c82cf5653ea4267c01a7798f2d41899313006a7782076b8d2"
@@ -20240,6 +20280,11 @@
       "path": "datos/Aliens Dark Descent.txt",
       "size": 205,
       "sha256": "1590cad13e8a9468de48eb603cd5b091478efa87ba24802ba0e08ba7eecad49b"
+    },
+    {
+      "path": "datos/Alisa.txt",
+      "size": 176,
+      "sha256": "9e56a20854ae4872ad6a6b6707f7c58f2fb148ca1dba903cb0be8c30bd650be9"
     },
     {
       "path": "datos/Amber Alert.txt",

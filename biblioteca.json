@@ -1872,6 +1872,11 @@
       "sha256": "94660510ac65bcc42e9836ee3ae01f610ecadbd02c091d5ad2338fbd6cdd3ea5"
     },
     {
+      "path": "imagenes/Silent Still 3.webp",
+      "size": 10004,
+      "sha256": "71b97141e66ead7919c0c83713da910084384c78a5c09f1ed4556b02d6dc59da"
+    },
+    {
       "path": "imagenes/Silica.webp",
       "size": 27212,
       "sha256": "e23fcbd677a41462daedb6f0c09aa652e2da8adca82ed8743cb3041204022e01"
@@ -13737,6 +13742,36 @@
       "sha256": "0c6d46c7eb61dfe6586848c4cd1c24c9746bdf59b06281b15b3684b384a6c387"
     },
     {
+      "path": "capturas/Silent Still 3/1.webp",
+      "size": 12036,
+      "sha256": "10a06d622403e6f06797eb6dd1e7b96dcd18e19488e0d443786a4c6e30cf18d2"
+    },
+    {
+      "path": "capturas/Silent Still 3/2.webp",
+      "size": 15412,
+      "sha256": "ff9df19428fd3fdbffa05738c177d1457b3a6c68e3c511f9ccc245283e696ac4"
+    },
+    {
+      "path": "capturas/Silent Still 3/3.webp",
+      "size": 5584,
+      "sha256": "42d52a094b50e83bc271ff4ac2fd3cc6c895ea9537d61a3295bed1bcee87c4db"
+    },
+    {
+      "path": "capturas/Silent Still 3/4.webp",
+      "size": 5742,
+      "sha256": "36f55a10e1ea7a38383d1f0d36b4c30d6d65a35a398072c7c50dd7133d49803e"
+    },
+    {
+      "path": "capturas/Silent Still 3/5.webp",
+      "size": 3854,
+      "sha256": "51a2bd9d9f0dc35073124786d0ef0291ad61d065967fb7359e6eaaab7646891f"
+    },
+    {
+      "path": "capturas/Silent Still 3/6.webp",
+      "size": 3310,
+      "sha256": "a189943043840618e24b4e2239ea2d42faa81f4731ef12c579c2144d1d1d1637"
+    },
+    {
       "path": "capturas/Silica/1.webp",
       "size": 15692,
       "sha256": "0459aea2b8cb93bb727fe1a2052e4b5a445f9b870eb25e93a294f7b38f5fbdfa"
@@ -19522,6 +19557,11 @@
       "sha256": "068c69d35acfdac520e4f545e118fd0ce70f38de1eab76578f26a5bd41930bea"
     },
     {
+      "path": "sinopsis/Silent Still 3.txt",
+      "size": 1267,
+      "sha256": "335e19b88b72f185756407804d4acd2c46f7ed69e86821637eb5462fc44d1ca0"
+    },
+    {
       "path": "sinopsis/Silica.txt",
       "size": 1096,
       "sha256": "fdec081def928c9d210f309425b82e86bd96452443d5aec01ac24ec76dfe89af"
@@ -22040,6 +22080,11 @@
       "path": "datos/Silent Hill Townfall.txt",
       "size": 216,
       "sha256": "3e14cd42a25ccce5584593ddecfb3e3c388018fa39e17a3e11f71349160f9d0c"
+    },
+    {
+      "path": "datos/Silent Still 3.txt",
+      "size": 210,
+      "sha256": "d61e83317c61608d53abf61eca7a08840699fc03325822ee448d281ccb180e20"
     },
     {
       "path": "datos/Silica.txt",

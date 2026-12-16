@@ -3652,36 +3652,6 @@
       "sha256": "f801e5587f2e9e892b2322cb9b0ea3fa1afc64859f54749afa026cdde8cedf22"
     },
     {
-      "path": "capturas/Atomic Heart/1.webp",
-      "size": 32964,
-      "sha256": "6a45f66898fb41381acbd70d73f8a3e79197dde1ae25f318a67ea7a3fb8c4881"
-    },
-    {
-      "path": "capturas/Atomic Heart/2.webp",
-      "size": 29852,
-      "sha256": "7c050dc64e2c8e36ace4251bd49b491338a6272238746f4b895b37c3fa1abc16"
-    },
-    {
-      "path": "capturas/Atomic Heart/3.webp",
-      "size": 20502,
-      "sha256": "6cd04d3c4f0efcbac8321ace6c746b2237068a0e4c1c0ad48cc87ba03c422fd9"
-    },
-    {
-      "path": "capturas/Atomic Heart/4.webp",
-      "size": 36540,
-      "sha256": "3b21800d7865e34254158363d6fffa7c8f2dc5fbbb52a68b7cf65fdb272cd5cc"
-    },
-    {
-      "path": "capturas/Atomic Heart/5.webp",
-      "size": 17750,
-      "sha256": "2928140d1a0bb2f360e8a930924e8d291436822b67fb221686311cc67c3bfa20"
-    },
-    {
-      "path": "capturas/Atomic Heart/6.webp",
-      "size": 24068,
-      "sha256": "1582e3f7fdc52527521cba6896d0a0dd8544b512600ba2386f11ce6bbfa86268"
-    },
-    {
       "path": "capturas/Atomic Heart Ultimate Edition/1.webp",
       "size": 39470,
       "sha256": "cb14299bccb002e8eaca4a189b1fb8f2d36e39b566161e25f2ed8dcfc847dfb8"
@@ -17877,11 +17847,6 @@
       "sha256": "bab63478e6ccd995be4b3792b46187cb40a333d2d2cacc876aea77b332147046"
     },
     {
-      "path": "sinopsis/Atomic Heart.txt",
-      "size": 840,
-      "sha256": "c7a7de17cf894abcba0e87061840431ba0a4d049aafa35700829df91628ab02c"
-    },
-    {
       "path": "sinopsis/Attack on Titan 3 - AOT 3.txt",
       "size": 1417,
       "sha256": "a9972937bd8f20ae76a221aaa7da943e3a7e568a1f0eec33fc640f9ffa2cebea"
@@ -20402,11 +20367,6 @@
       "sha256": "dd887c6f8c38e4eb69b82b33f0427271d3873fff119787e5fb9aee45305be3ae"
     },
     {
-      "path": "datos/Atomic Heart.txt",
-      "size": 197,
-      "sha256": "6dd9ad7492239e0b108f7d29e6c021f2211258d4bd34169b853fcd4d9b7cc33e"
-    },
-    {
       "path": "datos/Attack on Titan 3 - AOT 3.txt",
       "size": 198,
       "sha256": "8956ec9097bb507a864c33d2b90447bb4702ae4bc9ed4103aab9643b917063f7"
@@ -20455,11 +20415,6 @@
       "path": "datos/Battlefield Hardline.txt",
       "size": 176,
       "sha256": "c19d944a2c3d26a351f4577255c7f5c00a87262b8523e034cb02d6fe275c71bb"
-    },
-    {
-      "path": "datos/Battlefield I Ultimate Edition.txt",
-      "size": 175,
-      "sha256": "c251df65800a6564a6d057fff46b5519512ca6ebf294d647071fbdf8c39c3817"
     },
     {
       "path": "datos/Battlefield V.txt",

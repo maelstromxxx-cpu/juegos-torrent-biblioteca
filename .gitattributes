@@ -1,5 +1,6 @@
 # Todos los archivos TXT se publican con saltos de línea LF.
 *.txt text eol=lf
+*.json text eol=lf
 
 # Los recursos multimedia no deben sufrir conversiones de texto.
 imagenes/** binary

@@ -282,7 +282,7 @@
       "sha256": "529a8aa8d30f1fe2de87d99d949324921911d86457d105314ea15c04ecbabf0d"
     },
     {
-      "path": "imagenes/Black Mesa Definitive Edition.webp",
+      "path": "imagenes/Black Mesa Definitive Edition.png",
       "size": 1534735,
       "sha256": "6d76985116649e7c16ed384eb5f5f62d04f26f465fdbc26323356716e1bde7aa"
     },
@@ -9200,6 +9200,36 @@
       "path": "capturas/Hunting Simulator 3 Apex Predator Edition/6.webp",
       "size": 44972,
       "sha256": "e99552644efd1df84ecaec752cab6ad0c3828033bd2cb44852b49fd5d0470065"
+    },
+    {
+      "path": "capturas/I Am Alive/1.webp",
+      "size": 18800,
+      "sha256": "cfbacb83919855f07745bd80fc0accb68824a7e483082ad22d8d9e9ea10aa670"
+    },
+    {
+      "path": "capturas/I Am Alive/2.webp",
+      "size": 25082,
+      "sha256": "99a80932ed38125dd8fe822ab7bd9cdcce24b771fd45b8f8863ca92755708811"
+    },
+    {
+      "path": "capturas/I Am Alive/3.webp",
+      "size": 8144,
+      "sha256": "79f6557ff1c5a626c77e9ee852bd1d332b2669142dd8a696d4fa8dae8c7ade08"
+    },
+    {
+      "path": "capturas/I Am Alive/4.webp",
+      "size": 15880,
+      "sha256": "14ce80f723661a0ad0627a93210b870a78c87e21f2fb29bc2371dcb793e4b763"
+    },
+    {
+      "path": "capturas/I Am Alive/5.webp",
+      "size": 23834,
+      "sha256": "5da38e47a5c11df780c9f9f32d754c898b82455247c38ba80e0ec5e12da4525a"
+    },
+    {
+      "path": "capturas/I Am Alive/6.webp",
+      "size": 15126,
+      "sha256": "c47d41286c2304beddef800280ede7e484872690ae57dbc02a65f1184885b8ea"
     },
     {
       "path": "capturas/I Am Jesus Christ/1.webp",

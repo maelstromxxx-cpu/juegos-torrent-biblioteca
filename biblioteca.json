@@ -1482,6 +1482,11 @@
       "sha256": "776cc397d0d9dc9a31e52440dd5bda5321eaabbc9c97ec75b7442c2ccdf26634"
     },
     {
+      "path": "imagenes/Night Machine.webp",
+      "size": 43972,
+      "sha256": "0eb3e701ea5506b93627086b88d6ac812f296f701e0c02a065af7ac980cc25de"
+    },
+    {
       "path": "imagenes/Nine Sols.webp",
       "size": 51492,
       "sha256": "d7d24a44df1668381c4782f598b03e6ac4213b83840ed797353ee6e3d8dd0eb4"
@@ -11422,6 +11427,36 @@
       "sha256": "1e2d5a5c9b231f159cbec640e7dbfa267a095c33bf9c657595ae5ccaee8d71ca"
     },
     {
+      "path": "capturas/Night Machine/1.webp",
+      "size": 24584,
+      "sha256": "82125d5461d22495201e590ef6cec610659596470d2c484ed5f552a2f3c2ad30"
+    },
+    {
+      "path": "capturas/Night Machine/2.webp",
+      "size": 13106,
+      "sha256": "60f32b24c1e1c58be38d3d9fcfa14e6604a3e01cbe75afd34f40279aea15f8a3"
+    },
+    {
+      "path": "capturas/Night Machine/3.webp",
+      "size": 19058,
+      "sha256": "cecbd554bd765c2606373e4ad2799d1780a2193b970bc50371a06723257f076b"
+    },
+    {
+      "path": "capturas/Night Machine/4.webp",
+      "size": 57926,
+      "sha256": "85d2b95fd7d778f320cd3c489c5dc46871695989e53064275094e70bded6a733"
+    },
+    {
+      "path": "capturas/Night Machine/5.webp",
+      "size": 7692,
+      "sha256": "ca5f45298f7dbd83623cbdd94cefcf05bc71084fdbd311161327ce19e3c79e72"
+    },
+    {
+      "path": "capturas/Night Machine/6.webp",
+      "size": 13092,
+      "sha256": "8cfa012254f7e5181cacbc165ccf2933db9be127ac323c86c615fd3fdbed0384"
+    },
+    {
       "path": "capturas/Nine Sols/1.webp",
       "size": 16086,
       "sha256": "052b1b73cd9579a7392ca22d9965aec3fbf8a5ae8ae59b54c4b9664844703eaf"
@@ -19237,6 +19272,11 @@
       "sha256": "65a7292b7abcaa585049d6089f5004518e36bfb44d090c96cebd764c79f510ad"
     },
     {
+      "path": "sinopsis/Night Machine.txt",
+      "size": 835,
+      "sha256": "8cc560c62d9e843d7cff32c74605aea5422f016abd042d6ba3479a499a198dab"
+    },
+    {
       "path": "sinopsis/Nine Sols.txt",
       "size": 1446,
       "sha256": "dffd1db5450d39d0f26d71d4f911581db154b6a41e5383c4293d7ad4ded77fb8"
@@ -21770,6 +21810,11 @@
       "path": "datos/NieR Automata Game of the YoRHa Edition.txt",
       "size": 199,
       "sha256": "dfc0165d06d91baad008f1bef031ec8f5a876cc7f53d0f069f28190b3053b307"
+    },
+    {
+      "path": "datos/Night Machine.txt",
+      "size": 212,
+      "sha256": "6a26a13f3d09f5190330f70d15558c5a0e18db27eabeb5eb1b96d9fe68115198"
     },
     {
       "path": "datos/Nine Sols.txt",

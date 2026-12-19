@@ -1852,6 +1852,11 @@
       "sha256": "df91ee74657594e2e8e67b03fb6f4d878b82f6826264fbcc1fa395fa6804fa67"
     },
     {
+      "path": "imagenes/Samson.webp",
+      "size": 51280,
+      "sha256": "553f422fb81d40907cfc64eb6cf0ef353cc78484a3f52cca533b0c53b8e964a8"
+    },
+    {
       "path": "imagenes/Save Amani.webp",
       "size": 15306,
       "sha256": "f1f24aea26d8982c69f41a18c8d63cdabdced44b05aa9748e57eabbc61147202"
@@ -13707,6 +13712,36 @@
       "sha256": "0c4ea623a02f084715ba1bdab108844c32dd15c2888ae3715ff387c607639e70"
     },
     {
+      "path": "capturas/Samson/1.webp",
+      "size": 26496,
+      "sha256": "81371bbe76affaa904927f8c7cf08fc7991948f91cf61536d1aaca5add73f7eb"
+    },
+    {
+      "path": "capturas/Samson/2.webp",
+      "size": 33150,
+      "sha256": "7c0c407f897e1ae4f329ad7f43677bd05a47be8a2ebf71b47d58fb1b120b5836"
+    },
+    {
+      "path": "capturas/Samson/3.webp",
+      "size": 8566,
+      "sha256": "ab25229c9a94ee0a7b18fbddcdb5c28ca92d7634dbe928522b697ff346a16af7"
+    },
+    {
+      "path": "capturas/Samson/4.webp",
+      "size": 18004,
+      "sha256": "d5395b6ce85247b2b54ab5242ed6f51784396dfe5a127ba986febbf7d478e16b"
+    },
+    {
+      "path": "capturas/Samson/5.webp",
+      "size": 23588,
+      "sha256": "379b80fdd511790e87b987e59996f70ce305a5662bb28fb16bd6c572f10bb476"
+    },
+    {
+      "path": "capturas/Samson/6.webp",
+      "size": 19906,
+      "sha256": "91f92e15e3dde66eedebfd409704634ec133fbf634e39963a0a97a5859d5e20b"
+    },
+    {
       "path": "capturas/Save Amani/1.webp",
       "size": 9674,
       "sha256": "35621eea3b7098031e8c22f5a83bb34670dc6117e43e1f3a9da4ed95476e9268"
@@ -19952,6 +19987,11 @@
       "sha256": "3ce53ece52146129180867afe6226fbdeff889dc1c2b9c7933234bff3e45f9bc"
     },
     {
+      "path": "sinopsis/Samson.txt",
+      "size": 1444,
+      "sha256": "3dba6b2c243a37119d3f4f741511b2cf49ac188414c8280c2a35dbc97a82919a"
+    },
+    {
       "path": "sinopsis/Save Amani.txt",
       "size": 762,
       "sha256": "78814284926513e0fe2c2df93dcb14e97f53fb1195d70a334d87253411f92d29"
@@ -22530,6 +22570,11 @@
       "path": "datos/Sable.txt",
       "size": 252,
       "sha256": "d0c0edc31aa3ca50851c8e518c62a3f37e2e5689718f30d193a96f202e42bffb"
+    },
+    {
+      "path": "datos/Samson.txt",
+      "size": 259,
+      "sha256": "24052bd77922446d0eea42515b4754ac2fbc7aaf650d60aff2666cea180377ba"
     },
     {
       "path": "datos/Save Amani.txt",

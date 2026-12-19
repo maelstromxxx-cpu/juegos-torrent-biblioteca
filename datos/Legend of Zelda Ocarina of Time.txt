@@ -7,3 +7,4 @@ Fecha de incorporación: 10/11/2026
 Puntuación: 9.6
 Metacritic: 95
 Repacker: FitGirl
+Port: Switch 2

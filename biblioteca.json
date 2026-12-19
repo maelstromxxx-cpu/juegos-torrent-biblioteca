@@ -2042,6 +2042,11 @@
       "sha256": "63ab290e8a6f46c8153eddafce5236e5d1b5ce4a153b9bda00d233eaf9a1cc20"
     },
     {
+      "path": "imagenes/Star Wars Squadrons.webp",
+      "size": 64498,
+      "sha256": "c2fdd7c364c73b97f6e94d1a092d093ede7499e7a80bcd3ccb0bd51952d12587"
+    },
+    {
       "path": "imagenes/Star Wars Zero Company Deluxe Edition.webp",
       "size": 47388,
       "sha256": "d9ed5ef182cc7708af0a8de7e12deee14f5dfa0faa3ac77145460f6454875904"
@@ -14862,6 +14867,36 @@
       "sha256": "b73618765bedc1f7191256b4ec374017d43fecf621ca1928d2b3a91008c4001b"
     },
     {
+      "path": "capturas/Star Wars Squadrons/1.webp",
+      "size": 17288,
+      "sha256": "767f8873188bc98232d55c5546e90545b053796a36d43632ba96597d70079066"
+    },
+    {
+      "path": "capturas/Star Wars Squadrons/2.webp",
+      "size": 23212,
+      "sha256": "a09e3a4662e180cf29499487581eb01bcaee259bcd2ca911237de26ba88db2bd"
+    },
+    {
+      "path": "capturas/Star Wars Squadrons/3.webp",
+      "size": 28088,
+      "sha256": "f1546bea4eddbe2d0bcdc0deb166f1b18e6948e20d9c6859a7ed4b4d70acfd01"
+    },
+    {
+      "path": "capturas/Star Wars Squadrons/4.webp",
+      "size": 24912,
+      "sha256": "05b36c10adaf92d5a65ffa4c43b2e232f3e65715ffd064df43385d97fe13109c"
+    },
+    {
+      "path": "capturas/Star Wars Squadrons/5.webp",
+      "size": 17002,
+      "sha256": "2b09c40445b8d35753b32582116b0ae9d150bbd1edf9068dbf58792bc214aeb9"
+    },
+    {
+      "path": "capturas/Star Wars Squadrons/6.webp",
+      "size": 16240,
+      "sha256": "656e81e602b98610e7bf4a4e5008fe82ed20cfaff21325151f1ee47ad5b4c930"
+    },
+    {
       "path": "capturas/Star Wars Zero Company Deluxe Edition/1.webp",
       "size": 33672,
       "sha256": "7f71f3ba2644267c13e144a5308e261a56d537040b152ba320760fbe2d3160a4"
@@ -20107,6 +20142,11 @@
       "sha256": "cf86ace57c044bd3113f986134e4ae88a384c76017f642479a835b2c38fd437d"
     },
     {
+      "path": "sinopsis/Star Wars Squadrons.txt",
+      "size": 2029,
+      "sha256": "1f0ba8f9aaa9fd577b1cb043d64896ba699607d055fc1cc6843b63c111a967a8"
+    },
+    {
       "path": "sinopsis/Star Wars Zero Company Deluxe Edition.txt",
       "size": 462,
       "sha256": "05a3f0a2cde84506419870ca03dd295ac0c797c49d53dba30bbff8cdedce7d41"
@@ -22680,6 +22720,11 @@
       "path": "datos/Star Wars Outlaws Ultimate Edition.txt",
       "size": 195,
       "sha256": "b9f8221df64352f63a5d4a0d2a77db52b46969bb2e237b8d06e7f1356879f5a2"
+    },
+    {
+      "path": "datos/Star Wars Squadrons.txt",
+      "size": 243,
+      "sha256": "ce36d1049172e81ba3e186de2adcf5b354bf2b668d978b8f0399e2432a3d5512"
     },
     {
       "path": "datos/Star Wars Zero Company Deluxe Edition.txt",

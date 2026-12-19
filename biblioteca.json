@@ -272,9 +272,9 @@
       "sha256": "45a73171fef918ff948c6e47d8e5c3db87166cbb1d00cf7ccfb34dfc2669643c"
     },
     {
-      "path": "imagenes/BioShock Infinite The Complete Edition.webp",
-      "size": 100442,
-      "sha256": "205b43a7f18d8368eb0aaeab961e2bb7221255a19810021e69182a2d6b02180d"
+      "path": "imagenes/BioShock Infinite.webp",
+      "size": 33214,
+      "sha256": "253c800f39feeb8a6ef6c79016cf07024c3e1bbe88661bcacd096ad59cdf3b94"
     },
     {
       "path": "imagenes/BioShock.webp",
@@ -742,6 +742,11 @@
       "sha256": "5d7aa354628225cd3256cbaf43485c450915a969bcb7e7fc47ce40577d26cf72"
     },
     {
+      "path": "imagenes/Escape Simulator.webp",
+      "size": 36796,
+      "sha256": "63f0f371ad2dd1419e8bda00205942691477d0cbb074f76346407052c0a78ad5"
+    },
+    {
       "path": "imagenes/Eternal Palace Sakura.webp",
       "size": 30228,
       "sha256": "6324682ce09f53868055faab97a1dcc49f1ca92f1ffd1c7807e771a2ea45e9d9"
@@ -872,6 +877,11 @@
       "sha256": "35c587edb76885989c6bb1b1b58fb9e5d7a419fbed4e613291fb99feeb9ffc8c"
     },
     {
+      "path": "imagenes/Frostpunk 2.webp",
+      "size": 30462,
+      "sha256": "f5913df49c335bfb2fd2e30e33d3122eb8d46cb49fc3adc4c2c8e9202d08c601"
+    },
+    {
       "path": "imagenes/Full Metal Schoolgirl.webp",
       "size": 87522,
       "sha256": "b929bae7c295eee3b5a1b4faaaed6d9f677976e9195fd966558d14de6f077a22"
@@ -935,6 +945,11 @@
       "path": "imagenes/Godzilla Destroy All Monsters Melee Remastered Digital Deluxe Edition.webp",
       "size": 138498,
       "sha256": "162e5a688d3df9739b49865c7e9fb9a79d1020f26c00114eaeb0f4bae0c46a7b"
+    },
+    {
+      "path": "imagenes/Golden Swirl.webp",
+      "size": 43406,
+      "sha256": "2396a07ba82c42d29557fcbe57a74d4634dfd98697c856eab5ba4049e5a7d873"
     },
     {
       "path": "imagenes/Goldilock One The Mists of Jakaira.webp",
@@ -1327,6 +1342,11 @@
       "sha256": "662f111220cd3f8948cfd680db90f83fcd7047ec5d7ccb9dd451b61dab484a98"
     },
     {
+      "path": "imagenes/Marvel’s Midnight Suns Legendary Edition.webp",
+      "size": 75312,
+      "sha256": "26f27b5b9cc634ee218c5b576f475748f5ab4f775dccbce9a572e79ba476fb99"
+    },
+    {
       "path": "imagenes/Max Payne 3 Complete Edition.webp",
       "size": 55470,
       "sha256": "b3f26a7ac9bfbb7796a0d63144d031590651cf71a4bab2b20ade038d76149e3d"
@@ -1567,6 +1587,11 @@
       "sha256": "1d48fdc4c72fb57a7de444f582b6b00e3036781b8f89d02b9c647d0d6abc77b2"
     },
     {
+      "path": "imagenes/Persona 4 Arena Ultimax.webp",
+      "size": 84932,
+      "sha256": "f62e700f30dd9265516d010f6fbd4032dde69c57598425f6d54127aeb544902e"
+    },
+    {
       "path": "imagenes/Persona 4 Golden.webp",
       "size": 87524,
       "sha256": "944bc0e8aa2d35a8ea5e3d2b49e945955f3b0456356d2080a06c9b841f0ad075"
@@ -1685,6 +1710,11 @@
       "path": "imagenes/Rayman Legends Retold.webp",
       "size": 38138,
       "sha256": "32fca78a0d79daab5c33de56ca521e9df0513a57e02618093c777038a047e70d"
+    },
+    {
+      "path": "imagenes/Rayman Origins.webp",
+      "size": 80818,
+      "sha256": "4b728a84d0102977a1e22204cac89c88b903814c88362f614b56d82d8c8e13a8"
     },
     {
       "path": "imagenes/Ready or Not.webp",
@@ -4162,32 +4192,32 @@
       "sha256": "d4cd982b3ef215667df0b2b71621c18e55869ffce0beefc1b890120a10cea2dc"
     },
     {
-      "path": "capturas/BioShock Infinite The Complete Edition/1.webp",
+      "path": "capturas/BioShock Infinite/1.webp",
       "size": 21318,
       "sha256": "2e2d396b7bce1fd50bbc12b186076bb4bc784bf57002c595e91854a493709b64"
     },
     {
-      "path": "capturas/BioShock Infinite The Complete Edition/2.webp",
+      "path": "capturas/BioShock Infinite/2.webp",
       "size": 12180,
       "sha256": "1ef32561add03e36919255e99bbff41120f29e7fbc70053266d8fc4295a14de8"
     },
     {
-      "path": "capturas/BioShock Infinite The Complete Edition/3.webp",
+      "path": "capturas/BioShock Infinite/3.webp",
       "size": 21622,
       "sha256": "71d4a814f5e6b17fd5d0c7c15a3f0e8892da096b2581c40718a210d42b21ea33"
     },
     {
-      "path": "capturas/BioShock Infinite The Complete Edition/4.webp",
+      "path": "capturas/BioShock Infinite/4.webp",
       "size": 26958,
       "sha256": "b4edc8a6f6ba3cbba4d02677aacc6710949be2ec34c08f282787f47bd143e8f0"
     },
     {
-      "path": "capturas/BioShock Infinite The Complete Edition/5.webp",
+      "path": "capturas/BioShock Infinite/5.webp",
       "size": 23002,
       "sha256": "585c114cedebb097ff382ff89b7154f02c11ebedd21141ef4f546ae756cc732b"
     },
     {
-      "path": "capturas/BioShock Infinite The Complete Edition/6.webp",
+      "path": "capturas/BioShock Infinite/6.webp",
       "size": 18612,
       "sha256": "81730788cdf579e633da3c27946fc9b1cadf4c8a27b45b54514e6b0037879ff8"
     },
@@ -6982,6 +7012,66 @@
       "sha256": "9ef03e1ddc2420139c362d7bce763180d42af91e76ffc187f25abd89558b2961"
     },
     {
+      "path": "capturas/Escape Simulator/1.webp",
+      "size": 18290,
+      "sha256": "96abee0e4ba56707543c3e30c31a9287700db034b27b1b686b516312f5f49084"
+    },
+    {
+      "path": "capturas/Escape Simulator/10.webp",
+      "size": 16700,
+      "sha256": "c1c76d41aeee1fc885f14da2ded27c0620d419c825664a37118d42b2f5356491"
+    },
+    {
+      "path": "capturas/Escape Simulator/11.webp",
+      "size": 11596,
+      "sha256": "2d1d7e36839cedfb2c2c0d3361853ccd0adaff3002a26b24ebd1a09390460883"
+    },
+    {
+      "path": "capturas/Escape Simulator/12.webp",
+      "size": 21620,
+      "sha256": "83518b6666c0ed17d4948a7b8dfe0c6f209c56295ad49e0c0fab5b652262dedf"
+    },
+    {
+      "path": "capturas/Escape Simulator/2.webp",
+      "size": 17898,
+      "sha256": "721606bbfdaa21dd542bf6eb257e6d63ce9cf1ab2f0af5d54fb6a2eb3f523b2d"
+    },
+    {
+      "path": "capturas/Escape Simulator/3.webp",
+      "size": 24532,
+      "sha256": "a6c617e7fe918574754331bc9d86b5dc37dc70627fce1cd883f43142f2a09537"
+    },
+    {
+      "path": "capturas/Escape Simulator/4.webp",
+      "size": 16700,
+      "sha256": "c1c76d41aeee1fc885f14da2ded27c0620d419c825664a37118d42b2f5356491"
+    },
+    {
+      "path": "capturas/Escape Simulator/5.webp",
+      "size": 11596,
+      "sha256": "2d1d7e36839cedfb2c2c0d3361853ccd0adaff3002a26b24ebd1a09390460883"
+    },
+    {
+      "path": "capturas/Escape Simulator/6.webp",
+      "size": 21620,
+      "sha256": "83518b6666c0ed17d4948a7b8dfe0c6f209c56295ad49e0c0fab5b652262dedf"
+    },
+    {
+      "path": "capturas/Escape Simulator/7.webp",
+      "size": 18290,
+      "sha256": "96abee0e4ba56707543c3e30c31a9287700db034b27b1b686b516312f5f49084"
+    },
+    {
+      "path": "capturas/Escape Simulator/8.webp",
+      "size": 17898,
+      "sha256": "721606bbfdaa21dd542bf6eb257e6d63ce9cf1ab2f0af5d54fb6a2eb3f523b2d"
+    },
+    {
+      "path": "capturas/Escape Simulator/9.webp",
+      "size": 24532,
+      "sha256": "a6c617e7fe918574754331bc9d86b5dc37dc70627fce1cd883f43142f2a09537"
+    },
+    {
       "path": "capturas/Eternal Palace Sakura/1.webp",
       "size": 22938,
       "sha256": "ec9ec9dc3fd1021a8b028d78273ccc0685efabe92dabad4c97e0d5571c33e176"
@@ -7762,6 +7852,36 @@
       "sha256": "f37b29112d9661c0e957b3050b5a35d589c6632575be20e77aaca8fbbda634fa"
     },
     {
+      "path": "capturas/Frostpunk 2/1.webp",
+      "size": 31836,
+      "sha256": "f557a00eb59663ce529c5fc61937b412e3d952ad477ef36e4f39ed0bb23d9ba0"
+    },
+    {
+      "path": "capturas/Frostpunk 2/2.webp",
+      "size": 22728,
+      "sha256": "66434c52239e1541c2248f1effdd6d00f33376faec7fc9cf485ea16e48bb78d1"
+    },
+    {
+      "path": "capturas/Frostpunk 2/3.webp",
+      "size": 47986,
+      "sha256": "a5f749acf3059b1383a32f4bc83642c694403e0a433c68c160077ea801bddc51"
+    },
+    {
+      "path": "capturas/Frostpunk 2/4.webp",
+      "size": 36610,
+      "sha256": "add5928743640990325594012ba810b17ad9ae3705bc96e5b0468e73d5854c5d"
+    },
+    {
+      "path": "capturas/Frostpunk 2/5.webp",
+      "size": 19634,
+      "sha256": "9c22f4cfb2fa5e1aac39168ecc9d7bff863ce226d23b84e53fdb427ee8f2d437"
+    },
+    {
+      "path": "capturas/Frostpunk 2/6.webp",
+      "size": 32130,
+      "sha256": "278c54dae3f4c604231f554f9bf99d6b7cb47a6ba881bad9f6036ffa062b5b5e"
+    },
+    {
       "path": "capturas/Full Metal Schoolgirl/1.webp",
       "size": 27000,
       "sha256": "9ab537696ba2ffc5b9ba5e91996f73d76bd633ee08349f4b29f62caf39df553c"
@@ -8150,6 +8270,36 @@
       "path": "capturas/Godzilla Destroy All Monsters Melee Remastered Digital Deluxe Edition/6.webp",
       "size": 33268,
       "sha256": "204194105b7083b19cba87bb56179ff62e7085f110ef63f2743b290c0b83a64e"
+    },
+    {
+      "path": "capturas/Golden Swirl/1.webp",
+      "size": 30194,
+      "sha256": "5b8b3e12cefd564e9a91796dcabd8c6a8d498a0bce39fce9ba445f2b7bc9e930"
+    },
+    {
+      "path": "capturas/Golden Swirl/2.webp",
+      "size": 20020,
+      "sha256": "aa570139c591f27c5f8e6ad152513170f5097e4521940652bb9c4978b820bd73"
+    },
+    {
+      "path": "capturas/Golden Swirl/3.webp",
+      "size": 18052,
+      "sha256": "e4b77fad8839d92a1a69975648fa2b96ebec20f618e144194bccf2bd721214c9"
+    },
+    {
+      "path": "capturas/Golden Swirl/4.webp",
+      "size": 20852,
+      "sha256": "d7675355260924875ae04adedb1ff7d521f6d2c9b8cd1e9aaffd45475135c662"
+    },
+    {
+      "path": "capturas/Golden Swirl/5.webp",
+      "size": 13808,
+      "sha256": "cf426cae82464226b4997be34c024278465d307a3a52bfd0d6bf5be482984e0d"
+    },
+    {
+      "path": "capturas/Golden Swirl/6.webp",
+      "size": 18628,
+      "sha256": "d0763022c54df369eecf6bebe862318993a74211cf4851d2fbccdb2f9e34a742"
     },
     {
       "path": "capturas/Goldilock One The Mists of Jakaira/1.webp",
@@ -10517,6 +10667,36 @@
       "sha256": "83eecec5c4d725a14e47c57a88216962a2dc6584400421f07440e0b6a86e240f"
     },
     {
+      "path": "capturas/Marvel’s Midnight Suns Legendary Edition/1.webp",
+      "size": 31728,
+      "sha256": "2cfa5a675afae836a8e74c1efb3b47294c44ea2d06ff4fb13cde0770dd52cd2d"
+    },
+    {
+      "path": "capturas/Marvel’s Midnight Suns Legendary Edition/2.webp",
+      "size": 22482,
+      "sha256": "ff219ebc811ed1a6f5669ee92470e27333c21c5ba5e31a200ec3b81e85b813b0"
+    },
+    {
+      "path": "capturas/Marvel’s Midnight Suns Legendary Edition/3.webp",
+      "size": 21708,
+      "sha256": "5f8849a3815ad84a3ad911de6f7ed7d7d338fd9318d015609e52ef37639a2dc7"
+    },
+    {
+      "path": "capturas/Marvel’s Midnight Suns Legendary Edition/4.webp",
+      "size": 32998,
+      "sha256": "af3f37b3b818b818b4505c47bae9573872ca8138f970650acf025552ff6bb79f"
+    },
+    {
+      "path": "capturas/Marvel’s Midnight Suns Legendary Edition/5.webp",
+      "size": 20382,
+      "sha256": "0110d3ac337e5fd56b6b43ffb4edbbdffb01ad15f4b58b1923d801e80a5f8800"
+    },
+    {
+      "path": "capturas/Marvel’s Midnight Suns Legendary Edition/6.webp",
+      "size": 23660,
+      "sha256": "d6e50e410c47ee1f69249addd3ecc36623f369cd150e33631ed2a1fce670d240"
+    },
+    {
       "path": "capturas/Max Payne 3 Complete Edition/1.webp",
       "size": 22896,
       "sha256": "ee1b73d997192e8f19e9c75e46f750c17b0c9a1ab1f5b957e7a1cdc9e56221ae"
@@ -11947,6 +12127,36 @@
       "sha256": "d781ca8383052b20e13ff6459ff27346c986fd1d769b516b2b75a603d02753ec"
     },
     {
+      "path": "capturas/Persona 4 Arena Ultimax/1.webp",
+      "size": 21502,
+      "sha256": "f94ba7c0f49c56065d5ae0e2be95b5fccd89c941ccb1c5a88cca7bc48cb2efd7"
+    },
+    {
+      "path": "capturas/Persona 4 Arena Ultimax/2.webp",
+      "size": 30440,
+      "sha256": "b9e858a6d4605845cf841a73aadcde572dff1937664102bf985dd7cf5473fb8b"
+    },
+    {
+      "path": "capturas/Persona 4 Arena Ultimax/3.webp",
+      "size": 24480,
+      "sha256": "059945f8a08023d9b589a389aac195e0610b89718c96a7a95ff93b7a1f1b1b8e"
+    },
+    {
+      "path": "capturas/Persona 4 Arena Ultimax/4.webp",
+      "size": 28022,
+      "sha256": "e66c15139992ed8414b88be7b33b6ab0a2b69585b97ea3078ea295d3f09e9325"
+    },
+    {
+      "path": "capturas/Persona 4 Arena Ultimax/5.webp",
+      "size": 42874,
+      "sha256": "61974b2c2751f9cce0a755f07986e3ddaf80145b41c6dea42f5d578b28445f6a"
+    },
+    {
+      "path": "capturas/Persona 4 Arena Ultimax/6.webp",
+      "size": 50522,
+      "sha256": "914a9d4d80854d2423b9dae3ad41dde6e792cd1b4c1a70054287c4ddf72f349e"
+    },
+    {
       "path": "capturas/Persona 4 Golden/1.webp",
       "size": 5138,
       "sha256": "ed1efbdc286acab389ad2d7262258cbd52bca9adaeea2f347f9cb2cc4eb95035"
@@ -12650,6 +12860,36 @@
       "path": "capturas/Rayman Legends Retold/6.webp",
       "size": 24176,
       "sha256": "158ff509fa8cd510019d410d011a133b3dea56127398a851bdb2a13f53a54ebd"
+    },
+    {
+      "path": "capturas/Rayman Origins/1.webp",
+      "size": 23186,
+      "sha256": "2d831314d888e67029840e9b0ad42d1813f3f5f636824e512181652b97ed51d1"
+    },
+    {
+      "path": "capturas/Rayman Origins/2.webp",
+      "size": 20414,
+      "sha256": "0de0d820a3f924da2157f04dae7fabe8feae5bf32a3e7ee727efd482083362dd"
+    },
+    {
+      "path": "capturas/Rayman Origins/3.webp",
+      "size": 24898,
+      "sha256": "6fca70a958984b70e035617d1ef1b8aa916d26a1d3621399adfb546f8d85b85b"
+    },
+    {
+      "path": "capturas/Rayman Origins/4.webp",
+      "size": 22344,
+      "sha256": "fc94976ebed6e888f68851ec5b3526282c857bf84eb1469d6b2082e80c8d1807"
+    },
+    {
+      "path": "capturas/Rayman Origins/5.webp",
+      "size": 23788,
+      "sha256": "0c277217893587d34a87db298ca35f1d199ad007a300a6ed51389d319807e996"
+    },
+    {
+      "path": "capturas/Rayman Origins/6.webp",
+      "size": 25406,
+      "sha256": "1804f339011530a0897f3bb857c84a11ac82627e3412e88b7a2bab24582f406a"
     },
     {
       "path": "capturas/Ready Or Not/1.webp",
@@ -18062,9 +18302,9 @@
       "sha256": "bc2aed2307a7f6edb3d2e02a4fb9765d2bb3cf2e7bb55f8af5d4d295a9525102"
     },
     {
-      "path": "sinopsis/BioShock Infinite The Complete Edition.txt",
-      "size": 649,
-      "sha256": "984f66a4cdd76860ff1ace25500609790d167fb59542a0094596393e85009131"
+      "path": "sinopsis/BioShock Infinite.txt",
+      "size": 1437,
+      "sha256": "a468befdb74c60e737b5af3019a3d8f9266887babbb5cd0e5819cb29af510543"
     },
     {
       "path": "sinopsis/BioShock.txt",
@@ -18532,6 +18772,11 @@
       "sha256": "7b60bbb9d4bae85b9fdf9783b8430eac04727065ffc5b30728810a263766f418"
     },
     {
+      "path": "sinopsis/Escape Simulator.txt",
+      "size": 1215,
+      "sha256": "ba41c1f6373b1ea927e10142efa5a59b200855a2e5e23a1934ff3fe5c007eb56"
+    },
+    {
       "path": "sinopsis/Eternal Palace Sakura.txt",
       "size": 811,
       "sha256": "d688ff68d706115051bd4800d7692a8ec1adf22a758025edec839517c8cb809d"
@@ -18662,6 +18907,11 @@
       "sha256": "24f08b3448d8589ac50c693621eea438856d007c19fa8c8fb5f9dfd108a6ac6a"
     },
     {
+      "path": "sinopsis/Frostpunk 2.txt",
+      "size": 1405,
+      "sha256": "d4951eb8071ce88797f93c9184bd080f8ec5dc12b272a3684779cdcb06fc9fd8"
+    },
+    {
       "path": "sinopsis/Full Metal Schoolgirl.txt",
       "size": 365,
       "sha256": "43d40cf6c6e9b18fd0f30835dc08cf8ad3b1b12bd75b36c6c65ceeec464c6b92"
@@ -18725,6 +18975,11 @@
       "path": "sinopsis/Godzilla Destroy All Monsters Melee Remastered Digital Deluxe Edition.txt",
       "size": 913,
       "sha256": "f77814bc1b72aee05af53fce10f22e1c208a13e440df8d97aedf194345e3ebe0"
+    },
+    {
+      "path": "sinopsis/Golden Swirl.txt",
+      "size": 426,
+      "sha256": "c097db75f6524833b57609d56c732d8d35e21d6a4a05dc830946bd89776778c3"
     },
     {
       "path": "sinopsis/Goldilock One The Mists of Jakaira.txt",
@@ -19117,6 +19372,11 @@
       "sha256": "7971b1e51ea07c28f3bdd2bf31e0fe415be9eae0b4dca718a2482b85530c9527"
     },
     {
+      "path": "sinopsis/Marvel’s Midnight Suns Legendary Edition.txt",
+      "size": 2214,
+      "sha256": "56d6a6852fff5a87fa57272b61fb8963131672867bad189a24c025f8701cd3b7"
+    },
+    {
       "path": "sinopsis/Max Payne 3 Complete Edition.txt",
       "size": 1087,
       "sha256": "ea940dfb439a469d09c23a60c345155ef6232985c2fde604524f97b9c50cf01b"
@@ -19357,6 +19617,11 @@
       "sha256": "4609c4a5a16d8bc9ee4da6eb3c30d4ca3eb5bf460a156fd623c4d8bc24e57ec2"
     },
     {
+      "path": "sinopsis/Persona 4 Arena Ultimax.txt",
+      "size": 715,
+      "sha256": "22790b302aaf8ec6f35c945a7fcb9dfe927bdab351b99504a8f43444c5dd6c4c"
+    },
+    {
       "path": "sinopsis/Persona 4 Golden.txt",
       "size": 671,
       "sha256": "fccac60ed6b767c194b6d0ca05c7b1c8eaa04ee727e750861e19e8fe4caddb41"
@@ -19475,6 +19740,11 @@
       "path": "sinopsis/Rayman Legends Retold.txt",
       "size": 1072,
       "sha256": "5df0d7a36a5abd123a78624fac461b6c4c1a63881995b5b21885f09772a46f3a"
+    },
+    {
+      "path": "sinopsis/Rayman Origins.txt",
+      "size": 1110,
+      "sha256": "62ac49a05407f7f5a0ad1fdaca131023bcba506508559e7a9dd8f7c0328c9c5d"
     },
     {
       "path": "sinopsis/Ready or Not.txt",
@@ -20602,9 +20872,9 @@
       "sha256": "54f0fa303fefceae29fe109f07a2e963a56c66bb9d3e99be45f8366abb2faf42"
     },
     {
-      "path": "datos/BioShock Infinite The Complete Edition.txt",
+      "path": "datos/BioShock Infinite.txt",
       "size": 191,
-      "sha256": "ad829a0bf1e6954614fb76475406a2e2b6e5de52069d12afb47f59f575fd0a8e"
+      "sha256": "6dfebf8c3e1a78026bae0884a4614ccc2a55e2ff26dd2b6d9eea168ca0c8a476"
     },
     {
       "path": "datos/BioShock.txt",
@@ -21072,6 +21342,11 @@
       "sha256": "3b08bbd44b21c722be669bc37c4fc2b13088112ea6ba25015649db9d2e8a88b5"
     },
     {
+      "path": "datos/Escape Simulator.txt",
+      "size": 242,
+      "sha256": "a042e660d029894d002de8a5a9b1073f772ccb2a92648187d586572e1d555e77"
+    },
+    {
       "path": "datos/Eternal Palace Sakura.txt",
       "size": 187,
       "sha256": "b04f6fcc25d3c809c67444b68915e23519a8fe8683050d9c8f724622216292e5"
@@ -21202,6 +21477,11 @@
       "sha256": "6a10a25aac3692eb33c9700f65e71bea8bd72ebd6d69326b62ca4d5dcf87ec75"
     },
     {
+      "path": "datos/Frostpunk 2.txt",
+      "size": 226,
+      "sha256": "e0f40618ced721c5782f4d02684d5e7fe0ee9cdc7c8336154244c587069d469e"
+    },
+    {
       "path": "datos/Full Metal Schoolgirl.txt",
       "size": 187,
       "sha256": "91ab2541f55f84b32e622ecfb46c7b2c7932c5134dd8d071732f530d0883bd0e"
@@ -21265,6 +21545,11 @@
       "path": "datos/Godzilla Destroy All Monsters Melee Remastered Digital Deluxe Edition.txt",
       "size": 184,
       "sha256": "82f893d15efadb2a02a982887e94f34c99a508de6328ac283cbbe7854e9d8445"
+    },
+    {
+      "path": "datos/Golden Swirl.txt",
+      "size": 227,
+      "sha256": "803aee7401e284139fce0d4d4671fca6a01a03a6de4f91d0f1457aae8c55112f"
     },
     {
       "path": "datos/Goldilock One The Mists of Jakaira.txt",
@@ -21657,6 +21942,11 @@
       "sha256": "ccb8ba35b0a4db6136c769264d627948c0cb397389ef529b540af7ebff1b48f0"
     },
     {
+      "path": "datos/Marvel’s Midnight Suns Legendary Edition.txt",
+      "size": 222,
+      "sha256": "af24e35d68a67d97e94328d3f0794c4f87e90e224e2764fefbfc78dac256cbb2"
+    },
+    {
       "path": "datos/Max Payne 3 Complete Edition.txt",
       "size": 192,
       "sha256": "00114428dcf19fe38a955d77afc93b799d124e43f23b9c0a85863bd67e09c49e"
@@ -21897,6 +22187,11 @@
       "sha256": "bcee6b0cce174309d254a4aa6868ab8f1555147d063ce202e8db86385b42e7af"
     },
     {
+      "path": "datos/Persona 4 Arena Ultimax.txt",
+      "size": 212,
+      "sha256": "1e778d94b6fc2f1a62433a525d94b2d64fa5c10e96d75c06b61d94ebbafaec51"
+    },
+    {
       "path": "datos/Persona 4 Golden.txt",
       "size": 218,
       "sha256": "98574881ee56361902976a4bb31b7cd916b73900b30e6e2e1c719d9b96abce30"
@@ -22015,6 +22310,11 @@
       "path": "datos/Rayman Legends Retold.txt",
       "size": 319,
       "sha256": "ee51a77c395c8aaedd56d74e2efa5ff8e7ce57e87ba8903733185651637598f6"
+    },
+    {
+      "path": "datos/Rayman Origins.txt",
+      "size": 237,
+      "sha256": "1f9f4f37d4226962d82057d824355e3ed9faa38d60c5a83792b648f54a365e53"
     },
     {
       "path": "datos/Ready or Not.txt",

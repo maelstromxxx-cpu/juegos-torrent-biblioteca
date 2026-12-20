@@ -572,6 +572,11 @@
       "sha256": "6c86d8eef4864f3a3ac0bb9002f20a6a7fc2611691fce30d9fcb21b052e3614f"
     },
     {
+      "path": "imagenes/Denshattack!.webp",
+      "size": 115078,
+      "sha256": "d737ff1caa9ab0e3c0247eed196f4e349bd0bdf9d4fc0d320c3e2877086c3d85"
+    },
+    {
       "path": "imagenes/Detroit Become Human.webp",
       "size": 39024,
       "sha256": "92cb95915842eeda2ffd6215c9902d71c1fd24468c68ced2f78e0d6169ed40af"
@@ -1145,6 +1150,11 @@
       "path": "imagenes/House Party Total Indulgence Bundle.webp",
       "size": 36626,
       "sha256": "a33d544c0cb039d1e5174068cfbdf71ce396162b5c8d2646d0132546da42706a"
+    },
+    {
+      "path": "imagenes/Hunted The Demon's Forge.webp",
+      "size": 94800,
+      "sha256": "77f23ba83241bcbe0bf546a95ff929afeffc2147def50fc4d9787444e5586500"
     },
     {
       "path": "imagenes/Hunting Simulator 3 Apex Predator Edition.jpg",
@@ -2190,6 +2200,11 @@
       "path": "imagenes/Terrible Lizards.webp",
       "size": 25250,
       "sha256": "1f24e091d7a8e6ab435d0d24ceb182fdfdc419b7c173c7ccf50b2fbeb79cc22f"
+    },
+    {
+      "path": "imagenes/The 7th Guest Remake.webp",
+      "size": 34502,
+      "sha256": "802e82c103642c62ec387170791a4101e2c6f9349bbee0f02f21baef86502b3a"
     },
     {
       "path": "imagenes/The Adventures of Elliot The Millennium Tales.webp",
@@ -6032,6 +6047,36 @@
       "sha256": "cb63fbfc73597334d45789b2ec1795b4c7fba468b284153094514284597a06ed"
     },
     {
+      "path": "capturas/Denshattack!/1.webp",
+      "size": 31096,
+      "sha256": "1d8eedff2a9f3433f0686402f5576397debfbb675ae83e6ed2269579add9652d"
+    },
+    {
+      "path": "capturas/Denshattack!/2.webp",
+      "size": 21332,
+      "sha256": "dc6f50b3838fb425d5e87604cd9c9e6eabd0e2b1031b115a32e9bd044003a7ba"
+    },
+    {
+      "path": "capturas/Denshattack!/3.webp",
+      "size": 36714,
+      "sha256": "bf722631014b1486f12d4269c42132e1c7668e6bba9ca34cf4ab04cee862b75d"
+    },
+    {
+      "path": "capturas/Denshattack!/4.webp",
+      "size": 15510,
+      "sha256": "87e60bf16b0064ef2fc6205b1ddfd3595c9ee83fdab9d43adbcdc774c986f5a0"
+    },
+    {
+      "path": "capturas/Denshattack!/5.webp",
+      "size": 31768,
+      "sha256": "8a42dade7f0a6f435f697d4ca4e6e882de789d8787762e0ec53b8233e1453235"
+    },
+    {
+      "path": "capturas/Denshattack!/6.webp",
+      "size": 27988,
+      "sha256": "b598b5681bd61034459cbab6722dcf54cc70478fc19b08dbca22e2d88343793d"
+    },
+    {
       "path": "capturas/Detroit Become Human/1.webp",
       "size": 13306,
       "sha256": "f27dddb54bf9648951ed5ed25e30e0748270e2150b9a8330f3b890488b342578"
@@ -9530,6 +9575,36 @@
       "path": "capturas/House Party Total Indulgence Bundle/6.webp",
       "size": 17548,
       "sha256": "f76c151e8937a30827246bd1bce03ca7fbbc809566845f4399e3d90d2bca8a6a"
+    },
+    {
+      "path": "capturas/Hunted The Demon's Forge/1.webp",
+      "size": 36108,
+      "sha256": "d0c2313eaf3a9b8740621d00651de64095f1f3e022581fd90d4e324ad5b79c0c"
+    },
+    {
+      "path": "capturas/Hunted The Demon's Forge/2.webp",
+      "size": 27176,
+      "sha256": "e247d5777007ee965d000ccdd21d86184621e707117bde074ec8185a460ac315"
+    },
+    {
+      "path": "capturas/Hunted The Demon's Forge/3.webp",
+      "size": 14924,
+      "sha256": "3104cb39606f396883ea68efdce04e62afc6252cd93f8505366af9f637b375e8"
+    },
+    {
+      "path": "capturas/Hunted The Demon's Forge/4.webp",
+      "size": 40144,
+      "sha256": "20221fb551b0c8c63a42168a7c0fb6e658735af917948bc5b2a84412dc36b9f3"
+    },
+    {
+      "path": "capturas/Hunted The Demon's Forge/5.webp",
+      "size": 40896,
+      "sha256": "d4e5036e6d3133975e43895dfea45c9cdc591a2e9efdf34cf626da3b2955a208"
+    },
+    {
+      "path": "capturas/Hunted The Demon's Forge/6.webp",
+      "size": 29124,
+      "sha256": "eb59a4c3c4f4a43c6dfef23e61d082517857a031b9ceb4d8d790417c2b44cf57"
     },
     {
       "path": "capturas/Hunting Simulator 3 Apex Predator Edition/1.webp",
@@ -15797,6 +15872,36 @@
       "sha256": "03bebd75aca9b13c8634396cf5e8640851b160e504144d7f690772fd46aca19d"
     },
     {
+      "path": "capturas/The 7th Guest Remake/1.webp",
+      "size": 8892,
+      "sha256": "1bf14c5dab29630f1b489e3294685891e536d9f643dfb010562c9710cd959f92"
+    },
+    {
+      "path": "capturas/The 7th Guest Remake/2.webp",
+      "size": 19924,
+      "sha256": "338c2f4451026bc397646f931aef3ab7fe5cce728d2f2de5af5db730fbba8fe3"
+    },
+    {
+      "path": "capturas/The 7th Guest Remake/3.webp",
+      "size": 9556,
+      "sha256": "e1345c53126ef8058dd9e6096fb9a53be9b551bcc5eca8a3f1d998b4ed148e42"
+    },
+    {
+      "path": "capturas/The 7th Guest Remake/4.webp",
+      "size": 9564,
+      "sha256": "4924db61b26c5bf44632eb408a5ec9cb11cfd886eb369a54d8569123ef6f6b15"
+    },
+    {
+      "path": "capturas/The 7th Guest Remake/5.webp",
+      "size": 7926,
+      "sha256": "125c88c3ad8e8374b8aa5eda40ea4cde6427a2441eb88568ed9dde8cbd2ffb5f"
+    },
+    {
+      "path": "capturas/The 7th Guest Remake/6.webp",
+      "size": 12836,
+      "sha256": "e000dbbe5c8b8d74506f132340c2d5c30e6557a9b17f156f992c8ddbf5af2306"
+    },
+    {
       "path": "capturas/The Adventures of Elliot The Millennium Tales/1.webp",
       "size": 21198,
       "sha256": "053cc22ce45551fb43b717e7a5f15ea83cb67c613d6971ddfd9ac6191f41d21a"
@@ -18912,6 +19017,11 @@
       "sha256": "a1bc8eb91a2682b0253959359484ff80bea7e9eb0d9f981d8241e7a7859fe622"
     },
     {
+      "path": "sinopsis/Denshattack!.txt",
+      "size": 1385,
+      "sha256": "3b230e6465eef9267da66b2cd856edf0ff905213f4f115fd1ec2cccbf1889427"
+    },
+    {
       "path": "sinopsis/Detroit Become Human.txt",
       "size": 661,
       "sha256": "0eb6b0cec436e920d74fd2c79ef3748648a670df484dff2df7d424f3077154e7"
@@ -19485,6 +19595,11 @@
       "path": "sinopsis/House Party Total Indulgence Bundle.txt",
       "size": 691,
       "sha256": "c32410e921e8abd48e3277f7f48f0b7fb750b056cd67edb13ebe00289731c99e"
+    },
+    {
+      "path": "sinopsis/Hunted The Demon's Forge.txt",
+      "size": 843,
+      "sha256": "b36e9b1d92664c8a756b392f0b581b6555e532727a302600234997eff9107b6f"
     },
     {
       "path": "sinopsis/Hunting Simulator 3 Apex Predator Edition.txt",
@@ -20532,6 +20647,11 @@
       "sha256": "f9fa2e082822df0a0c9d63791a42d4e01bb8294f185197477b0a4137f78dabca"
     },
     {
+      "path": "sinopsis/The 7th Guest Remake.txt",
+      "size": 985,
+      "sha256": "3207965cb72fe8ffeee2c14a23c0f96a04ed57ea832dd61c20201c3a404c3cac"
+    },
+    {
       "path": "sinopsis/The Adventures of Elliot The Millennium Tales.txt",
       "size": 586,
       "sha256": "63c32980850e92a4b6039fb12563266956d4615650f0c178667e013b3886f04c"
@@ -21527,6 +21647,11 @@
       "sha256": "142828095b3735e5fb3f3e08a35e339ddd103d7bc9134f54c96dfedb6ec874c2"
     },
     {
+      "path": "datos/Denshattack!.txt",
+      "size": 213,
+      "sha256": "3570319748b31b7527dc630483555654bf04eb9e0ad2d82ab11cd2ef1b76811f"
+    },
+    {
       "path": "datos/Detroit Become Human.txt",
       "size": 173,
       "sha256": "2b10585dcb3304e3fb90c8bda555c31b6edf6a523bd533e354fb4d8195a565d6"
@@ -22100,6 +22225,11 @@
       "path": "datos/House Party Total Indulgence Bundle.txt",
       "size": 208,
       "sha256": "b19707e331bb905739f8916f64abc99d8ed3816a0d0c88da368cea71725e2c60"
+    },
+    {
+      "path": "datos/Hunted The Demon's Forge.txt",
+      "size": 239,
+      "sha256": "f5e184f84962ff807d9b5be0d35de5cfddaa5cc2693be2c4abce4c221e555994"
     },
     {
       "path": "datos/Hunting Simulator 3 Apex Predator Edition.txt",
@@ -23145,6 +23275,11 @@
       "path": "datos/Terrible Lizards.txt",
       "size": 254,
       "sha256": "eed4c8d64e21295e276974a127c49385c28e97cba60f3bae7527731529c9207c"
+    },
+    {
+      "path": "datos/The 7th Guest Remake.txt",
+      "size": 209,
+      "sha256": "fbbc1e4f038b46796ced262e4a96ea6341ceb89a086ee804471e7fc718318990"
     },
     {
       "path": "datos/The Adventures of Elliot The Millennium Tales.txt",

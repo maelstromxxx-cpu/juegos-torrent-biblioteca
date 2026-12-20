@@ -1077,6 +1077,11 @@
       "sha256": "70e6f86d128049fa52ac5e7a63fc5c172f568eccc341419b5f7a02b0191840a5"
     },
     {
+      "path": "imagenes/High On Life 2.webp",
+      "size": 68560,
+      "sha256": "274798a013a4fa044d9f3f4b39c08fc92873f86c96ef3a85bffefc7606035982"
+    },
+    {
       "path": "imagenes/Highway Police Simulator S.W.A.T. Edition.webp",
       "size": 22380,
       "sha256": "7d775106a1a7d9046b596c712da1cdcb55bf2c27a5e9d05dfcb5f0271616386e"
@@ -1860,6 +1865,11 @@
       "path": "imagenes/Samson.webp",
       "size": 51280,
       "sha256": "553f422fb81d40907cfc64eb6cf0ef353cc78484a3f52cca533b0c53b8e964a8"
+    },
+    {
+      "path": "imagenes/Sanitarium Enhanced.webp",
+      "size": 46538,
+      "sha256": "71e11f851afa4d426fc6a9d88def1ce5ad19b894fa5383cca18278ecaae1e2d3"
     },
     {
       "path": "imagenes/Save Amani.webp",
@@ -9092,6 +9102,36 @@
       "sha256": "5a64a1eaa688a7466931e344d2c6bd542a4f2f05de5e7dd2b3f531937076da27"
     },
     {
+      "path": "capturas/High On Life 2/1.webp",
+      "size": 53278,
+      "sha256": "0aa1389a53d736e33b743f0c61f2aff8fd08311914cba39daa0fba9117b4b139"
+    },
+    {
+      "path": "capturas/High On Life 2/2.webp",
+      "size": 44728,
+      "sha256": "26ca51738e3bf4721fb52072c82bb5dbe8b6c05ac116e6d00ae181bc1908703f"
+    },
+    {
+      "path": "capturas/High On Life 2/3.webp",
+      "size": 44400,
+      "sha256": "8c78d9672b08768de94df91c5d634c262e436be7b0f2c0bf48adb9a20677f3ff"
+    },
+    {
+      "path": "capturas/High On Life 2/4.webp",
+      "size": 26584,
+      "sha256": "aadd2b22d1c4326d3d45fb6b57e5274c71b8d592030e498a59dd04e525c286da"
+    },
+    {
+      "path": "capturas/High On Life 2/5.webp",
+      "size": 36112,
+      "sha256": "a6193ffd13609116adfa0ac3d0fd1a3ffebc4cbdd2ea78653ebd42ec8683aa01"
+    },
+    {
+      "path": "capturas/High On Life 2/6.webp",
+      "size": 37262,
+      "sha256": "a7d01a99210a8dbb2b863e4cf3532d323b52025e6de570dd316366c9827f0c6d"
+    },
+    {
       "path": "capturas/Highway Police Simulator S.W.A.T. Edition/1.webp",
       "size": 10648,
       "sha256": "5ce94737ad92bb6c970ebd4ae66271f61ad7cae4fea15cbd69c7b3a6ebfa6354"
@@ -13775,6 +13815,36 @@
       "path": "capturas/Samson/6.webp",
       "size": 19906,
       "sha256": "91f92e15e3dde66eedebfd409704634ec133fbf634e39963a0a97a5859d5e20b"
+    },
+    {
+      "path": "capturas/Sanitarium Enhanced/1.webp",
+      "size": 25026,
+      "sha256": "38de55e5992d1c7c217506a35a3633db4bf1cfb17105d94565231357f047adc1"
+    },
+    {
+      "path": "capturas/Sanitarium Enhanced/2.webp",
+      "size": 41650,
+      "sha256": "03224b889682ba9407a2ca69c6aadb192ac1bcd5f93bd6e38a53d61f18f36053"
+    },
+    {
+      "path": "capturas/Sanitarium Enhanced/3.webp",
+      "size": 33154,
+      "sha256": "60a7066f780c0ef8a589b01e1118c2ac742340c80c66d54e54d9dfa55e352624"
+    },
+    {
+      "path": "capturas/Sanitarium Enhanced/4.webp",
+      "size": 29286,
+      "sha256": "e91f979d31dfef0effeba3931173f7ccd2739639448b53a489cd8c4747988e38"
+    },
+    {
+      "path": "capturas/Sanitarium Enhanced/5.webp",
+      "size": 32346,
+      "sha256": "b19cb108263b761d33667bc21686f10a717a8d281b651826d101a7d9915296a7"
+    },
+    {
+      "path": "capturas/Sanitarium Enhanced/6.webp",
+      "size": 19058,
+      "sha256": "049daf09b5d16f6347e4b7a39070b95ce21beb138ada36f86e7cdea81b22d640"
     },
     {
       "path": "capturas/Save Amani/1.webp",
@@ -19247,6 +19317,11 @@
       "sha256": "3d24478bf7fc4c2481bd7ae3ea23c3ddc550579e7eb4ecc38113ed624aab2b26"
     },
     {
+      "path": "sinopsis/High On Life 2.txt",
+      "size": 1435,
+      "sha256": "c984194595b0199efc3e3c5dbb6ac50ae0eb04b4c44495d7cc9430f2d18f7be5"
+    },
+    {
       "path": "sinopsis/Highway Police Simulator S.W.A.T. Edition.txt",
       "size": 1088,
       "sha256": "57f7a1573f7d53baab18ae4927dca38c818efa0e38b44f3cf9025c67d9568b39"
@@ -20030,6 +20105,11 @@
       "path": "sinopsis/Samson.txt",
       "size": 1444,
       "sha256": "3dba6b2c243a37119d3f4f741511b2cf49ac188414c8280c2a35dbc97a82919a"
+    },
+    {
+      "path": "sinopsis/Sanitarium Enhanced.txt",
+      "size": 930,
+      "sha256": "ea7673a863b5e8887765f44bbbc2c01d6f6b978d13ec725880929279355a7fce"
     },
     {
       "path": "sinopsis/Save Amani.txt",
@@ -21837,6 +21917,11 @@
       "sha256": "b83f92eedccd8cd6cd1d11ba75ec1c9a8dda1d459e4efaeb46a88406fac6a4bd"
     },
     {
+      "path": "datos/High On Life 2.txt",
+      "size": 215,
+      "sha256": "60b1b17286adff6eaa8944f9a8573ae0666a1b876ba9145949a1c39cb2bd317f"
+    },
+    {
       "path": "datos/Highway Police Simulator S.W.A.T. Edition.txt",
       "size": 285,
       "sha256": "0b5b5d2ff3e13cd651f7ad703accf505718661491460835ba8efc72ed032b81e"
@@ -22620,6 +22705,11 @@
       "path": "datos/Samson.txt",
       "size": 259,
       "sha256": "24052bd77922446d0eea42515b4754ac2fbc7aaf650d60aff2666cea180377ba"
+    },
+    {
+      "path": "datos/Sanitarium Enhanced.txt",
+      "size": 208,
+      "sha256": "84708f4cfae447f0e4fe31ebb0b5e0c695078951244f0c46cb559f680fe5e7ee"
     },
     {
       "path": "datos/Save Amani.txt",

@@ -1,0 +1,1 @@
+Un simulador de combate centrado en el pilotaje de drones FPV (First Person View) en entornos de guerra modernos. Los jugadores deben maniobrar drones suicidas y de reconocimiento para localizar y destruir objetivos enemigos, ofreciendo una experiencia técnica que replica la física de vuelo real de estos dispositivos en escenarios de conflicto contemporáneos.

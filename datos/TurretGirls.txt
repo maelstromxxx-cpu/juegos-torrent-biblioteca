@@ -1,0 +1,9 @@
+Año: 2025
+Género: Acción / Disparos / Shooter
+Tamaño: 333 MB
+Modo: Singleplayer
+Idioma: MULTI
+Fecha de incorporación: 20/12/2026
+Puntuación: 8,6
+Metacritic: 
+Repacker: gog

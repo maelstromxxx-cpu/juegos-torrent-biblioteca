@@ -737,6 +737,11 @@
       "sha256": "3f524064440361d813975ea5dc591650e585f82fade6b7d2531b7fc43c1f216f"
     },
     {
+      "path": "imagenes/Echo Point Nova.webp",
+      "size": 49934,
+      "sha256": "3210cdb99a1dfb2b8a863be7fe9d0eeb6597fbe002376619885930547aea3987"
+    },
+    {
       "path": "imagenes/Edge of Memories.webp",
       "size": 33986,
       "sha256": "fe81ab7a81d13b06491877d824b24a6c2640a3d6884b283fa4c8f90545631014"
@@ -850,6 +855,11 @@
       "path": "imagenes/Final Fantasy Resonance.webp",
       "size": 88106,
       "sha256": "144506dda149e6e57338c4a566488a7e7aeb20d2633d3c37204a6b1673425c36"
+    },
+    {
+      "path": "imagenes/Firehawk FPV Drone Warfare Simulator.webp",
+      "size": 17260,
+      "sha256": "78931ee099819de9f469bb589c355aecc3dcc18354cad4fca91987a58ab5c4d8"
     },
     {
       "path": "imagenes/Flick.webp",
@@ -1440,6 +1450,11 @@
       "path": "imagenes/Metal Gear Solid 5 The Phantom Pain.webp",
       "size": 29630,
       "sha256": "8379efd2ab3bd4a5752c76bf3e1fe83851681db270e2dccb990b75ebad28d602"
+    },
+    {
+      "path": "imagenes/Metal Gear Solid Δ Snake Eater.webp",
+      "size": 56622,
+      "sha256": "fbf3131f680e304e9010ebac91f44401d17272144acc04a937bf205e409ab2e8"
     },
     {
       "path": "imagenes/Metaphor ReFantazio.webp",
@@ -2077,6 +2092,11 @@
       "sha256": "7480ee59930b7016a494552330024274793f16ce4bc48e30fd29549c6e630795"
     },
     {
+      "path": "imagenes/Space Adventure Cobra The Awakening.webp",
+      "size": 33744,
+      "sha256": "84007e27398b2e6c448b9e406adcfb0bb1fd6f9a637013571fb99797ea1deb09"
+    },
+    {
       "path": "imagenes/Spider-Man Shattered Dimensions.webp",
       "size": 71872,
       "sha256": "dc0247fddc9f0ebc1c35aaae134f75c06fd4d2aa4203f19824dc45cfc5cd8c0d"
@@ -2465,6 +2485,11 @@
       "path": "imagenes/Trakonius.webp",
       "size": 18432,
       "sha256": "de63612bce7209312a29f95197b24c1fb0266d95c17c2a5db81f391a1c0b9dd7"
+    },
+    {
+      "path": "imagenes/TurretGirls.webp",
+      "size": 33122,
+      "sha256": "34c29e12df58baf665a5c439daa33fe300d8430b982501df9ef313e4f22f4fd9"
     },
     {
       "path": "imagenes/Uncharted Legacy of Thieves Collection.webp",
@@ -7077,6 +7102,36 @@
       "sha256": "094021e00da86d510f6e2a186aa8aa927fa645289a0975ac8d7fc937d7a38068"
     },
     {
+      "path": "capturas/Echo Point Nova/1.webp",
+      "size": 14774,
+      "sha256": "dff3e58d49ce6d5456a2c6380e5e7370134b3d49c2859f6bf6ed0fe3dd748fd0"
+    },
+    {
+      "path": "capturas/Echo Point Nova/2.webp",
+      "size": 21226,
+      "sha256": "d3ac03ed7d94c1fa16d39d311954a8229c1b863fb8f7a82d66135bc068c5b225"
+    },
+    {
+      "path": "capturas/Echo Point Nova/3.webp",
+      "size": 8956,
+      "sha256": "59e6b1f784a1519c1a3d9c327eddb3263d5c969a19e620c40028bd345dbf5a7a"
+    },
+    {
+      "path": "capturas/Echo Point Nova/4.webp",
+      "size": 10092,
+      "sha256": "90148313c97a316e7cfe6969ab6d6249d189d6b8e1a9d7bda44f01ccd1d3843c"
+    },
+    {
+      "path": "capturas/Echo Point Nova/5.webp",
+      "size": 12864,
+      "sha256": "441fd3ff3ad6091213521b053e779524d62eb7bb884d7e6fe8606bebe7147c7c"
+    },
+    {
+      "path": "capturas/Echo Point Nova/6.webp",
+      "size": 22684,
+      "sha256": "24f9e19910c84fc3bce701a1a566c25c37233ed5ead7ae3b73c040ca356a5a38"
+    },
+    {
       "path": "capturas/Edge of Memories/1.webp",
       "size": 19916,
       "sha256": "7c222154e4a7de8824e787faa5cc0f2eb1c59703c4e3a6dffe9f274fa42773de"
@@ -7790,6 +7845,36 @@
       "path": "capturas/Final Fantasy Resonance/6.webp",
       "size": 37214,
       "sha256": "fd7a5ab3f1fac5abcb5405599ef9822a5f4b8602c0c5218eb90104910c3dcd04"
+    },
+    {
+      "path": "capturas/Firehawk FPV Drone Warfare Simulator/1.webp",
+      "size": 21460,
+      "sha256": "4364f7750da5ee183f7cf87640c18300fa74f8b4ba65ff3ee092cc6825699862"
+    },
+    {
+      "path": "capturas/Firehawk FPV Drone Warfare Simulator/2.webp",
+      "size": 34442,
+      "sha256": "30ac6b6f74a53ca67e500c4142a819e59ca8a4910ae0af99653f72596a5762a9"
+    },
+    {
+      "path": "capturas/Firehawk FPV Drone Warfare Simulator/3.webp",
+      "size": 22906,
+      "sha256": "2b40697374cebc244fcb255bfa9e88ddfcff5cd6b88c6535556c02726d1e9962"
+    },
+    {
+      "path": "capturas/Firehawk FPV Drone Warfare Simulator/4.webp",
+      "size": 13190,
+      "sha256": "d4b320bb1b6f41116ce2b28e3bbcc45f006a5d84b6a124cdc1f221ae116ffb5c"
+    },
+    {
+      "path": "capturas/Firehawk FPV Drone Warfare Simulator/5.webp",
+      "size": 23198,
+      "sha256": "53209523422f6faff2cd477a9f483986438b6b72454b8282e18194bc48eba948"
+    },
+    {
+      "path": "capturas/Firehawk FPV Drone Warfare Simulator/6.webp",
+      "size": 27248,
+      "sha256": "e578dd60bb2159f7f6b8ea6726a730278777e37bd78ccabeb3c00a518c9ffe6c"
     },
     {
       "path": "capturas/Flick/1.webp",
@@ -11360,6 +11445,36 @@
       "path": "capturas/Metal Gear Solid 5 The Phantom Pain/6.webp",
       "size": 10748,
       "sha256": "37b4d6055a90eee9c9cf2b0b58ad3037961a5bbc4af84473086c386cfc891ff5"
+    },
+    {
+      "path": "capturas/Metal Gear Solid Δ Snake Eater/1.webp",
+      "size": 16702,
+      "sha256": "035491dc51ecd4ac9cd90fd3c3e5c893eadcd3185c97a2900a79e286dacb477e"
+    },
+    {
+      "path": "capturas/Metal Gear Solid Δ Snake Eater/2.webp",
+      "size": 18818,
+      "sha256": "5632d031a9ae848b1106ef29cc551b24240f48d512d5216052928a10bdc578b7"
+    },
+    {
+      "path": "capturas/Metal Gear Solid Δ Snake Eater/3.webp",
+      "size": 10862,
+      "sha256": "8d0d90fbf2df35ccd854eb834e64dce986cd8ab8169e80c606c6fffa0ca69381"
+    },
+    {
+      "path": "capturas/Metal Gear Solid Δ Snake Eater/4.webp",
+      "size": 21774,
+      "sha256": "b35e408d5ff1fa76475a25974dea5384cb43a8fe5f6ad039d2fec3996679b5e4"
+    },
+    {
+      "path": "capturas/Metal Gear Solid Δ Snake Eater/5.webp",
+      "size": 30802,
+      "sha256": "02f36f3122b2e9038fefebb87ce55b2ed7827f4ff627532c313bc409c6dde143"
+    },
+    {
+      "path": "capturas/Metal Gear Solid Δ Snake Eater/6.webp",
+      "size": 38162,
+      "sha256": "2ff6b7304948c28f8658483b4e940c0c347852655cb49e2b24bef023d4c1845c"
     },
     {
       "path": "capturas/Metaphor ReFantazio/1.webp",
@@ -15162,6 +15277,36 @@
       "sha256": "ac7fab77e21bbd0157b21737938252b0015ad6d2747db6a08d08a3da08991df6"
     },
     {
+      "path": "capturas/Space Adventure Cobra The Awakening/1.webp",
+      "size": 21922,
+      "sha256": "f2bdd4a28bc7a9c7c241a9dd024a8ce42cd690a730d298be239a972ab4958a5c"
+    },
+    {
+      "path": "capturas/Space Adventure Cobra The Awakening/2.webp",
+      "size": 17636,
+      "sha256": "0171eca0bdc576399740ad34b74ea1f6533799ba00b59a0cb78dff7a56541700"
+    },
+    {
+      "path": "capturas/Space Adventure Cobra The Awakening/3.webp",
+      "size": 14684,
+      "sha256": "bbbdd7a64367b8749f2627c6cf2ce8cfc9857e7380bb9747a9db01cbfbd1171d"
+    },
+    {
+      "path": "capturas/Space Adventure Cobra The Awakening/4.webp",
+      "size": 14196,
+      "sha256": "b989f3a004fe0fb414757ab91bc4c6e36189b2a662e7783320adc6276c86d873"
+    },
+    {
+      "path": "capturas/Space Adventure Cobra The Awakening/5.webp",
+      "size": 12384,
+      "sha256": "8bbcd4a09178e2b4c5e1e6d10c0c31bb1b91c6dae8065dfcaea4984c2d2aeec4"
+    },
+    {
+      "path": "capturas/Space Adventure Cobra The Awakening/6.webp",
+      "size": 13760,
+      "sha256": "d6e91c4712420ee93cb4466989625a322397cf56c1fe63c41a57f25a29beda98"
+    },
+    {
       "path": "capturas/Spider-Man Shattered Dimensions/1.webp",
       "size": 22744,
       "sha256": "c5dd3d3963fb95d2dd5dccb17e481b69743599d54668d24e6fd97bc3c2cd849f"
@@ -17492,6 +17637,36 @@
       "sha256": "1dc87ba09a990ff8989fafacfa215f123ba05db1f301078c6f38a929dfcfde96"
     },
     {
+      "path": "capturas/TurretGirls/1.webp",
+      "size": 38724,
+      "sha256": "0c042cd8f86c2ec6e3faacc44c23a7a3457f7369dce76a46a92e4ad7dfcad0ed"
+    },
+    {
+      "path": "capturas/TurretGirls/2.webp",
+      "size": 23294,
+      "sha256": "1272d049ac33f7adad78b471fce4f8c39f502c65ef2fd0a9479b820168c8f589"
+    },
+    {
+      "path": "capturas/TurretGirls/3.webp",
+      "size": 32924,
+      "sha256": "4fde2951c70653a8d0a9239695de3b3f134f4aa0f25ed9eb7e97f5aa778dff99"
+    },
+    {
+      "path": "capturas/TurretGirls/4.webp",
+      "size": 36656,
+      "sha256": "374e81ed0f967d2919f5fe6b68e055d696acd95ebdb665052ca969a0fd112590"
+    },
+    {
+      "path": "capturas/TurretGirls/5.webp",
+      "size": 36280,
+      "sha256": "4ea0082a6e54f447d9e525e74a00eb5a42b9993ca23b8929543729adb7cd89a5"
+    },
+    {
+      "path": "capturas/TurretGirls/6.webp",
+      "size": 40668,
+      "sha256": "3b424b3faca9929d5deba283102c73b5c82eec38ebfd5662e1285565ad72bc32"
+    },
+    {
       "path": "capturas/Uncharted Legacy of Thieves Collection/1.webp",
       "size": 11008,
       "sha256": "5dc751c494b8502dbb88f3ea5fb82627d083a4ce0e0624a2a0eff036d0f97099"
@@ -19487,6 +19662,11 @@
       "sha256": "28a95430111316aecbe2c8f82a987ef5fb624e94f5e4e4547bbe526dcd726eee"
     },
     {
+      "path": "sinopsis/Echo Point Nova.txt",
+      "size": 1885,
+      "sha256": "a91367c57b0b60121c3c304f3842c9b84f9b218410be2181eba2e64615387c2a"
+    },
+    {
       "path": "sinopsis/Edge of Memories.txt",
       "size": 934,
       "sha256": "8933328bbd36f2865e737a2423f5e4627f2dc62f0916869a2774bb27224c43dc"
@@ -19600,6 +19780,11 @@
       "path": "sinopsis/Final Fantasy Resonance.txt",
       "size": 899,
       "sha256": "5bc8b57a333edd3e9d30af12d85f492f07eff337af3beace809e02545b2a85d1"
+    },
+    {
+      "path": "sinopsis/Firehawk FPV Drone Warfare Simulator.txt",
+      "size": 364,
+      "sha256": "11721f416ab405b75e6b1ce672f75c93cabd618c6a07a335316f4c568fb5de33"
     },
     {
       "path": "sinopsis/Flick.txt",
@@ -20190,6 +20375,11 @@
       "path": "sinopsis/Metal Gear Solid 5 The Phantom Pain.txt",
       "size": 727,
       "sha256": "2748f4ee7cb2f17ddc8bc3ba7fbcaeb08b3f1ba0862371038a2028fcf3c1dbfb"
+    },
+    {
+      "path": "sinopsis/Metal Gear Solid Δ Snake Eater.txt",
+      "size": 3644,
+      "sha256": "846a3d1e0de44cff54556c3ebe1ee710d2015e9852ea178fa8e1e2fb53801717"
     },
     {
       "path": "sinopsis/Metaphor ReFantazio.txt",
@@ -20827,6 +21017,11 @@
       "sha256": "b1628fdaa707369420674adc86d24c5c8db55972eea3ba7cd4b5fa1c098c8c14"
     },
     {
+      "path": "sinopsis/Space Adventure Cobra The Awakening.txt",
+      "size": 2444,
+      "sha256": "4b58f7431324fae95d644eb85a1477e7c13111d97a7c6156ec8341580d8c2dc5"
+    },
+    {
       "path": "sinopsis/Spider-Man Shattered Dimensions.txt",
       "size": 501,
       "sha256": "2ed37c8c4f6970bb680ea48bf5e2c66c70884a9852b7f615fda94e48b4439dd4"
@@ -21215,6 +21410,11 @@
       "path": "sinopsis/Trakonius.txt",
       "size": 512,
       "sha256": "db493967e02467b05fb79ea06c9a2f1b2da8d5927a5fbe92ab9ae67dfcfafcd7"
+    },
+    {
+      "path": "sinopsis/TurretGirls.txt",
+      "size": 2093,
+      "sha256": "41dbe8bd74de347ed8d6f5c0bc82b3e92a6b2ba0dc215e68c91840777d8edd5f"
     },
     {
       "path": "sinopsis/Uncharted Legacy of Thieves Collection.txt",
@@ -22162,6 +22362,11 @@
       "sha256": "565caf689e1af9f75a72467091f7847742de89b3e6fb529c03f574bef2f21a42"
     },
     {
+      "path": "datos/Echo Point Nova.txt",
+      "size": 194,
+      "sha256": "f2198d8817679d8d0f2e171df7b15c902a82f984db6bc30ae0d23bf0a1a4ca0a"
+    },
+    {
       "path": "datos/Edge of Memories.txt",
       "size": 196,
       "sha256": "e60d7c2cb70d40b3bdb129c441762988ea40be013fc36187a9fde82ce8d4cb9e"
@@ -22275,6 +22480,11 @@
       "path": "datos/Final Fantasy Resonance.txt",
       "size": 200,
       "sha256": "a6c8537b290c2d78faff1f5dec8881fadc1ec977b59d0df6c14661b9ae8ec6cb"
+    },
+    {
+      "path": "datos/Firehawk FPV Drone Warfare Simulator.txt",
+      "size": 207,
+      "sha256": "2098eb4ad7baea6539bb9d4cebc93992182272b32bca3e1a794b561636c6aa41"
     },
     {
       "path": "datos/Flick.txt",
@@ -22865,6 +23075,11 @@
       "path": "datos/Metal Gear Solid 5 The Phantom Pain.txt",
       "size": 249,
       "sha256": "75bacfe9163a466417c74163a73a4a91ca45c8c7d364c1006e3acbfdcee22431"
+    },
+    {
+      "path": "datos/Metal Gear Solid Δ Snake Eater.txt",
+      "size": 222,
+      "sha256": "852fa52bf972fa501460e57d9e3da977720fb9b14507953d743ef26aeacd94ac"
     },
     {
       "path": "datos/Metaphor ReFantazio.txt",
@@ -23502,6 +23717,11 @@
       "sha256": "706686d0f2a13b477d8c67fcbd7cc85051da05d86324cc7b34e529adf3ef1a01"
     },
     {
+      "path": "datos/Space Adventure Cobra The Awakening.txt",
+      "size": 186,
+      "sha256": "e9d43972f2910be3975463ddf7a9400576bec0a1fd75ffc92aca0bd092f95f82"
+    },
+    {
       "path": "datos/Spider-Man Shattered Dimensions.txt",
       "size": 208,
       "sha256": "6649dd47e11d436f7889141bab572bab7d6813b918ff7b984578464016568e27"
@@ -23890,6 +24110,11 @@
       "path": "datos/Trakonius.txt",
       "size": 176,
       "sha256": "780364183df4c8645bda4afba1e0cf3c14e539ca2a834e2ade2ce24e6b3942f3"
+    },
+    {
+      "path": "datos/TurretGirls.txt",
+      "size": 178,
+      "sha256": "4de5f0a6e1a89886f8f42d99f01bf09431faa54ea8a70a28df04a29035d72bcf"
     },
     {
       "path": "datos/Uncharted Legacy of Thieves Collection.txt",

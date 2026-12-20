@@ -382,6 +382,11 @@
       "sha256": "59c1316cc9b20501d2a35c2da38923c0f1ea26a28d3f30a8d52f7e164f3dcfb6"
     },
     {
+      "path": "imagenes/CarX Street.webp",
+      "size": 29950,
+      "sha256": "f71a0b782b2d792ebf559cc0ba7e320a129928c82e785f4611777a638627f9bb"
+    },
+    {
       "path": "imagenes/Castlevania Belmont’s Curse Midnight Edition.webp",
       "size": 41840,
       "sha256": "1caa23157b115858684d9c538ea25f4e645b1a45b9b61b504594eb6cccc1ba0a"
@@ -4860,6 +4865,31 @@
       "path": "capturas/Call Of Duty WWII Full/06.webp",
       "size": 68992,
       "sha256": "0676e0fc9a03db1f14b8eafc4b2f898fc69340bfc0013bd0e3e07e4f5f3388dc"
+    },
+    {
+      "path": "capturas/CarX Street/1.webp",
+      "size": 24464,
+      "sha256": "60e707e7a8c26e6581dcc43ac9cdb21f789cc423d75eee494703a6c38e823e09"
+    },
+    {
+      "path": "capturas/CarX Street/2.webp",
+      "size": 12750,
+      "sha256": "a3e77245760bc636ae3a6f180d7712c58b16400a4c7e092378284e74d2d0e4c8"
+    },
+    {
+      "path": "capturas/CarX Street/3.webp",
+      "size": 28174,
+      "sha256": "4c13086dc2aa3e8d0d31a2f6b8e40598a994572482a189e289b7ff8c5a41b587"
+    },
+    {
+      "path": "capturas/CarX Street/4.webp",
+      "size": 12684,
+      "sha256": "c6ecff5d62a8c9684fa86dbce603fe0ea68e8eccf18d4cb17181e8fc443d9410"
+    },
+    {
+      "path": "capturas/CarX Street/5.webp",
+      "size": 15010,
+      "sha256": "5b4bfdf09338b4f5a472f70ce477af4caa89f64b87f74710a76a8a2ac27ea8a1"
     },
     {
       "path": "capturas/Castlevania Belmont’s Curse Midnight Edition/1.webp",
@@ -18622,6 +18652,11 @@
       "sha256": "c16128485b478675a4990a28d7ed14168d9f2cb999bf7fa6fb05b28072896228"
     },
     {
+      "path": "sinopsis/CarX Street.txt",
+      "size": 386,
+      "sha256": "e669f2e3ee7fc5f96cacfaeed5f9d678af58e24c82739f12c278171b79df5388"
+    },
+    {
       "path": "sinopsis/Castlevania Belmont’s Curse Midnight Edition.txt",
       "size": 381,
       "sha256": "1354253191f3562dbccbb0f90f923f25c592597c2fe22cb4fbd3a6fb4c64f1c0"
@@ -21220,6 +21255,11 @@
       "path": "datos/Call Of Duty WWII Full.txt",
       "size": 199,
       "sha256": "5a596d5ff78760d836ead7ac1087ef53534b0fc8d5725617b85cea93b65d8cb0"
+    },
+    {
+      "path": "datos/CarX Street.txt",
+      "size": 261,
+      "sha256": "530e797ace8436e8fd1509620e03f0671342e0257872cd63be120282f2047296"
     },
     {
       "path": "datos/Castlevania Belmont’s Curse Midnight Edition.txt",

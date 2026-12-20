@@ -112,6 +112,11 @@
       "sha256": "b45d6e752ff4a706f9212184124ce2454e955bfff5f6acbbd7b632bcb29fe166"
     },
     {
+      "path": "imagenes/Another Crab’s Treasure.webp",
+      "size": 51024,
+      "sha256": "e093f63ac36e2f7a4ba5aa8845e357fa22d5af3261248a39af3fa5faa7636f4c"
+    },
+    {
       "path": "imagenes/Appulse.webp",
       "size": 20166,
       "sha256": "b10dcd0c0529ebebcdd0783f80209bfd3be589c00615ed95f474cfb2e93be29d"
@@ -577,6 +582,16 @@
       "sha256": "d737ff1caa9ab0e3c0247eed196f4e349bd0bdf9d4fc0d320c3e2877086c3d85"
     },
     {
+      "path": "imagenes/Destroy All Humans! 2 Reprobed.webp",
+      "size": 39290,
+      "sha256": "98622452f82173762d1bd503e4f0504fa3f708f5401b3e6e5d761cbec2aecadc"
+    },
+    {
+      "path": "imagenes/Destroy All Humans!.webp",
+      "size": 62520,
+      "sha256": "c456a3d56603994a692ce62f30d7c8c18fcf826a0f0ec52fe7a4ac47af355376"
+    },
+    {
       "path": "imagenes/Detroit Become Human.webp",
       "size": 39024,
       "sha256": "92cb95915842eeda2ffd6215c9902d71c1fd24468c68ced2f78e0d6169ed40af"
@@ -617,6 +632,11 @@
       "sha256": "f5efdf0b54befce13a0d1b1f7892bb3bceeda245b27d8520fe37528d116803ae"
     },
     {
+      "path": "imagenes/Don’t Play This.webp",
+      "size": 13080,
+      "sha256": "6246f5909c92c837c5a43aa99f417b068e8151a0dc444321e12cc010aa3872c4"
+    },
+    {
       "path": "imagenes/Don’t Stop, Girlypop!.webp",
       "size": 51878,
       "sha256": "b17a87b7b590d622ef6c40cfe62427cb9706dbd1029c5083046021e975356068"
@@ -630,6 +650,11 @@
       "path": "imagenes/Doom The Dark Ages.webp",
       "size": 75804,
       "sha256": "57b9fc4ade46fa9bc30bbe9038657aca9c97cd2133befc0e7c1b10a537f88d40"
+    },
+    {
+      "path": "imagenes/Dragon Age Inquisition.webp",
+      "size": 59954,
+      "sha256": "05e3f69d103c1d5355a667f1258040ecc631b19c07449ab2ef9e166f3ab50fe3"
     },
     {
       "path": "imagenes/Dragon Ball Sparking! Zero.webp",
@@ -765,6 +790,11 @@
       "path": "imagenes/Eternal Palace Sakura.webp",
       "size": 30228,
       "sha256": "6324682ce09f53868055faab97a1dcc49f1ca92f1ffd1c7807e771a2ea45e9d9"
+    },
+    {
+      "path": "imagenes/Eternal Strands.webp",
+      "size": 55972,
+      "sha256": "9bb23b1baff357b0344f850576561bc345c4b1b3f3b60d033bbf03a0ddc757b3"
     },
     {
       "path": "imagenes/Euro Truck Simulator 2.webp",
@@ -1912,6 +1942,11 @@
       "sha256": "90f7ba0fb62635f8dcd425f3cc466504aad7c92c1e721c6b93a661a5570f6d5c"
     },
     {
+      "path": "imagenes/Sekiro Shadows Die Twice.webp",
+      "size": 42476,
+      "sha256": "d3faa15166c0c284ddd7001d6e593caecef9b4924c4461c2acf2d48f5bb008b0"
+    },
+    {
       "path": "imagenes/Serious Sam Fusion.webp",
       "size": 65468,
       "sha256": "a2d2fda028f731f2366970ac48da3aeb3dac75d47c7d040fccc477701a01e89e"
@@ -2130,6 +2165,16 @@
       "path": "imagenes/Successor.webp",
       "size": 23428,
       "sha256": "a95ff84af5d245c2aedfdb621c77de2549b42bbde155fc18d87ee34b4d506bf8"
+    },
+    {
+      "path": "imagenes/Super Meat Boy 3D.webp",
+      "size": 51166,
+      "sha256": "c032a00abba70130886ab770141aa52376af3be8cf6f04eea7535bcaa4a458b9"
+    },
+    {
+      "path": "imagenes/Super Meat Boy Forever.webp",
+      "size": 57390,
+      "sha256": "680371c20fcbfc628b5c1b126983f4e53ad95f2b8ab9d70d13ddd58bec336adf"
     },
     {
       "path": "imagenes/Survival Fountain of Youth Captain’s Edition.webp",
@@ -3285,6 +3330,36 @@
       "path": "capturas/Anomalith Digital Deluxe Edition/6.webp",
       "size": 10000,
       "sha256": "42d94fbb6a9471ff566580343d32e6e7d999e540223187fa7f4978e7e7af8a75"
+    },
+    {
+      "path": "capturas/Another Crab’s Treasure/1.webp",
+      "size": 13628,
+      "sha256": "ee2f664628074b10f3942ff35d4f1539ceee1a9fc1729416c4d86c5775571052"
+    },
+    {
+      "path": "capturas/Another Crab’s Treasure/2.webp",
+      "size": 20702,
+      "sha256": "ac3ec664a22d18c2bb89acbc271e1327937dc54ff9a62afecb51604977fb52d5"
+    },
+    {
+      "path": "capturas/Another Crab’s Treasure/3.webp",
+      "size": 16254,
+      "sha256": "7be4a697deb1b022f13c52778f1e49fb8072c42d90b6d86e969be752e36563f3"
+    },
+    {
+      "path": "capturas/Another Crab’s Treasure/4.webp",
+      "size": 24024,
+      "sha256": "5c26595c72566d675962521a3695809ff7eafd0d34a5c1d1cc8b40a8e6c5c166"
+    },
+    {
+      "path": "capturas/Another Crab’s Treasure/5.webp",
+      "size": 16376,
+      "sha256": "bda8d2986dcfcfab906b0a45138f04cbed6b8588deaf3b16ad5832bb97727266"
+    },
+    {
+      "path": "capturas/Another Crab’s Treasure/6.webp",
+      "size": 19404,
+      "sha256": "3dcc28bc4248d8eac63a56c06460b6a20824a92bb8421a3e89b65de7defebf91"
     },
     {
       "path": "capturas/Appulse/1.webp",
@@ -6077,6 +6152,66 @@
       "sha256": "b598b5681bd61034459cbab6722dcf54cc70478fc19b08dbca22e2d88343793d"
     },
     {
+      "path": "capturas/Destroy All Humans!/1.webp",
+      "size": 22250,
+      "sha256": "e8050f1f764a6103107d55db6199c40b563f3c2ba09dec44b18afae1a74cc50f"
+    },
+    {
+      "path": "capturas/Destroy All Humans!/2.webp",
+      "size": 33886,
+      "sha256": "efa21a927f0bb2800af7a5909f950bb22e155f04d7699a1f99a5de744004be60"
+    },
+    {
+      "path": "capturas/Destroy All Humans!/3.webp",
+      "size": 16372,
+      "sha256": "bd4e800f60d405b912969dfb23bfe6f8a60f63f7cda47d061132b47cb73949ce"
+    },
+    {
+      "path": "capturas/Destroy All Humans!/4.webp",
+      "size": 44076,
+      "sha256": "30b3a5b0a330be4f8e394cbf0cc7ccb6d1868ffc910b5f0aeabedb9e288edcb9"
+    },
+    {
+      "path": "capturas/Destroy All Humans!/5.webp",
+      "size": 30684,
+      "sha256": "70c94b02996c0271d891cf3544faae828d959888f6782de5337cd430938e68db"
+    },
+    {
+      "path": "capturas/Destroy All Humans!/6.webp",
+      "size": 23010,
+      "sha256": "eccb425ea6abfa8f9557580d19eead102725d9f5c3eb90f0e2330f909310e4af"
+    },
+    {
+      "path": "capturas/Destroy All Humans! 2 Reprobed/1.webp",
+      "size": 7794,
+      "sha256": "31bd8c3c2baa038d6da9497aabff88fb26cfe41e3c1173ef2f510b32dd352b0b"
+    },
+    {
+      "path": "capturas/Destroy All Humans! 2 Reprobed/2.webp",
+      "size": 19614,
+      "sha256": "9e21303bb5325532090b4f0c7aa7d77b178e6efdcda999be97790ee4f72de192"
+    },
+    {
+      "path": "capturas/Destroy All Humans! 2 Reprobed/3.webp",
+      "size": 25272,
+      "sha256": "a707175e16a51f35e1c1abc7c95ebf47ceee9987d3d7bec20d6ff4dc1fde93eb"
+    },
+    {
+      "path": "capturas/Destroy All Humans! 2 Reprobed/4.webp",
+      "size": 14490,
+      "sha256": "2e7d5dd18903b444a6c43ebe4aa94d7845dcd3bab15561773ca5efd6db7f20ba"
+    },
+    {
+      "path": "capturas/Destroy All Humans! 2 Reprobed/5.webp",
+      "size": 29256,
+      "sha256": "f6dee4f978cdc35268ae5863e3c9b0978f2009c0c0e75458ff7a37c6b773cadd"
+    },
+    {
+      "path": "capturas/Destroy All Humans! 2 Reprobed/6.webp",
+      "size": 7352,
+      "sha256": "ff0757ac79ce98f99e9bac4f1c1226ef0f663a27e7f0842cf1c145289b4108cd"
+    },
+    {
       "path": "capturas/Detroit Become Human/1.webp",
       "size": 13306,
       "sha256": "f27dddb54bf9648951ed5ed25e30e0748270e2150b9a8330f3b890488b342578"
@@ -6317,6 +6452,36 @@
       "sha256": "0d87460c392591b2a270bbd85db7f15c20c340629465eeb897c5cf98e91127b2"
     },
     {
+      "path": "capturas/Don’t Play This/1.webp",
+      "size": 3674,
+      "sha256": "bbe9fad399293c89f69180665ad012cd002e7b12290d5afa678692f73551a945"
+    },
+    {
+      "path": "capturas/Don’t Play This/2.webp",
+      "size": 3422,
+      "sha256": "221e106b418bd10e9b3b22891f803fa812a78b6da5995380df098cc42fac7e33"
+    },
+    {
+      "path": "capturas/Don’t Play This/3.webp",
+      "size": 3594,
+      "sha256": "475820b3a7b3b5e1d93ad5b907ffb9a7d6d5746a11e52b085092ce52d421e34e"
+    },
+    {
+      "path": "capturas/Don’t Play This/4.webp",
+      "size": 4322,
+      "sha256": "85e83d746d87dff6906a06a8645b37c5a956e645592dc865449b0eb5a92b5e8f"
+    },
+    {
+      "path": "capturas/Don’t Play This/5.webp",
+      "size": 4576,
+      "sha256": "3894848475720858a1a04858b4694ab16a858eff87e568670749eb7639d1ea10"
+    },
+    {
+      "path": "capturas/Don’t Play This/6.webp",
+      "size": 8252,
+      "sha256": "21ba0b93a194b20b5f7d80d9a77dbd8fd7a53e2ec63f261364c344d7ba7840b0"
+    },
+    {
       "path": "capturas/Don’t Stop, Girlypop!/1.webp",
       "size": 42784,
       "sha256": "a43a167475403b1539f75ea92d2c5a1f091e02d974e20eac309e494a877f3a53"
@@ -6405,6 +6570,31 @@
       "path": "capturas/Doom The Dark Ages/6.webp",
       "size": 21950,
       "sha256": "6641928982ae7acdee184184776109dce7b189e6bce52b0b60538bc1a29532d8"
+    },
+    {
+      "path": "capturas/Dragon Age Inquisition/1.webp",
+      "size": 32142,
+      "sha256": "da11ddb9f3e0bfc3fa336b40edf9a83264da2d92bb513bd390f2209e45e3ffb8"
+    },
+    {
+      "path": "capturas/Dragon Age Inquisition/2.webp",
+      "size": 32440,
+      "sha256": "19a580950d6e38cbf6500f734ed1dd43cba23e63eb1660fd447aadbf56825cdf"
+    },
+    {
+      "path": "capturas/Dragon Age Inquisition/3.webp",
+      "size": 33196,
+      "sha256": "ed06f81dbe9c35dd2729af4619bb6b668b3a9afebf836ab945ad90a4776432b8"
+    },
+    {
+      "path": "capturas/Dragon Age Inquisition/4.webp",
+      "size": 42636,
+      "sha256": "0c279b0ffb6462b55caf1fbd66b55ada553ae84897f56e0c34b8b5a10428d569"
+    },
+    {
+      "path": "capturas/Dragon Age Inquisition/5.webp",
+      "size": 44348,
+      "sha256": "ff8b5c4239da4feeda13e9ac8ab6dc0f2968aeba868b78412fef2ab33a651b58"
     },
     {
       "path": "capturas/Dragon Ball Sparking! Zero/1.webp",
@@ -7245,6 +7435,36 @@
       "path": "capturas/Eternal Palace Sakura/6.webp",
       "size": 26876,
       "sha256": "f0fd2664225a8d285996d90e47e4bed5c508070604136cafb70ae8001fb3a3fa"
+    },
+    {
+      "path": "capturas/Eternal Strands/1.webp",
+      "size": 35202,
+      "sha256": "7959aae68c267fb247730b502ea0299eac25933bad9f4e0804b0b087653fadbe"
+    },
+    {
+      "path": "capturas/Eternal Strands/2.webp",
+      "size": 40864,
+      "sha256": "42718aff9299af668a178ed04440b0329579ed025ad29b8f82418861f7f8855d"
+    },
+    {
+      "path": "capturas/Eternal Strands/3.webp",
+      "size": 23844,
+      "sha256": "6a771698bf963fbeff0025ca0be50665c4ed6ad96e1e21d744e221d214066614"
+    },
+    {
+      "path": "capturas/Eternal Strands/4.webp",
+      "size": 35804,
+      "sha256": "a7d7e3094fbd2f14b321ee6f3e1ddd5f4baf19c9623b4bd89da7afd2d9e2d735"
+    },
+    {
+      "path": "capturas/Eternal Strands/5.webp",
+      "size": 19336,
+      "sha256": "029f2846a2b5448840efbafe4d8d787c435025cc2953361175798654524970a4"
+    },
+    {
+      "path": "capturas/Eternal Strands/6.webp",
+      "size": 29878,
+      "sha256": "77d8201942cdebca23ccd2e3c13d7702f7fbeba7d23e45d165bfea1ff8e4c416"
     },
     {
       "path": "capturas/Euro Truck Simulator 2/1.webp",
@@ -14112,6 +14332,31 @@
       "sha256": "74dec4f62cbfc9683980c7fdc38813b818b16de1767ed406c8f30bb4aceaf064"
     },
     {
+      "path": "capturas/Sekiro Shadows Die Twice/1.webp",
+      "size": 31812,
+      "sha256": "234a8fd3b754e6cb0d2d3c193cf793098ca1ddc20b296c4eace944dd75608c96"
+    },
+    {
+      "path": "capturas/Sekiro Shadows Die Twice/2.webp",
+      "size": 46090,
+      "sha256": "b356716ff84947c7ac19cc02f9e837d6c8811ef09c3b65b3f8ea6eb9dde6e4ef"
+    },
+    {
+      "path": "capturas/Sekiro Shadows Die Twice/3.webp",
+      "size": 40652,
+      "sha256": "d9722d6a6d2875b16a5208e4c1773eaef3934aeface9e2c69b4aff95ad24a8c6"
+    },
+    {
+      "path": "capturas/Sekiro Shadows Die Twice/4.webp",
+      "size": 31778,
+      "sha256": "28c3d820167322280d77000ec67a2469e5aa49b2224dffd417c0eee52e54db6a"
+    },
+    {
+      "path": "capturas/Sekiro Shadows Die Twice/5.webp",
+      "size": 11622,
+      "sha256": "c9c32f2aff9eb3963ba59084d31ccd2fce1d47dc4da872c173a0f0476fbab582"
+    },
+    {
       "path": "capturas/Serious Sam Fusion/1.webp",
       "size": 32396,
       "sha256": "ab4dd57e8c35340f18fdca4ec94d4e1255316dfcaae19501d45a62c4696f94d0"
@@ -15450,6 +15695,66 @@
       "path": "capturas/Successor/6.webp",
       "size": 20500,
       "sha256": "0856b5807cef57a6d16bc094a358316e36c6dabfa1f360fb8f48743a6a373cb6"
+    },
+    {
+      "path": "capturas/Super Meat Boy 3D/1.webp",
+      "size": 26302,
+      "sha256": "b55485fe198c107eb6f67a8e923fe4918de95ee8d8fb9283847571195889e38e"
+    },
+    {
+      "path": "capturas/Super Meat Boy 3D/2.webp",
+      "size": 34222,
+      "sha256": "94125caa76d208c00403da8734215702439632f50dcb7e8060863a1635b1cb79"
+    },
+    {
+      "path": "capturas/Super Meat Boy 3D/3.webp",
+      "size": 31170,
+      "sha256": "3075661a674945cb553765e9192b2dac20c955c9ab14b7150fbf7b5a4a03ec6e"
+    },
+    {
+      "path": "capturas/Super Meat Boy 3D/4.webp",
+      "size": 17608,
+      "sha256": "7118e324a38927915f860cee96ddd58f1bc247a1e3b8b329b80ee6481007f224"
+    },
+    {
+      "path": "capturas/Super Meat Boy 3D/5.webp",
+      "size": 32584,
+      "sha256": "48a06d49de28712697688c58187857e2a3e56e56b807da8a517abff3a50bfe4f"
+    },
+    {
+      "path": "capturas/Super Meat Boy 3D/6.webp",
+      "size": 20762,
+      "sha256": "9b69690e3d5b10903eca46b111cb1e43e72a73e84f9b4232132fdbcb6f215179"
+    },
+    {
+      "path": "capturas/Super Meat Boy Forever/1.webp",
+      "size": 15498,
+      "sha256": "7c3174e5493754ad8ee30b4711df50761c361bd1b5490b1b274121fb371e4884"
+    },
+    {
+      "path": "capturas/Super Meat Boy Forever/2.webp",
+      "size": 20762,
+      "sha256": "03ae9a7e792a76b33d397aadde25ca7f68f59ccd9a8bd5c491bc0593cb4e6ba9"
+    },
+    {
+      "path": "capturas/Super Meat Boy Forever/3.webp",
+      "size": 26622,
+      "sha256": "66a73be67cec73255576968b2afd19a7ef9626234ea1398909b2bf2704337fed"
+    },
+    {
+      "path": "capturas/Super Meat Boy Forever/4.webp",
+      "size": 29278,
+      "sha256": "e4c850a2c347813b83011eaccc2e1b80375cac48a0da49ce9771590836230863"
+    },
+    {
+      "path": "capturas/Super Meat Boy Forever/5.webp",
+      "size": 15236,
+      "sha256": "3addd9e3bbc8ba511b5937a135264014d4e7ca2c180fb85c3986bbc0172c4871"
+    },
+    {
+      "path": "capturas/Super Meat Boy Forever/6.webp",
+      "size": 19740,
+      "sha256": "2cc3ba82d80a6749763420f0bf06c6f42b5172895e3472c527172bea1abac084"
     },
     {
       "path": "capturas/Survival Fountain of Youth Captain’s Edition/1.webp",
@@ -18557,6 +18862,11 @@
       "sha256": "c00ca187c38bad77b60b7be57a2f50ee9c690fe5685bed0804e6d26f7bba0400"
     },
     {
+      "path": "sinopsis/Another Crab’s Treasure.txt",
+      "size": 1333,
+      "sha256": "1323d20049fde385697ee7ffbb97cd23f0032486818d31662a8832171f8944cf"
+    },
+    {
       "path": "sinopsis/Appulse.txt",
       "size": 1329,
       "sha256": "5fb1ec5e2e79c58ea636c5fe95114e13e8641d1ba3831d2d0119fa43f10a7c32"
@@ -19022,6 +19332,16 @@
       "sha256": "3b230e6465eef9267da66b2cd856edf0ff905213f4f115fd1ec2cccbf1889427"
     },
     {
+      "path": "sinopsis/Destroy All Humans! 2 Reprobed.txt",
+      "size": 972,
+      "sha256": "0a93b7de554e944475ede1e19279f6c580ab2e5a948921fffec9d227d785f197"
+    },
+    {
+      "path": "sinopsis/Destroy All Humans!.txt",
+      "size": 1035,
+      "sha256": "3b902c2240f9e03e41e1b4dd57e00fc9b1098f7f1bf43125eb822d26cd8c25d7"
+    },
+    {
       "path": "sinopsis/Detroit Become Human.txt",
       "size": 661,
       "sha256": "0eb6b0cec436e920d74fd2c79ef3748648a670df484dff2df7d424f3077154e7"
@@ -19062,6 +19382,11 @@
       "sha256": "22a6ced96b50640103d75213712e09ee82c0adc8a134e8a8a2e2e8aba2d6c2bc"
     },
     {
+      "path": "sinopsis/Don’t Play This.txt",
+      "size": 1325,
+      "sha256": "2fdc4a48b93fc4a6aab49360b91396ff0ff766c7c7a56337a61c88c75ee0bab6"
+    },
+    {
       "path": "sinopsis/Don’t Stop, Girlypop!.txt",
       "size": 1252,
       "sha256": "5916ecfb081ba2350b3438ae8d00d70b5eed390df6ef8d66be4c858f6dc6ece8"
@@ -19075,6 +19400,11 @@
       "path": "sinopsis/Doom The Dark Ages.txt",
       "size": 1012,
       "sha256": "bc0de59fb05d8b3fbef1b89ab2d1d0bcf3a9b119a86e79f8d770887cc18b7447"
+    },
+    {
+      "path": "sinopsis/Dragon Age Inquisition.txt",
+      "size": 577,
+      "sha256": "055a5f70444c4c915dbb0b255740ce6053a6dd6da86c8778c48ec86b6244c6c5"
     },
     {
       "path": "sinopsis/Dragon Ball Sparking! Zero.txt",
@@ -19210,6 +19540,11 @@
       "path": "sinopsis/Eternal Palace Sakura.txt",
       "size": 811,
       "sha256": "d688ff68d706115051bd4800d7692a8ec1adf22a758025edec839517c8cb809d"
+    },
+    {
+      "path": "sinopsis/Eternal Strands.txt",
+      "size": 817,
+      "sha256": "0dabfd866f09054f2feab26e9ad6a210cef3c7066f971713678b79e34c6dac7c"
     },
     {
       "path": "sinopsis/Euro Truck Simulator 2.txt",
@@ -20357,6 +20692,11 @@
       "sha256": "2fb9e97a8bbaa4a9cb097e0fece2b8c9fb90e36b329d2193e29e4b71fb0b866c"
     },
     {
+      "path": "sinopsis/Sekiro Shadows Die Twice.txt",
+      "size": 862,
+      "sha256": "f5be530fa75532e3e26d2ddd31b38877dca54fb37eb440cb4af71f0bbf627a34"
+    },
+    {
       "path": "sinopsis/Serious Sam Fusion.txt",
       "size": 580,
       "sha256": "ebbcef1f67bc14a05e2e94fad34326c0b041eca9a7fb5fd44b8bcc7f7e973cec"
@@ -20575,6 +20915,16 @@
       "path": "sinopsis/Successor.txt",
       "size": 1120,
       "sha256": "27a763a349f5c2f1863679a7b854123b201d1aa518419590d6be1f61c3cf72a0"
+    },
+    {
+      "path": "sinopsis/Super Meat Boy 3D.txt",
+      "size": 1538,
+      "sha256": "2600fa19f368a5d72c55b810fa5fbe093e6c548a958ce55fb6892c3910d2f5e5"
+    },
+    {
+      "path": "sinopsis/Super Meat Boy Forever.txt",
+      "size": 2161,
+      "sha256": "32ee028c8cdd5e3bc74bf5223a7973d3be44d83c31e6286ea5dd49ef27dea0eb"
     },
     {
       "path": "sinopsis/Survival Fountain of Youth Captain’s Edition.txt",
@@ -21187,6 +21537,11 @@
       "sha256": "b1ff737afc09f7ad401aa80b583431ca6543d5260de53584eb0151144675d2d5"
     },
     {
+      "path": "datos/Another Crab’s Treasure.txt",
+      "size": 198,
+      "sha256": "f407cddb400c5c25e29039caa0c0847ece2f0ba92710e1b16977de24b55bb009"
+    },
+    {
       "path": "datos/Appulse.txt",
       "size": 203,
       "sha256": "372cab259818594aa5a451b03db7a1714047809e70b6ef778ac2b6e6359b6dae"
@@ -21652,6 +22007,16 @@
       "sha256": "3570319748b31b7527dc630483555654bf04eb9e0ad2d82ab11cd2ef1b76811f"
     },
     {
+      "path": "datos/Destroy All Humans! 2 Reprobed.txt",
+      "size": 216,
+      "sha256": "9f69a3e7f0828b2e97246ef0bc468c441dd4be743c65c25fa8f0901578c5e1f3"
+    },
+    {
+      "path": "datos/Destroy All Humans!.txt",
+      "size": 211,
+      "sha256": "1f7a4a6a61198dfc47e1117570e296326fde2dfc8b360cee902c4681c4f85544"
+    },
+    {
       "path": "datos/Detroit Become Human.txt",
       "size": 173,
       "sha256": "2b10585dcb3304e3fb90c8bda555c31b6edf6a523bd533e354fb4d8195a565d6"
@@ -21692,6 +22057,11 @@
       "sha256": "4bb16ef6825cad12a919d82aa0cf8328bdabcba01c20b7290fa0ce84f7593430"
     },
     {
+      "path": "datos/Don’t Play This.txt",
+      "size": 223,
+      "sha256": "29b74279644d19215fbf99621d4459731bd30d0bf932cda2d4c9d1ddd8a985f6"
+    },
+    {
       "path": "datos/Don’t Stop, Girlypop!.txt",
       "size": 204,
       "sha256": "f2f926ac23ec199ab4cbab87f77d01055eaee76006dcc3ada53f1d215b63c0fe"
@@ -21705,6 +22075,11 @@
       "path": "datos/Doom The Dark Ages.txt",
       "size": 180,
       "sha256": "879f7333226a12ea7c9bfc34a333450b84473bec4992d19f9a45cfdb356432b9"
+    },
+    {
+      "path": "datos/Dragon Age Inquisition.txt",
+      "size": 245,
+      "sha256": "5138f47e67f525b08b8cf86b0843759e9d09686baae3c26debff8b5609a5070a"
     },
     {
       "path": "datos/Dragon Ball Sparking! Zero.txt",
@@ -21840,6 +22215,11 @@
       "path": "datos/Eternal Palace Sakura.txt",
       "size": 187,
       "sha256": "b04f6fcc25d3c809c67444b68915e23519a8fe8683050d9c8f724622216292e5"
+    },
+    {
+      "path": "datos/Eternal Strands.txt",
+      "size": 187,
+      "sha256": "f0575da42389a74e9c22a2097c398c3089118d3531c70711e9f6cb043ebeb0a6"
     },
     {
       "path": "datos/Euro Truck Simulator 2.txt",
@@ -22987,6 +23367,11 @@
       "sha256": "ba975b46196e313afd1d48724aa243bf5c0bf3d674cb84a085d063f0a4241de6"
     },
     {
+      "path": "datos/Sekiro Shadows Die Twice.txt",
+      "size": 205,
+      "sha256": "aea87b513c3ac3585f88b9d57a0a7a5e9c94756a907b667e0293550b5449ef80"
+    },
+    {
       "path": "datos/Serious Sam Fusion.txt",
       "size": 200,
       "sha256": "955a9b77855f67abb88e6806ed9b8418f0b3be798c89eaefa3266286b4e91582"
@@ -23205,6 +23590,16 @@
       "path": "datos/Successor.txt",
       "size": 193,
       "sha256": "6fa70729c43b883aa7ecf9a0cfd40e0bdbc7c2614f9bcc3b1ec747db7917b1b8"
+    },
+    {
+      "path": "datos/Super Meat Boy 3D.txt",
+      "size": 215,
+      "sha256": "5e04aeb6eb1c0bfdc44ddcb1a120499eabd2354557b12f242cb041ed4aefd51f"
+    },
+    {
+      "path": "datos/Super Meat Boy Forever.txt",
+      "size": 218,
+      "sha256": "910ce2799f4be1350ee29920ce163a10d4eb75ec956128bc211500f207bc72f0"
     },
     {
       "path": "datos/Survival Fountain of Youth Captain’s Edition.txt",

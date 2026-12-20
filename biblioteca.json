@@ -1062,6 +1062,11 @@
       "sha256": "9f10f2f4358725318aac46c0160b16ca949a4f7a3b7ef1d94e4d032e6128b8df"
     },
     {
+      "path": "imagenes/Handmancers.webp",
+      "size": 25918,
+      "sha256": "4e9d0ef077a6ed234311046015f0a0d1c9edf2d858fcaa00505bd52ba4afb470"
+    },
+    {
       "path": "imagenes/Hela of Mice & Magic.webp",
       "size": 25412,
       "sha256": "ced09575e11b8db7151bc4f9ebd43a18274d7e40483d059bee52a7814acba78c"
@@ -8995,6 +9000,36 @@
       "path": "capturas/Halo Wars 2 Complete Edition/6.webp",
       "size": 27510,
       "sha256": "6609a1d52c18fec74c321cac9e85f954ee1404b19e574260fabffd89446ba047"
+    },
+    {
+      "path": "capturas/Handmancers/1.webp",
+      "size": 28918,
+      "sha256": "8a0981aa8beb473278dfe400bef8f3a6f68f06861713051157babf4228db1013"
+    },
+    {
+      "path": "capturas/Handmancers/2.webp",
+      "size": 28762,
+      "sha256": "e946751e5f465c911ed3fd851902e786d3645524abc416c2f515ca57d839fa9e"
+    },
+    {
+      "path": "capturas/Handmancers/3.webp",
+      "size": 17710,
+      "sha256": "ac2cca24c90fc53067e87465311d98b8126d76b39f45753592f5ce8a3293f209"
+    },
+    {
+      "path": "capturas/Handmancers/4.webp",
+      "size": 15576,
+      "sha256": "b372ebc431dcd0354944ddef5148cd445e9ce7ef7a9a2086d31b1882e889497d"
+    },
+    {
+      "path": "capturas/Handmancers/5.webp",
+      "size": 20798,
+      "sha256": "9be1d56bdb60de79cbc8315aaff8ac9028a050be914ffc2b4813cac53aafa161"
+    },
+    {
+      "path": "capturas/Handmancers/6.webp",
+      "size": 27622,
+      "sha256": "4463472c30b595e9d5ec50755e268b48c639ba10e594cd820a532d8a35aca346"
     },
     {
       "path": "capturas/Hela of Mice & Magic/1.webp",
@@ -19197,6 +19232,11 @@
       "sha256": "6c119e0db17c63568663429077bcc972c9e5072cd945c95d6e3bdad5749e5695"
     },
     {
+      "path": "sinopsis/Handmancers.txt",
+      "size": 1467,
+      "sha256": "37b8d9d6edb3961306731f6ed4ef2ab484e33c43d35337de32e2c5c5cbbf5254"
+    },
+    {
       "path": "sinopsis/Hela of Mice & Magic.txt",
       "size": 2872,
       "sha256": "ad6a4662793200942927f35927f1f3ac2265f3ec2a415e09bd4706cf089ebec9"
@@ -21780,6 +21820,11 @@
       "path": "datos/Halo Wars 2 Complete Edition.txt",
       "size": 228,
       "sha256": "7496bf28b4e6d048c0c896f195325483999138e72dfd0fb0e0d8fe98eb0505ab"
+    },
+    {
+      "path": "datos/Handmancers.txt",
+      "size": 215,
+      "sha256": "c6a2db04bb1b2d48412b213a2ae938d912c1cffe3626496d74f08d4b8dd66cfa"
     },
     {
       "path": "datos/Hela of Mice & Magic.txt",

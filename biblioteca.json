@@ -307,6 +307,11 @@
       "sha256": "9bb403b00d84846aeb18b722ec4bc1ca7d7ce7e9cfe581713565b1081b64c7d9"
     },
     {
+      "path": "imagenes/Bramble The Mountain King.webp",
+      "size": 57062,
+      "sha256": "c3f471d5873d3f3dfc9173098ca1234bd2482302b7e73f1d767c5cb17f2920a4"
+    },
+    {
       "path": "imagenes/Bravely Default Flying Fairy HD Remaster.webp",
       "size": 79658,
       "sha256": "5d4dcda6a49bef436811a31571c5e67534f1dde3d40c34711fbde681deb4cc1f"
@@ -765,6 +770,11 @@
       "path": "imagenes/Every Day We Fight.webp",
       "size": 33676,
       "sha256": "4a37a7edbe5dcf1bf20a5c70a52e293540105f45f3ab25eda27b357246de7f8e"
+    },
+    {
+      "path": "imagenes/Evil West.webp",
+      "size": 107282,
+      "sha256": "5e46b575977582053b18d44d9fd3257ca8788b87f9d0fde485eb0efb082f26b2"
     },
     {
       "path": "imagenes/Factorio.webp",
@@ -4417,6 +4427,36 @@
       "sha256": "bcdb8f01830963b5c2dc597e0e864c1507a45864a48f8be6dab9be7d4b5074e4"
     },
     {
+      "path": "capturas/Bramble The Mountain King/1.webp",
+      "size": 18398,
+      "sha256": "cfd8e94c9ea799c13d267716ee65297939fa0c9756a88ff253b2202842c9ffbe"
+    },
+    {
+      "path": "capturas/Bramble The Mountain King/2.webp",
+      "size": 7974,
+      "sha256": "1e23b169250f671d14869caf31a09be6a85783819bd70619f37fe7efa5d044b7"
+    },
+    {
+      "path": "capturas/Bramble The Mountain King/3.webp",
+      "size": 19024,
+      "sha256": "06efab2cb5e93d975b9e9460f7a9ae8fc2beb7a890c0bda494ffa66f9bb62d96"
+    },
+    {
+      "path": "capturas/Bramble The Mountain King/4.webp",
+      "size": 8960,
+      "sha256": "85745b8173dfd7006adbedb3d18c7c0ced932f89f446971b7acecf30553e9198"
+    },
+    {
+      "path": "capturas/Bramble The Mountain King/5.webp",
+      "size": 7144,
+      "sha256": "368bb8035743a174a18e356c31042629f4a23ae324f9d43ee346aea18653c107"
+    },
+    {
+      "path": "capturas/Bramble The Mountain King/6.webp",
+      "size": 14290,
+      "sha256": "058c5ab6deaa73f2837e4b8c5cdcda887a97b1c13a65bb8dfc2c7c2cd90a2fbd"
+    },
+    {
       "path": "capturas/Bravely Default Flying Fairy HD Remaster/1.webp",
       "size": 9926,
       "sha256": "57aa80e44e59ce49e31de9ac74678230a25fc168b4c2fe0841ccad63d7bee27c"
@@ -7220,6 +7260,36 @@
       "path": "capturas/Every Day We Fight/6.webp",
       "size": 20356,
       "sha256": "d4a112b8304f11a3ecd6ac69c2a7d9a29e36a443716261ffb5af3eca9ab645d3"
+    },
+    {
+      "path": "capturas/Evil West/1.webp",
+      "size": 34004,
+      "sha256": "fb046702d1f3f8bca68949067d2552caf53d4b04bd00c2e1187a3ddc09b20c72"
+    },
+    {
+      "path": "capturas/Evil West/2.webp",
+      "size": 27610,
+      "sha256": "45d16c69ba3f3784fe86bf017a078727948681b9f44c83b24502576398c00710"
+    },
+    {
+      "path": "capturas/Evil West/3.webp",
+      "size": 15196,
+      "sha256": "af544bf0aad4f6336d92ada94075d5ec0d63efb9d99809c74a820a4f0eb80689"
+    },
+    {
+      "path": "capturas/Evil West/4.webp",
+      "size": 9656,
+      "sha256": "406e6bfcaf04b9d4bc666affb1c6cfc19ae626796efb87057ce12d96a1bf625f"
+    },
+    {
+      "path": "capturas/Evil West/5.webp",
+      "size": 23944,
+      "sha256": "f0c662c77baf92f8e8f2007c81bcb202d350884bb1b7beb830e8047062886f73"
+    },
+    {
+      "path": "capturas/Evil West/6.webp",
+      "size": 31294,
+      "sha256": "1abf9a05537896f191aa073e34e3697c2d3431d8801c99f4322cd72042566964"
     },
     {
       "path": "capturas/Factorio/1.webp",
@@ -18577,6 +18647,11 @@
       "sha256": "813dc144f997a7ae7b02cee00609ec2a4e0f3157d15ee6f608c57f5d100ca3c4"
     },
     {
+      "path": "sinopsis/Bramble The Mountain King.txt",
+      "size": 1127,
+      "sha256": "50296b6f1071418f436fd25fdb237a15d171418657bef87eefb09d70b6b4003f"
+    },
+    {
       "path": "sinopsis/Bravely Default Flying Fairy HD Remaster.txt",
       "size": 328,
       "sha256": "4b000267751d1d13c17a61ef4ec6cffdd99fb9844ce519e06b506b662a59c36c"
@@ -19035,6 +19110,11 @@
       "path": "sinopsis/Every Day We Fight.txt",
       "size": 665,
       "sha256": "154bf8b31dbed1da7e6a27e1c3461fe46c5f5b5d238b0c3ef5cd92a7749d115e"
+    },
+    {
+      "path": "sinopsis/Evil West.txt",
+      "size": 1263,
+      "sha256": "dd128cab95a842a906ffb15e4b647f60b5e9ee11b393039c60a77d052da24542"
     },
     {
       "path": "sinopsis/Factorio.txt",
@@ -21182,6 +21262,11 @@
       "sha256": "d02c295030f5b35438bf7c6d14062ade791f400be58a3be3133de3fa2b8df881"
     },
     {
+      "path": "datos/Bramble The Mountain King.txt",
+      "size": 209,
+      "sha256": "8179ea3a8de77d759b564f3f927a8516f8d4aecb8843e9f1ff3d8be0bfe6ccf3"
+    },
+    {
       "path": "datos/Bravely Default Flying Fairy HD Remaster.txt",
       "size": 171,
       "sha256": "c9b5e6a460fb89eeca50c59e399169d386113a20e1a9c3070d748f56f4efa671"
@@ -21640,6 +21725,11 @@
       "path": "datos/Every Day We Fight.txt",
       "size": 180,
       "sha256": "878532fb4b3540261d5fc4255a660807ffda21d3dcc39b539aad51f4dde466b8"
+    },
+    {
+      "path": "datos/Evil West.txt",
+      "size": 230,
+      "sha256": "a8b0c811fb42d966b9c4e5dffc3e0187139102423f1355a0a17bb075515580fc"
     },
     {
       "path": "datos/Factorio.txt",

@@ -1182,6 +1182,11 @@
       "sha256": "2d78a922b2dff7254ed21612114f91f8502137a12b6b76e4d671b4af1cd15d63"
     },
     {
+      "path": "imagenes/HorrorToleranceTest.webp",
+      "size": 7912,
+      "sha256": "c06d0819c620e7a757b0c6c6437b1d61c6d6e6a975a92cc4fdb3bd7f484694fc"
+    },
+    {
       "path": "imagenes/Hot Wheels Infinite Rush.webp",
       "size": 58584,
       "sha256": "509dcdad81a729c607fe8c7f7760fea9a1bd58d1441e05846308cbdc467fe31c"
@@ -1220,6 +1225,11 @@
       "path": "imagenes/Immortals of Aveum.webp",
       "size": 104110,
       "sha256": "2e79aa47e30061fa921dc4dedbbd8921b8f79c8a12e23c41798e64d091871620"
+    },
+    {
+      "path": "imagenes/Incision.webp",
+      "size": 146038,
+      "sha256": "5b0c5f6fa8b324604d789d5a5f4d250a8c88f17e376d4b630302fc31d2a5e58e"
     },
     {
       "path": "imagenes/Indiana Jones And The Great Circle.webp",
@@ -1772,6 +1782,11 @@
       "sha256": "1504315f6e8d79fe9c5e9c98da016e8ae375106b648c04d6d4bb7d63263013a1"
     },
     {
+      "path": "imagenes/Rage of Towers.webp",
+      "size": 26070,
+      "sha256": "7c22d259dd21fcdc4422fcf792307d5c6310683622f3ccff61623a27134e1adc"
+    },
+    {
       "path": "imagenes/Railroad Corporation 2.webp",
       "size": 26296,
       "sha256": "76bccf120d7c9f1f79629361a0ce7931c97e2103cf9328f4c8977dfd61165f33"
@@ -2172,6 +2187,11 @@
       "sha256": "f64eccbdcead3950dbd4b85d18dca0ccab330f53d970f27503c2d8aa51cfa28d"
     },
     {
+      "path": "imagenes/Stranded Alien Dawn.webp",
+      "size": 80538,
+      "sha256": "36f5fcdd59304a855016f59c4ddbdce64a251fd168a7760bf0ad50ef5f1dedcb"
+    },
+    {
       "path": "imagenes/Stray Soundtrack Edition.webp",
       "size": 35978,
       "sha256": "7084ec0a77f72bde7ff636b5d140e3498b7c99484e3b30246822322e38407e67"
@@ -2195,6 +2215,16 @@
       "path": "imagenes/Super Meat Boy Forever.webp",
       "size": 57390,
       "sha256": "680371c20fcbfc628b5c1b126983f4e53ad95f2b8ab9d70d13ddd58bec336adf"
+    },
+    {
+      "path": "imagenes/Super Robot Wars Y.webp",
+      "size": 58622,
+      "sha256": "383fca751920ee52a2058ed6a11a301364589141a16672eb1641f795db11ff66"
+    },
+    {
+      "path": "imagenes/Super World War.webp",
+      "size": 32102,
+      "sha256": "e2204fa4f74c66821b36351d4d927728e09ef2aee88041d92e3b616c30c76cc8"
     },
     {
       "path": "imagenes/Survival Fountain of Youth Captain’s Edition.webp",
@@ -9832,6 +9862,36 @@
       "sha256": "a9b76fe95370604d7828b6a3ac6f3450e454c16ed36e9b73a81ab7d41097f415"
     },
     {
+      "path": "capturas/HorrorToleranceTest/1.webp",
+      "size": 7614,
+      "sha256": "009cfccf389783eb1a673e6ffdfb34890eb5577a1666bfae568bfa2da2662320"
+    },
+    {
+      "path": "capturas/HorrorToleranceTest/2.webp",
+      "size": 12180,
+      "sha256": "8c63eb24e6ed07877740de8c6e5f8b8a4a488a89855ce34f5cd33318f4c97ff6"
+    },
+    {
+      "path": "capturas/HorrorToleranceTest/3.webp",
+      "size": 8868,
+      "sha256": "f2807ce5e6bcd3f8ffeec97f76f30a414c5b11d9109caa216ffe64f5dc4acadf"
+    },
+    {
+      "path": "capturas/HorrorToleranceTest/4.webp",
+      "size": 2796,
+      "sha256": "1edc0f5e0c9c5ab9f9592b208f3d5a80d7805f50c651b44af508eccaa72c0bed"
+    },
+    {
+      "path": "capturas/HorrorToleranceTest/5.webp",
+      "size": 7914,
+      "sha256": "7b25a9739599d3c5f2a72f70dc6301e923fef5b65201584d924d9b976578d7a1"
+    },
+    {
+      "path": "capturas/HorrorToleranceTest/6.webp",
+      "size": 7792,
+      "sha256": "5724988d042a01c07d5293dd92ac75666f97e876cb7f0b27d84acb9567dc216b"
+    },
+    {
       "path": "capturas/Hot Wheels Infinite Rush/01.webp",
       "size": 38326,
       "sha256": "ee1c6f3484b8017e2f0e0f17d67ff92a3bb12386947ffac44cfdb843d9411dc4"
@@ -10070,6 +10130,36 @@
       "path": "capturas/Immortals of Aveum/6.webp",
       "size": 51144,
       "sha256": "71dbb70aab22f25cff9f929796be5fa0f29c6e2fae02aa40429adc536a7aa27b"
+    },
+    {
+      "path": "capturas/Incision/1.webp",
+      "size": 29298,
+      "sha256": "9d014bbefc1ecec2a3197ca84adf38b0c62cb866627dd34009c3fc110555dafd"
+    },
+    {
+      "path": "capturas/Incision/2.webp",
+      "size": 25684,
+      "sha256": "30815f17eedddd9e65563271dfb3805d048d565a57d017ec049f4e43953c31f1"
+    },
+    {
+      "path": "capturas/Incision/3.webp",
+      "size": 9202,
+      "sha256": "bee9bb706b9d4450ff9460d661d14183f8fded35c67e08c11e2f8744d9ef0794"
+    },
+    {
+      "path": "capturas/Incision/4.webp",
+      "size": 15180,
+      "sha256": "1a8b3fbc7232b67c29b5740c50ef0f0b8dfe0c7a79ce896faa9f545c42b82641"
+    },
+    {
+      "path": "capturas/Incision/5.webp",
+      "size": 15374,
+      "sha256": "7898d79dfc4443eb9d144f4893a0dc8daef36e2186d52e3ea59fe66997205dfc"
+    },
+    {
+      "path": "capturas/Incision/6.webp",
+      "size": 21622,
+      "sha256": "914197a0601d1433d8636b53f9c2f52b3d63b6cbaa3ad5f48fcba84ac70c070b"
     },
     {
       "path": "capturas/Indiana Jones And The Great Circle/1.webp",
@@ -13352,6 +13442,36 @@
       "sha256": "c4f21f7f97d4f814081a6ce2b5bd258ab8dddbbd8d8bd21ec73cfaebeb82ec89"
     },
     {
+      "path": "capturas/Rage of Towers/1.webp",
+      "size": 38288,
+      "sha256": "5a117a2caf25753abf333c6e745f5adc2c5d5a41b411fc69ebdf66652820087d"
+    },
+    {
+      "path": "capturas/Rage of Towers/2.webp",
+      "size": 31632,
+      "sha256": "0a6103fa1b854abd0bd7fbe982a2872cec0fcf3c5feac93824a15372a6cec684"
+    },
+    {
+      "path": "capturas/Rage of Towers/3.webp",
+      "size": 25614,
+      "sha256": "3a43db63f84cea1f287d012bf3e1feab59ff59287804faec17c72fc66121a2f0"
+    },
+    {
+      "path": "capturas/Rage of Towers/4.webp",
+      "size": 31572,
+      "sha256": "5ac73bfc0d56904273ee149e4c6d03bab545a2c9f43f19e13a2660628cb5ee03"
+    },
+    {
+      "path": "capturas/Rage of Towers/5.webp",
+      "size": 28144,
+      "sha256": "0210922ee4f3df5c5e3566cfa0cb779deb5be42ec722101cb5d4fabe10db762e"
+    },
+    {
+      "path": "capturas/Rage of Towers/6.webp",
+      "size": 19146,
+      "sha256": "fe3d01a1a2a35978d5fea88f016bae83aa260994b3b601405c2a516d3c6c26f6"
+    },
+    {
       "path": "capturas/Railroad Corporation 2/1.webp",
       "size": 41404,
       "sha256": "3b839a438825b2be7b88a6202164a234dfb403a25e1a8a01c936dab9930d604c"
@@ -15762,6 +15882,36 @@
       "sha256": "8547dd5c292e3c188df31bc2161c3fd97f40bf32e4e635b5bf9f6ab4f74f84f0"
     },
     {
+      "path": "capturas/Stranded Alien Dawn/1.webp",
+      "size": 20838,
+      "sha256": "aaf9f129910cffda201cfb3389fb7e48c7e603b918bc7ac687b4cc72b9eedf68"
+    },
+    {
+      "path": "capturas/Stranded Alien Dawn/2.webp",
+      "size": 44906,
+      "sha256": "a9c1a2a41a1dfd0281e532c2cc6d04c4213d7160b763b64d0b7ed46c4266ed20"
+    },
+    {
+      "path": "capturas/Stranded Alien Dawn/3.webp",
+      "size": 24280,
+      "sha256": "5cab99d8e392b399f1642aed1bbb0b5cbb55f82ee059c17bcfb7ad34f4791767"
+    },
+    {
+      "path": "capturas/Stranded Alien Dawn/4.webp",
+      "size": 35184,
+      "sha256": "cc570ed58c9f01f1040c6a71ec19eb309d0da3ecbb5756291e477598fed4d2c6"
+    },
+    {
+      "path": "capturas/Stranded Alien Dawn/5.webp",
+      "size": 34350,
+      "sha256": "4e8a962d3826785cb12f6e922fead8a0d0879d12a14655af2a4965f9dd18f62f"
+    },
+    {
+      "path": "capturas/Stranded Alien Dawn/6.webp",
+      "size": 45714,
+      "sha256": "22c893ca07a7a534f1a5d68277afa4c94cd039608a546afe182a8e8515728278"
+    },
+    {
       "path": "capturas/Stray Soundtrack Edition/1.webp",
       "size": 24704,
       "sha256": "22e8776bbf40f87fbc519c872cc23b08b02ef6e2c7ff9c30bf90cb9258853eb4"
@@ -15910,6 +16060,66 @@
       "path": "capturas/Super Meat Boy Forever/6.webp",
       "size": 19740,
       "sha256": "2cc3ba82d80a6749763420f0bf06c6f42b5172895e3472c527172bea1abac084"
+    },
+    {
+      "path": "capturas/Super Robot Wars Y/1.webp",
+      "size": 16056,
+      "sha256": "e4bbb277bc621bbac869dd62e1bcbc7df593b3f36dd11d4f7493ac039abe9014"
+    },
+    {
+      "path": "capturas/Super Robot Wars Y/2.webp",
+      "size": 23600,
+      "sha256": "257bc8184ea48904968250ef2cea3bc468035be029134b5f277bd0b6543e85e7"
+    },
+    {
+      "path": "capturas/Super Robot Wars Y/3.webp",
+      "size": 17094,
+      "sha256": "cc5d912498f0aa18693a97c2b16d36620ded29146863f23a32cf95c045e934dd"
+    },
+    {
+      "path": "capturas/Super Robot Wars Y/4.webp",
+      "size": 26180,
+      "sha256": "2c67a4d63e9607a4133b0ee75979d70d85855199b9875ae93c89cc21bda9635e"
+    },
+    {
+      "path": "capturas/Super Robot Wars Y/5.webp",
+      "size": 22420,
+      "sha256": "b5211864af606c39a9948a08546c8eace9d7a36c83962956323ef25ac788d625"
+    },
+    {
+      "path": "capturas/Super Robot Wars Y/6.webp",
+      "size": 24604,
+      "sha256": "38741e241cd03b00789ca957eae4a9863990f978e2526ef08240f4227380cbcd"
+    },
+    {
+      "path": "capturas/Super World War/1.webp",
+      "size": 28036,
+      "sha256": "3843d668d5c03a0122f308dd1cd01e952480bd0279a667b2e10db48dea48d020"
+    },
+    {
+      "path": "capturas/Super World War/2.webp",
+      "size": 36970,
+      "sha256": "0fdce96d1cbbf40c123f95aa9ae2a93a3c824b0eb67d36e106228f2bfdc93ee8"
+    },
+    {
+      "path": "capturas/Super World War/3.webp",
+      "size": 26348,
+      "sha256": "bc5401c4bc86998a319e337af36ace0274d3c0056587eec048e2c7398ec626fd"
+    },
+    {
+      "path": "capturas/Super World War/4.webp",
+      "size": 34458,
+      "sha256": "dd6311b87956df6dcba93880c37714ae5eadd0d92679bcd9459a8a31b079ab9a"
+    },
+    {
+      "path": "capturas/Super World War/5.webp",
+      "size": 29598,
+      "sha256": "d8e52786af89e9d07946814f8e3ee554c090d95d7dbe8101e067388e4f27a198"
+    },
+    {
+      "path": "capturas/Super World War/6.webp",
+      "size": 47332,
+      "sha256": "5e5d580fc07eab348270a8381205e6ea9839eb8443abb6acdfb811327930bb42"
     },
     {
       "path": "capturas/Survival Fountain of Youth Captain’s Edition/1.webp",
@@ -20177,6 +20387,11 @@
       "sha256": "9e198663cf6bfe08e7cc2b98c972175961a401763e5bfff76029cafc75173643"
     },
     {
+      "path": "sinopsis/HorrorToleranceTest.txt",
+      "size": 364,
+      "sha256": "dfd8b4d659b6f792fa713f20d615ac82979c4dfda804fa919e65c1581464bd30"
+    },
+    {
       "path": "sinopsis/Hot Wheels Infinite Rush.txt",
       "size": 1828,
       "sha256": "9bd17d723643c56ccb1c5a5e1f15c9d907076e819c312d2b071ad95ab129410c"
@@ -20215,6 +20430,11 @@
       "path": "sinopsis/Immortals of Aveum.txt",
       "size": 501,
       "sha256": "ecdeb5c1fcba9538dfc880d64069debfe1520a4f223c6579b636ade29446a6a8"
+    },
+    {
+      "path": "sinopsis/Incision.txt",
+      "size": 500,
+      "sha256": "524cac47e69f6109f9dd4235493adb742f3cb4ad4b2c78f3fcc41145d34412ba"
     },
     {
       "path": "sinopsis/Indiana Jones And The Great Circle.txt",
@@ -20767,6 +20987,11 @@
       "sha256": "d6df7e2f27a7bae4a917b9873ae84edef033eac2e01d098294ffad801170b3e7"
     },
     {
+      "path": "sinopsis/Rage of Towers.txt",
+      "size": 729,
+      "sha256": "6df51d149c2bc7852e0e36d8ed985efb73a571b869d6282e4b15524ea25e5c34"
+    },
+    {
       "path": "sinopsis/Railroad Corporation 2.txt",
       "size": 877,
       "sha256": "5b74e6364cf17f247d900cf0e5c30360ce137ae996ac90dcf5ddac098ef55cac"
@@ -21167,6 +21392,11 @@
       "sha256": "30b3602363100b0b8b04fd102795e3b1f92f9d37372d5354ce84ab0d8ef22f87"
     },
     {
+      "path": "sinopsis/Stranded Alien Dawn.txt",
+      "size": 615,
+      "sha256": "50ea9faf502bd96abb5fc001fa5dc6f9c5bb5e5a426e7a969e45a121f5ed6f96"
+    },
+    {
       "path": "sinopsis/Stray Soundtrack Edition.txt",
       "size": 1020,
       "sha256": "7debdf818c26fdfba3deaea55cae02391de049e656f81e0f05ecdd18f04e7a3b"
@@ -21190,6 +21420,16 @@
       "path": "sinopsis/Super Meat Boy Forever.txt",
       "size": 2161,
       "sha256": "32ee028c8cdd5e3bc74bf5223a7973d3be44d83c31e6286ea5dd49ef27dea0eb"
+    },
+    {
+      "path": "sinopsis/Super Robot Wars Y.txt",
+      "size": 821,
+      "sha256": "cf8ac104145367d127b599147be54cf3b6ca18b2e1602cdb7a156647903e1369"
+    },
+    {
+      "path": "sinopsis/Super World War.txt",
+      "size": 1150,
+      "sha256": "80232e644673805c6e4c091afb570a9d3fcbdc7785acdd812c72a8a05f88fc9e"
     },
     {
       "path": "sinopsis/Survival Fountain of Youth Captain’s Edition.txt",
@@ -22887,6 +23127,11 @@
       "sha256": "8d655f3334bca8c068e6b12c75f2f856fa28db840a71d09ba674098fa9d867db"
     },
     {
+      "path": "datos/HorrorToleranceTest.txt",
+      "size": 216,
+      "sha256": "723f9d295b79e993edcdceaaba19637e0086e9984d2ae171dea9766ca8a70ace"
+    },
+    {
       "path": "datos/Hot Wheels Infinite Rush.txt",
       "size": 202,
       "sha256": "068d52d7cbd6f4d4e1592725d360e68194618f1378669a62a72397030cd5d445"
@@ -22925,6 +23170,11 @@
       "path": "datos/Immortals of Aveum.txt",
       "size": 214,
       "sha256": "001050f7febab2a25d9ea43ed8d3f4b2ff2a79add576ab4a5985ed6ca36f91df"
+    },
+    {
+      "path": "datos/Incision.txt",
+      "size": 208,
+      "sha256": "0a0f28fb98b3771942b6bba076b662b13a5bbfec93080e9b1f4ff178f54d8011"
     },
     {
       "path": "datos/Indiana Jones And The Great Circle.txt",
@@ -23477,6 +23727,11 @@
       "sha256": "d551acd5702b2e5cb85bc1dd13783d453d7cdffe48b8d09c47e4c9f785843cd0"
     },
     {
+      "path": "datos/Rage of Towers.txt",
+      "size": 209,
+      "sha256": "94bf244463761e57f011a056218aca7b8ab7f13c997036b2c42ee096cbad64e3"
+    },
+    {
       "path": "datos/Railroad Corporation 2.txt",
       "size": 212,
       "sha256": "e0d94d5048751595c91e8e1ce073c4fac6c068b683c70a4b93bbf1b8df3f04d5"
@@ -23877,6 +24132,11 @@
       "sha256": "46e99b1ee6015fc38516bd2d3ca29c3a7e3d02a9cc2eb8dd84c66e3b778ddb7c"
     },
     {
+      "path": "datos/Stranded Alien Dawn.txt",
+      "size": 233,
+      "sha256": "3efd1462fb90c633f1a46514cc918deb7b4a2fdb3beb338e1945270b5ff464e7"
+    },
+    {
       "path": "datos/Stray Soundtrack Edition.txt",
       "size": 229,
       "sha256": "30bd3bf8d1d594bef3b11b3f244715ba25cf9490367b2d6fd3b0c1dcea2a88fd"
@@ -23900,6 +24160,16 @@
       "path": "datos/Super Meat Boy Forever.txt",
       "size": 218,
       "sha256": "910ce2799f4be1350ee29920ce163a10d4eb75ec956128bc211500f207bc72f0"
+    },
+    {
+      "path": "datos/Super Robot Wars Y.txt",
+      "size": 240,
+      "sha256": "df8e7b6f1174effb78e2bcef3baf16407baeae5fd2be48d16188e5dd3e707f06"
+    },
+    {
+      "path": "datos/Super World War.txt",
+      "size": 201,
+      "sha256": "0016dbc6b08602b66a480e39b1e6be8e2c3f80653d56d8d0cead9e4cfbaef1b9"
     },
     {
       "path": "datos/Survival Fountain of Youth Captain’s Edition.txt",

@@ -332,6 +332,11 @@
       "sha256": "c1931a85b5b52df9c0b02a3dcf1c50a72db009277b1c80dbae613a176c4a1087"
     },
     {
+      "path": "imagenes/Broken Arrow.webp",
+      "size": 40976,
+      "sha256": "792f067afaf805f59e54f02753056638bd09338df7abf4404f9d301c39b798a6"
+    },
+    {
       "path": "imagenes/Bulletstorm Full Clip Edition.webp",
       "size": 120848,
       "sha256": "688c416651ee7fa1ec54d944a419966a76071bea624e19c563fc569b5896c5c7"
@@ -475,6 +480,11 @@
       "path": "imagenes/Crackdown 3 Ultimate Edition.webp",
       "size": 75380,
       "sha256": "c7c37f4857ef99d1f472ac34cf6aa14c0002fa15fc96b75cccd4ab14121244aa"
+    },
+    {
+      "path": "imagenes/Cricket 22.webp",
+      "size": 48244,
+      "sha256": "06ad680796a7aefdd553c085952baca06a53bbaaddcaca1ba1bf297b76071f2c"
     },
     {
       "path": "imagenes/Crimson Desert Enhanced Deluxe Edition.webp",
@@ -715,6 +725,11 @@
       "path": "imagenes/Driveclub.webp",
       "size": 20784,
       "sha256": "cdd30254cc456659ef8fe16eae248220f8363c1d0abadc78c6558ee9a77cf568"
+    },
+    {
+      "path": "imagenes/Driving Life.webp",
+      "size": 23404,
+      "sha256": "3024767937b459658dd51c3c0a0b195722e898efe69dd632bdbf38740ca6b899"
     },
     {
       "path": "imagenes/Dune Awakening Ultimate Edition.webp",
@@ -1107,6 +1122,11 @@
       "sha256": "38a652f9e57f3ed17b2c80fd3fdd12cc9481f8a351ffd54cc7b44c530d25e124"
     },
     {
+      "path": "imagenes/Guilty Gear Strive 2.0.webp",
+      "size": 40934,
+      "sha256": "0e7bd6f912e50cce2b5a41dbec80da690f012eba72b65b1b675e8574b32c0b0b"
+    },
+    {
       "path": "imagenes/Gunman Chronicles.webp",
       "size": 53346,
       "sha256": "ff053ff733eca48d947b3b3e3cfe01a66e52828a6efce19f4851ccd8f644e1d4"
@@ -1165,6 +1185,11 @@
       "path": "imagenes/Handmancers.webp",
       "size": 25918,
       "sha256": "4e9d0ef077a6ed234311046015f0a0d1c9edf2d858fcaa00505bd52ba4afb470"
+    },
+    {
+      "path": "imagenes/Heavy Cargo The Truck Simulator.webp",
+      "size": 37478,
+      "sha256": "2a9d1474cd2dc5135ae440e246b1753aecadf4d82eed89b75a68ed9f77e079fa"
     },
     {
       "path": "imagenes/Hela of Mice & Magic.webp",
@@ -1355,6 +1380,11 @@
       "path": "imagenes/Le Mans Ultimate.webp",
       "size": 69354,
       "sha256": "39b03aa33c98c74613bd23b846c165e3e69c4cf30b30f3ec31b0f9546e178dee"
+    },
+    {
+      "path": "imagenes/Ledgerbound.webp",
+      "size": 42500,
+      "sha256": "e8cfbd25be73c824a39b67e2e91ddfdbbe9b0aef88ebddfbbc0d3f1fbdfd0e29"
     },
     {
       "path": "imagenes/Legend of Zelda Ocarina of Time.webp",
@@ -1697,6 +1727,11 @@
       "sha256": "a12a34ef68188b038db67a8becc1a372688c35fa6c9c4c4bb9ed742ea36afb9d"
     },
     {
+      "path": "imagenes/Outside the Blocks.webp",
+      "size": 18008,
+      "sha256": "d009e2f32587d50e78c7d2a792ee6280a34fbc448f636be93d1ee638a690cbe7"
+    },
+    {
       "path": "imagenes/Overlord Fellowship of Evil.webp",
       "size": 105244,
       "sha256": "9dca0902c79cdfde0345298e44bb25a521e039e2ca27d4aabb4c2f4aa20de889"
@@ -1775,6 +1810,11 @@
       "path": "imagenes/Pokémon Pokopia.webp",
       "size": 41424,
       "sha256": "4ab80069e076f7e5aad8ce721a6f628a20ca041018c11439636eae3797bd8f1f"
+    },
+    {
+      "path": "imagenes/Possessor(s).webp",
+      "size": 43990,
+      "sha256": "1315ec5817e66eca8b35a5511c35dc7f53e8a3b382db77244d3bdcccbafb64e9"
     },
     {
       "path": "imagenes/Pragmata Deluxe Edition.webp",
@@ -2570,6 +2610,11 @@
       "path": "imagenes/Tomb Raider IV-VI Remastered.webp",
       "size": 63316,
       "sha256": "72b1ed22c1227daf2ee14d277ca426d54fa0b2c795373f45b54453d3ee7880e2"
+    },
+    {
+      "path": "imagenes/TORMENTOR.webp",
+      "size": 55484,
+      "sha256": "3dc662df0f685cc4fee9f686469dda67cd8fc8a4291a5df8fea1be84888ad07f"
     },
     {
       "path": "imagenes/Toto’s Journey.webp",
@@ -4792,6 +4837,36 @@
       "sha256": "b1e9fcb0fc1e5755326e5d3d8561307c12d0b44f96da1fb2466c86ab556520da"
     },
     {
+      "path": "capturas/Broken Arrow/1.webp",
+      "size": 16992,
+      "sha256": "e2e80048b8e124d48ef6dac56fc8e8724a35a7b60fa4782117157c7a93fc7011"
+    },
+    {
+      "path": "capturas/Broken Arrow/2.webp",
+      "size": 23902,
+      "sha256": "261ba7baa53072a618def5d1f734031c0af8d9fb8ff9d2344a44ef0f1ef5c7d0"
+    },
+    {
+      "path": "capturas/Broken Arrow/3.webp",
+      "size": 11384,
+      "sha256": "a6986300976a87079acff24ebca258ff5124553749de1806cfa97659d7e69098"
+    },
+    {
+      "path": "capturas/Broken Arrow/4.webp",
+      "size": 17832,
+      "sha256": "eca128257e3103ced794ed7af2a533ed6033c890904c602b905cf6a5a23f5cc3"
+    },
+    {
+      "path": "capturas/Broken Arrow/5.webp",
+      "size": 13378,
+      "sha256": "93148d25cbeeba883da5963ad6140db9341bf6001a77f2de0854f143bbd8cdf7"
+    },
+    {
+      "path": "capturas/Broken Arrow/6.webp",
+      "size": 8890,
+      "sha256": "a64c8cf51582639eb54e0ee1c78f3a20350a14fcb4bdba4004e0e3ec399ce2f9"
+    },
+    {
       "path": "capturas/Bulletstorm Full Clip Edition/1.webp",
       "size": 40730,
       "sha256": "4aaa3c34a4eda72e3fe223b5d6fcdeb14545837dd10951260706f0a18ffd0857"
@@ -5665,6 +5740,36 @@
       "path": "capturas/Crackdown 3 Ultimate Edition/6.webp",
       "size": 27214,
       "sha256": "04d2ed007e609d5f7b2e368c6d1fdb20e2800bb95cf2bc0f750578493fcd13af"
+    },
+    {
+      "path": "capturas/Cricket 22/1.webp",
+      "size": 34192,
+      "sha256": "8238b11c01a9d3f3a57b98078712b540c9d1a99cfe8773f5d1374023ca743902"
+    },
+    {
+      "path": "capturas/Cricket 22/2.webp",
+      "size": 33810,
+      "sha256": "ccc6eaf335e9d9ca35ecde851e4a88d3797bb0f848c7ac070116e07c1f03df76"
+    },
+    {
+      "path": "capturas/Cricket 22/3.webp",
+      "size": 25364,
+      "sha256": "fa1b4c1960c26cb217bd764f8cef36dedf586c67b684bc7b3054cb46a50bbc3e"
+    },
+    {
+      "path": "capturas/Cricket 22/4.webp",
+      "size": 13062,
+      "sha256": "56d1eaeac1ff0a32550d9f9bb7b2d571ac52f3b2d90ec220a033674fc92dd8c6"
+    },
+    {
+      "path": "capturas/Cricket 22/5.webp",
+      "size": 24212,
+      "sha256": "687835e773bb61a911597535e203a8701819e3e1e3e06ab1e7801f437572654f"
+    },
+    {
+      "path": "capturas/Cricket 22/6.webp",
+      "size": 27540,
+      "sha256": "e3cea8da36e9350a931988f474ef1123d2c8dd690641709b4c0f7213cf7e08e4"
     },
     {
       "path": "capturas/Crimson Desert Enhanced Deluxe Edition/1.webp",
@@ -7110,6 +7215,36 @@
       "path": "capturas/Driveclub/6.webp",
       "size": 14684,
       "sha256": "c497e653bdbcd61b76cb83ffd5fe5ea7d541dc09220ab8e0f0259a5a5a21c403"
+    },
+    {
+      "path": "capturas/Driving Life/1.webp",
+      "size": 21350,
+      "sha256": "f349c9b78bb883292f95cfea681e26211d7f3246d821cf6ddb83683ada7397f2"
+    },
+    {
+      "path": "capturas/Driving Life/2.webp",
+      "size": 26312,
+      "sha256": "9167f0df80721bd762f663e810e6be2159627acc8b7f2e66f83b8e6d7d4a9158"
+    },
+    {
+      "path": "capturas/Driving Life/3.webp",
+      "size": 22386,
+      "sha256": "ce3b8d3177fa3769a9cc09fec96ea034f826b9cd367a93baaefb1bdcafe010be"
+    },
+    {
+      "path": "capturas/Driving Life/4.webp",
+      "size": 38766,
+      "sha256": "72ec584aeaf9115a8416183f165d70213f0c5cb1b67180231d8fae3c239a4ff4"
+    },
+    {
+      "path": "capturas/Driving Life/5.webp",
+      "size": 26538,
+      "sha256": "3ef23c2f5794fba6ed24986a624ffbd4b059c2ad80e532bad4291569c25951f9"
+    },
+    {
+      "path": "capturas/Driving Life/6.webp",
+      "size": 21552,
+      "sha256": "180a482342a97808a55fd5ba966dc7d9502a805a46b69ebd5dab45054d41b455"
     },
     {
       "path": "capturas/Dune Awakening Ultimate Edition/1.webp",
@@ -9492,6 +9627,36 @@
       "sha256": "96d1c954fe7d80f87a2057d6ba710e520f9666bc0af00b5e93da9837f2256200"
     },
     {
+      "path": "capturas/Guilty Gear Strive 2.0/1.webp",
+      "size": 41250,
+      "sha256": "1cec49007202cac4e01e4c59faeeb0681a3db2464ee92e6bbfc7d5c07b8b2e49"
+    },
+    {
+      "path": "capturas/Guilty Gear Strive 2.0/2.webp",
+      "size": 36888,
+      "sha256": "8bb06f6893a4c3e0e818f478984e19fc654309be979da01433da8dcb3dde9aae"
+    },
+    {
+      "path": "capturas/Guilty Gear Strive 2.0/3.webp",
+      "size": 35878,
+      "sha256": "f19658de884b2ebda230f2204afdc1568f127c2fd1bcabd9b89aafbd72a44c89"
+    },
+    {
+      "path": "capturas/Guilty Gear Strive 2.0/4.webp",
+      "size": 34566,
+      "sha256": "1711c11e57aa8f9810a03646d8946f6b63e9545671b34c6f38ceeb0915a4f961"
+    },
+    {
+      "path": "capturas/Guilty Gear Strive 2.0/5.webp",
+      "size": 33558,
+      "sha256": "56587a25b169052a080dbef604cbc916e86cc1a5b470c76fb4606faf1aa8b127"
+    },
+    {
+      "path": "capturas/Guilty Gear Strive 2.0/6.webp",
+      "size": 46198,
+      "sha256": "216db5ea2b7bedf962defe801fea2b68f69afdc585ed0aec0eb564154b32bb5b"
+    },
+    {
       "path": "capturas/Gunman Chronicles/1.webp",
       "size": 32684,
       "sha256": "4c9adb5d7fdb22f05dc4ebb2698a6b81139c07e8b91ebb7262c064a6ba03ef90"
@@ -9860,6 +10025,36 @@
       "path": "capturas/Handmancers/6.webp",
       "size": 27622,
       "sha256": "4463472c30b595e9d5ec50755e268b48c639ba10e594cd820a532d8a35aca346"
+    },
+    {
+      "path": "capturas/Heavy Cargo The Truck Simulator/1.webp",
+      "size": 27420,
+      "sha256": "ac213c3e7924a3db673cbcb0274838d234d9fda4446b0f879898b2a3586e5e55"
+    },
+    {
+      "path": "capturas/Heavy Cargo The Truck Simulator/2.webp",
+      "size": 24212,
+      "sha256": "791c689e6c006b1a240d311cf3ccc410f452d1e54675ab9ce7b4e9f2cb9e7608"
+    },
+    {
+      "path": "capturas/Heavy Cargo The Truck Simulator/3.webp",
+      "size": 20590,
+      "sha256": "afae071ed0e17d0d653db30ba94ed0d77d050fc65b5112f9b5bc53ed66e59fc4"
+    },
+    {
+      "path": "capturas/Heavy Cargo The Truck Simulator/4.webp",
+      "size": 14694,
+      "sha256": "10129d5a0df9e58b680ffd262cfce0dd96168ebeb16f8cba91de7e1391aef6cf"
+    },
+    {
+      "path": "capturas/Heavy Cargo The Truck Simulator/5.webp",
+      "size": 24010,
+      "sha256": "b9f2ca430353182004c9e7661d927f3deb3e8885dd72ffbf7ab436a9f7be594c"
+    },
+    {
+      "path": "capturas/Heavy Cargo The Truck Simulator/6.webp",
+      "size": 21794,
+      "sha256": "0d8d08095f213843e7590ec9f30b3d8f2915100a7571cbe81746d37b9181ecd9"
     },
     {
       "path": "capturas/Hela of Mice & Magic/1.webp",
@@ -11000,6 +11195,36 @@
       "path": "capturas/Le Mans Ultimate/6.webp",
       "size": 20740,
       "sha256": "ae678d51f04f2bf52832caf60e21336dd7ad11d2fb1ea697ebad3fd2925f529c"
+    },
+    {
+      "path": "capturas/Ledgerbound/1.webp",
+      "size": 28788,
+      "sha256": "e178f26c145d570d74dae9c9dff71cea91f8493cf0ca8958d30f2c45c57acecb"
+    },
+    {
+      "path": "capturas/Ledgerbound/2.webp",
+      "size": 24282,
+      "sha256": "e97b2f9c6a031a6cc75e4153ef6bcec204ad4611faceb0cc061fa00c657e3ed4"
+    },
+    {
+      "path": "capturas/Ledgerbound/3.webp",
+      "size": 28196,
+      "sha256": "76770759f129b8ef13e26717bd7834927f32789b372849f0666f14da75b6947c"
+    },
+    {
+      "path": "capturas/Ledgerbound/4.webp",
+      "size": 25046,
+      "sha256": "fc593f90e67c363603cdb768b1697c4d55ceb8be29a917b208d7a187881d2906"
+    },
+    {
+      "path": "capturas/Ledgerbound/5.webp",
+      "size": 31186,
+      "sha256": "fe000e8e92c69579fcebddcd69036f4b5811e1c8cdc89f1cb14e3f443dd973c9"
+    },
+    {
+      "path": "capturas/Ledgerbound/6.webp",
+      "size": 31078,
+      "sha256": "b44ef19e0a0b01a7c4a5bc9bbcd54839e270ef5da3d6a46adf688df4ac80cebc"
     },
     {
       "path": "capturas/Legend of Zelda Ocarina of Time/1.webp",
@@ -13037,6 +13262,36 @@
       "sha256": "8a187a3897298f65354104cbc247cae19be0346d791e73436c4f086fcc9b960e"
     },
     {
+      "path": "capturas/Outside the Blocks/1.webp",
+      "size": 23526,
+      "sha256": "589b3c4e8d5d996d7bb617605ea97708fb302ed52af2bfca81dfbc6937bf6838"
+    },
+    {
+      "path": "capturas/Outside the Blocks/2.webp",
+      "size": 17488,
+      "sha256": "ce7efdb08234b575f7c50064dd9675b61be5b6011a795674e9cb50d30900c4f4"
+    },
+    {
+      "path": "capturas/Outside the Blocks/3.webp",
+      "size": 21000,
+      "sha256": "ab23a670dfac9884ff6211b23eb3f970e193e9c60fd9d44e993a3a793154de2b"
+    },
+    {
+      "path": "capturas/Outside the Blocks/4.webp",
+      "size": 25742,
+      "sha256": "f99af2e07c20cdb199b79ad8c12db417c7ff07978257d737089bbebb96fe7714"
+    },
+    {
+      "path": "capturas/Outside the Blocks/5.webp",
+      "size": 25302,
+      "sha256": "fe63d18bda24c06e5773cab2a86d42813b25778a6f1f9de179a2ebce4138ebed"
+    },
+    {
+      "path": "capturas/Outside the Blocks/6.webp",
+      "size": 15570,
+      "sha256": "f756ea690170c34727ce79cee427b05ed2ac81b120e2c5c80d9ced804c669fab"
+    },
+    {
       "path": "capturas/Overlord Fellowship of Evil/1.webp",
       "size": 25130,
       "sha256": "c2aacfaeaf39daab1fd532b1c064c6e28481b3845380d9ec6c5fe83ca179fda5"
@@ -13505,6 +13760,36 @@
       "path": "capturas/Pokémon Pokopia/5.webp",
       "size": 19192,
       "sha256": "42264a3777d0177b62261211e98bae7c42575f38fc57f4f23c1d1fe3fe0b7afc"
+    },
+    {
+      "path": "capturas/Possessor(s)/1.webp",
+      "size": 16494,
+      "sha256": "07ea332a5584ff4a5d9e96c58e452c91c45499f2e1892b14a3e72926916bd602"
+    },
+    {
+      "path": "capturas/Possessor(s)/2.webp",
+      "size": 20074,
+      "sha256": "50faa5df6dba1c0bb546bc7ca6412ae6129d12e95b6027a05efaf7950f2fd019"
+    },
+    {
+      "path": "capturas/Possessor(s)/3.webp",
+      "size": 7714,
+      "sha256": "11bc05a22cb2a85d6ee3f3cabf56eda73c38715b35fef139e148903c3efc3f71"
+    },
+    {
+      "path": "capturas/Possessor(s)/4.webp",
+      "size": 9434,
+      "sha256": "523363b388c3e1be7996d1b10aca641827fcca5b67a19a07c722276921cbc80e"
+    },
+    {
+      "path": "capturas/Possessor(s)/5.webp",
+      "size": 17832,
+      "sha256": "33bef5fd1f864b1dec6da3747d132bd7e4db5215c55928a55d3d4aa8e0e7dd33"
+    },
+    {
+      "path": "capturas/Possessor(s)/6.webp",
+      "size": 6498,
+      "sha256": "e81bac392883be30c9beee5551d8415ae039552823d2afd921091439d64863cd"
     },
     {
       "path": "capturas/Pragmata Deluxe Edition/1.webp",
@@ -18277,6 +18562,36 @@
       "sha256": "58c7b53718abf5765031139fe6b87825f74d6605b7cdba07f30e467a90b2bef8"
     },
     {
+      "path": "capturas/TORMENTOR/1.webp",
+      "size": 12246,
+      "sha256": "a6adf1ef907bc4999132e329c3330082d177d00b17adcc4eae91d6638037b200"
+    },
+    {
+      "path": "capturas/TORMENTOR/2.webp",
+      "size": 10006,
+      "sha256": "57eecc017cf5c660f162e4e0d0e7836199277b70cbe98d935b39e7df4993fae3"
+    },
+    {
+      "path": "capturas/TORMENTOR/3.webp",
+      "size": 15610,
+      "sha256": "471576507acc76bf65b497a1e8b4fab4d8ae22346b597671461ad9be7adc3829"
+    },
+    {
+      "path": "capturas/TORMENTOR/4.webp",
+      "size": 21846,
+      "sha256": "b021d38c7b92a5a08b70a99ae0c10c601c16fde0ab9b92fc1cf9714c47296c6d"
+    },
+    {
+      "path": "capturas/TORMENTOR/5.webp",
+      "size": 14498,
+      "sha256": "55a9f3da950db130c9a15a274d80daf1d294b77fdf3de6b14755108d715d9068"
+    },
+    {
+      "path": "capturas/TORMENTOR/6.webp",
+      "size": 12342,
+      "sha256": "b365029058e191b8f6f511b4262b95ee775de3096ada779b117452226db20d69"
+    },
+    {
       "path": "capturas/Toto’s Journey/1.webp",
       "size": 49614,
       "sha256": "eb550ac9e7a3c01384699b2fc3b0932bc972d195238c16904fe16d0d3cd0a11c"
@@ -20167,6 +20482,11 @@
       "sha256": "66d7903dcf1772ac2ab0b2fed04b9dcda2d46e94b2ec31f2282a1ebe34d57e66"
     },
     {
+      "path": "sinopsis/Broken Arrow.txt",
+      "size": 399,
+      "sha256": "90fdc9622354691b4992dc63f7689a240452ee567a582a1d244929a17d441bf0"
+    },
+    {
       "path": "sinopsis/Bulletstorm Full Clip Edition.txt",
       "size": 913,
       "sha256": "36a98275f1b8e7bd24aca0a6f69aaba7db19c6387835bb72a2d8a0879016d21c"
@@ -20310,6 +20630,11 @@
       "path": "sinopsis/Crackdown 3 Ultimate Edition.txt",
       "size": 439,
       "sha256": "7b14c71018a71f9ec46bee02715b9959a1e2626d1901b46e707115db1b3c270a"
+    },
+    {
+      "path": "sinopsis/Cricket 22.txt",
+      "size": 566,
+      "sha256": "dd6569d9dca64683b958cd76455c945d8a0d7c0ff3dd48a8bf99c0528cf7c17a"
     },
     {
       "path": "sinopsis/Crimson Desert Enhanced Deluxe Edition.txt",
@@ -20550,6 +20875,11 @@
       "path": "sinopsis/Driveclub.txt",
       "size": 385,
       "sha256": "920300b93d796427a074df7e506c1d7d87b08ce1e7b392faedd32bdea13b8c97"
+    },
+    {
+      "path": "sinopsis/Driving Life.txt",
+      "size": 701,
+      "sha256": "7e9d3d73f95665171b8cb19fe805098630b451e85a0cfdacbcb4068c3da7cb50"
     },
     {
       "path": "sinopsis/Dune Awakening Ultimate Edition.txt",
@@ -20942,6 +21272,11 @@
       "sha256": "a8078271e6794bb5d834bc0c677bd5b0af558e2bccff34e0d41bc01c764d0aaf"
     },
     {
+      "path": "sinopsis/Guilty Gear Strive 2.0.txt",
+      "size": 1655,
+      "sha256": "2d31596a1089977c76a2c3434f9fe86cda754f1737e375a6f32dbef52fb6fb12"
+    },
+    {
       "path": "sinopsis/Gunman Chronicles.txt",
       "size": 487,
       "sha256": "67a9556ad35f5b7c451fe6eaf9d55ca27df627df87662da1d21fa781b58718e5"
@@ -21000,6 +21335,11 @@
       "path": "sinopsis/Handmancers.txt",
       "size": 1467,
       "sha256": "37b8d9d6edb3961306731f6ed4ef2ab484e33c43d35337de32e2c5c5cbbf5254"
+    },
+    {
+      "path": "sinopsis/Heavy Cargo The Truck Simulator.txt",
+      "size": 589,
+      "sha256": "8d133fa0ffdea632be9b650cdf731f8da4555e582400a6c7d82121edecc72062"
     },
     {
       "path": "sinopsis/Hela of Mice & Magic.txt",
@@ -21190,6 +21530,11 @@
       "path": "sinopsis/Le Mans Ultimate.txt",
       "size": 1974,
       "sha256": "1c300ee68b50b4e6f7ca17e87269fe10b2185d67522fdc1886a186fc340a3443"
+    },
+    {
+      "path": "sinopsis/Ledgerbound.txt",
+      "size": 1171,
+      "sha256": "0802cd326f880ab66a31bcfdc039b492f8a2c16c7d979391deb84600a9142dfe"
     },
     {
       "path": "sinopsis/Legend of Zelda Ocarina of Time.txt",
@@ -21532,6 +21877,11 @@
       "sha256": "68c6423c84eedac29a797e9b12b627f1813c925215cdc7bb9036db6cdccd6fb5"
     },
     {
+      "path": "sinopsis/Outside the Blocks.txt",
+      "size": 602,
+      "sha256": "1f6d3fcf0361dedf16d74e2ab88b35d6e8d8a94f57b0f208d594fceb313df016"
+    },
+    {
       "path": "sinopsis/Overlord Fellowship of Evil.txt",
       "size": 810,
       "sha256": "cec2947a8adca52745aa5488c5cb52854b7daa1fbb77684e07a2b43582756be7"
@@ -21610,6 +21960,11 @@
       "path": "sinopsis/Pokémon Pokopia.txt",
       "size": 424,
       "sha256": "fa80865670b6052bc9ce7d30bfca5ec2aef00886e7956de1b30dc855da569884"
+    },
+    {
+      "path": "sinopsis/Possessor(s).txt",
+      "size": 516,
+      "sha256": "cc8764bc852d94d4d339c5a3cf3af5f6b2553505fe1f9d96e18f631f586aede7"
     },
     {
       "path": "sinopsis/Pragmata Deluxe Edition.txt",
@@ -22407,6 +22762,11 @@
       "sha256": "afd4692966fb4d1fbaeb514753c29a28268937f2fd15f6d7152a0ea26f230feb"
     },
     {
+      "path": "sinopsis/TORMENTOR.txt",
+      "size": 1074,
+      "sha256": "04f8f5700b113624c77d6a9854c23203473ceaa8c497af2452e711b790a0e517"
+    },
+    {
       "path": "sinopsis/Toto’s Journey.txt",
       "size": 977,
       "sha256": "cfe57873702d8d3d284e43fb5e1aba5930aedff87544d32778f857b6471e826a"
@@ -22997,6 +23357,11 @@
       "sha256": "dde321590f01a32f17a7fae05d165185e99e4a860d049028b9153876eeff3bec"
     },
     {
+      "path": "datos/Broken Arrow.txt",
+      "size": 215,
+      "sha256": "33c43b49c68d5728bb9b351550cd81f4c5dabfbe2c53e11529c72584bb8652df"
+    },
+    {
       "path": "datos/Bulletstorm Full Clip Edition.txt",
       "size": 206,
       "sha256": "50212152984fb3d03f6860c315acb44bb1cbb3d52049c2d9ef80f8998d7e217b"
@@ -23140,6 +23505,11 @@
       "path": "datos/Crackdown 3 Ultimate Edition.txt",
       "size": 212,
       "sha256": "c0adecf7a1f7bfd2d3c91333b3284df81cd76722925d5a8b68b0e65fcedeb436"
+    },
+    {
+      "path": "datos/Cricket 22.txt",
+      "size": 202,
+      "sha256": "a704adf929eab4e776b05c6aca5adb673ad200435a517d260fc91c87d6f45175"
     },
     {
       "path": "datos/Crimson Desert Enhanced Deluxe Edition.txt",
@@ -23380,6 +23750,11 @@
       "path": "datos/Driveclub.txt",
       "size": 219,
       "sha256": "95e3b4f636481d3451af54696bf56aa8c7bb58f1a4b34a530710c452b092ddb0"
+    },
+    {
+      "path": "datos/Driving Life.txt",
+      "size": 224,
+      "sha256": "5dfa616faeac10435d1bd2d3b9ed24add588469683a1bebe35d9733aeecd6595"
     },
     {
       "path": "datos/Dune Awakening Ultimate Edition.txt",
@@ -23772,6 +24147,11 @@
       "sha256": "eccf5499bf9ff36679f68f3e5eb12964c34346f5361f9cecdec5ee40f1767fb5"
     },
     {
+      "path": "datos/Guilty Gear Strive 2.0.txt",
+      "size": 192,
+      "sha256": "c743a10db661bc2b3cdf1f9cb20d47b85fb3a4c4e264cefdd02139588b40e549"
+    },
+    {
       "path": "datos/Gunman Chronicles.txt",
       "size": 218,
       "sha256": "fed3121b31d28c197d18ae866bad4270ba972d5ec6c4c46761b92e90c2912100"
@@ -23830,6 +24210,11 @@
       "path": "datos/Handmancers.txt",
       "size": 215,
       "sha256": "c6a2db04bb1b2d48412b213a2ae938d912c1cffe3626496d74f08d4b8dd66cfa"
+    },
+    {
+      "path": "datos/Heavy Cargo The Truck Simulator.txt",
+      "size": 214,
+      "sha256": "8655c90b3a0ba5f334effd30cf15b6bdb2ff47006f8e8e0ed5a0557acd8115da"
     },
     {
       "path": "datos/Hela of Mice & Magic.txt",
@@ -24020,6 +24405,11 @@
       "path": "datos/Le Mans Ultimate.txt",
       "size": 260,
       "sha256": "2de1cbdfd1a8e1d43d0dd93eb7c56615ad7cc28ca7f0dae4970ed89f91c40f5f"
+    },
+    {
+      "path": "datos/Ledgerbound.txt",
+      "size": 205,
+      "sha256": "efe1a4ed8235bfb6d4fe7f6df629ee3a2ff954ca38ffdf3a8b5b7695c282bb2b"
     },
     {
       "path": "datos/Legend of Zelda Ocarina of Time.txt",
@@ -24362,6 +24752,11 @@
       "sha256": "885b4061557eb9ecabf48b6d035f9d1d4a8ec2eae48ccb7ffa5899d7b356d279"
     },
     {
+      "path": "datos/Outside the Blocks.txt",
+      "size": 178,
+      "sha256": "ecce68513404f4e0c149b9bb18f804944d8e48cc827ccfa72857923f3c8b2a8d"
+    },
+    {
       "path": "datos/Overlord Fellowship of Evil.txt",
       "size": 186,
       "sha256": "87250303aa2b0103389a724d8dcbfebd1b1a71fc340cff9c14f79357be75e099"
@@ -24440,6 +24835,11 @@
       "path": "datos/Pokémon Pokopia.txt",
       "size": 223,
       "sha256": "8e95afe99977ced1337dc511bf76cc534be99cce9f437feda1b7461da08bb1ad"
+    },
+    {
+      "path": "datos/Possessor(s).txt",
+      "size": 193,
+      "sha256": "8560e0edb235feadd7b80cb1e0ac3d3e4b94a878621389f4dbc86e4a3c35e2bb"
     },
     {
       "path": "datos/Pragmata Deluxe Edition.txt",
@@ -25235,6 +25635,11 @@
       "path": "datos/Tomb Raider IV-VI Remastered.txt",
       "size": 186,
       "sha256": "67fcd43cdc1395087cd0cd4c63fc2d639b2d45002eed0b4c894a06011c3fe569"
+    },
+    {
+      "path": "datos/TORMENTOR.txt",
+      "size": 203,
+      "sha256": "a93ba95796c5eb0a8d65ba7a9f543706eacda4f27aa92de89eb7107acb7de4d2"
     },
     {
       "path": "datos/Toto’s Journey.txt",

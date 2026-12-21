@@ -1272,6 +1272,11 @@
       "sha256": "cfb1bd5c41f321072550580861a36f0d80bd0f71222ae80b8b900a103e25c7ef"
     },
     {
+      "path": "imagenes/Kill It With Fire! 2.webp",
+      "size": 33306,
+      "sha256": "d652869c807328cb4e3cf8e48d5ab9d93e7f5845df853e660a1f02ab57cd0178"
+    },
+    {
       "path": "imagenes/Killzone Shadow Fall.webp",
       "size": 22130,
       "sha256": "8880b20493421eef908eba3f0fc4c1fca66b7468447478f6950c26a6eb447c61"
@@ -2535,6 +2540,11 @@
       "path": "imagenes/Unknown 9 Awakening.webp",
       "size": 40252,
       "sha256": "625c242b473b3c48fbec940187ee48098103c48bfad814a81c594cda5bc4c35b"
+    },
+    {
+      "path": "imagenes/Unpetrified Echoes of Nature.webp",
+      "size": 24394,
+      "sha256": "635b92e672ffcc299bac4ba4a26f79bf2fde3c4b7e5b9a1c0b4250c2743f114b"
     },
     {
       "path": "imagenes/Until Then Deluxe Edition.webp",
@@ -10402,6 +10412,36 @@
       "sha256": "b3027b0ced339a1987f62467724f2bcf00311f065afab1cbcd70bf46fc9bf05a"
     },
     {
+      "path": "capturas/Kill It With Fire! 2/1.webp",
+      "size": 22096,
+      "sha256": "18586b64079b64a6e53ad943aba8ac5fc48162a6b3deaaa441eeec5ddfcb47e2"
+    },
+    {
+      "path": "capturas/Kill It With Fire! 2/2.webp",
+      "size": 21676,
+      "sha256": "ae1b61ca6a66d4e7589c76aae7959aa83d10239af6da06a636a84277b8393ebd"
+    },
+    {
+      "path": "capturas/Kill It With Fire! 2/3.webp",
+      "size": 19038,
+      "sha256": "188e80da783abf081a53e3acf3ec773480f2eef1696f7404895bd86f3cbd9c3a"
+    },
+    {
+      "path": "capturas/Kill It With Fire! 2/4.webp",
+      "size": 23110,
+      "sha256": "a9df9989dfc517426959f009da4b7fa103a3adcbe63e85b7cf65d54d71eed6c0"
+    },
+    {
+      "path": "capturas/Kill It With Fire! 2/5.webp",
+      "size": 18274,
+      "sha256": "55745ec7db1d67fb6306c7c04c45bbf3365ecbf53eb646eea4fe0c802f30c09b"
+    },
+    {
+      "path": "capturas/Kill It With Fire! 2/6.webp",
+      "size": 16800,
+      "sha256": "6056f246c02e673b99b063f74c5f9aa0ef4226a149882de3edc656d1fda8b7f1"
+    },
+    {
       "path": "capturas/Killzone Shadow Fall/1.webp",
       "size": 32080,
       "sha256": "7473ccb718141e83bc69fbdb324e8e02d67886d483eb95083b7f542ecbd6feb7"
@@ -17977,6 +18017,36 @@
       "sha256": "a00c5cfa37a7ff4900ee66c92b32936feddf677aa10833f380c08192fe7d35d3"
     },
     {
+      "path": "capturas/Unpetrified Echoes of Nature/1.webp",
+      "size": 14786,
+      "sha256": "1bb5ae71629303d45e106868966de2ed5cda59458096b0c7213927fa7197386e"
+    },
+    {
+      "path": "capturas/Unpetrified Echoes of Nature/2.webp",
+      "size": 29048,
+      "sha256": "5c06cc65693abe5998a024832eb00f23abf9a6895260e537dc9903fd3c7d68b5"
+    },
+    {
+      "path": "capturas/Unpetrified Echoes of Nature/3.webp",
+      "size": 22138,
+      "sha256": "f65c424212da6d532a542e49fdcf7f457345b325467be6768e27a9815199417f"
+    },
+    {
+      "path": "capturas/Unpetrified Echoes of Nature/4.webp",
+      "size": 28876,
+      "sha256": "cfcc55d34518f4f75fbb9b1338e1f539b5b43c20ba3fda8660c7a2e9aa579dbd"
+    },
+    {
+      "path": "capturas/Unpetrified Echoes of Nature/5.webp",
+      "size": 18722,
+      "sha256": "a67017b5099a7996a3953595163e2bd439c85e51217b132b5d88dce604721cb8"
+    },
+    {
+      "path": "capturas/Unpetrified Echoes of Nature/6.webp",
+      "size": 9312,
+      "sha256": "0d785419d2816c0f2231779ab780a92272c8aae0cec2f5cf2fb35edec09a46aa"
+    },
+    {
       "path": "capturas/Until Then Deluxe Edition/1.webp",
       "size": 32094,
       "sha256": "67fa28cabfeee9a9ac87b56de58a8399f124633f06df339e08a57dab42cbbc0e"
@@ -20477,6 +20547,11 @@
       "sha256": "86c4e9221ce9014a76d5a571290b95dd6526866c62b706bb9676f30632264673"
     },
     {
+      "path": "sinopsis/Kill It With Fire! 2.txt",
+      "size": 1439,
+      "sha256": "436575b229cd44132c3643283500b28281bde8bf7b40f079ba93e8730c466c9a"
+    },
+    {
       "path": "sinopsis/Killzone Shadow Fall.txt",
       "size": 640,
       "sha256": "195521a1a269716f67d5abe041e0fe0f5384645e8cac78db24b97bd522abf6eb"
@@ -21740,6 +21815,11 @@
       "path": "sinopsis/Unknown 9 Awakening.txt",
       "size": 1434,
       "sha256": "88c113f19c547a1dad544d50110c5b330bc2bf096a3488da1cd50d0df4d00319"
+    },
+    {
+      "path": "sinopsis/Unpetrified Echoes of Nature.txt",
+      "size": 1557,
+      "sha256": "5ac32de0b1186d70acb773389a51ce4dd1663fd10c981ac3dc227b69f693dfa6"
     },
     {
       "path": "sinopsis/Until Then Deluxe Edition.txt",
@@ -23217,6 +23297,11 @@
       "sha256": "7f6b7a11c8f4b4114f7d6ba68929d5c5e20682016deecf3b7551b7440134ef00"
     },
     {
+      "path": "datos/Kill It With Fire! 2.txt",
+      "size": 217,
+      "sha256": "b326db1c9e628f8d9bad175283ce3eebab13d89ad4363342c36a4c6faa330a28"
+    },
+    {
       "path": "datos/Killzone Shadow Fall.txt",
       "size": 216,
       "sha256": "66b6015449cfc374c3f64a7e2fbb121a4293677d20ac7204fd5a90fc86af37bc"
@@ -24480,6 +24565,11 @@
       "path": "datos/Unknown 9 Awakening.txt",
       "size": 215,
       "sha256": "8d1571a9521af8a693d67f4f5cb948194567406748c9d78452315f4d7fc31db6"
+    },
+    {
+      "path": "datos/Unpetrified Echoes of Nature.txt",
+      "size": 217,
+      "sha256": "a12df33b779ea733e1ae318e1e7ea7ddd05170c41c20b89243527c5bc0e226b3"
     },
     {
       "path": "datos/Until Then Deluxe Edition.txt",

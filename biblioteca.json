@@ -192,6 +192,11 @@
       "sha256": "77fd9c3db647169566c4179f1497c59bc6f64f78a71019f9e4c0a94ab1dfc928"
     },
     {
+      "path": "imagenes/ASTRONEER.webp",
+      "size": 39346,
+      "sha256": "08d4870bcefda7aa24ffcaf9c6b6334403254ad350c3c1db984ef5c90198697a"
+    },
+    {
       "path": "imagenes/ATOM RPG Post-apocalyptic Indie Game.webp",
       "size": 39212,
       "sha256": "4bd619c31e9aa131c03239c59afe10ab513da553b335c17d850750dc019a40c8"
@@ -447,6 +452,11 @@
       "sha256": "7467ff3f1da75a8469a8645066fb412cc98c2e40005a9bcb95c45c1884ba4c2e"
     },
     {
+      "path": "imagenes/Construction Simulator 4 Pocket Edition.webp",
+      "size": 48514,
+      "sha256": "59076792ec8c698b1dc7572a2bc721552a1485adf1a72b76ab16bbcdc2c0aef4"
+    },
+    {
       "path": "imagenes/Control Resonant.webp",
       "size": 42414,
       "sha256": "2ce5200aa3c6c0048348a6db2bf1c42cf0dc89d5bb90bed8755a92fa0100e630"
@@ -577,6 +587,11 @@
       "sha256": "6c86d8eef4864f3a3ac0bb9002f20a6a7fc2611691fce30d9fcb21b052e3614f"
     },
     {
+      "path": "imagenes/Demonschool.webp",
+      "size": 54958,
+      "sha256": "7e736cf1d89d2be2fc5a6947c3a906331734768b61b83ad0868d495ed448e8b8"
+    },
+    {
       "path": "imagenes/Denshattack!.webp",
       "size": 115078,
       "sha256": "d737ff1caa9ab0e3c0247eed196f4e349bd0bdf9d4fc0d320c3e2877086c3d85"
@@ -630,6 +645,11 @@
       "path": "imagenes/Distant Worlds 2.webp",
       "size": 26010,
       "sha256": "f5efdf0b54befce13a0d1b1f7892bb3bceeda245b27d8520fe37528d116803ae"
+    },
+    {
+      "path": "imagenes/Divine’s Howl.webp",
+      "size": 24242,
+      "sha256": "ea549b157e79317a25afd5cbb0d982c75013f2942bb09a2a5aa67f470c5e281e"
     },
     {
       "path": "imagenes/Don’t Play This.webp",
@@ -707,6 +727,11 @@
       "sha256": "35a1e3ad1232e09829f4a3fadf49ed70a56dff064b6047d93f609e7630670098"
     },
     {
+      "path": "imagenes/Duskpunk.webp",
+      "size": 20780,
+      "sha256": "697ec0c50e7d749bc6f6a0be87e23ccefb9d9d0d37542f955df05c2b34c90570"
+    },
+    {
       "path": "imagenes/Dying Light 2 Stay Human.webp",
       "size": 66860,
       "sha256": "1a79b4864dc490bb9613d0dcb7a38ce55fc2201d9f92a456ca8cded632f4aa85"
@@ -730,6 +755,11 @@
       "path": "imagenes/EA SPORTS FIFA 23.webp",
       "size": 69110,
       "sha256": "a46321383ce5e3b35da82418387ceea0849d529eaaeb64ae6e81857cd88b4bb4"
+    },
+    {
+      "path": "imagenes/EASports FIFA 21.webp",
+      "size": 51992,
+      "sha256": "b22e942c9235b10910ca52b075c49f9d1f4b6938fc41244fbe331d16cf49c68e"
     },
     {
       "path": "imagenes/Eastern Era.webp",
@@ -865,6 +895,11 @@
       "path": "imagenes/Flick.webp",
       "size": 19426,
       "sha256": "afde0d50bf65d9375a68c3249c8dd02551a36bb81812eac651de4bb1d7a78e23"
+    },
+    {
+      "path": "imagenes/Foolish Mortals.webp",
+      "size": 32202,
+      "sha256": "ecb2a27776227ad370d8a52887afa8f4180414aa9d406244fe6254662a1d66da"
     },
     {
       "path": "imagenes/Football Manager 27.webp",
@@ -1087,6 +1122,11 @@
       "sha256": "0131b91df2d3752d75ac472d4c3284dd1e24f35ebe021a35c4c10ce82d9f0c21"
     },
     {
+      "path": "imagenes/Hail to the Rainbow.webp",
+      "size": 19562,
+      "sha256": "177b7cd83590358d522626deb169171624786593dc77864bb8f3c6cddb2c20d1"
+    },
+    {
       "path": "imagenes/Half-Life 2 20th Anniversary Edition.webp",
       "size": 32200,
       "sha256": "2c2e903fecbe1b341dcb8c3819a8fbdfd50c967f739e1ef58434a7bf7cae1839"
@@ -1202,6 +1242,11 @@
       "sha256": "77f23ba83241bcbe0bf546a95ff929afeffc2147def50fc4d9787444e5586500"
     },
     {
+      "path": "imagenes/Hunter’s Moon A Sovereign Syndicate Adventure.webp",
+      "size": 33810,
+      "sha256": "5720075ec3a4729425111df26c09be073ea87b3205f80c0320b5b0d2370ef5ff"
+    },
+    {
       "path": "imagenes/Hunting Simulator 3 Apex Predator Edition.jpg",
       "size": 43218,
       "sha256": "760e6b63f7067aa8e7a35ee231870d6bd384d56d3f8d8193590f3c852e71e0fd"
@@ -1295,6 +1340,11 @@
       "path": "imagenes/Knights of Honor II Sovereign.webp",
       "size": 51472,
       "sha256": "eda701514827a0d4603d86faf36c577a8e9a05aad12aa20e8adf1e69cd553794"
+    },
+    {
+      "path": "imagenes/Kriophobia.webp",
+      "size": 17014,
+      "sha256": "535e4e33130077067ce843a66fbe6488b53085f63a23e3e6f7e063c15f89b926"
     },
     {
       "path": "imagenes/Kunitsu-Gami Path of the Goddess.webp",
@@ -1515,6 +1565,11 @@
       "path": "imagenes/Moadra.webp",
       "size": 19644,
       "sha256": "3cc534ab2b14e0e5e229eb1eb2305e35b1ad4d92686d7920ed7b2a18e33aae4e"
+    },
+    {
+      "path": "imagenes/Monster Hunter Stories 2 Wings of Ruin.webp",
+      "size": 60826,
+      "sha256": "9b7563b2b7ea510ba0e3c3d5336dee69144933e57751030a76b81988d09e8a68"
     },
     {
       "path": "imagenes/Monster Hunter Wild.webp",
@@ -1907,6 +1962,11 @@
       "sha256": "db7c24c407d7f278103ef7a450083582d56011410f1e0d15f0986013fb3930e5"
     },
     {
+      "path": "imagenes/Retrace the Light.webp",
+      "size": 24938,
+      "sha256": "a7ebdc7422c51974b0c225013ace125c99a2600dc6847ea204416301f4edc626"
+    },
+    {
       "path": "imagenes/Returning to Mia.webp",
       "size": 17834,
       "sha256": "3d1ab81ab9074bd5e09e4e18da95ec3eebd69aa08f62a6b4597bc6503610da47"
@@ -2005,6 +2065,11 @@
       "path": "imagenes/Shady Part of Me.webp",
       "size": 26618,
       "sha256": "7a4f8f6ac64c17e0e0b8121e8d934ec253d235d776ce3640897ba6e0e5a1b32f"
+    },
+    {
+      "path": "imagenes/Shin Megami Tensei III Nocturne HD Remaster.webp",
+      "size": 48198,
+      "sha256": "ccc5770d1a705448758ae4ad2098aecf0f625c9a3049d4fcf6aa00d5a4751fd6"
     },
     {
       "path": "imagenes/Silent Hill 2 Digital Deluxe Edition.webp",
@@ -2115,6 +2180,11 @@
       "path": "imagenes/Space Adventure Cobra The Awakening.webp",
       "size": 33744,
       "sha256": "84007e27398b2e6c448b9e406adcfb0bb1fd6f9a637013571fb99797ea1deb09"
+    },
+    {
+      "path": "imagenes/SpaceBourne 2.webp",
+      "size": 15356,
+      "sha256": "51a6e170f77d29eaacd0ee60826a9ec4a124f8821dea4c8a80150e6f5a4108ce"
     },
     {
       "path": "imagenes/Spider-Man Shattered Dimensions.webp",
@@ -2542,6 +2612,11 @@
       "sha256": "625c242b473b3c48fbec940187ee48098103c48bfad814a81c594cda5bc4c35b"
     },
     {
+      "path": "imagenes/Unmourned.webp",
+      "size": 8546,
+      "sha256": "2669eedd3be4a17b7137db8f331d7823290a7bacc0c870ebae0ffd7120d2144d"
+    },
+    {
       "path": "imagenes/Unpetrified Echoes of Nature.webp",
       "size": 24394,
       "sha256": "635b92e672ffcc299bac4ba4a26f79bf2fde3c4b7e5b9a1c0b4250c2743f114b"
@@ -2700,6 +2775,11 @@
       "path": "imagenes/Wing Commander IV The Price of Freedom 30th Anniversary Edition.webp",
       "size": 45748,
       "sha256": "ba0a9bdd69d09d19e50154c6b8ca3bb372ec50df9f96a40fe40bba9fc00b59cf"
+    },
+    {
+      "path": "imagenes/Winter Survival.webp",
+      "size": 80536,
+      "sha256": "2a469c3d21bf7861829766dee7bc383a75c5fd0cb60ccd85464919d841b60ebc"
     },
     {
       "path": "imagenes/Winx Club Moonlight Quest.webp",
@@ -3880,6 +3960,36 @@
       "path": "capturas/Astro Bot/6.webp",
       "size": 9084,
       "sha256": "03d6de83916b24df9aff797be17db4a4ba1e7956e40435f7b38470ca055e7cc9"
+    },
+    {
+      "path": "capturas/ASTRONEER/1.webp",
+      "size": 28564,
+      "sha256": "535cee3dc03bc0b939be813ea10f67cc5a02e55d6a81f0bc2f0e0aa336433ba4"
+    },
+    {
+      "path": "capturas/ASTRONEER/2.webp",
+      "size": 16462,
+      "sha256": "32ce0ee93b0047909e3b38281acb95205b1c0e41b1bb81d89855d77851bbd810"
+    },
+    {
+      "path": "capturas/ASTRONEER/3.webp",
+      "size": 25342,
+      "sha256": "d1e147b5900e116abcd367b068352f88ca4ed33a9cc323adf3d530eb702b24de"
+    },
+    {
+      "path": "capturas/ASTRONEER/4.webp",
+      "size": 23126,
+      "sha256": "e96fe984741dc2bff1afaf415a605cc6fb24d46cd9a9732d67020eb09d83e427"
+    },
+    {
+      "path": "capturas/ASTRONEER/5.webp",
+      "size": 18968,
+      "sha256": "452a48226a4a49925b059746eeaa85df854630b83805d196dac935454ac1ee24"
+    },
+    {
+      "path": "capturas/ASTRONEER/6.webp",
+      "size": 22028,
+      "sha256": "f52ee3fe09cc2a286b83a424cde83df63651d978191cd6d3c6f172819ccb15f1"
     },
     {
       "path": "capturas/ATOM RPG Post-apocalyptic Indie Game/1.webp",
@@ -5407,6 +5517,36 @@
       "sha256": "77eff04149fcc6d1e9ec99a1269b93bf4eb7acf39ccb6a5c4647864ed4ca5fa3"
     },
     {
+      "path": "capturas/Construction Simulator 4 Pocket Edition/1.webp",
+      "size": 32014,
+      "sha256": "10663c6229b50e719ccbe858511bfe43bd6e6718025d9cd869909903e633e41d"
+    },
+    {
+      "path": "capturas/Construction Simulator 4 Pocket Edition/2.webp",
+      "size": 24138,
+      "sha256": "79f7f85349195c0b1c01973e96598ec7db8e963061837172eb4f5530f7aae102"
+    },
+    {
+      "path": "capturas/Construction Simulator 4 Pocket Edition/3.webp",
+      "size": 30850,
+      "sha256": "c6399bb67160b9b77f3a63e6394ddf87ef2d9036592dccd8a0a85eff87aff75c"
+    },
+    {
+      "path": "capturas/Construction Simulator 4 Pocket Edition/4.webp",
+      "size": 27944,
+      "sha256": "3c54f2b1afa5f0cfedfe4840935ec76b4548ad7e0c108f2773731e4e1fca219f"
+    },
+    {
+      "path": "capturas/Construction Simulator 4 Pocket Edition/5.webp",
+      "size": 23348,
+      "sha256": "7235be72bd5ac28b8131d393a0657730164331753468edd5c24bda251b9577b1"
+    },
+    {
+      "path": "capturas/Construction Simulator 4 Pocket Edition/6.webp",
+      "size": 25006,
+      "sha256": "6eb6af06a3a19995fd3ae9c31eb421ac392fefba25803ec7814069e56b34d506"
+    },
+    {
       "path": "capturas/Control Resonant/1.webp",
       "size": 13692,
       "sha256": "9a92fbd96038425449b81aac697ca78cc783fcd3778679ed17e3c794f51980e0"
@@ -6197,6 +6337,36 @@
       "sha256": "cb63fbfc73597334d45789b2ec1795b4c7fba468b284153094514284597a06ed"
     },
     {
+      "path": "capturas/Demonschool/1.webp",
+      "size": 26948,
+      "sha256": "74003500c15f37eb89778c6b225915c59c12ee32119c79bb8f4006f9cbe081c9"
+    },
+    {
+      "path": "capturas/Demonschool/2.webp",
+      "size": 36420,
+      "sha256": "6b6d1964972589b15693a1e6f72493324ae5fac2dc75739d2f450c79e1cd79a5"
+    },
+    {
+      "path": "capturas/Demonschool/3.webp",
+      "size": 56662,
+      "sha256": "cb9eea99a4c9790c92e33cc0f245b31a6e4eabe36d786c660d0a90d59381675a"
+    },
+    {
+      "path": "capturas/Demonschool/4.webp",
+      "size": 30366,
+      "sha256": "d10c60bdaa92294e1484ca70e5752b1011d24a717faeb2e48b07ac5425719670"
+    },
+    {
+      "path": "capturas/Demonschool/5.webp",
+      "size": 47896,
+      "sha256": "b5ae25a8147155a95ea70cb7fcfb7308455c68dbce71ccc23b9ceb729c40e3f0"
+    },
+    {
+      "path": "capturas/Demonschool/6.webp",
+      "size": 32328,
+      "sha256": "8c5ca1fa59e594b677352aee4a73379040fa8703ef796fc4f0adccc41940f051"
+    },
+    {
       "path": "capturas/Denshattack!/1.webp",
       "size": 31096,
       "sha256": "1d8eedff2a9f3433f0686402f5576397debfbb675ae83e6ed2269579add9652d"
@@ -6525,6 +6695,36 @@
       "path": "capturas/Distant Worlds 2/6.webp",
       "size": 16556,
       "sha256": "0d87460c392591b2a270bbd85db7f15c20c340629465eeb897c5cf98e91127b2"
+    },
+    {
+      "path": "capturas/Divine’s Howl/1.webp",
+      "size": 26034,
+      "sha256": "5493dc8961805cd360f52a7e63d4fb587490ccdfeb64747a2d82f259e5c8350c"
+    },
+    {
+      "path": "capturas/Divine’s Howl/2.webp",
+      "size": 47390,
+      "sha256": "2311fa454ec63b7102f49e9acbf166f0666a4305abafab9b485d1be8eb155feb"
+    },
+    {
+      "path": "capturas/Divine’s Howl/3.webp",
+      "size": 26248,
+      "sha256": "224b217b40a422ac34b3d6e636d3463907529cb819b6300ac75ad69799cf302c"
+    },
+    {
+      "path": "capturas/Divine’s Howl/4.webp",
+      "size": 29150,
+      "sha256": "6cf63f8252d2e937b4848d431f0b716fe3b0d2ff3a1527c5cc93c3b9dbdf92cc"
+    },
+    {
+      "path": "capturas/Divine’s Howl/5.webp",
+      "size": 18922,
+      "sha256": "d3f4374594d4eeeebdeaac2768a9d0f8eabe177a5c4cccd0f72d68fcf899ab32"
+    },
+    {
+      "path": "capturas/Divine’s Howl/6.webp",
+      "size": 18146,
+      "sha256": "458a6dfc881acf1cec7b4aca6d0d137e4e3fd3bf9c7a1e6a98f2b3cc331ac3ba"
     },
     {
       "path": "capturas/Don’t Play This/1.webp",
@@ -6972,6 +7172,36 @@
       "sha256": "26b725a73f3dee9afbcf17711de12814981748eafbda6c5e483788a768e1341c"
     },
     {
+      "path": "capturas/Duskpunk/1.webp",
+      "size": 15704,
+      "sha256": "f15804a00840ffbe0b07324e0d44daceeec7475123adc9df0b33e871e44508e8"
+    },
+    {
+      "path": "capturas/Duskpunk/2.webp",
+      "size": 15430,
+      "sha256": "d113bde56e3c78393dbcbc5f575007dd70f7eb1f4ffe1d1702f27149a6838ef0"
+    },
+    {
+      "path": "capturas/Duskpunk/3.webp",
+      "size": 16222,
+      "sha256": "631bed5b8d3d6799a67a0d93f6e14d464bd39d0f9412227b72d6302f4fb742ce"
+    },
+    {
+      "path": "capturas/Duskpunk/4.webp",
+      "size": 46282,
+      "sha256": "a838c64cf321f9518b6fde8e231f54a38f483f9f7920d0caad37a44c10bde19a"
+    },
+    {
+      "path": "capturas/Duskpunk/5.webp",
+      "size": 30852,
+      "sha256": "3b108717aa5937d79e1f08d04d8a3cbbcab9189d8eb8f7c9aa30f8ed427c0cda"
+    },
+    {
+      "path": "capturas/Duskpunk/6.webp",
+      "size": 14312,
+      "sha256": "ddd43796ed10bf963bad1965cc632815ea66311f65e87ed603918eed1b488f9e"
+    },
+    {
       "path": "capturas/Dying Light 2 Stay Human/1.webp",
       "size": 37928,
       "sha256": "d56c135e49a5823487923d601514c4a3bc6f0c9c756ccbed2eac15e22df08e73"
@@ -7120,6 +7350,36 @@
       "path": "capturas/EA SPORTS FIFA 23/6.webp",
       "size": 21184,
       "sha256": "32523a1eef6581babf8a59fe05eae73bdb352483192555614c5dbec7dc04d9cf"
+    },
+    {
+      "path": "capturas/EASports FIFA 21/1.webp",
+      "size": 17474,
+      "sha256": "ce2a2bc432f71157c091d4cb652a18ba47b045df518321015aebbacee7a0ffb3"
+    },
+    {
+      "path": "capturas/EASports FIFA 21/2.webp",
+      "size": 19134,
+      "sha256": "cf4e9af32be7cd0977f4b9941200b66b6e9e65cfc6e1fa440d508de196477258"
+    },
+    {
+      "path": "capturas/EASports FIFA 21/3.webp",
+      "size": 29426,
+      "sha256": "900da7bb324c7441cc8806193c536bd8fcd5afc82396c2cbcd98e58d2b800b78"
+    },
+    {
+      "path": "capturas/EASports FIFA 21/4.webp",
+      "size": 30900,
+      "sha256": "bc9626e4f677c63486a8622bd87bccd59e541264e01d397b33cbf30770970ebc"
+    },
+    {
+      "path": "capturas/EASports FIFA 21/5.webp",
+      "size": 21104,
+      "sha256": "b318c794f27ac5ed31c485338653a2c60512328d500b7eabfb3fd268596d088c"
+    },
+    {
+      "path": "capturas/EASports FIFA 21/6.webp",
+      "size": 14054,
+      "sha256": "32681c595aa042557a6ff78800e7723d7d70426c88da8e016a1796f93ea7706b"
     },
     {
       "path": "capturas/Eastern Era/1.webp",
@@ -7955,6 +8215,36 @@
       "path": "capturas/Flick/6.webp",
       "size": 2614,
       "sha256": "6acf9c4fa2756ea1a7118a5668ac24ddda0a2b8cdd1217fa955e42ab3112008e"
+    },
+    {
+      "path": "capturas/Foolish Mortals/1.webp",
+      "size": 29948,
+      "sha256": "8741e7c1b83343efed44bef31ca9a27762db726e873ff7153c9c74d6b1e19252"
+    },
+    {
+      "path": "capturas/Foolish Mortals/2.webp",
+      "size": 29400,
+      "sha256": "f1896623cf1b3ee23589557f28200d332504cc0a5d27f297a102c5721bf952ec"
+    },
+    {
+      "path": "capturas/Foolish Mortals/3.webp",
+      "size": 22044,
+      "sha256": "196ec5d68b3cf88e53398686d8615060b2e9fa2ca4a216834b1b038f6890b634"
+    },
+    {
+      "path": "capturas/Foolish Mortals/4.webp",
+      "size": 48974,
+      "sha256": "7ab1815876cc0255b1a57dd4d7f11af3deb9d7e77f4a588315e77ad85a8bd194"
+    },
+    {
+      "path": "capturas/Foolish Mortals/5.webp",
+      "size": 24894,
+      "sha256": "967e704bfbd18e784b24504a6597408819638063d187bcb0809a683b8c538ba4"
+    },
+    {
+      "path": "capturas/Foolish Mortals/6.webp",
+      "size": 13336,
+      "sha256": "142ad343ec00a111655c2f9d0e672d2df3e6e0d2097bd30223eeaf0c6236860d"
     },
     {
       "path": "capturas/Football Manager 27/1.webp",
@@ -9292,6 +9582,36 @@
       "sha256": "1ce368bf982bb68192a5a3acf67e9981a02eca386091119038d89e2d8efd2c98"
     },
     {
+      "path": "capturas/Hail to the Rainbow/1.webp",
+      "size": 10566,
+      "sha256": "547395c602680b928c43a952d86d9e129aa1230e6f42b4e85bf965411e346afe"
+    },
+    {
+      "path": "capturas/Hail to the Rainbow/2.webp",
+      "size": 4938,
+      "sha256": "ade0f0e41dcadc24f1bfbe043fd3e1665c4a7f87dbdae24ab6f3e7df5bfe1b30"
+    },
+    {
+      "path": "capturas/Hail to the Rainbow/3.webp",
+      "size": 12360,
+      "sha256": "f4c93cc989156492e056724f405f20bc3ec07683c3a97522b98354ab4b9714fe"
+    },
+    {
+      "path": "capturas/Hail to the Rainbow/4.webp",
+      "size": 5604,
+      "sha256": "38127618840121fca1387d524b1de44dbe9e92d0d3eb086122be46e6814daf4d"
+    },
+    {
+      "path": "capturas/Hail to the Rainbow/5.webp",
+      "size": 5744,
+      "sha256": "9c9c007b3f6b11a3b56c321321351aa6a2c2587af655b64f8541a4438cec66ab"
+    },
+    {
+      "path": "capturas/Hail to the Rainbow/6.webp",
+      "size": 11696,
+      "sha256": "7e6fcf0bd5a5359646248c52d1093df33675efbc616a5f42f4aaba702c41b50d"
+    },
+    {
       "path": "capturas/Half-Life 2 20th Anniversary Edition/1.webp",
       "size": 19586,
       "sha256": "7d579179408310e656e5ff754177fa6e5a7c36977372e68e80e368c9c5636fbf"
@@ -9992,6 +10312,36 @@
       "sha256": "eb59a4c3c4f4a43c6dfef23e61d082517857a031b9ceb4d8d790417c2b44cf57"
     },
     {
+      "path": "capturas/Hunter’s Moon A Sovereign Syndicate Adventure/1.webp",
+      "size": 22332,
+      "sha256": "a99d78b4abde4dae3e2a09ae9601826fcda391936d3c66f5641df42cc48ddd1e"
+    },
+    {
+      "path": "capturas/Hunter’s Moon A Sovereign Syndicate Adventure/2.webp",
+      "size": 23912,
+      "sha256": "76ca6f776ec43e7e0e3c165f9a4e3f98f7df06da8bed0ff575671f97bd31578c"
+    },
+    {
+      "path": "capturas/Hunter’s Moon A Sovereign Syndicate Adventure/3.webp",
+      "size": 14700,
+      "sha256": "4ebe206919221497f46dd6ec953d33f400573132ce18639f1ce63d69b21738d2"
+    },
+    {
+      "path": "capturas/Hunter’s Moon A Sovereign Syndicate Adventure/4.webp",
+      "size": 17008,
+      "sha256": "3f0c5dbb5393f774fb320db34f768b4d915ea518b7fb03d1d7f5f56c36c982d7"
+    },
+    {
+      "path": "capturas/Hunter’s Moon A Sovereign Syndicate Adventure/5.webp",
+      "size": 12344,
+      "sha256": "a35d8518690b0d1db35a9a2783ea0c1ebaab5eda55c9ca09f31d61acf981bf69"
+    },
+    {
+      "path": "capturas/Hunter’s Moon A Sovereign Syndicate Adventure/6.webp",
+      "size": 23104,
+      "sha256": "481ce24dcda2dc2f24f53c5a95ca225cdd48f9539fe86c01963f26ebc58a125e"
+    },
+    {
       "path": "capturas/Hunting Simulator 3 Apex Predator Edition/1.webp",
       "size": 30452,
       "sha256": "eb9008bd6516c513093e7ebb55de98b891afff45c9727dacee7ff72638487928"
@@ -10560,6 +10910,36 @@
       "path": "capturas/Knights of Honor II Sovereign/6.webp",
       "size": 40414,
       "sha256": "aec66fae0540dc8528f31cfca8d852f62756a6702ade2dffba4fae8052b01870"
+    },
+    {
+      "path": "capturas/Kriophobia/1.webp",
+      "size": 10016,
+      "sha256": "98712124d34b0a0329bdb83e94b0869a96b79ce91bba554ae5e05e5560005175"
+    },
+    {
+      "path": "capturas/Kriophobia/2.webp",
+      "size": 10566,
+      "sha256": "b40bf3e9d980b9fc5bbc9005de48ac6294d8d83cd9b94f7c603a8136d8dd25c2"
+    },
+    {
+      "path": "capturas/Kriophobia/3.webp",
+      "size": 11394,
+      "sha256": "c851248f01462440c63c7910f79de7ef2755fb505cb90228c2137b5cdc483e2f"
+    },
+    {
+      "path": "capturas/Kriophobia/4.webp",
+      "size": 6304,
+      "sha256": "a0e43a37a96e0c693b9f7c7a7b439b0db40b51b8fc6bae7dd20aff142176c5cf"
+    },
+    {
+      "path": "capturas/Kriophobia/5.webp",
+      "size": 11806,
+      "sha256": "c5cd8c0d5c3a1cb66591530fd87edb7360d9b48b47d68839c729c8419c1e9ca4"
+    },
+    {
+      "path": "capturas/Kriophobia/6.webp",
+      "size": 12500,
+      "sha256": "fef032c064aba24f33b364ca48135065c8003b8f49af8187a0d8fb250ae30bfb"
     },
     {
       "path": "capturas/Kunitsu-Gami Path of the Goddess/1.webp",
@@ -11880,6 +12260,36 @@
       "path": "capturas/Moadra/6.webp",
       "size": 5184,
       "sha256": "fa4263479834b5d57cdfcbd49f032dd2dc81fd7bc4f82735a71fed9fc68bbb0a"
+    },
+    {
+      "path": "capturas/Monster Hunter Stories 2 Wings of Ruin/1.webp",
+      "size": 15534,
+      "sha256": "f81e7596ba4a1865bf623fa1f79c7c655d358c816cf04c51f501a41567306f9d"
+    },
+    {
+      "path": "capturas/Monster Hunter Stories 2 Wings of Ruin/2.webp",
+      "size": 21350,
+      "sha256": "90c088e51d225cfbb1273eef0a935ce8b976fa4620b28a58587a5373d6966fc8"
+    },
+    {
+      "path": "capturas/Monster Hunter Stories 2 Wings of Ruin/3.webp",
+      "size": 14870,
+      "sha256": "9120ca20c139586d62fd3646cfbe9e0e4b34731ba4f8c2766e1fcc08d673e244"
+    },
+    {
+      "path": "capturas/Monster Hunter Stories 2 Wings of Ruin/4.webp",
+      "size": 33756,
+      "sha256": "30a73cfedac40c3ef944bd2685279ba13690df8c28391dbccc080d534dae17a6"
+    },
+    {
+      "path": "capturas/Monster Hunter Stories 2 Wings of Ruin/5.webp",
+      "size": 26032,
+      "sha256": "85090076e2b9098e8910e08570b6ac621e5a1d5dd650a0c69101e46c4a83ac47"
+    },
+    {
+      "path": "capturas/Monster Hunter Stories 2 Wings of Ruin/6.webp",
+      "size": 31804,
+      "sha256": "ba4f72018d584a8a9d58c46770ad15dcd864728b7d87ed2ffac095e1ecd788bf"
     },
     {
       "path": "capturas/Monster Hunter Wild/1.webp",
@@ -14197,6 +14607,36 @@
       "sha256": "b92de8a41e6aafc011bb527a0c7e49ca53bbab4c350c1c94b3679729f778cf75"
     },
     {
+      "path": "capturas/Retrace the Light/1.webp",
+      "size": 14722,
+      "sha256": "d904ad3dfd2509abe702a7d023a6da093e9bbb35f4dac8e46b270c48c13e4afc"
+    },
+    {
+      "path": "capturas/Retrace the Light/2.webp",
+      "size": 14106,
+      "sha256": "5b3f90cb582b3211e4eb5259546da16fd4b760d9e08dba51b391a6ddf54c6fa7"
+    },
+    {
+      "path": "capturas/Retrace the Light/3.webp",
+      "size": 21320,
+      "sha256": "1baa80f65f663adfd22c7457e87f454920d4c314993d7c1ea66d213a4d1da85e"
+    },
+    {
+      "path": "capturas/Retrace the Light/4.webp",
+      "size": 17014,
+      "sha256": "75fda4eec6bde677e422fee29846d276165944337a0524d77963aa60227a9842"
+    },
+    {
+      "path": "capturas/Retrace the Light/5.webp",
+      "size": 16796,
+      "sha256": "88cdcc4504befaa693267aca247fc0d73b29705026a5ecff189d2802f6feb15a"
+    },
+    {
+      "path": "capturas/Retrace the Light/6.webp",
+      "size": 25776,
+      "sha256": "e4817a50c42fcddd1520b974f2118ad81c60e521e8f7d51a8cc6239d46e207ea"
+    },
+    {
       "path": "capturas/Returning to Mia/1.webp",
       "size": 19064,
       "sha256": "52ce74f19fe55aaa254500220078d9ab3965d7be470908d255ca36e8831d3249"
@@ -14790,6 +15230,36 @@
       "path": "capturas/Shady Part of Me/6.webp",
       "size": 17196,
       "sha256": "94b6cbebbc52e63ec9e7ebc5d9795b5064fedefc5801c52dce110ad3b76c1fd5"
+    },
+    {
+      "path": "capturas/Shin Megami Tensei III Nocturne HD Remaster/1.webp",
+      "size": 10460,
+      "sha256": "3aa98e50b309a674d041f9620a5ca5b42fc1a76b1abd609c06a7a3001cee7b7e"
+    },
+    {
+      "path": "capturas/Shin Megami Tensei III Nocturne HD Remaster/2.webp",
+      "size": 13334,
+      "sha256": "3cb2a66c0383b733a4b0e4886bdac7c6e07320da6b910bbb7b63152776179ccf"
+    },
+    {
+      "path": "capturas/Shin Megami Tensei III Nocturne HD Remaster/3.webp",
+      "size": 6526,
+      "sha256": "24620ce2a8b929ae41df2d644b9904699f2fa838d8c9033ffbb3a391912b291e"
+    },
+    {
+      "path": "capturas/Shin Megami Tensei III Nocturne HD Remaster/4.webp",
+      "size": 12148,
+      "sha256": "923246001af793567edb6d9a1925ce79eff7c6ca4ac578c2c5baac93c75e366a"
+    },
+    {
+      "path": "capturas/Shin Megami Tensei III Nocturne HD Remaster/5.webp",
+      "size": 9272,
+      "sha256": "2d6384800d4072cdad3ab7819c81ebeb02e28e21f1e402fd33e11d8bca51e5f1"
+    },
+    {
+      "path": "capturas/Shin Megami Tensei III Nocturne HD Remaster/6.webp",
+      "size": 17354,
+      "sha256": "b1fda4ee76dd5c2512ad5bb4b49364ffd7872a966f185c52086ccf848c0f4ceb"
     },
     {
       "path": "capturas/Silent Hill 2 Digital Deluxe Edition/1.webp",
@@ -15475,6 +15945,36 @@
       "path": "capturas/Space Adventure Cobra The Awakening/6.webp",
       "size": 13760,
       "sha256": "d6e91c4712420ee93cb4466989625a322397cf56c1fe63c41a57f25a29beda98"
+    },
+    {
+      "path": "capturas/SpaceBourne 2/1.webp",
+      "size": 9656,
+      "sha256": "b9c6d0bf0f5168e2f90f83e8110bed40666be163a57901a1156008d38104a928"
+    },
+    {
+      "path": "capturas/SpaceBourne 2/2.webp",
+      "size": 5518,
+      "sha256": "a87d726618c65e1e2e9175e02a149a79ca451167e2b62d7a50d5ad5874b62ef6"
+    },
+    {
+      "path": "capturas/SpaceBourne 2/3.webp",
+      "size": 18746,
+      "sha256": "cf768244d248841874235ad7a34990645d2eb99a1f76ff91f29d5e428df2abb3"
+    },
+    {
+      "path": "capturas/SpaceBourne 2/4.webp",
+      "size": 24246,
+      "sha256": "9d0791c3fcecb8ed146bd839fc3bf5d47d2e64c7fe50ed50c93fd11688e86741"
+    },
+    {
+      "path": "capturas/SpaceBourne 2/5.webp",
+      "size": 16650,
+      "sha256": "1f3b5a04da5a52cc7d01106164e8817404a4f662ea8aee866c7527d86310c379"
+    },
+    {
+      "path": "capturas/SpaceBourne 2/6.webp",
+      "size": 25464,
+      "sha256": "45bfcd43f0e9ec53fc1aa5849b394d7eebb56010f452281477c6003f61bec4e0"
     },
     {
       "path": "capturas/Spider-Man Shattered Dimensions/1.webp",
@@ -18017,6 +18517,36 @@
       "sha256": "a00c5cfa37a7ff4900ee66c92b32936feddf677aa10833f380c08192fe7d35d3"
     },
     {
+      "path": "capturas/Unmourned/1.webp",
+      "size": 6756,
+      "sha256": "ae1a0da60155be8385960bb952f664f2220d49a3e3c2a008922159dde2df25e8"
+    },
+    {
+      "path": "capturas/Unmourned/2.webp",
+      "size": 4470,
+      "sha256": "14d61412a6b78d2d1e1d507270eae3c6cd8853484b681df7408458feb650a342"
+    },
+    {
+      "path": "capturas/Unmourned/3.webp",
+      "size": 6808,
+      "sha256": "09aa6373c8b4f826d2bd50d5fa4bd9fa2e279072096c016972cfbe5c2aa4a7e1"
+    },
+    {
+      "path": "capturas/Unmourned/4.webp",
+      "size": 4328,
+      "sha256": "35c25a93f9ba21f57686ba4d1f2d782569743870f51ec5910d91f1e6bfe7dd7b"
+    },
+    {
+      "path": "capturas/Unmourned/5.webp",
+      "size": 15022,
+      "sha256": "56a19166424f8e5c756493c89c2ac6e4be0a3f4114f32fcb6648d489fcb15521"
+    },
+    {
+      "path": "capturas/Unmourned/6.webp",
+      "size": 7554,
+      "sha256": "74a2750b6ed8342d746a758c9aadc4ca438faefbf1a76a4f4e23f6ea0df93ff1"
+    },
+    {
       "path": "capturas/Unpetrified Echoes of Nature/1.webp",
       "size": 14786,
       "sha256": "1bb5ae71629303d45e106868966de2ed5cda59458096b0c7213927fa7197386e"
@@ -18987,6 +19517,36 @@
       "sha256": "f08ee4b1b93141a6fd21a6c441aa78e3c913566367663590f6117fb2d5bb19ac"
     },
     {
+      "path": "capturas/Winter Survival/1.webp",
+      "size": 38940,
+      "sha256": "0a4127b99a240d261f03bacea47d175585a7030c0abd699804467eacaf069351"
+    },
+    {
+      "path": "capturas/Winter Survival/2.webp",
+      "size": 8780,
+      "sha256": "49ebaef02bb081becd2d5dc25e6771e777b7b0791705ec11a54b338cf92572bd"
+    },
+    {
+      "path": "capturas/Winter Survival/3.webp",
+      "size": 22172,
+      "sha256": "44dfbc7381cf05403f825b7629eb9998124b797fac00fe9338e5a42b3d579c02"
+    },
+    {
+      "path": "capturas/Winter Survival/4.webp",
+      "size": 41418,
+      "sha256": "f795d36c84e1f119b416008bd700c12afa0e783790679aab30088b63c311542a"
+    },
+    {
+      "path": "capturas/Winter Survival/5.webp",
+      "size": 13374,
+      "sha256": "74c20424faf301a06df651dabbe3e9ed1df62f83a1eaa46eaba0d51cc5684028"
+    },
+    {
+      "path": "capturas/Winter Survival/6.webp",
+      "size": 16740,
+      "sha256": "f3661ff81ac21392e477ed82847f29376635a3ca2ac27d3a4752b9ed834e0fd8"
+    },
+    {
       "path": "capturas/Winx Club Moonlight Quest/1.webp",
       "size": 22720,
       "sha256": "df108607358b0034b5c69679094b298a01d3a19341ed2a8e7c0550feaefb9a48"
@@ -19467,6 +20027,11 @@
       "sha256": "254099f720914b5b23a7c523619575ab55da9a7cd3a019380f79e74b817019e6"
     },
     {
+      "path": "sinopsis/ASTRONEER.txt",
+      "size": 2163,
+      "sha256": "cd0ed867b7e32041c9f888765ace23b91d020afb89a88f847ed5bbd08f5bf500"
+    },
+    {
       "path": "sinopsis/ATOM RPG Post-apocalyptic Indie Game.txt",
       "size": 510,
       "sha256": "691413fb8e87ccfa4e8fc92f0ae2c83a2d10d5b3524df55c7b49010436054266"
@@ -19722,6 +20287,11 @@
       "sha256": "41ad77fb449ee1518324833d44947ba3b7ba2b9aaf38b74e88b7761631fe3cc3"
     },
     {
+      "path": "sinopsis/Construction Simulator 4 Pocket Edition.txt",
+      "size": 1208,
+      "sha256": "c16cc035685502c9fbb72faec8c9723ce2be7a64a388def964ceab29a43ba82b"
+    },
+    {
       "path": "sinopsis/Control Resonant.txt",
       "size": 710,
       "sha256": "f392adfd33cccaded2ef7c75a90a172d28c0f4d94593a25a8ddb2b202462b92b"
@@ -19852,6 +20422,11 @@
       "sha256": "a1bc8eb91a2682b0253959359484ff80bea7e9eb0d9f981d8241e7a7859fe622"
     },
     {
+      "path": "sinopsis/Demonschool.txt",
+      "size": 282,
+      "sha256": "91101e91a81284e3789063a0de75ec8692b2c66046ce7611e5981435a1e73331"
+    },
+    {
       "path": "sinopsis/Denshattack!.txt",
       "size": 1385,
       "sha256": "3b230e6465eef9267da66b2cd856edf0ff905213f4f115fd1ec2cccbf1889427"
@@ -19905,6 +20480,11 @@
       "path": "sinopsis/Distant Worlds 2.txt",
       "size": 1058,
       "sha256": "22a6ced96b50640103d75213712e09ee82c0adc8a134e8a8a2e2e8aba2d6c2bc"
+    },
+    {
+      "path": "sinopsis/Divine’s Howl.txt",
+      "size": 1096,
+      "sha256": "b147af2f7c128c39efcd09098d8e765aad3158e0bb261f813b58b418e8bc6688"
     },
     {
       "path": "sinopsis/Don’t Play This.txt",
@@ -19982,6 +20562,11 @@
       "sha256": "bdb7b061f1729f4b3b485f5104ce0ba85c8a42e6f333a04ab6ee333cb51309fa"
     },
     {
+      "path": "sinopsis/Duskpunk.txt",
+      "size": 1055,
+      "sha256": "6e768fdca0290d5b27608bc0b26797c0dddb30d0233839b3982532b17d5ff78a"
+    },
+    {
       "path": "sinopsis/Dying Light 2 Stay Human.txt",
       "size": 1029,
       "sha256": "48933653b5c604773a9dbc4434755835f41ac9c268d3c2faa013d96d72c1b174"
@@ -20005,6 +20590,11 @@
       "path": "sinopsis/EA SPORTS FIFA 23.txt",
       "size": 332,
       "sha256": "80baf801b53693691f8977f282fcf326e99d3dff2ce4415ecf97d5e25b1a08f5"
+    },
+    {
+      "path": "sinopsis/EASports FIFA 21.txt",
+      "size": 438,
+      "sha256": "c4bca92dd8d2fe00d38929f996e6183c160b612ae87ec88b582b2b2598ff12e7"
     },
     {
       "path": "sinopsis/Eastern Era.txt",
@@ -20140,6 +20730,11 @@
       "path": "sinopsis/Flick.txt",
       "size": 475,
       "sha256": "f30734d44171e137a4ab565b2d9049aca4adad6e7b9f6a479d78e1e6cb9eab0e"
+    },
+    {
+      "path": "sinopsis/Foolish Mortals.txt",
+      "size": 602,
+      "sha256": "1ca3efd7a88c186a06c7e5cc09411a1cc9a0e9b471f9fce343902a6cf21309c8"
     },
     {
       "path": "sinopsis/Football Manager 27.txt",
@@ -20362,6 +20957,11 @@
       "sha256": "4d279037a914eb857d7d8fcaa1f7135980dbc0cab919ca7e5dd3755d5cca6cc8"
     },
     {
+      "path": "sinopsis/Hail to the Rainbow.txt",
+      "size": 1543,
+      "sha256": "a798925fcbd743a79f3444d4328375013cbcdf95e45c08f4f7b1f7dd8cfc3c35"
+    },
+    {
       "path": "sinopsis/Half-Life 2 20th Anniversary Edition.txt",
       "size": 798,
       "sha256": "7cfcbd94c4a70fc7afd7e026d940c5173984112a0b245faf06ac831b7ed94f49"
@@ -20477,6 +21077,11 @@
       "sha256": "b36e9b1d92664c8a756b392f0b581b6555e532727a302600234997eff9107b6f"
     },
     {
+      "path": "sinopsis/Hunter’s Moon A Sovereign Syndicate Adventure.txt",
+      "size": 1853,
+      "sha256": "d27ede6f3162d9c493b7328b1baf33198fb99b92a996ebfa2107cc194bf1eaee"
+    },
+    {
       "path": "sinopsis/Hunting Simulator 3 Apex Predator Edition.txt",
       "size": 834,
       "sha256": "692eea391e78988db976855d1512942acfc6e4109e555118550fec7b792e59ea"
@@ -20570,6 +21175,11 @@
       "path": "sinopsis/Knights of Honor II Sovereign.txt",
       "size": 697,
       "sha256": "82a47fe9e3b1fc860dcfc40da7053d078bfb83b6a966ad189f28cb5117cb6bf4"
+    },
+    {
+      "path": "sinopsis/Kriophobia.txt",
+      "size": 2176,
+      "sha256": "a2401a8af991c6e60b430d6458bcadb29f4ae8df47eb1cbe148d65a6ba7a6682"
     },
     {
       "path": "sinopsis/Kunitsu-Gami Path of the Goddess.txt",
@@ -20790,6 +21400,11 @@
       "path": "sinopsis/Moadra.txt",
       "size": 714,
       "sha256": "5377d59877a75c2622aa1cb7b32154fa232db1bd5a90d4c4a8e52d0ba5c354e1"
+    },
+    {
+      "path": "sinopsis/Monster Hunter Stories 2 Wings of Ruin.txt",
+      "size": 1545,
+      "sha256": "9d5a81183ebbbc6ab746124c26f69e9e46603dfb0212cb88d7555cc0b060a5ca"
     },
     {
       "path": "sinopsis/Monster Hunter Wild.txt",
@@ -21182,6 +21797,11 @@
       "sha256": "c76ec00d89fa0e45e501853f33fd71c1cc747789721d44b98ff1fdc61daa9b71"
     },
     {
+      "path": "sinopsis/Retrace the Light.txt",
+      "size": 830,
+      "sha256": "f925cddac89f6414b6d672c2a60f7d7b994569c033ac0966838b9769e5519466"
+    },
+    {
       "path": "sinopsis/Returning to Mia.txt",
       "size": 448,
       "sha256": "356a550c89eb3195ba976a35725077827901e09f1177c4b7a5b35faa26136f81"
@@ -21280,6 +21900,11 @@
       "path": "sinopsis/Shady Part of Me.txt",
       "size": 449,
       "sha256": "344546df88bdda2f4a29ac0337428f735da286129104c8ce32059788aa00fcd3"
+    },
+    {
+      "path": "sinopsis/Shin Megami Tensei III Nocturne HD Remaster.txt",
+      "size": 833,
+      "sha256": "aec298e970e76206fe0b6131cfb4b42d2fa701216271d8c9be0310df3c4af9e5"
     },
     {
       "path": "sinopsis/Silent Hill 2 Digital Deluxe Edition.txt",
@@ -21390,6 +22015,11 @@
       "path": "sinopsis/Space Adventure Cobra The Awakening.txt",
       "size": 2444,
       "sha256": "4b58f7431324fae95d644eb85a1477e7c13111d97a7c6156ec8341580d8c2dc5"
+    },
+    {
+      "path": "sinopsis/SpaceBourne 2.txt",
+      "size": 378,
+      "sha256": "a3eb6ecf8128f2259792091ae14b1538338c4e842e7e9dfb31a17177eeaf002e"
     },
     {
       "path": "sinopsis/Spider-Man Shattered Dimensions.txt",
@@ -21817,6 +22447,11 @@
       "sha256": "88c113f19c547a1dad544d50110c5b330bc2bf096a3488da1cd50d0df4d00319"
     },
     {
+      "path": "sinopsis/Unmourned.txt",
+      "size": 1948,
+      "sha256": "4de5638c805af03fa1ce595c1b92ead3ef827bbe1c6b98c6c00a91748dac9b4a"
+    },
+    {
       "path": "sinopsis/Unpetrified Echoes of Nature.txt",
       "size": 1557,
       "sha256": "5ac32de0b1186d70acb773389a51ce4dd1663fd10c981ac3dc227b69f693dfa6"
@@ -21975,6 +22610,11 @@
       "path": "sinopsis/Wing Commander IV The Price of Freedom 30th Anniversary Edition.txt",
       "size": 1473,
       "sha256": "78efc9f24b754366061fab9b840849321aeaf631bc11945f5df9a744760c0137"
+    },
+    {
+      "path": "sinopsis/Winter Survival.txt",
+      "size": 3116,
+      "sha256": "289c86a3fa33579fe0fa3481b9df21dc0266622a67dfd3233ddaec4c10341053"
     },
     {
       "path": "sinopsis/Winx Club Moonlight Quest.txt",
@@ -22215,6 +22855,11 @@
       "path": "datos/Astro Bot.txt",
       "size": 316,
       "sha256": "e16186f8613228b71c9a28fcbb4248acedbfcb2dd37a20f2f6b6d261a2aa118d"
+    },
+    {
+      "path": "datos/ASTRONEER.txt",
+      "size": 216,
+      "sha256": "e1f489418788d80465f89479b1d1a4d0e312d7b3db8ea19b27ecb3322b42de1a"
     },
     {
       "path": "datos/ATOM RPG Post-apocalyptic Indie Game.txt",
@@ -22472,6 +23117,11 @@
       "sha256": "48680d9495208b8863ab3035eedbb71a07a8006ab4e0d999ffa249a6695d261c"
     },
     {
+      "path": "datos/Construction Simulator 4 Pocket Edition.txt",
+      "size": 197,
+      "sha256": "669ff3e5684f23beb9e757fae31b3aff1bfec35b790cc0300ff34aba7dc482d7"
+    },
+    {
       "path": "datos/Control Resonant.txt",
       "size": 296,
       "sha256": "55c66568221649b13411dade9db77da3347e13100d2a1fde9f03348a1f1e6203"
@@ -22602,6 +23252,11 @@
       "sha256": "142828095b3735e5fb3f3e08a35e339ddd103d7bc9134f54c96dfedb6ec874c2"
     },
     {
+      "path": "datos/Demonschool.txt",
+      "size": 221,
+      "sha256": "6417fc59af850af87e5862d808b87aa8dbbba9eac2085816b173ce6fbb7d234b"
+    },
+    {
       "path": "datos/Denshattack!.txt",
       "size": 213,
       "sha256": "3570319748b31b7527dc630483555654bf04eb9e0ad2d82ab11cd2ef1b76811f"
@@ -22655,6 +23310,11 @@
       "path": "datos/Distant Worlds 2.txt",
       "size": 178,
       "sha256": "4bb16ef6825cad12a919d82aa0cf8328bdabcba01c20b7290fa0ce84f7593430"
+    },
+    {
+      "path": "datos/Divine’s Howl.txt",
+      "size": 178,
+      "sha256": "671b36e513483cb78b04298a9c3de1a5b64f1f55e518abacb467e37710c8f6f8"
     },
     {
       "path": "datos/Don’t Play This.txt",
@@ -22732,6 +23392,11 @@
       "sha256": "9e8379848e0351abb20f356fa0a2ebfc4e20d3d9a2cd1f5bb80871ded48ff24d"
     },
     {
+      "path": "datos/Duskpunk.txt",
+      "size": 174,
+      "sha256": "a24a648f69da96b55bc4715b7b252be103669ff33abc07534a69e516dba36786"
+    },
+    {
       "path": "datos/Dying Light 2 Stay Human.txt",
       "size": 213,
       "sha256": "c4ad90645805f2ef4e700fa27a2bffd7044e58ce572c7abdc76ee122a3a8a709"
@@ -22755,6 +23420,11 @@
       "path": "datos/EA SPORTS FIFA 23.txt",
       "size": 228,
       "sha256": "f80d067cc158aa13a83f15381839be78d00965eee364b786f4bf0434a96ba5a6"
+    },
+    {
+      "path": "datos/EASports FIFA 21.txt",
+      "size": 210,
+      "sha256": "5ea8c163807660ce433655be71856ed6db7842d9b60a52a4894b7b7ea10e9f28"
     },
     {
       "path": "datos/Eastern Era.txt",
@@ -22890,6 +23560,11 @@
       "path": "datos/Flick.txt",
       "size": 223,
       "sha256": "5710e35c3a999dea02d34fd1ce9fc685235a4af6620db0e15f2f97e0d644c85a"
+    },
+    {
+      "path": "datos/Foolish Mortals.txt",
+      "size": 194,
+      "sha256": "b1eaf02d02acd9645ce25523217d6f20eea393bab654cc3a5c2c2d9f0e121b08"
     },
     {
       "path": "datos/Football Manager 27.txt",
@@ -23112,6 +23787,11 @@
       "sha256": "6126f0f1e407afa6f81e4ed771f4f82515d07ca4851c9affdd5dd2924a86be2c"
     },
     {
+      "path": "datos/Hail to the Rainbow.txt",
+      "size": 216,
+      "sha256": "355920b80cd907c778c5ebebe645bd07fd6934a21831f9fd1256875c14b20abe"
+    },
+    {
       "path": "datos/Half-Life 2 20th Anniversary Edition.txt",
       "size": 189,
       "sha256": "e2f45f975acf6eb8f30aeefe689b36f403f42a100ff0cd527858e677d62eb906"
@@ -23227,6 +23907,11 @@
       "sha256": "f5e184f84962ff807d9b5be0d35de5cfddaa5cc2693be2c4abce4c221e555994"
     },
     {
+      "path": "datos/Hunter’s Moon A Sovereign Syndicate Adventure.txt",
+      "size": 197,
+      "sha256": "e9e1d908b6e63b370fddb4fb4375cdd9fe09533b699aae8fb41d27372dbe91c5"
+    },
+    {
       "path": "datos/Hunting Simulator 3 Apex Predator Edition.txt",
       "size": 199,
       "sha256": "ecc882267f5f6c48be2fa2cb5f882bedaf2ef52f57ad682f6d6a274401c44950"
@@ -23320,6 +24005,11 @@
       "path": "datos/Knights of Honor II Sovereign.txt",
       "size": 194,
       "sha256": "fb8e0fa8da37444f1602cf40008b81be2e293deef4303733a9f5bd49a343eee6"
+    },
+    {
+      "path": "datos/Kriophobia.txt",
+      "size": 224,
+      "sha256": "0ca091fc6f0e4dc020fff1817ecade86547d0f72ecb434b962d59cbc3d2a50b0"
     },
     {
       "path": "datos/Kunitsu-Gami Path of the Goddess.txt",
@@ -23540,6 +24230,11 @@
       "path": "datos/Moadra.txt",
       "size": 204,
       "sha256": "9071f81bad16fa835049c5ed96e8feffd83ccff29e744292e0e7fea3cca8d534"
+    },
+    {
+      "path": "datos/Monster Hunter Stories 2 Wings of Ruin.txt",
+      "size": 224,
+      "sha256": "d8c71e3dc82a7bfcef8aadd6f55688d2e2d1f676f30c81fc128a42a1d0f5d9c8"
     },
     {
       "path": "datos/Monster Hunter Wild.txt",
@@ -23932,6 +24627,11 @@
       "sha256": "3b4c274332f92f3f3fa2e28d94b02dd126f6a967747cc69ac31acca41e9106af"
     },
     {
+      "path": "datos/Retrace the Light.txt",
+      "size": 172,
+      "sha256": "509155732fe5d1085d0ca1dd7e6b2525d85a68f105825727118b17d6050278ac"
+    },
+    {
       "path": "datos/Returning to Mia.txt",
       "size": 200,
       "sha256": "57a4b17724720752281e1c6ec08a72ee4021a7d8d9330a50cc0aceb05ead993a"
@@ -24030,6 +24730,11 @@
       "path": "datos/Shady Part of Me.txt",
       "size": 191,
       "sha256": "f4014053c87ae5b46c3555e40c78f39ea2de578b0fb08fce4aa5b4a6e70bfa82"
+    },
+    {
+      "path": "datos/Shin Megami Tensei III Nocturne HD Remaster.txt",
+      "size": 221,
+      "sha256": "e71dcabe114c40e5392595328b1e2f2597d109ba9660624702213400053f78b5"
     },
     {
       "path": "datos/Silent Hill 2 Digital Deluxe Edition.txt",
@@ -24140,6 +24845,11 @@
       "path": "datos/Space Adventure Cobra The Awakening.txt",
       "size": 186,
       "sha256": "e9d43972f2910be3975463ddf7a9400576bec0a1fd75ffc92aca0bd092f95f82"
+    },
+    {
+      "path": "datos/SpaceBourne 2.txt",
+      "size": 237,
+      "sha256": "018948084420b0141c022e799d13602fa021398b64c8bfe9ec69fff3b347acd6"
     },
     {
       "path": "datos/Spider-Man Shattered Dimensions.txt",
@@ -24567,6 +25277,11 @@
       "sha256": "8d1571a9521af8a693d67f4f5cb948194567406748c9d78452315f4d7fc31db6"
     },
     {
+      "path": "datos/Unmourned.txt",
+      "size": 192,
+      "sha256": "cacf4e9e21b9d82917ca09772e6a01628d7fa5746bc8972a24b56a892129bc5a"
+    },
+    {
       "path": "datos/Unpetrified Echoes of Nature.txt",
       "size": 217,
       "sha256": "a12df33b779ea733e1ae318e1e7ea7ddd05170c41c20b89243527c5bc0e226b3"
@@ -24725,6 +25440,11 @@
       "path": "datos/Wing Commander IV The Price of Freedom 30th Anniversary Edition.txt",
       "size": 188,
       "sha256": "a5e306fe7dd44f80c20fa98957575cf89a64f94b656d4b276da83254f4733fb7"
+    },
+    {
+      "path": "datos/Winter Survival.txt",
+      "size": 227,
+      "sha256": "053e98da900a7a646451d71ea667bd9ae932cebb238645fa63e8e8d9bd92f10f"
     },
     {
       "path": "datos/Winx Club Moonlight Quest.txt",

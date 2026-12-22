@@ -347,6 +347,11 @@
       "sha256": "792f067afaf805f59e54f02753056638bd09338df7abf4404f9d301c39b798a6"
     },
     {
+      "path": "imagenes/BrokenLore UNFOLLOW.webp",
+      "size": 15572,
+      "sha256": "210adeac0cb9ebd8b6173547c1a337887396351e091356da496caf5b6c211bc9"
+    },
+    {
       "path": "imagenes/Bulletstorm Full Clip Edition.webp",
       "size": 120848,
       "sha256": "688c416651ee7fa1ec54d944a419966a76071bea624e19c563fc569b5896c5c7"
@@ -782,6 +787,11 @@
       "sha256": "347943b013368754f971f75ffd7a13723692c3661a736cd08a51a91e53f7a6f4"
     },
     {
+      "path": "imagenes/Dynasty Warriors Origins.webp",
+      "size": 54992,
+      "sha256": "a24f36af82727d69fb4bd69b83dd2d67855d7cfe34ee376a5f9a9823d4db7451"
+    },
+    {
       "path": "imagenes/EA SPORTS FC 26.webp",
       "size": 63506,
       "sha256": "86a370ecd9c1534da9162de1030283e0377752d15534c25602f2ff4c5952b943"
@@ -857,6 +867,11 @@
       "sha256": "5d7aa354628225cd3256cbaf43485c450915a969bcb7e7fc47ce40577d26cf72"
     },
     {
+      "path": "imagenes/Escape from Ever After.webp",
+      "size": 51696,
+      "sha256": "1ef8f664c00708a112a427ad02a7de95c9783390d577bdeb676801429c05a3d5"
+    },
+    {
       "path": "imagenes/Escape Simulator.webp",
       "size": 36796,
       "sha256": "63f0f371ad2dd1419e8bda00205942691477d0cbb074f76346407052c0a78ad5"
@@ -920,6 +935,11 @@
       "path": "imagenes/FIFA EA SPORTS FC 27.webp",
       "size": 35976,
       "sha256": "848342663f871dd77436f4b3bb08acdf2bfb1efacc29113263079fff5c487998"
+    },
+    {
+      "path": "imagenes/Fighting Force Collection.webp",
+      "size": 45148,
+      "sha256": "89baf4baf3067df1b3f2ae216c317c832c218b1674f18d6d02dce7a17388fdf4"
     },
     {
       "path": "imagenes/Final Fantasy Resonance.webp",
@@ -1020,6 +1040,11 @@
       "path": "imagenes/Full Metal Schoolgirl.webp",
       "size": 87522,
       "sha256": "b929bae7c295eee3b5a1b4faaaed6d9f677976e9195fd966558d14de6f077a22"
+    },
+    {
+      "path": "imagenes/Gah!.webp",
+      "size": 17304,
+      "sha256": "26b8de611983614832c96ee9980bcb75eeb53cfe3e9c37568ec64ea4dea95dce"
     },
     {
       "path": "imagenes/Gears of War 4.webp",
@@ -1232,6 +1257,11 @@
       "sha256": "274798a013a4fa044d9f3f4b39c08fc92873f86c96ef3a85bffefc7606035982"
     },
     {
+      "path": "imagenes/Highway Drifter Hajwala Simulator.webp",
+      "size": 16730,
+      "sha256": "f206df84e0bbb068f495cb95708da214416e3b2c80177d7aa8f8313a80e1a029"
+    },
+    {
       "path": "imagenes/Highway Police Simulator S.W.A.T. Edition.webp",
       "size": 22380,
       "sha256": "7d775106a1a7d9046b596c712da1cdcb55bf2c27a5e9d05dfcb5f0271616386e"
@@ -1350,6 +1380,11 @@
       "path": "imagenes/John Carpenter’s Toxic Commando.webp",
       "size": 123980,
       "sha256": "6b3b214c6bb96c92d508e74b62f3e3943afe62698a6e14f67da9d72752023805"
+    },
+    {
+      "path": "imagenes/Journey Through the Undead.webp",
+      "size": 33176,
+      "sha256": "94d5a517b05a2276a1361ee1fc1e4b2f988d4e3c29032012ffe65ef29b0cf199"
     },
     {
       "path": "imagenes/Jurassic World Evolution 3 Premium Edition.webp",
@@ -1767,6 +1802,11 @@
       "sha256": "c755ce0f837c31340b132532c46e90e75f5a5d8885e545b30cd6baf23d2a7103"
     },
     {
+      "path": "imagenes/One Piece Pirate Warriors 4.webp",
+      "size": 145278,
+      "sha256": "288d82ac9fc73400b1a4f54ca8bdcc59e314ada875d0f947707f85ea13f1418d"
+    },
+    {
       "path": "imagenes/Onechanbara Z2 Chaos.webp",
       "size": 104014,
       "sha256": "af3a7b0e71c9303c52097b9f7f23becd45bb449d7c8ca3a6bee81e0b9a8e5d99"
@@ -1825,6 +1865,11 @@
       "path": "imagenes/Pariah.webp",
       "size": 37200,
       "sha256": "1d48fdc4c72fb57a7de444f582b6b00e3036781b8f89d02b9c647d0d6abc77b2"
+    },
+    {
+      "path": "imagenes/PBA Pro Bowling 2027.webp",
+      "size": 29774,
+      "sha256": "fb54d596b02aba9908e48da0a5cc546bfe5d61e71afcc9132fba867b6da79358"
     },
     {
       "path": "imagenes/Persona 4 Arena Ultimax.webp",
@@ -2252,6 +2297,11 @@
       "sha256": "c258e5f7c14bdd550cc72cb843d93f2e9c6d10ab22eb0efee705ecac07c7fb96"
     },
     {
+      "path": "imagenes/Solargene.webp",
+      "size": 37320,
+      "sha256": "10be088c374380e65760f507dc3347af94a9b43ac6b6936e48d7cf85f4399d01"
+    },
+    {
       "path": "imagenes/Solo Leveling Arise Overdrive.webp",
       "size": 23446,
       "sha256": "7c2bbb7dd99bae52419a42d2cf8bd189213d0a2e6f9d68284e90ef7165f73d07"
@@ -2372,6 +2422,11 @@
       "sha256": "a95ff84af5d245c2aedfdb621c77de2549b42bbde155fc18d87ee34b4d506bf8"
     },
     {
+      "path": "imagenes/Super Chipflake Ü Quest for the Uncooked Schnitzel.webp",
+      "size": 39126,
+      "sha256": "f6ce6171b8c3db3c306ea77a257aacb771b059baf0e87969cc45bdfeef375392"
+    },
+    {
       "path": "imagenes/Super Meat Boy 3D.webp",
       "size": 51166,
       "sha256": "c032a00abba70130886ab770141aa52376af3be8cf6f04eea7535bcaa4a458b9"
@@ -2385,6 +2440,11 @@
       "path": "imagenes/Super Robot Wars Y.webp",
       "size": 58622,
       "sha256": "383fca751920ee52a2058ed6a11a301364589141a16672eb1641f795db11ff66"
+    },
+    {
+      "path": "imagenes/Super Woden Rally Edge.webp",
+      "size": 106018,
+      "sha256": "47c93d6964cb5ab90ca69cdad156f39638df093017e50b252b4276303f614bd5"
     },
     {
       "path": "imagenes/Super World War.webp",
@@ -2440,6 +2500,11 @@
       "path": "imagenes/Tekken 8 Ultimate Edition.webp",
       "size": 59854,
       "sha256": "489bbc38b983af7c0959b598dedd9d5a151e6c040dcae8853537ccb7047b5601"
+    },
+    {
+      "path": "imagenes/Tennis Elbow 4.webp",
+      "size": 39508,
+      "sha256": "5ac256a7878300689c81f4073d2f193bcdca33a1cde3046e62d9bd8a67758894"
     },
     {
       "path": "imagenes/Terminator 2D No Fate.webp",
@@ -2547,6 +2612,11 @@
       "sha256": "17fe57e7d8f04b1258e57a650d575e0ef5d32c06fe7684ce2db81b156d55dcb4"
     },
     {
+      "path": "imagenes/The Legend of Heroes Trails beyond the Horizon.webp",
+      "size": 58478,
+      "sha256": "f616f666cc6b149ee877f9c4a19fa11279709e4f2dc89004a9358cc54b2b2d70"
+    },
+    {
       "path": "imagenes/The Legend of Zelda Tears of the Kingdom.webp",
       "size": 34750,
       "sha256": "db3cdcc79402d289a7909b429acb41e3dd6ce077d697f80886b36357fc52c7fe"
@@ -2630,6 +2700,11 @@
       "path": "imagenes/Theatre of War Rearmed.webp",
       "size": 97768,
       "sha256": "d09038a29586dae078381828f825ddc7161e84afbde70fedecc9e2fd800418a9"
+    },
+    {
+      "path": "imagenes/Tiny Robots Portal Escape.webp",
+      "size": 47706,
+      "sha256": "0516ea92b9ce65e98ec738b12eb8db63f1ba287b11d8824edfa2f8a28672f217"
     },
     {
       "path": "imagenes/Titanfall 2.webp",
@@ -4995,6 +5070,36 @@
       "path": "capturas/Broken Arrow/6.webp",
       "size": 8890,
       "sha256": "a64c8cf51582639eb54e0ee1c78f3a20350a14fcb4bdba4004e0e3ec399ce2f9"
+    },
+    {
+      "path": "capturas/BrokenLore UNFOLLOW/1.webp",
+      "size": 6598,
+      "sha256": "0bf74f63b1126aa5a26467f8e05aba7a89ca56bf091190e35603d7080dcf6007"
+    },
+    {
+      "path": "capturas/BrokenLore UNFOLLOW/2.webp",
+      "size": 13588,
+      "sha256": "d1211683014e8f59aa8056071e48d2710a2983626e3b37044c921feb4ce0dcaa"
+    },
+    {
+      "path": "capturas/BrokenLore UNFOLLOW/3.webp",
+      "size": 5778,
+      "sha256": "0453149f534b1a623ffe8593daf816c16e789ae2478532ed0176c9ce40a38f62"
+    },
+    {
+      "path": "capturas/BrokenLore UNFOLLOW/4.webp",
+      "size": 7262,
+      "sha256": "f188ecc4aafae12dbf51425af269b78abd6874c299586fc2a776bea8b904f0ed"
+    },
+    {
+      "path": "capturas/BrokenLore UNFOLLOW/5.webp",
+      "size": 13174,
+      "sha256": "d4ddea6555c3e0bffe1471c59ef31b06afd49dc0a92d5a247a0851a1f0425944"
+    },
+    {
+      "path": "capturas/BrokenLore UNFOLLOW/6.webp",
+      "size": 14480,
+      "sha256": "6691cd42ddb4f295ce35f47d05189e177aa24e733dedc806dfed02f3bb9a10f1"
     },
     {
       "path": "capturas/Bulletstorm Full Clip Edition/1.webp",
@@ -7617,6 +7722,31 @@
       "sha256": "bf657d4668e44d76d6372478d7167c1e49873b20cd61baf04a13da0df08392a4"
     },
     {
+      "path": "capturas/Dynasty Warriors Origins/1.webp",
+      "size": 22188,
+      "sha256": "237f62eef0ece8438e547d066e0e2e4f9c7d49f2756512c70d8e8142a4605872"
+    },
+    {
+      "path": "capturas/Dynasty Warriors Origins/2.webp",
+      "size": 32440,
+      "sha256": "9e84e6b183b7b8b9c5e52013b7990bfda537f6936293691c5fe495cd82ff561c"
+    },
+    {
+      "path": "capturas/Dynasty Warriors Origins/3.webp",
+      "size": 46274,
+      "sha256": "b58c5144cda2617eb99ef6d559f0834a68526b0a7026027a949bf3f619027ff0"
+    },
+    {
+      "path": "capturas/Dynasty Warriors Origins/4.webp",
+      "size": 19490,
+      "sha256": "04a26dbd4bc7719ab08ac677bf5acd2de5c4a7f0ac560b4341d226a044a36c85"
+    },
+    {
+      "path": "capturas/Dynasty Warriors Origins/5.webp",
+      "size": 20030,
+      "sha256": "e4547078f47dbcbef2ada4f7159f3e83b9350637f1edce9d458bf5a3adc6bd1f"
+    },
+    {
       "path": "capturas/EA SPORTS FC 26/1.webp",
       "size": 23254,
       "sha256": "ceb906ffc9c0ad3e2788fd2038c01c12cacfa2f27855811133942a1cf0a649c6"
@@ -8067,6 +8197,36 @@
       "sha256": "9ef03e1ddc2420139c362d7bce763180d42af91e76ffc187f25abd89558b2961"
     },
     {
+      "path": "capturas/Escape from Ever After/1.webp",
+      "size": 32484,
+      "sha256": "e84d77b9d00a04ad85b2f38ace24d06f392437c435815a32502ae5fc8fd4ad06"
+    },
+    {
+      "path": "capturas/Escape from Ever After/2.webp",
+      "size": 32452,
+      "sha256": "d0d08b2ad7ec28f4daaae6efac02e7a50e0aa51cca5615e9970d0c25a3e3ef7d"
+    },
+    {
+      "path": "capturas/Escape from Ever After/3.webp",
+      "size": 24326,
+      "sha256": "a4ef2ae59ce3873658cc140e60e3610a5e6d44b0008afa7991f41587c740730c"
+    },
+    {
+      "path": "capturas/Escape from Ever After/4.webp",
+      "size": 23294,
+      "sha256": "abe3f5e4f5fc9d939c8314f023dcbb4a5791f4a87182332902b7ab77c47889e0"
+    },
+    {
+      "path": "capturas/Escape from Ever After/5.webp",
+      "size": 34602,
+      "sha256": "632e6a2e3e439a213a414ff8b65da7f8333257022a8bbe5b90b369b9475de682"
+    },
+    {
+      "path": "capturas/Escape from Ever After/6.webp",
+      "size": 32994,
+      "sha256": "1fb755a0503232420ea7cef4f0b15cc009814c88c4d817a77e31d08ec43bc158"
+    },
+    {
       "path": "capturas/Escape Simulator/1.webp",
       "size": 18290,
       "sha256": "96abee0e4ba56707543c3e30c31a9287700db034b27b1b686b516312f5f49084"
@@ -8480,6 +8640,36 @@
       "path": "capturas/FIFA EA SPORTS FC 27/6.webp",
       "size": 19700,
       "sha256": "8195392da932c0ddff86806d7edbd49de9c3df5954053a4de4f1d3a24131a1a0"
+    },
+    {
+      "path": "capturas/Fighting Force Collection/1.webp",
+      "size": 22352,
+      "sha256": "51727ec76744156cbc1bcfddebb5062a7da5cf6b97346d97929dd08f1a302b60"
+    },
+    {
+      "path": "capturas/Fighting Force Collection/2.webp",
+      "size": 13958,
+      "sha256": "71a2f9ed8e321ef0f65cc0ef624021b1413a3077198424cbffa9f157e454632e"
+    },
+    {
+      "path": "capturas/Fighting Force Collection/3.webp",
+      "size": 16308,
+      "sha256": "29382f7776e4aa07c9d56456100cb57b2c80cb99feb9c6b4956dc4c87c6e7dae"
+    },
+    {
+      "path": "capturas/Fighting Force Collection/4.webp",
+      "size": 5268,
+      "sha256": "65b956270cbbad668884aa6e02cba52d57146f91a50a8f772ba3584cffe66232"
+    },
+    {
+      "path": "capturas/Fighting Force Collection/5.webp",
+      "size": 7078,
+      "sha256": "4808def365bd2a46212f615f143137f9afbfda51b777d4ffa321f1f2ceb806b0"
+    },
+    {
+      "path": "capturas/Fighting Force Collection/6.webp",
+      "size": 5800,
+      "sha256": "3b2a7e4371aabf62c314bc462e2af1faf1619a8d6660d6d70b9b06240079f5a4"
     },
     {
       "path": "capturas/Final Fantasy Resonance/1.webp",
@@ -9085,6 +9275,36 @@
       "path": "capturas/Full Metal Schoolgirl/6.webp",
       "size": 29782,
       "sha256": "0ea40a40d4832e9423a752b90bdc3c7184503e3c195c4a0cf5a5bf5b1667b0b8"
+    },
+    {
+      "path": "capturas/Gah!/1.webp",
+      "size": 20640,
+      "sha256": "49ae8397e3ea90cc9b46d87fdd2da2ea2fa61446df161b4f2c4ff8b5c9d072da"
+    },
+    {
+      "path": "capturas/Gah!/2.webp",
+      "size": 28356,
+      "sha256": "46fb508e560a07d398b63ce4983c51e6ff89ffd63802b0d76ecd0761288156b9"
+    },
+    {
+      "path": "capturas/Gah!/3.webp",
+      "size": 21018,
+      "sha256": "8a884b1f37d03e757a97344367eb0a4c30d57031efa31d6afcd23a2bb72fe86d"
+    },
+    {
+      "path": "capturas/Gah!/4.webp",
+      "size": 18746,
+      "sha256": "6ec0c8cd3ab7c393d45955f1e01612f7168841e4db2e0ed2dce7197d3313f25f"
+    },
+    {
+      "path": "capturas/Gah!/5.webp",
+      "size": 31290,
+      "sha256": "2dcaf9c1e6360590717946209408a894ccb9162884f4a3d29473d14febf5ab4d"
+    },
+    {
+      "path": "capturas/Gah!/6.webp",
+      "size": 23406,
+      "sha256": "79724acffd21b09ac014a7d3074f5b28c90e1b2e845c4589f48f50cb22248bf1"
     },
     {
       "path": "capturas/Gears of War 4/1.webp",
@@ -10367,6 +10587,36 @@
       "sha256": "a7d01a99210a8dbb2b863e4cf3532d323b52025e6de570dd316366c9827f0c6d"
     },
     {
+      "path": "capturas/Highway Drifter Hajwala Simulator/1.webp",
+      "size": 20386,
+      "sha256": "bccbc4865fc55a6dce944d05af4417a64adec348b8bb209a4d0802f83eaf95cb"
+    },
+    {
+      "path": "capturas/Highway Drifter Hajwala Simulator/2.webp",
+      "size": 34190,
+      "sha256": "c7d1a9cdaa3b3e599eefc6998987f2cb69ffbf6c68f6892252455377c07ad74f"
+    },
+    {
+      "path": "capturas/Highway Drifter Hajwala Simulator/3.webp",
+      "size": 22464,
+      "sha256": "c684e916c855971d94cfb341ce239b3a2f96c1fefbed9c114b8429758ea30f55"
+    },
+    {
+      "path": "capturas/Highway Drifter Hajwala Simulator/4.webp",
+      "size": 27358,
+      "sha256": "78c4b684470c0164c5634d9fa0f4dab830d9523b2bc8b70e6d16c495205b0a33"
+    },
+    {
+      "path": "capturas/Highway Drifter Hajwala Simulator/5.webp",
+      "size": 14116,
+      "sha256": "70cf8c1ca84887be318fe35fff2f0328d4f9ed98c413f52e5d0a946f4df21df5"
+    },
+    {
+      "path": "capturas/Highway Drifter Hajwala Simulator/6.webp",
+      "size": 17232,
+      "sha256": "743177989e4e23a4625213a49c288e041dcb759ca9a1360d60183fb7ceee0af7"
+    },
+    {
       "path": "capturas/Highway Police Simulator S.W.A.T. Edition/1.webp",
       "size": 10648,
       "sha256": "5ce94737ad92bb6c970ebd4ae66271f61ad7cae4fea15cbd69c7b3a6ebfa6354"
@@ -11085,6 +11335,36 @@
       "path": "capturas/John Carpenter’s Toxic Commando/6.webp",
       "size": 46320,
       "sha256": "d513b77fd2059fd58e30f1fa97839cc83d9c5f60232113373cfe9858e81d7a75"
+    },
+    {
+      "path": "capturas/Journey Through the Undead/1.webp",
+      "size": 30240,
+      "sha256": "d7aed447063495dcab2ad8e7d89ae91f84d5a6ce37a1618d07ef3dccf28868ac"
+    },
+    {
+      "path": "capturas/Journey Through the Undead/2.webp",
+      "size": 24830,
+      "sha256": "ffdf4f63d4c620ba86fde7f8a8b76b7487f90080677c4e15a4a8206f233ddcaa"
+    },
+    {
+      "path": "capturas/Journey Through the Undead/3.webp",
+      "size": 4176,
+      "sha256": "4a39bcf614a9cd32c5af54bf7b1309ddd3ca01b3ba8ec08e08dc15e8c5f8df56"
+    },
+    {
+      "path": "capturas/Journey Through the Undead/4.webp",
+      "size": 26850,
+      "sha256": "192d862df252707658c1133af77d1e01d54b6f8019ddadfa924704bfdb74d7fd"
+    },
+    {
+      "path": "capturas/Journey Through the Undead/5.webp",
+      "size": 46854,
+      "sha256": "4d80038d0106a88a1c6392848498940b05754ea5a7cb4b6b7c9a4d5c16cbf4a5"
+    },
+    {
+      "path": "capturas/Journey Through the Undead/6.webp",
+      "size": 17832,
+      "sha256": "28fa51d73ef333d48d1cac9ecb598db41939259901569779a48856d68d03cebb"
     },
     {
       "path": "capturas/Jurassic World Evolution 3 Premium Edition/1.webp",
@@ -13547,6 +13827,36 @@
       "sha256": "06f6608ddd591ed5b70fe339106040ee15acd0326a7e5db03ced8e8dcf06f4d6"
     },
     {
+      "path": "capturas/One Piece Pirate Warriors 4/1.webp",
+      "size": 41168,
+      "sha256": "58b7cdc58225c580d4ea7a09be5bf2c40b10aeccec9210d5929a93c7290f3916"
+    },
+    {
+      "path": "capturas/One Piece Pirate Warriors 4/2.webp",
+      "size": 26898,
+      "sha256": "e2c4bd913fa97fa12e8f3b5161616018721b0725bc63e2f949043bf876a3582f"
+    },
+    {
+      "path": "capturas/One Piece Pirate Warriors 4/3.webp",
+      "size": 41840,
+      "sha256": "be81758de22567def6d3629537a606c683c08fcd5c1a252a563ce25199b6d5b3"
+    },
+    {
+      "path": "capturas/One Piece Pirate Warriors 4/4.webp",
+      "size": 34858,
+      "sha256": "7f55b87c0a0031433f361fc81d45b54e03b46c7aaf341e784e977b81c96c92b2"
+    },
+    {
+      "path": "capturas/One Piece Pirate Warriors 4/5.webp",
+      "size": 13402,
+      "sha256": "5adc4e256dbf6b50c9c6309bb194b562d259bc5ec7021138a59e2b65df88c315"
+    },
+    {
+      "path": "capturas/One Piece Pirate Warriors 4/6.webp",
+      "size": 17674,
+      "sha256": "f7a053035c5facc568b416039b99352e1cc2e1b2caafd5f4cd740fc55bac85d9"
+    },
+    {
       "path": "capturas/Onechanbara Z2 Chaos/1.webp",
       "size": 40148,
       "sha256": "c7f7f60aa8eee95d58d2ba8ac51301f4166495c8e08cfd14145398e51f4da291"
@@ -13905,6 +14215,36 @@
       "path": "capturas/Pariah/6.webp",
       "size": 26904,
       "sha256": "d781ca8383052b20e13ff6459ff27346c986fd1d769b516b2b75a603d02753ec"
+    },
+    {
+      "path": "capturas/PBA Pro Bowling 2027/1.webp",
+      "size": 29926,
+      "sha256": "d954549581e28b1173615d50852d9f3b04d8ed66e8a546984d6b6a47b102237a"
+    },
+    {
+      "path": "capturas/PBA Pro Bowling 2027/2.webp",
+      "size": 17632,
+      "sha256": "bd9845b19505eed74cc2bce7541bb1dc0799178b09fbcaf157ca4b7af1025914"
+    },
+    {
+      "path": "capturas/PBA Pro Bowling 2027/3.webp",
+      "size": 29294,
+      "sha256": "9d7f6b7e5d90e50c9fdee09ca5e9f2443e094f187a1090f191a0fb6ba3b05092"
+    },
+    {
+      "path": "capturas/PBA Pro Bowling 2027/4.webp",
+      "size": 12012,
+      "sha256": "96d9ab5006dc6403e7a7e69da5edf598c74cffcb738e9383d707a8281df1dbe9"
+    },
+    {
+      "path": "capturas/PBA Pro Bowling 2027/5.webp",
+      "size": 16846,
+      "sha256": "df84b9d943c1555de421d37450f9f9acd313db4bfa262ec6bcd25c4b36a7f3c9"
+    },
+    {
+      "path": "capturas/PBA Pro Bowling 2027/6.webp",
+      "size": 8586,
+      "sha256": "41894b217094328728ce9fe60dc250c743a1cb760daf7d1c85dbcb12a6ede9bc"
     },
     {
       "path": "capturas/Persona 4 Arena Ultimax/1.webp",
@@ -16457,6 +16797,36 @@
       "sha256": "df695dea62eb352907404f8c6f0fa11660009e149a08f112fb9e300aa0857689"
     },
     {
+      "path": "capturas/Solargene/1.webp",
+      "size": 34832,
+      "sha256": "bd653e0f7c4295b68208d3f275fefd884fcf201285df652c853e00130d61a3d6"
+    },
+    {
+      "path": "capturas/Solargene/2.webp",
+      "size": 48558,
+      "sha256": "11c1322478574e0003d53775f30b4b5611994f82b5f288c674c958a29097bbae"
+    },
+    {
+      "path": "capturas/Solargene/3.webp",
+      "size": 43542,
+      "sha256": "acfd48ce54a307a24e3cd63973124d2b84c4f4f96a2ce1f5dc97fd0002feb705"
+    },
+    {
+      "path": "capturas/Solargene/4.webp",
+      "size": 29356,
+      "sha256": "3c8903a3eb0c7c13bce4aa6ae4dd463b3befcd56c122526362d67e89b75d5819"
+    },
+    {
+      "path": "capturas/Solargene/5.webp",
+      "size": 44088,
+      "sha256": "95f34447296cbb5c4ab10a3b228645f6eec142213516c6c465ba0417531b4f4b"
+    },
+    {
+      "path": "capturas/Solargene/6.webp",
+      "size": 45576,
+      "sha256": "587b533d408cf556af8e82bb7b6fd2a2861d65e246cfc3e8a1faad342de85af0"
+    },
+    {
       "path": "capturas/Solo Leveling Arise Overdrive/1.webp",
       "size": 24786,
       "sha256": "34c3b155320c434447b0d167cb8d7af7cb26beadfff2fea84d94d4c6a11363e9"
@@ -17172,6 +17542,36 @@
       "sha256": "0856b5807cef57a6d16bc094a358316e36c6dabfa1f360fb8f48743a6a373cb6"
     },
     {
+      "path": "capturas/Super Chipflake Ü Quest for the Uncooked Schnitzel/1.webp",
+      "size": 25614,
+      "sha256": "8f9d68e307821c307d363b8046ef5387d1fd5307b33b4a8cad75c86ee4adcf22"
+    },
+    {
+      "path": "capturas/Super Chipflake Ü Quest for the Uncooked Schnitzel/2.webp",
+      "size": 11830,
+      "sha256": "c6a841b74c42fbf7a825b09aa206e13d6d8604bd6598b9e11069b24aec1932ba"
+    },
+    {
+      "path": "capturas/Super Chipflake Ü Quest for the Uncooked Schnitzel/3.webp",
+      "size": 17204,
+      "sha256": "4bfb26d0e8f60219682c053a54221caa65d5215eab6f156d3b8c45cb35b5eb47"
+    },
+    {
+      "path": "capturas/Super Chipflake Ü Quest for the Uncooked Schnitzel/4.webp",
+      "size": 19662,
+      "sha256": "bbafdde5b65cad04fb1c628251f49f62939ef55de5b3e33b90838644541c4e41"
+    },
+    {
+      "path": "capturas/Super Chipflake Ü Quest for the Uncooked Schnitzel/5.webp",
+      "size": 16386,
+      "sha256": "a34cbdf5a05fcb8e75b7c353469fcc74c65e5d6e4027ae975469173a0b20fd84"
+    },
+    {
+      "path": "capturas/Super Chipflake Ü Quest for the Uncooked Schnitzel/6.webp",
+      "size": 17226,
+      "sha256": "7453fed82fa0de5f3c62a2bfe2511dd94068465717b69516b8c9dd9f06ec5f4a"
+    },
+    {
       "path": "capturas/Super Meat Boy 3D/1.webp",
       "size": 26302,
       "sha256": "b55485fe198c107eb6f67a8e923fe4918de95ee8d8fb9283847571195889e38e"
@@ -17260,6 +17660,36 @@
       "path": "capturas/Super Robot Wars Y/6.webp",
       "size": 24604,
       "sha256": "38741e241cd03b00789ca957eae4a9863990f978e2526ef08240f4227380cbcd"
+    },
+    {
+      "path": "capturas/Super Woden Rally Edge/1.webp",
+      "size": 23766,
+      "sha256": "f012cfe44aa8867bf42cadec8fdfd5b3073e4bd205efb9a6ea129dc5603dbec2"
+    },
+    {
+      "path": "capturas/Super Woden Rally Edge/2.webp",
+      "size": 18880,
+      "sha256": "e453a1a7a25256009f5e4e39f1cd5293b17f9bec857ea907b3be224f7ef02ad3"
+    },
+    {
+      "path": "capturas/Super Woden Rally Edge/3.webp",
+      "size": 27670,
+      "sha256": "2dd91a88b4d80ea69cdcb26723ec0479eaa85beabc162766bdb69fc65ea89c13"
+    },
+    {
+      "path": "capturas/Super Woden Rally Edge/4.webp",
+      "size": 23668,
+      "sha256": "9ce6f52e2f703c958719ad64669dbd9b7c90c57622e1c59389b511aedc507241"
+    },
+    {
+      "path": "capturas/Super Woden Rally Edge/5.webp",
+      "size": 8806,
+      "sha256": "df899e1fb390a5c9d075ac73cf62833708979b1529da0d35c08a74f02d7cc61f"
+    },
+    {
+      "path": "capturas/Super Woden Rally Edge/6.webp",
+      "size": 26334,
+      "sha256": "48f5a379ee6a7aa1705f2a2d16be730efb61fc86d2dc4aa7ff3a6e1245c3189f"
     },
     {
       "path": "capturas/Super World War/1.webp",
@@ -17590,6 +18020,36 @@
       "path": "capturas/Tekken 8 Ultimate Edition/6.webp",
       "size": 28528,
       "sha256": "1163b1095e94fd0926160d232559f25c8f3c751a0caf0a5a505cd3d5a6f82059"
+    },
+    {
+      "path": "capturas/Tennis Elbow 4/1.webp",
+      "size": 30046,
+      "sha256": "cd27ad0dd5dbd6a09fdac57d5f13560e23b0baa35cc550e754aa5bc2d7ba8c4e"
+    },
+    {
+      "path": "capturas/Tennis Elbow 4/2.webp",
+      "size": 27398,
+      "sha256": "d38cc7f4ab0eacfcaa2a861b71d5aab1ece4e4b9695d3c0334bc918fbf538f0a"
+    },
+    {
+      "path": "capturas/Tennis Elbow 4/3.webp",
+      "size": 24604,
+      "sha256": "f34260a7dcc8ae51b041e0031ed80f0a47ed8b6847d9da6befa626f2ff21e781"
+    },
+    {
+      "path": "capturas/Tennis Elbow 4/4.webp",
+      "size": 27970,
+      "sha256": "65e7a7573f19b3865401ef8a6b5879c401b06a60019395f17739533e867c1247"
+    },
+    {
+      "path": "capturas/Tennis Elbow 4/5.webp",
+      "size": 17568,
+      "sha256": "b7494b851b5144bdc8755af12179d0a7c5eb683ac185e98b48c54e0056f5ca7d"
+    },
+    {
+      "path": "capturas/Tennis Elbow 4/6.webp",
+      "size": 19152,
+      "sha256": "62b22275285f7a2c817b2ef1772eb357130ad9d1b447983d643fa58795014463"
     },
     {
       "path": "capturas/Terminator 2D No Fate/1.webp",
@@ -18242,6 +18702,36 @@
       "sha256": "9f6f504704b2eb9c2345d39ba14a6806e1a717b17dd7c6f1ebb5b14aa4641f80"
     },
     {
+      "path": "capturas/The Legend of Heroes Trails beyond the Horizon/1.webp",
+      "size": 17594,
+      "sha256": "6c8ae86d2dd5ec0ce17aae1c11a2b47ed166c64bdff5bb63ee3c2fc47a62cfe7"
+    },
+    {
+      "path": "capturas/The Legend of Heroes Trails beyond the Horizon/2.webp",
+      "size": 55332,
+      "sha256": "70f7926f9712ff47c4f9807fb88fe584fffe30dcbb709577d9d216f81295c7f6"
+    },
+    {
+      "path": "capturas/The Legend of Heroes Trails beyond the Horizon/3.webp",
+      "size": 32634,
+      "sha256": "5ecdcca07f6612181207e14b68524dd64a8a6f2e74eacdf1e15f08e9a73cfe3f"
+    },
+    {
+      "path": "capturas/The Legend of Heroes Trails beyond the Horizon/4.webp",
+      "size": 32294,
+      "sha256": "41453575b9e7f9026f00b277f67bf092be9d2d3398004010c643e15ced4edd67"
+    },
+    {
+      "path": "capturas/The Legend of Heroes Trails beyond the Horizon/5.webp",
+      "size": 59216,
+      "sha256": "a6143622672f598cb84b9579cbcb7e62cb4863c7f9dc4c248843e456f1704647"
+    },
+    {
+      "path": "capturas/The Legend of Heroes Trails beyond the Horizon/6.webp",
+      "size": 38438,
+      "sha256": "4140b7acefa809b023bbf86539b9d950f7333e47a262e9871ebc271c48bb7e3e"
+    },
+    {
       "path": "capturas/The Legend of Zelda Tears of the Kingdom/1.webp",
       "size": 28378,
       "sha256": "80a63b2953dfe4cb3ec5bf5448d0b2ec247310d12f3ada732009ed0de1aee022"
@@ -18730,6 +19220,36 @@
       "path": "capturas/Theatre of War Rearmed/5.webp",
       "size": 42744,
       "sha256": "80066c057357e18281f889a25b63bcc618ca2c437666d2cbee4b34d5ca057eaa"
+    },
+    {
+      "path": "capturas/Tiny Robots Portal Escape/1.webp",
+      "size": 26632,
+      "sha256": "cef1cb0b8ed0cc22dbc903842b31a7df126077a2cde7b944ffd7a316f4d63a2f"
+    },
+    {
+      "path": "capturas/Tiny Robots Portal Escape/2.webp",
+      "size": 21614,
+      "sha256": "e0736f20e21e8758aa8b987a41ee2ce57c4c2aafc571c417babf9307566da53f"
+    },
+    {
+      "path": "capturas/Tiny Robots Portal Escape/3.webp",
+      "size": 23346,
+      "sha256": "d27979a0085f10273d69405ea92bb442eb34782674b7aadcc302efbdf2d6f84c"
+    },
+    {
+      "path": "capturas/Tiny Robots Portal Escape/4.webp",
+      "size": 25986,
+      "sha256": "c0118f7ec8ac92d1272d970135fe6e39d9f92329550688471bce12650bea69b3"
+    },
+    {
+      "path": "capturas/Tiny Robots Portal Escape/5.webp",
+      "size": 32274,
+      "sha256": "50d5e9d1573939bc4c56008df217be29fa1b34ce539fc329166b2b9268417a69"
+    },
+    {
+      "path": "capturas/Tiny Robots Portal Escape/6.webp",
+      "size": 22792,
+      "sha256": "514443cf3b22857d7b0784348c516ba9d4cf8cf5ab3509963ef9305c2dab6c99"
     },
     {
       "path": "capturas/Titanfall 2/1.webp",
@@ -20962,6 +21482,11 @@
       "sha256": "90fdc9622354691b4992dc63f7689a240452ee567a582a1d244929a17d441bf0"
     },
     {
+      "path": "sinopsis/BrokenLore UNFOLLOW.txt",
+      "size": 1166,
+      "sha256": "3174a06c98a22b4a1f09a3571715b415dea87e9ada9313e34198fb6259649676"
+    },
+    {
       "path": "sinopsis/Bulletstorm Full Clip Edition.txt",
       "size": 913,
       "sha256": "36a98275f1b8e7bd24aca0a6f69aaba7db19c6387835bb72a2d8a0879016d21c"
@@ -21397,6 +21922,11 @@
       "sha256": "401c0c26f2f4e2c0993c21762b7bea8cb8b97cdfd6175b0fabd4ee62cb16ab4f"
     },
     {
+      "path": "sinopsis/Dynasty Warriors Origins.txt",
+      "size": 1403,
+      "sha256": "4f34718d8a88eea56e2240588466b2fb871027709d51f455c2906613b7107cb0"
+    },
+    {
       "path": "sinopsis/EA SPORTS FC 26.txt",
       "size": 337,
       "sha256": "fa2e66813fd95a80aea338716797c90b32bb24b301233e410ed0b88ca57af24f"
@@ -21472,6 +22002,11 @@
       "sha256": "7b60bbb9d4bae85b9fdf9783b8430eac04727065ffc5b30728810a263766f418"
     },
     {
+      "path": "sinopsis/Escape from Ever After.txt",
+      "size": 2559,
+      "sha256": "b67276c94e16a618debd507831eb3436300f3dd867d725b63b6b19a75b3307dc"
+    },
+    {
       "path": "sinopsis/Escape Simulator.txt",
       "size": 1215,
       "sha256": "ba41c1f6373b1ea927e10142efa5a59b200855a2e5e23a1934ff3fe5c007eb56"
@@ -21535,6 +22070,11 @@
       "path": "sinopsis/FIFA EA SPORTS FC 27.txt",
       "size": 769,
       "sha256": "e7ca0d1f9cce76c81e6373ffa4aca4d16ea7f14b9246e9b105a5d163e42d812a"
+    },
+    {
+      "path": "sinopsis/Fighting Force Collection.txt",
+      "size": 1372,
+      "sha256": "2c54d1c138223e43ddcbc24a30296e331935e457147f397e62c9e29eb01e5c55"
     },
     {
       "path": "sinopsis/Final Fantasy Resonance.txt",
@@ -21635,6 +22175,11 @@
       "path": "sinopsis/Full Metal Schoolgirl.txt",
       "size": 365,
       "sha256": "43d40cf6c6e9b18fd0f30835dc08cf8ad3b1b12bd75b36c6c65ceeec464c6b92"
+    },
+    {
+      "path": "sinopsis/Gah!.txt",
+      "size": 653,
+      "sha256": "2846ae33864b909fc5c125436afe1bc277cfd73a1074e974e2abdce276105fae"
     },
     {
       "path": "sinopsis/Gears of War 4.txt",
@@ -21847,6 +22392,11 @@
       "sha256": "c984194595b0199efc3e3c5dbb6ac50ae0eb04b4c44495d7cc9430f2d18f7be5"
     },
     {
+      "path": "sinopsis/Highway Drifter Hajwala Simulator.txt",
+      "size": 650,
+      "sha256": "b49885057b2636db568097ccb7eb7f6db34de6c26fb3fd2f501d5bafd911fc81"
+    },
+    {
       "path": "sinopsis/Highway Police Simulator S.W.A.T. Edition.txt",
       "size": 1088,
       "sha256": "57f7a1573f7d53baab18ae4927dca38c818efa0e38b44f3cf9025c67d9568b39"
@@ -21965,6 +22515,11 @@
       "path": "sinopsis/John Carpenter’s Toxic Commando.txt",
       "size": 1260,
       "sha256": "336bfb81d104871f40e4db0569802abb392e8fba2708c2e4f3816bef373e9fe8"
+    },
+    {
+      "path": "sinopsis/Journey Through the Undead.txt",
+      "size": 1461,
+      "sha256": "690fa1d22ec8c9562898250c011caf7fd881ee9e61ee1a75d7d024809471bbf2"
     },
     {
       "path": "sinopsis/Jurassic World Evolution 3 Premium Edition.txt",
@@ -22382,6 +22937,11 @@
       "sha256": "2618fc1bf4962587c71c87bd376d76e31fd44cd29e17d42f134485b91f126fe1"
     },
     {
+      "path": "sinopsis/One Piece Pirate Warriors 4.txt",
+      "size": 1470,
+      "sha256": "0ed705d6d313ef5b2f01d5e2de892d375bf725c7304fe70755d789b149d809a8"
+    },
+    {
       "path": "sinopsis/Onechanbara Z2 Chaos.txt",
       "size": 508,
       "sha256": "0192bb901aae4e88edc8a8ed7cabed244a3b6a642daf2b6f59e30a3fe04f8fe7"
@@ -22440,6 +23000,11 @@
       "path": "sinopsis/Pariah.txt",
       "size": 491,
       "sha256": "4609c4a5a16d8bc9ee4da6eb3c30d4ca3eb5bf460a156fd623c4d8bc24e57ec2"
+    },
+    {
+      "path": "sinopsis/PBA Pro Bowling 2027.txt",
+      "size": 596,
+      "sha256": "bb1bab03232ef54d6e36d4c8d225aa60eae0afba3ed89d1f895227e1911aa43e"
     },
     {
       "path": "sinopsis/Persona 4 Arena Ultimax.txt",
@@ -22867,6 +23432,11 @@
       "sha256": "b3acf39562b4fbcf0057a4615040e932d3e6ba6e74f4ed97fd3447f06d304231"
     },
     {
+      "path": "sinopsis/Solargene.txt",
+      "size": 3403,
+      "sha256": "279786c45d88901016d3759218cdced63100583c620574ea0e74ee948a8e9b03"
+    },
+    {
       "path": "sinopsis/Solo Leveling Arise Overdrive.txt",
       "size": 485,
       "sha256": "82c6ab73a1a7efbb5fd43b8daf110bc86518c7653e84da6856e55ab443f82897"
@@ -22987,6 +23557,11 @@
       "sha256": "27a763a349f5c2f1863679a7b854123b201d1aa518419590d6be1f61c3cf72a0"
     },
     {
+      "path": "sinopsis/Super Chipflake Ü Quest for the Uncooked Schnitzel.txt",
+      "size": 487,
+      "sha256": "13e24c59936addbdedd37da55af110a1d5b0bad43da83310ac0a1ad7315bee46"
+    },
+    {
       "path": "sinopsis/Super Meat Boy 3D.txt",
       "size": 1538,
       "sha256": "2600fa19f368a5d72c55b810fa5fbe093e6c548a958ce55fb6892c3910d2f5e5"
@@ -23000,6 +23575,11 @@
       "path": "sinopsis/Super Robot Wars Y.txt",
       "size": 821,
       "sha256": "cf8ac104145367d127b599147be54cf3b6ca18b2e1602cdb7a156647903e1369"
+    },
+    {
+      "path": "sinopsis/Super Woden Rally Edge.txt",
+      "size": 935,
+      "sha256": "11ec87b1268e03267323fa175e545623605b54854f82bf4a38c61962037f9ef5"
     },
     {
       "path": "sinopsis/Super World War.txt",
@@ -23055,6 +23635,11 @@
       "path": "sinopsis/Tekken 8 Ultimate Edition.txt",
       "size": 665,
       "sha256": "1373c4fcd8ae62590b5d2dcb114c493ac255c49582a84e7cc1641c2cf8aa4b20"
+    },
+    {
+      "path": "sinopsis/Tennis Elbow 4.txt",
+      "size": 555,
+      "sha256": "2804c5d98cd120a1a3bab52c044157dfb6718d0c3e2ee05d9fe950783ca78a30"
     },
     {
       "path": "sinopsis/Terminator 2D No Fate.txt",
@@ -23162,6 +23747,11 @@
       "sha256": "f5b54182a96870b64ffffac55e171dd9374ace709a00b6e873c5864ff68da781"
     },
     {
+      "path": "sinopsis/The Legend of Heroes Trails beyond the Horizon.txt",
+      "size": 533,
+      "sha256": "b40728bcf302f1b7b8dd7323d644e71333a1bff37927aec9edb847f2983adb14"
+    },
+    {
       "path": "sinopsis/The Legend of Zelda Tears of the Kingdom.txt",
       "size": 502,
       "sha256": "b6a04f2c5af7b28e402ef5cfec4fb491c8413fc4d6f80ff098695b4f8350d9b9"
@@ -23245,6 +23835,11 @@
       "path": "sinopsis/Theatre of War Rearmed.txt",
       "size": 1265,
       "sha256": "39978c97725c5c62710d0b0f898c2642c2d65b42fea96da51f95980885c61d59"
+    },
+    {
+      "path": "sinopsis/Tiny Robots Portal Escape.txt",
+      "size": 1663,
+      "sha256": "44fedbe2fb032b832a7150b00f11262ca5c3c567334a2563ce1fb666a560d425"
     },
     {
       "path": "sinopsis/Titanfall 2.txt",
@@ -23907,6 +24502,11 @@
       "sha256": "33c43b49c68d5728bb9b351550cd81f4c5dabfbe2c53e11529c72584bb8652df"
     },
     {
+      "path": "datos/BrokenLore UNFOLLOW.txt",
+      "size": 186,
+      "sha256": "06792a894a46490183a0e8f271aff9bdfedde5fc36e0d0aff57297342d84e4fa"
+    },
+    {
       "path": "datos/Bulletstorm Full Clip Edition.txt",
       "size": 206,
       "sha256": "50212152984fb3d03f6860c315acb44bb1cbb3d52049c2d9ef80f8998d7e217b"
@@ -24342,6 +24942,11 @@
       "sha256": "f2b37045bfff742e40cc91389d16046657c13ae6ea6827b80cc48d2159189a72"
     },
     {
+      "path": "datos/Dynasty Warriors Origins.txt",
+      "size": 189,
+      "sha256": "3a1b97b6cc290fa6fc9cffa9c9bd0252285021e68e40854e7ce9cf5ae369fd81"
+    },
+    {
       "path": "datos/EA SPORTS FC 26.txt",
       "size": 217,
       "sha256": "63b291ea66bab29dccac6e9368b0ed6c5f96535478d4da7fbed338bdcb3bd055"
@@ -24417,6 +25022,11 @@
       "sha256": "3b08bbd44b21c722be669bc37c4fc2b13088112ea6ba25015649db9d2e8a88b5"
     },
     {
+      "path": "datos/Escape from Ever After.txt",
+      "size": 215,
+      "sha256": "8244be7d3679fcd15e8457bed011252e484ba426e0a3870cda6f8ac41d98d242"
+    },
+    {
       "path": "datos/Escape Simulator.txt",
       "size": 242,
       "sha256": "a042e660d029894d002de8a5a9b1073f772ccb2a92648187d586572e1d555e77"
@@ -24480,6 +25090,11 @@
       "path": "datos/FIFA EA SPORTS FC 27.txt",
       "size": 189,
       "sha256": "3aed9d081c4e3d0ec9c0434082520102bd68f778c5d4fc96e515c50d16b5a9c4"
+    },
+    {
+      "path": "datos/Fighting Force Collection.txt",
+      "size": 199,
+      "sha256": "a9a31915e5dd56edbbb33ea73aa7478ab18e15df767e4d562272102c68853d83"
     },
     {
       "path": "datos/Final Fantasy Resonance.txt",
@@ -24580,6 +25195,11 @@
       "path": "datos/Full Metal Schoolgirl.txt",
       "size": 187,
       "sha256": "91ab2541f55f84b32e622ecfb46c7b2c7932c5134dd8d071732f530d0883bd0e"
+    },
+    {
+      "path": "datos/Gah!.txt",
+      "size": 204,
+      "sha256": "282a71b3fd510583450010ae74155c8e3254e692528b69877fd971a4dcdceee2"
     },
     {
       "path": "datos/Gears of War 4.txt",
@@ -24792,6 +25412,11 @@
       "sha256": "60b1b17286adff6eaa8944f9a8573ae0666a1b876ba9145949a1c39cb2bd317f"
     },
     {
+      "path": "datos/Highway Drifter Hajwala Simulator.txt",
+      "size": 259,
+      "sha256": "29bb1dc04d2b5008453ed83a8419bdd7097633623dffb897955a5561909d8a24"
+    },
+    {
       "path": "datos/Highway Police Simulator S.W.A.T. Edition.txt",
       "size": 285,
       "sha256": "0b5b5d2ff3e13cd651f7ad703accf505718661491460835ba8efc72ed032b81e"
@@ -24910,6 +25535,11 @@
       "path": "datos/John Carpenter’s Toxic Commando.txt",
       "size": 223,
       "sha256": "b87d11dc38f6ad909b6eba9c181781fa08f10dd7d12068fc65946b52491383cc"
+    },
+    {
+      "path": "datos/Journey Through the Undead.txt",
+      "size": 184,
+      "sha256": "0a59aeb125216b498c46769fd97b6a0d2c45d946d6d44a4b6a0008188ea91349"
     },
     {
       "path": "datos/Jurassic World Evolution 3 Premium Edition.txt",
@@ -25327,6 +25957,11 @@
       "sha256": "8055b4fd71c6cd88b35b0f31ce055521c1efd8d68d59acb2abeb21260013965d"
     },
     {
+      "path": "datos/One Piece Pirate Warriors 4.txt",
+      "size": 217,
+      "sha256": "3cf008b050e844a6520f696c05427d69639d81d34e917aec6711eb66acd8585a"
+    },
+    {
       "path": "datos/Onechanbara Z2 Chaos.txt",
       "size": 199,
       "sha256": "8846216fe40a42f2ebe1ca12eed0275a0c0f363469c31d4c9be515b81f81d4d6"
@@ -25385,6 +26020,11 @@
       "path": "datos/Pariah.txt",
       "size": 216,
       "sha256": "bcee6b0cce174309d254a4aa6868ab8f1555147d063ce202e8db86385b42e7af"
+    },
+    {
+      "path": "datos/PBA Pro Bowling 2027.txt",
+      "size": 187,
+      "sha256": "1667c095504065a51d9d29d7ec8056ca25786e5deed37c8aa25ce17d77016a3c"
     },
     {
       "path": "datos/Persona 4 Arena Ultimax.txt",
@@ -25812,6 +26452,11 @@
       "sha256": "d35e5e5e91bf2f8edc579e76403ce4658844b838c8a4437a9654e839d135ce3a"
     },
     {
+      "path": "datos/Solargene.txt",
+      "size": 175,
+      "sha256": "2923c1dc4851a6d8671a2e7f8acaff16e6e92485d1f9e06aecbf37650d56a365"
+    },
+    {
       "path": "datos/Solo Leveling Arise Overdrive.txt",
       "size": 183,
       "sha256": "b0f7aeaa0c2687f916f7a5be2f066e75b284c8b43eb571a48da587469eb83edc"
@@ -25932,6 +26577,11 @@
       "sha256": "6fa70729c43b883aa7ecf9a0cfd40e0bdbc7c2614f9bcc3b1ec747db7917b1b8"
     },
     {
+      "path": "datos/Super Chipflake Ü Quest for the Uncooked Schnitzel.txt",
+      "size": 190,
+      "sha256": "7cede0b8302874887b35033c4d03c574d30d2db29168b68439ae26511b0b05b9"
+    },
+    {
       "path": "datos/Super Meat Boy 3D.txt",
       "size": 215,
       "sha256": "5e04aeb6eb1c0bfdc44ddcb1a120499eabd2354557b12f242cb041ed4aefd51f"
@@ -25945,6 +26595,11 @@
       "path": "datos/Super Robot Wars Y.txt",
       "size": 240,
       "sha256": "df8e7b6f1174effb78e2bcef3baf16407baeae5fd2be48d16188e5dd3e707f06"
+    },
+    {
+      "path": "datos/Super Woden Rally Edge.txt",
+      "size": 211,
+      "sha256": "711e3a0b5f5601f4f3415f50bb0efadec6a3aaac3cb86053f874e4c67a57f3b7"
     },
     {
       "path": "datos/Super World War.txt",
@@ -26000,6 +26655,11 @@
       "path": "datos/Tekken 8 Ultimate Edition.txt",
       "size": 187,
       "sha256": "5858d11521acaef55f09500aa2f246202d15dc2e288297eeea1e6c9ac149a48f"
+    },
+    {
+      "path": "datos/Tennis Elbow 4.txt",
+      "size": 183,
+      "sha256": "9f54d6e847f10644d74c2d00a8969f8f6fec431088a5c5fa8869291cdfa9a6e4"
     },
     {
       "path": "datos/Terminator 2D No Fate.txt",
@@ -26107,6 +26767,11 @@
       "sha256": "e7ebd937fefc9d5033d802c6f2cc57243e3ddaa3003c47d3b741f3f295badd42"
     },
     {
+      "path": "datos/The Legend of Heroes Trails beyond the Horizon.txt",
+      "size": 285,
+      "sha256": "810297103b0ca7f91a743147ddcf208c7bf84f2e0bbaad53b86685280739aa32"
+    },
+    {
       "path": "datos/The Legend of Zelda Tears of the Kingdom.txt",
       "size": 225,
       "sha256": "884b395c89297dd3ffa5da295f685c8034673121829554baa348ec0ff7ff2cc9"
@@ -26190,6 +26855,11 @@
       "path": "datos/Theatre of War Rearmed.txt",
       "size": 215,
       "sha256": "432e167264511e8446c997172505b54331319151ceda4210634e6dba5aa39932"
+    },
+    {
+      "path": "datos/Tiny Robots Portal Escape.txt",
+      "size": 168,
+      "sha256": "4cc41700b3c79c542b665705372b277f150899a79b66b143cdb43548398ed609"
     },
     {
       "path": "datos/Titanfall 2.txt",

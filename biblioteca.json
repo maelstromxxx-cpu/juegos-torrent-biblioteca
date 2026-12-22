@@ -637,6 +637,16 @@
       "sha256": "5158c5b938a454d88015e0c299b245b7907ab281ce38e4775a02443c0686923a"
     },
     {
+      "path": "imagenes/DIRT 5.webp",
+      "size": 52962,
+      "sha256": "f8502cd3c8a61003ae349aba6aa852e65e7e3a185fcda8e0c2643902962debe3"
+    },
+    {
+      "path": "imagenes/Disco Elysium.webp",
+      "size": 40018,
+      "sha256": "277fa4840a8cb5d8a1c3cfe0e19dabee68563c2d7419d8fc3aa37766990c3948"
+    },
+    {
       "path": "imagenes/Dishonored Complete Collection.webp",
       "size": 26740,
       "sha256": "7fdc5477f2614da4da18da7eb724c3e9d6c6d4381f471acf74266c41824173a1"
@@ -6685,6 +6695,66 @@
       "path": "capturas/Directive 8020 Deluxe Edition/6.webp",
       "size": 11826,
       "sha256": "4dc1eb2b6ac96a5075d56424977801ef1f931a24b3639f0f5e70ed0a10930966"
+    },
+    {
+      "path": "capturas/DIRT 5/1.webp",
+      "size": 8204,
+      "sha256": "69371991ea48cc7a80466f1f24a74f428b467615c6068ddba40bfeebf68f9763"
+    },
+    {
+      "path": "capturas/DIRT 5/2.webp",
+      "size": 15112,
+      "sha256": "c9a30ee37bb5ed89f62077affd988ca02508bdde910ea71e6ef8e5210168a428"
+    },
+    {
+      "path": "capturas/DIRT 5/3.webp",
+      "size": 20344,
+      "sha256": "90e5febabc0349ec455ab344786bdb4b9c07e7b27299e650603b9c4690c3c429"
+    },
+    {
+      "path": "capturas/DIRT 5/4.webp",
+      "size": 26488,
+      "sha256": "e8b110998d7d71bf4ada331a5fe9fef081e7305f45b02a781a9f80ab54b4ab54"
+    },
+    {
+      "path": "capturas/DIRT 5/5.webp",
+      "size": 28566,
+      "sha256": "6145a6182fe4c0be373297ac518d61744ed3eefb1a0298e73e0885dbd9d16140"
+    },
+    {
+      "path": "capturas/DIRT 5/6.webp",
+      "size": 28652,
+      "sha256": "06b2146dd79b7a9487c33cecda8e475ad1ed161236d78fedf3f3eb935f3f81f9"
+    },
+    {
+      "path": "capturas/Disco Elysium/1.webp",
+      "size": 30528,
+      "sha256": "cf9c1f2d40d88c0a4c2534b71d6df20822884532628fde52121a2edfaa9ff372"
+    },
+    {
+      "path": "capturas/Disco Elysium/2.webp",
+      "size": 30732,
+      "sha256": "807fab69337bed091fc443f6daffa9a949e77c5b1d8c7f757c2cb052d0842f94"
+    },
+    {
+      "path": "capturas/Disco Elysium/3.webp",
+      "size": 38094,
+      "sha256": "690d230fb78f2429e019c20ce73395c303aa49aebbff8e73c62c1978a2dd98c3"
+    },
+    {
+      "path": "capturas/Disco Elysium/4.webp",
+      "size": 29830,
+      "sha256": "38d6e0cfeedf6aa928f40c189b25507e18b6544ead10fb8d48db909b60e2b977"
+    },
+    {
+      "path": "capturas/Disco Elysium/5.webp",
+      "size": 27658,
+      "sha256": "bfaf74a8985d494b62ce4791ea96471d348a009938f9567063e63df4a45c8bef"
+    },
+    {
+      "path": "capturas/Disco Elysium/6.webp",
+      "size": 32196,
+      "sha256": "f05367cb1ec4ebe323cc6a3c3491d8298a01e2de37fc39d1695833e509add190"
     },
     {
       "path": "capturas/Dishonored Complete Collection/1.webp",
@@ -20822,6 +20892,16 @@
       "sha256": "214588aaa3e2790ce5ffeb8bec657e73b085f1841c16badc911665ab9eb8595b"
     },
     {
+      "path": "sinopsis/DIRT 5.txt",
+      "size": 493,
+      "sha256": "b313da92c67121721f87c6ea0fcce18c0ad20eb37686fe5f3a0e96608d9dd841"
+    },
+    {
+      "path": "sinopsis/Disco Elysium.txt",
+      "size": 1197,
+      "sha256": "4ab5976023f533b03410e6bf658d56b3fb2b84a26d4155fdbd097a50723541fb"
+    },
+    {
       "path": "sinopsis/Dishonored Complete Collection.txt",
       "size": 517,
       "sha256": "82f5c3aa4c12ad3e1f229ebec186570b31ac07af490ed12ffee23284dba5379f"
@@ -23700,6 +23780,16 @@
       "path": "datos/Directive 8020 Deluxe Edition.txt",
       "size": 187,
       "sha256": "3705d536c7b5001f0c2f10feb0ea1660e100aae179ef37ca5ec9026dc9a2b2ee"
+    },
+    {
+      "path": "datos/DIRT 5.txt",
+      "size": 224,
+      "sha256": "d1045e102295b0eb4c9e968f3cfde991e24da8d49bf799cd87617c4cd9370e2a"
+    },
+    {
+      "path": "datos/Disco Elysium.txt",
+      "size": 195,
+      "sha256": "6dccba9b572edec511b9f18bd9266c19d47755777e347778dabd6e4356b7f873"
     },
     {
       "path": "datos/Dishonored Complete Collection.txt",

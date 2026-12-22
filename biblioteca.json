@@ -2637,6 +2637,11 @@
       "sha256": "de63612bce7209312a29f95197b24c1fb0266d95c17c2a5db81f391a1c0b9dd7"
     },
     {
+      "path": "imagenes/Troubleshooter.webp",
+      "size": 51724,
+      "sha256": "77569f0f50cec00682278969415742eb82d383d61842a256bd7ef7b12de65a5f"
+    },
+    {
       "path": "imagenes/TurretGirls.webp",
       "size": 33122,
       "sha256": "34c29e12df58baf665a5c439daa33fe300d8430b982501df9ef313e4f22f4fd9"
@@ -18712,6 +18717,36 @@
       "sha256": "1dc87ba09a990ff8989fafacfa215f123ba05db1f301078c6f38a929dfcfde96"
     },
     {
+      "path": "capturas/Troubleshooter/1.webp",
+      "size": 14800,
+      "sha256": "666eba345a3bce6c2de1763773daa7a85ad61a5efc0bf73ba628f578229c9a38"
+    },
+    {
+      "path": "capturas/Troubleshooter/2.webp",
+      "size": 28180,
+      "sha256": "ea9c6f7e2df519f9e9d35b0693c43780e3dabad3357195006f28add02ab1eed3"
+    },
+    {
+      "path": "capturas/Troubleshooter/3.webp",
+      "size": 43832,
+      "sha256": "d946d4696e7fc563ab9d7fc0ebeaf1d98a4d9b0ef8a404e639879192234f4d50"
+    },
+    {
+      "path": "capturas/Troubleshooter/4.webp",
+      "size": 49744,
+      "sha256": "f06c2049d63c392a7f31db834fda17b9d948be5aee3128dfe21c5705d6b51b3d"
+    },
+    {
+      "path": "capturas/Troubleshooter/5.webp",
+      "size": 28098,
+      "sha256": "30d969ed7d75dfd128a2f1621a41e27933aed5e2d6bdcaf87aa25c83eaf49bcd"
+    },
+    {
+      "path": "capturas/Troubleshooter/6.webp",
+      "size": 25196,
+      "sha256": "e1753c881d32f60c2d461ce95e5e52a026e7f8a1f8f2e9076b0725c2d323cfc8"
+    },
+    {
       "path": "capturas/TurretGirls/1.webp",
       "size": 38724,
       "sha256": "0c042cd8f86c2ec6e3faacc44c23a7a3457f7369dce76a46a92e4ad7dfcad0ed"
@@ -22787,6 +22822,11 @@
       "sha256": "db493967e02467b05fb79ea06c9a2f1b2da8d5927a5fbe92ab9ae67dfcfafcd7"
     },
     {
+      "path": "sinopsis/Troubleshooter.txt",
+      "size": 860,
+      "sha256": "e59bfe4d0edd7435b5bfad4aca4c872b6f3380559c06d4da0c89b068c513ee30"
+    },
+    {
       "path": "sinopsis/TurretGirls.txt",
       "size": 2093,
       "sha256": "41dbe8bd74de347ed8d6f5c0bc82b3e92a6b2ba0dc215e68c91840777d8edd5f"
@@ -25660,6 +25700,11 @@
       "path": "datos/Trakonius.txt",
       "size": 176,
       "sha256": "780364183df4c8645bda4afba1e0cf3c14e539ca2a834e2ade2ce24e6b3942f3"
+    },
+    {
+      "path": "datos/Troubleshooter.txt",
+      "size": 187,
+      "sha256": "4265e2ba01f1dd8547c91f9a8960662ddfe0f47423361a1020a899cd2d999f3e"
     },
     {
       "path": "datos/TurretGirls.txt",

@@ -1422,6 +1422,11 @@
       "sha256": "09a054b710e270ad9844be2117743c5b70ede8f0c91127a2696375e172ed3a4c"
     },
     {
+      "path": "imagenes/Legitimate Space Corp Simulator LLC.webp",
+      "size": 17730,
+      "sha256": "95fad1f577416a7f58ff2d530c506e0b5340e26dd5b9015ec6866afe4dc02015"
+    },
+    {
       "path": "imagenes/Lego Batman Legacy of the Dark Knight.webp",
       "size": 22944,
       "sha256": "b09ed752e43f28b93753f6ebf7efa586f9db928075c58791e2eb90684948af47"
@@ -2777,6 +2782,11 @@
       "sha256": "4fd9b55dfd30d0edb65d88d288224e3ffc333c9b053553ce5b4758afc26a8326"
     },
     {
+      "path": "imagenes/Viractal Will You Trust Your Party.webp",
+      "size": 40502,
+      "sha256": "3e39ed50feddfb1946615d0fb2d6040de77f16491c5e502e63de0abc9aa6d670"
+    },
+    {
       "path": "imagenes/Void Breaker.webp",
       "size": 30346,
       "sha256": "267762188bb635c27c5578be3cbb3c8fb153694e86fa6c6b47076e8d0c4dbc5b"
@@ -2850,6 +2860,11 @@
       "path": "imagenes/We Are Football 2027.webp",
       "size": 21266,
       "sha256": "bb6019983408d62addfd3bf8eeeb472f90f71ff5e3298d4c56963f00d40805ef"
+    },
+    {
+      "path": "imagenes/Weird RPG 2.webp",
+      "size": 17506,
+      "sha256": "2523a9b8617e0df9ce81a65eebcbfa1049d5094b9d0db575f9044849dc4bb7ff"
     },
     {
       "path": "imagenes/Wicked Seed.webp",
@@ -11492,6 +11507,36 @@
       "sha256": "8241c237aa9ee2661bb44d6a3455c2fff24a80e4b7157c87323171a46c987564"
     },
     {
+      "path": "capturas/Legitimate Space Corp Simulator LLC/1.webp",
+      "size": 13932,
+      "sha256": "bc511ca7000aa610380d1a90b9d8312b6c445349bca5560d797b86d71813b461"
+    },
+    {
+      "path": "capturas/Legitimate Space Corp Simulator LLC/2.webp",
+      "size": 27384,
+      "sha256": "9fbe13a6882d67ab710476fcbeeecebf1a76fffcf7d9a3042db38737198254ed"
+    },
+    {
+      "path": "capturas/Legitimate Space Corp Simulator LLC/3.webp",
+      "size": 16870,
+      "sha256": "ef30c0d12151cb34f7fb75cb76570e05666507dc5f60e03aaee41ca8ac2a42da"
+    },
+    {
+      "path": "capturas/Legitimate Space Corp Simulator LLC/4.webp",
+      "size": 18728,
+      "sha256": "79d7df4b0d8b6947b699203f40ff8137a7076d9d8412b4477a064871b3278934"
+    },
+    {
+      "path": "capturas/Legitimate Space Corp Simulator LLC/5.webp",
+      "size": 22500,
+      "sha256": "0621d5a4cea9ccc510ca4a66d10e135a5b54613f1b7d0799cacbbeffa46597f1"
+    },
+    {
+      "path": "capturas/Legitimate Space Corp Simulator LLC/6.webp",
+      "size": 14700,
+      "sha256": "614c834a25060733a57bc00ebc7080cd606da0be12ad20e8ec65ec4ca5151ade"
+    },
+    {
       "path": "capturas/Lego Batman Legacy of the Dark Knight/1.webp",
       "size": 21252,
       "sha256": "6db269f7ae8a4473167483603ed2fbaca24f65d6137b9e4d3d5d874ae9ba39ea"
@@ -19587,6 +19632,36 @@
       "sha256": "b5be97ff4bf3b4ae18dccffc94e6aa0d34bef81360f7bf9439823055df28b329"
     },
     {
+      "path": "capturas/Viractal Will You Trust Your Party/1.webp",
+      "size": 32842,
+      "sha256": "25f33fcd4e5a36bf4f499032daa8c54ab399cc814d5ad2599f6708b3c48331eb"
+    },
+    {
+      "path": "capturas/Viractal Will You Trust Your Party/2.webp",
+      "size": 39994,
+      "sha256": "afeeb31b89ac237e98911f2f1a06879daac3695a62a4b63455b53edae6cd11ca"
+    },
+    {
+      "path": "capturas/Viractal Will You Trust Your Party/3.webp",
+      "size": 37316,
+      "sha256": "66bc51b3f844b2bd9fc9d65665e750caffc5eba36ddb3e2ca85e565010393a65"
+    },
+    {
+      "path": "capturas/Viractal Will You Trust Your Party/4.webp",
+      "size": 35066,
+      "sha256": "596c64973c325ec5ed799ceede5aac3763a055f493d4a4261aad25d7b0dec3fa"
+    },
+    {
+      "path": "capturas/Viractal Will You Trust Your Party/5.webp",
+      "size": 40528,
+      "sha256": "cd21ca6d628fee26b058dcdf36c26dbff2d816376551165731887f989a5a7f1d"
+    },
+    {
+      "path": "capturas/Viractal Will You Trust Your Party/6.webp",
+      "size": 29282,
+      "sha256": "0d6e4370a0ceaa2efc48f04c29fb802ad187bd87437b1848cc5e193ccb107fd3"
+    },
+    {
       "path": "capturas/Void Breaker/1.webp",
       "size": 28776,
       "sha256": "d42f5a4bd6ddd2ca5027dc6477f074c4f68a661449b3bd48076f85baac027f3e"
@@ -20040,6 +20115,36 @@
       "path": "capturas/We Are Football 2027/8.webp",
       "size": 12566,
       "sha256": "e26c760595139780a0061f516bcf2ff6a622f7edf15a3f51d48f0620c4790ba2"
+    },
+    {
+      "path": "capturas/Weird RPG 2/1.webp",
+      "size": 44756,
+      "sha256": "54f05cb887be7917a4b3480f168d554a98954d932002f1065f59df66088af85f"
+    },
+    {
+      "path": "capturas/Weird RPG 2/2.webp",
+      "size": 26760,
+      "sha256": "5fdf3decceea8d1ec27f5e28e7fd4d11852a68a400d64dd5a95cfef20080e0d7"
+    },
+    {
+      "path": "capturas/Weird RPG 2/3.webp",
+      "size": 37788,
+      "sha256": "a1ef4ee786d685bc2c6b285a59c9c80c3b11301aada24abc748540a1d35e1f6d"
+    },
+    {
+      "path": "capturas/Weird RPG 2/4.webp",
+      "size": 42896,
+      "sha256": "e5050b8f605cf2a0f606ee3050b9aa80c5fdf0841081ac4467a0d64e5529d762"
+    },
+    {
+      "path": "capturas/Weird RPG 2/5.webp",
+      "size": 18926,
+      "sha256": "f89ebc9cbf0950ab7ed8a2d8f559cf068fc6224853912f25ff3dc62bce37170f"
+    },
+    {
+      "path": "capturas/Weird RPG 2/6.webp",
+      "size": 9064,
+      "sha256": "326a47c3f3c091c34a3205903fc7d3da06fc09358b6da6b5bdd584b6d7200bb7"
     },
     {
       "path": "capturas/Wicked Seed/1.webp",
@@ -21932,6 +22037,11 @@
       "sha256": "374f410fd6f42281c8938bf847dc4d796be3bf24078fb1d77e8bc83623110d3e"
     },
     {
+      "path": "sinopsis/Legitimate Space Corp Simulator LLC.txt",
+      "size": 1535,
+      "sha256": "9643b1a2595db24ce8d90beb74ea6c204f66a74c76cb8af1792c8ea62e4243f9"
+    },
+    {
       "path": "sinopsis/Lego Batman Legacy of the Dark Knight.txt",
       "size": 501,
       "sha256": "c064e2c27f90fdf44f39e7c9ed1cd57712e2fb78c487e4f947baf83a138b0509"
@@ -23287,6 +23397,11 @@
       "sha256": "0dfef20913e3a3efa4434691edb74c55f7088d7e0f67333e52ff48151e680dc6"
     },
     {
+      "path": "sinopsis/Viractal Will You Trust Your Party.txt",
+      "size": 2815,
+      "sha256": "c27ff9599ce54d38ec63cb7420e7cacc2599760a5e27a589819e4e437078a7bc"
+    },
+    {
       "path": "sinopsis/Void Breaker.txt",
       "size": 413,
       "sha256": "382b3dad5f9954cec9214a0fa293c13315f41b6b76c31d51430126b25a809efb"
@@ -23360,6 +23475,11 @@
       "path": "sinopsis/We Are Football 2027.txt",
       "size": 1128,
       "sha256": "b4fbfbc735633d3c3f759077370ea7a8dd866ad9f9b63609d360198c1530aea5"
+    },
+    {
+      "path": "sinopsis/Weird RPG 2.txt",
+      "size": 1464,
+      "sha256": "b4067623e54298dffa9bddffe53a532aebeeb28d38a4abe61cb2b6ff844439c0"
     },
     {
       "path": "sinopsis/Wicked Seed.txt",
@@ -24862,6 +24982,11 @@
       "sha256": "3ff4e58161c45591423265786a4035499212b4628c0c7103e9013b13cbb09dac"
     },
     {
+      "path": "datos/Legitimate Space Corp Simulator LLC.txt",
+      "size": 178,
+      "sha256": "5997d435bb2eda7fad16e320d4dcd097eeb15ff735ecb69dbcad88b15f336ac8"
+    },
+    {
       "path": "datos/Lego Batman Legacy of the Dark Knight.txt",
       "size": 231,
       "sha256": "06e1000c393be1c5d09df5f1cc79b5be067ab80cc4d1eb8992b204456609ed6d"
@@ -26217,6 +26342,11 @@
       "sha256": "cc59c2c0a168b5e5c02eb3f780f6876b67d5e15276a5d8479bc367f41a4be99d"
     },
     {
+      "path": "datos/Viractal Will You Trust Your Party.txt",
+      "size": 200,
+      "sha256": "7bfedd80a18085ecbc96afd43ba6927fac421b9097d3db94056df05389534398"
+    },
+    {
       "path": "datos/Void Breaker.txt",
       "size": 179,
       "sha256": "014ce1b090eff057e3d19d6f08340cfa9268248ea7a2eac16ba36a522f295297"
@@ -26290,6 +26420,11 @@
       "path": "datos/We Are Football 2027.txt",
       "size": 225,
       "sha256": "65ec51783ee6e8a1c0c43aadb64cb7e0f7fc883f0bc10e6cab91c92f1a3cfaae"
+    },
+    {
+      "path": "datos/Weird RPG 2.txt",
+      "size": 189,
+      "sha256": "7c7c38ad267bd18196ada06d1bb3528562c312d012514d3214a32a9288a31512"
     },
     {
       "path": "datos/Wicked Seed.txt",

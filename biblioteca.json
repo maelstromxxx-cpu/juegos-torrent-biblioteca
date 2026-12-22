@@ -102,6 +102,11 @@
       "sha256": "0dad59575f873029f110695e6c531ff6101dadfa47fed01ac0d6da51a226d22c"
     },
     {
+      "path": "imagenes/Anno 1800.webp",
+      "size": 39324,
+      "sha256": "77cb4ad8cef4b1a23219346ac6723b9d45064be6ac9b9b89e7884ff863f23e52"
+    },
+    {
       "path": "imagenes/Anno Mutationem Collectors Edition.webp",
       "size": 55310,
       "sha256": "ccfc6a53f9a090e7443dad7bcb14d6aef2b74922e463493822db2a9ef7d90fae"
@@ -270,6 +275,11 @@
       "path": "imagenes/Bendy and the Dark Revival.webp",
       "size": 62340,
       "sha256": "d81263b38da242dbb08d8f67fa1a6bc8036b23e88acf3a31238a731bcffbae68"
+    },
+    {
+      "path": "imagenes/Big Hops.webp",
+      "size": 75352,
+      "sha256": "c0f367c93d8c0b9b379689c81e2c468611d64f6401fa57a1889d86434cb6c301"
     },
     {
       "path": "imagenes/Binary Domain.webp",
@@ -535,6 +545,11 @@
       "path": "imagenes/Crysis.webp",
       "size": 21898,
       "sha256": "b6b0324fd5fe3ec49b579574aef034f99c4fd2c09e86580438769386930d2c55"
+    },
+    {
+      "path": "imagenes/Cult of the Lamb.webp",
+      "size": 46658,
+      "sha256": "20e426426c3a24175e453775a643b65d53d406f47c59a189c269467fe52c816d"
     },
     {
       "path": "imagenes/Curse of Resthaven.webp",
@@ -1392,6 +1407,11 @@
       "sha256": "39b03aa33c98c74613bd23b846c165e3e69c4cf30b30f3ec31b0f9546e178dee"
     },
     {
+      "path": "imagenes/Leaf Blower Co.webp",
+      "size": 25868,
+      "sha256": "4be4651e99d4afb108a375b2a0b862d1a3e3d23880bef267e1ed9677a393ce7f"
+    },
+    {
       "path": "imagenes/Ledgerbound.webp",
       "size": 42500,
       "sha256": "e8cfbd25be73c824a39b67e2e91ddfdbbe9b0aef88ebddfbbc0d3f1fbdfd0e29"
@@ -1435,6 +1455,11 @@
       "path": "imagenes/Little Nightmares.webp",
       "size": 34328,
       "sha256": "f45021ae2908445f6ef7bf00133db772d4aab866835070c1b4f1ca22ecd89248"
+    },
+    {
+      "path": "imagenes/Log in.webp",
+      "size": 20006,
+      "sha256": "fc56b19afbb4a9d60890d1028152047fcc3a878049d4d68326b30e7bd1477c6a"
     },
     {
       "path": "imagenes/Lost in Random The Eternal Die.webp",
@@ -1715,6 +1740,11 @@
       "path": "imagenes/Nocturnal 2.webp",
       "size": 28328,
       "sha256": "f03d96b21cde0c0797eb7e07258a6a987c218c8edea639b1cdedf2e8755d7bd8"
+    },
+    {
+      "path": "imagenes/Northgard.webp",
+      "size": 26830,
+      "sha256": "1b4ca4c24221bc76c11fef664bd47b78b9d82d3e6ea112bfaae607da4336eace"
     },
     {
       "path": "imagenes/Nymphomaniac Sex Addict.webp",
@@ -2622,6 +2652,11 @@
       "sha256": "72b1ed22c1227daf2ee14d277ca426d54fa0b2c795373f45b54453d3ee7880e2"
     },
     {
+      "path": "imagenes/Tomba!.webp",
+      "size": 97502,
+      "sha256": "fb780ff2c3dd7e7ef047f850f40a655781eaa71a26aa412839d86342bdf22553"
+    },
+    {
       "path": "imagenes/TORMENTOR.webp",
       "size": 55484,
       "sha256": "3dc662df0f685cc4fee9f686469dda67cd8fc8a4291a5df8fea1be84888ad07f"
@@ -3485,6 +3520,36 @@
       "path": "capturas/Annihilated/6.webp",
       "size": 17304,
       "sha256": "73ca66c4360f229a9a717b53c0739cdc4de699690a031e0e1cb31055da6815d9"
+    },
+    {
+      "path": "capturas/Anno 1800/1.webp",
+      "size": 38286,
+      "sha256": "5f64d747e1db1e49e131d159193432770a07f88f401075cac3b86d2909e77799"
+    },
+    {
+      "path": "capturas/Anno 1800/2.webp",
+      "size": 36116,
+      "sha256": "1bda4f6c840c2d861a3b2120cf1209cfb26b539e04421b1c105877904688eb7b"
+    },
+    {
+      "path": "capturas/Anno 1800/3.webp",
+      "size": 31562,
+      "sha256": "edbe021fb67f81fb87903fc8ca3fe95753d099dd26adc777179a1589648259da"
+    },
+    {
+      "path": "capturas/Anno 1800/4.webp",
+      "size": 24614,
+      "sha256": "59b6b4e6106e85bf131124d83f4439311b44f16b8445e22a55443d28f815ccec"
+    },
+    {
+      "path": "capturas/Anno 1800/5.webp",
+      "size": 42884,
+      "sha256": "604c1f8d662ba21cf01986f37c6a67b691d0eff190fca88df0156b4de33a92d4"
+    },
+    {
+      "path": "capturas/Anno 1800/6.webp",
+      "size": 25812,
+      "sha256": "780a40e796a8994af9b99938e4041e0287cc80f556006c7834c658c053d59099"
     },
     {
       "path": "capturas/Anno Mutationem Collectors Edition/1.webp",
@@ -4485,6 +4550,36 @@
       "path": "capturas/Bendy and the Dark Revival/6.webp",
       "size": 13972,
       "sha256": "a9c1535169dba32ebe8d3801339175aadbe225a92652d6ea5d38064efbb6e105"
+    },
+    {
+      "path": "capturas/Big Hops/1.webp",
+      "size": 19880,
+      "sha256": "c576fad33c094d1fdd5aed0ee2a4d983e104d3cd6b2ec22489a6bd9c2fbe5968"
+    },
+    {
+      "path": "capturas/Big Hops/2.webp",
+      "size": 21744,
+      "sha256": "3d04cdff8171848e4159764ae24c803a58d72ca8901626033b1255ccdb9c4de2"
+    },
+    {
+      "path": "capturas/Big Hops/3.webp",
+      "size": 8402,
+      "sha256": "30127dd3660cd6b9119a9b322feab3026f3266d011616978fabc43892f91475f"
+    },
+    {
+      "path": "capturas/Big Hops/4.webp",
+      "size": 15270,
+      "sha256": "e285ab0785bdf5f2186c019095b715a87bfdf0feb4c59507c9ade6f7c4fa65cc"
+    },
+    {
+      "path": "capturas/Big Hops/5.webp",
+      "size": 11948,
+      "sha256": "a7d118a8af09c35586bab77fc6d7cc99b01aac37abd909ab25492bf13218270c"
+    },
+    {
+      "path": "capturas/Big Hops/6.webp",
+      "size": 14132,
+      "sha256": "eee2ff726f813dc6ad4eab719747521df701646aaa4db15bcac7b23709e5e025"
     },
     {
       "path": "capturas/Binary Domain/1.webp",
@@ -6085,6 +6180,36 @@
       "path": "capturas/Crysis Warhead/6.webp",
       "size": 38608,
       "sha256": "54a186dfb300bacb56664bfffce89f5e13005278a5f765803153024f331a80e0"
+    },
+    {
+      "path": "capturas/Cult of the Lamb/1.webp",
+      "size": 25368,
+      "sha256": "090f2b876ff47dab9700cd0111c50c56326afa45609a2214366f69441c24f905"
+    },
+    {
+      "path": "capturas/Cult of the Lamb/2.webp",
+      "size": 19948,
+      "sha256": "59d24c431812ce80ad37c891e022826ac536fbca74c08b1c89be83455e0dcb81"
+    },
+    {
+      "path": "capturas/Cult of the Lamb/3.webp",
+      "size": 41184,
+      "sha256": "17d99d782b5c30995d418c6b3637e66467628f471044e05207459ffb24f41e7b"
+    },
+    {
+      "path": "capturas/Cult of the Lamb/4.webp",
+      "size": 40118,
+      "sha256": "58129a92c9f5cb26a770a8e07140b31735adf338dbedce04b1b1d37678ccf93f"
+    },
+    {
+      "path": "capturas/Cult of the Lamb/5.webp",
+      "size": 51174,
+      "sha256": "d81fafbbd170210980a984fb9171b00d954d7f29f85fcca4207979cd1ac29c06"
+    },
+    {
+      "path": "capturas/Cult of the Lamb/6.webp",
+      "size": 49276,
+      "sha256": "0c77433010993e41de5ce0bc65e1e723074f0c5d55341e0f00715cfcff7f008e"
     },
     {
       "path": "capturas/Curse of Resthaven/1.webp",
@@ -11272,6 +11397,36 @@
       "sha256": "ae678d51f04f2bf52832caf60e21336dd7ad11d2fb1ea697ebad3fd2925f529c"
     },
     {
+      "path": "capturas/Leaf Blower Co/1.webp",
+      "size": 51074,
+      "sha256": "1d674d1c97920d7c01815ae281a1533b3e21038061ae34a247051b6d7b65a266"
+    },
+    {
+      "path": "capturas/Leaf Blower Co/2.webp",
+      "size": 27912,
+      "sha256": "f0482071b1ef09e416c7607296824432955f0eb9edd4ba1f9bcc4b0bb9d8ec11"
+    },
+    {
+      "path": "capturas/Leaf Blower Co/3.webp",
+      "size": 36258,
+      "sha256": "0c82e30499caaad64fa90ce89cb10b1bff88a410c5c5a36ac7df84e01e19daa6"
+    },
+    {
+      "path": "capturas/Leaf Blower Co/4.webp",
+      "size": 33402,
+      "sha256": "187aa4bab3d003f64085152abcc86d9cd6eeeecbee53b3767302692cd135eb5e"
+    },
+    {
+      "path": "capturas/Leaf Blower Co/5.webp",
+      "size": 30888,
+      "sha256": "5c8783b1a399503bfd2c58a6ab5d62d5c5034a7af7b04657a5d620cac49ba16f"
+    },
+    {
+      "path": "capturas/Leaf Blower Co/6.webp",
+      "size": 28020,
+      "sha256": "727542da31d1a81e74a01549be4235b757c846fc3416a08a2b63553a215ba384"
+    },
+    {
       "path": "capturas/Ledgerbound/1.webp",
       "size": 28788,
       "sha256": "e178f26c145d570d74dae9c9dff71cea91f8493cf0ca8958d30f2c45c57acecb"
@@ -11545,6 +11700,11 @@
       "path": "capturas/Little Nightmares III/6.webp",
       "size": 5336,
       "sha256": "e4cab163358360bc6a7d053c8391d4eedd58ffe5ff53b633e53768028d4bcb20"
+    },
+    {
+      "path": "capturas/Log in/1.webp",
+      "size": 6560,
+      "sha256": "3eba5ea295f41ac3349684023dbcffe081b1f59f807235201899609c08de5860"
     },
     {
       "path": "capturas/Lost in Random/1.webp",
@@ -13215,6 +13375,36 @@
       "path": "capturas/Nocturnal 2/6.webp",
       "size": 7646,
       "sha256": "97344eb6e972b0c019200df9182d828b6498f251ef28598911c1bbbbe26189ba"
+    },
+    {
+      "path": "capturas/Northgard/1.webp",
+      "size": 22842,
+      "sha256": "a9046011aa8687b46b53a7560239347ed0bfd82b0c62e2d29e2b37d417c2ef93"
+    },
+    {
+      "path": "capturas/Northgard/2.webp",
+      "size": 26566,
+      "sha256": "87b9b1bcadeb4bab5d5a36dadfe75b2a4c664158c6db7c4256066c7a8271b09d"
+    },
+    {
+      "path": "capturas/Northgard/3.webp",
+      "size": 34956,
+      "sha256": "ff2db1dee01f7c6c0c29421ee41042f8d4d2bab18d8a679ae48f74036eb1c8d1"
+    },
+    {
+      "path": "capturas/Northgard/4.webp",
+      "size": 35132,
+      "sha256": "a6f0a9e744632271560cd028cc144d8f4291a1eec325638b9227dc7be4a519e9"
+    },
+    {
+      "path": "capturas/Northgard/5.webp",
+      "size": 32930,
+      "sha256": "d0476aeb46c4e98320f1632e59fe776448ac1e97a9adfb8b4ac78e13374aaee6"
+    },
+    {
+      "path": "capturas/Northgard/6.webp",
+      "size": 21988,
+      "sha256": "c3cd0e052334bb2128e5dc1c7f0bf500c31dd3ce25748907a69094ea93d4a4c9"
     },
     {
       "path": "capturas/Nymphomaniac Sex Addict/1.webp",
@@ -18637,6 +18827,36 @@
       "sha256": "58c7b53718abf5765031139fe6b87825f74d6605b7cdba07f30e467a90b2bef8"
     },
     {
+      "path": "capturas/Tomba!/1.webp",
+      "size": 8256,
+      "sha256": "00c20881ce7cd59a6edd9b396d79647a0d1a78fcc2ebb37d95a46f44ad44696e"
+    },
+    {
+      "path": "capturas/Tomba!/2.webp",
+      "size": 14058,
+      "sha256": "9a9b757f46c9be4d2cad780973139fe52381f0245027a72dff4a12bbd9d21564"
+    },
+    {
+      "path": "capturas/Tomba!/3.webp",
+      "size": 21346,
+      "sha256": "5dea665bbc6c579e7e51998908a8df2f74479cca9263eca799ad69ca46b4ee2d"
+    },
+    {
+      "path": "capturas/Tomba!/4.webp",
+      "size": 8104,
+      "sha256": "d3a6d0612a252cfa75c2f80a286ac675ebc5dd4569600b810a48801023d3bb03"
+    },
+    {
+      "path": "capturas/Tomba!/5.webp",
+      "size": 19416,
+      "sha256": "b28f67cf436ae494a27b83b22dcce5aa309fb3d2a6dd4db006d2f17781ee3d63"
+    },
+    {
+      "path": "capturas/Tomba!/6.webp",
+      "size": 11402,
+      "sha256": "6596fd08ee8d05ef3a16474a13a3761b2698ac1a97bb8ad4ff605ced75dc206c"
+    },
+    {
       "path": "capturas/TORMENTOR/1.webp",
       "size": 12246,
       "sha256": "a6adf1ef907bc4999132e329c3330082d177d00b17adcc4eae91d6638037b200"
@@ -20357,6 +20577,11 @@
       "sha256": "7c1f99871a9d23e132ba147346d2e74da4f14dfdb1a5d7456eae836fd9dc92c4"
     },
     {
+      "path": "sinopsis/Anno 1800.txt",
+      "size": 484,
+      "sha256": "fb97e69b68208a8877c9926a74a18f168e30efe75acca0eb664d09cdf645043a"
+    },
+    {
       "path": "sinopsis/Anno Mutationem Collectors Edition.txt",
       "size": 466,
       "sha256": "2547cbcfa12fc48156bdfa48e4213a0c3f8dff4021e7b0e96249e7f4cc307143"
@@ -20525,6 +20750,11 @@
       "path": "sinopsis/Bendy and the Dark Revival.txt",
       "size": 879,
       "sha256": "b38f2b1f1a436f20071009f83372f35dd63395a3e49d6bdadb056aec941005d7"
+    },
+    {
+      "path": "sinopsis/Big Hops.txt",
+      "size": 434,
+      "sha256": "ca045e2320c8044afd4c3c25834700c68130f5c1320374f49d706e5d87a51087"
     },
     {
       "path": "sinopsis/Binary Domain.txt",
@@ -20790,6 +21020,11 @@
       "path": "sinopsis/Crysis.txt",
       "size": 510,
       "sha256": "eee5b7fe4ced089cfed131efc06db99e479abfb727125649fa4ae29743eae243"
+    },
+    {
+      "path": "sinopsis/Cult of the Lamb.txt",
+      "size": 1985,
+      "sha256": "0c9438cf027f7fd4c95761ec4198c2e4b46e728701e59532f260e9bf2f156357"
     },
     {
       "path": "sinopsis/Curse of Resthaven.txt",
@@ -21647,6 +21882,11 @@
       "sha256": "1c300ee68b50b4e6f7ca17e87269fe10b2185d67522fdc1886a186fc340a3443"
     },
     {
+      "path": "sinopsis/Leaf Blower Co.txt",
+      "size": 1760,
+      "sha256": "b14bdbb05df2f3ae154cc10e64cc289db16e21e4f89d8f55ad487f14cfb2a164"
+    },
+    {
       "path": "sinopsis/Ledgerbound.txt",
       "size": 1171,
       "sha256": "0802cd326f880ab66a31bcfdc039b492f8a2c16c7d979391deb84600a9142dfe"
@@ -21690,6 +21930,11 @@
       "path": "sinopsis/Little Nightmares.txt",
       "size": 517,
       "sha256": "8db79117a77e3d96e3c825d3df8230bac8f1cd54d8d1522ec8f80bdcb14bb0f0"
+    },
+    {
+      "path": "sinopsis/Log in.txt",
+      "size": 254,
+      "sha256": "f6e1fb7ffa4b637ab185a6301e65553ee8d500632ddb8c71ec497c181030e6bc"
     },
     {
       "path": "sinopsis/Lost in Random The Eternal Die.txt",
@@ -21970,6 +22215,11 @@
       "path": "sinopsis/Nocturnal 2.txt",
       "size": 599,
       "sha256": "89b50d6e5d10f71c5cb944fbb61d2737e344d54e103848b76a8d0cb7fcd665d5"
+    },
+    {
+      "path": "sinopsis/Northgard.txt",
+      "size": 409,
+      "sha256": "7dc6a606881aac2399183dea7ec294b9587380a6ab3027d6dd3e3f77dfa20104"
     },
     {
       "path": "sinopsis/Nymphomaniac Sex Addict.txt",
@@ -22877,6 +23127,11 @@
       "sha256": "afd4692966fb4d1fbaeb514753c29a28268937f2fd15f6d7152a0ea26f230feb"
     },
     {
+      "path": "sinopsis/Tomba!.txt",
+      "size": 487,
+      "sha256": "61c3322814c14427e33f31299e32a929de427050580a4aadb2f85bf8c5eb862a"
+    },
+    {
       "path": "sinopsis/TORMENTOR.txt",
       "size": 1074,
       "sha256": "04f8f5700b113624c77d6a9854c23203473ceaa8c497af2452e711b790a0e517"
@@ -23247,6 +23502,11 @@
       "sha256": "f6c0aa888206ee0e5cfcae99102174b54171086e387bf0047fed443160410f91"
     },
     {
+      "path": "datos/Anno 1800.txt",
+      "size": 216,
+      "sha256": "2aa4e0781643987809e896fd1f5a853b71e61c54997d7238828dc8b848e58286"
+    },
+    {
       "path": "datos/Anno Mutationem Collectors Edition.txt",
       "size": 211,
       "sha256": "930124e624c8fee3a92ac4528993b76df15bfa0a599d164c0b10cde478d4c775"
@@ -23415,6 +23675,11 @@
       "path": "datos/Bendy and the Dark Revival.txt",
       "size": 206,
       "sha256": "746fccd8e4ed46bbab35817ff5ef52445cbb36271405d844e91947e2bfbcc7ba"
+    },
+    {
+      "path": "datos/Big Hops.txt",
+      "size": 190,
+      "sha256": "fcffccde303e36a4a9ccbab9897a5c9b9f668e47839c8660f95d0ae6b4f8f2d8"
     },
     {
       "path": "datos/Binary Domain.txt",
@@ -23680,6 +23945,11 @@
       "path": "datos/Crysis.txt",
       "size": 182,
       "sha256": "15dbd9f75a5902b6b2b9bf1f4a1e015b34868def53d1e4570be84c156f697287"
+    },
+    {
+      "path": "datos/Cult of the Lamb.txt",
+      "size": 209,
+      "sha256": "7bd75812464d313de38b6052bc069b59a383b8a2a90e55388f5e921e675fc553"
     },
     {
       "path": "datos/Curse of Resthaven.txt",
@@ -24537,6 +24807,11 @@
       "sha256": "2de1cbdfd1a8e1d43d0dd93eb7c56615ad7cc28ca7f0dae4970ed89f91c40f5f"
     },
     {
+      "path": "datos/Leaf Blower Co.txt",
+      "size": 182,
+      "sha256": "ae67a0dd977bafc8e36630a5b44b4dfa8acbf76e7fd009b624e45556cb65bdc9"
+    },
+    {
       "path": "datos/Ledgerbound.txt",
       "size": 205,
       "sha256": "efe1a4ed8235bfb6d4fe7f6df629ee3a2ff954ca38ffdf3a8b5b7695c282bb2b"
@@ -24580,6 +24855,11 @@
       "path": "datos/Little Nightmares.txt",
       "size": 210,
       "sha256": "bc058aa4dfc8e516fcedf31bd3d11ab5e868c2fc2d96ad0d7c044a301829daca"
+    },
+    {
+      "path": "datos/Log in.txt",
+      "size": 204,
+      "sha256": "ce5a998b870274862c22b390ba20e4b92e945afa368371b866dea112cd2234ab"
     },
     {
       "path": "datos/Lost in Random The Eternal Die.txt",
@@ -24860,6 +25140,11 @@
       "path": "datos/Nocturnal 2.txt",
       "size": 204,
       "sha256": "431d98d00f74d4622c89495acffa2a33ba9b04dc31f1c243fed13b6c1f9d2049"
+    },
+    {
+      "path": "datos/Northgard.txt",
+      "size": 216,
+      "sha256": "37e50740872b0364e307464c4a9955c33031980ceaa70532278aa33e8ec7c886"
     },
     {
       "path": "datos/Nymphomaniac Sex Addict.txt",
@@ -25765,6 +26050,11 @@
       "path": "datos/Tomb Raider IV-VI Remastered.txt",
       "size": 186,
       "sha256": "67fcd43cdc1395087cd0cd4c63fc2d639b2d45002eed0b4c894a06011c3fe569"
+    },
+    {
+      "path": "datos/Tomba!.txt",
+      "size": 201,
+      "sha256": "7c296b438f00d319eda38212badcbc40df164326d5d137f2c0c5a1f2fbb0aa25"
     },
     {
       "path": "datos/TORMENTOR.txt",

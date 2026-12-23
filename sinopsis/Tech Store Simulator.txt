@@ -1,0 +1,1 @@
+En este simulador de gestión en primera persona, los jugadores asumen el rol de dueños de una tienda de tecnología. El objetivo es diseñar el local, gestionar el inventario, fijar precios competitivos y atender a los clientes para expandir el negocio desde un pequeño local hasta un gran imperio tecnológico.

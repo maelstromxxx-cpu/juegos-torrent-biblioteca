@@ -1,0 +1,13 @@
+Isla de la Muerte es un juego de supervivencia donde debes resistir en una isla peligrosa infestada de zombis.
+
+- Sobrevive en la isla: Administra hambre, sed y salud mientras saqueas casas en busca de recursos.
+
+- Explora & mantente alerta: Investiga el bosque y el río, pero cuidado—los zombis acechan cerca de las casas.
+
+- Construye & refúgiate: Levanta una base para protegerte de los no muertos.
+
+- Caza & recolecta: Caza animales, pesca y reúne recursos para sobrevivir.
+
+- Fabrica & defiéndete: Crea armas, trampas y barricadas para enfrentar a los zombis.
+
+- Desafío día & noche: La oscuridad hace todo más peligroso—prepárate bien.

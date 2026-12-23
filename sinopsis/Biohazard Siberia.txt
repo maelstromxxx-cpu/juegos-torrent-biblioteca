@@ -1,0 +1,35 @@
+EN LA OSCURIDAD
+
+Biohazard: Siberia es un juego de terror psicológico en primera persona, en el que tu realidad no es realmente tuya. Comenzar el viaje como un agente de seguridad normal pronto resultará demasiado fácil para ser cierto.
+
+Este es un juego que combina supervivencia, exploración y terror psicológico. Tendrás que pensar rápido, resolver acertijos y abrirte paso a través de un entorno que quiere acabar contigo, todo ello mientras cuestionas tu propia realidad.
+
+Cuando una misión de seguridad rutinaria en una instalación subterránea secreta se convierte en una pesadilla, tu única opción es sobrevivir. Como Owen Reeves, un nuevo agente de seguridad de Ark Nexus, te das cuenta rápidamente de que algo va mal. Los experimentos se han descontrolado, los mutantes campan a sus anchas y la propia realidad parece estar desmoronándose.
+
+Atrapado en estas instalaciones en ruinas, tendrás que explorar pasillos oscuros y siniestros, buscar recursos y ser más astuto que las criaturas mortales que te persiguen. Pero cuanto más avanzas, más se va desvelando la verdad, y es mucho peor de lo que imaginabas.
+
+Survival horror
+Cada momento es tenso mientras luchas por sobrevivir. Munición, salud y resistencia limitadas, y enemigos aterradores, ¡todo ello en entornos alucinantes!
+
+Elementos psicológicos:
+La realidad no es fiable. A medida que vayas descubriendo los secretos de las instalaciones, empezarás a cuestionártelo todo, incluso a ti mismo.
+
+Variaciones ambientales:
+
+A medida que avances en el juego, te encontrarás con diversos entornos en los momentos más inesperados; una puerta podría llevarte a una selva densa y otra, a mitad del océano. ¡Todos con sus propios horrores!
+
+Exploración en primera persona:
+Recorre pasillos claustrofóbicos, laboratorios abandonados y cámaras ocultas. Diferentes entornos que te dejarán sin palabras mientras buscas la salida.
+
+Mutantes aterradores:
+Enfréntate a criaturas retorcidas y deformadas, que antes fueron humanos y ahora son monstruosos resultados de experimentos peligrosos.
+
+Rompecabezas y exploración:
+Resuelve acertijos ambientales, encuentra objetos clave y reconstruye la oscura historia de Ark Nexus... ¡y acaba con ella!
+
+Un mundo con atmósfera:
+Las instalaciones tienen su propia personalidad: el metal oxidado, las luces parpadeantes y los ruidos extraños hacen que cada sala parezca una amenaza, ¡con giros inesperados en cada nivel!
+
+Tecnología punta
+
+Creado con la última versión de Unreal Engine 5, el juego es compatible con las tecnologías de iluminación en tiempo real, renderizado Nanite y Metahuman para dar vida al entorno y maximizar la inmersión. (Compatible con DLSS, HDR, trazado de rayos, etc.)

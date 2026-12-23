@@ -2932,6 +2932,11 @@
       "sha256": "c819d469054cbf90444f4ca0920ebd63551a34ea6e77661f90a6ab4129a471f0"
     },
     {
+      "path": "imagenes/The Sims Legacy Collection.webp",
+      "size": 42908,
+      "sha256": "ffb9d747caf34ddb3ad714284854adda378fae262a91fc6ab3b17497cb69d1c9"
+    },
+    {
       "path": "imagenes/The Sims™ 4.webp",
       "size": 72952,
       "sha256": "2e2ab58f8453261d14b4b715cb6ac43426ff8d2b469f1ca6de5e7817b663ecde"
@@ -20932,6 +20937,31 @@
       "sha256": "9f9764b65af9f9ca82f930cb25a424f6035bcd41bb47d7ab70464a8bca48fe51"
     },
     {
+      "path": "capturas/The Sims Legacy Collection/1.webp",
+      "size": 24440,
+      "sha256": "e2bdd6a2e68ac569940f0b72480bdbd4f6ba0f8532d3f312250db4c34a6f1886"
+    },
+    {
+      "path": "capturas/The Sims Legacy Collection/2.webp",
+      "size": 17088,
+      "sha256": "b51e920c453f7626ba6c3022c0a280d2ad968fc94b80016ff42076c802fffdeb"
+    },
+    {
+      "path": "capturas/The Sims Legacy Collection/3.webp",
+      "size": 26192,
+      "sha256": "c8d80284bc8cb24eb27b8f534e74d3f744e3dc500b6ac64ef876d92cf560bf1d"
+    },
+    {
+      "path": "capturas/The Sims Legacy Collection/4.webp",
+      "size": 26562,
+      "sha256": "ed879d848865cda60fed2e89e431aeb5be88c0345af5a78de4ef8868e0bb4b84"
+    },
+    {
+      "path": "capturas/The Sims Legacy Collection/5.webp",
+      "size": 29902,
+      "sha256": "d284369b8fd93e1864a99d2ab3b551ac570918a185673adcb4a0c772f2199f65"
+    },
+    {
       "path": "capturas/The Sims™ 4/1.webp",
       "size": 26680,
       "sha256": "93abd6801b05414f5a890cefa9c8453348fbd1112ea57748afe936116057255c"
@@ -26247,6 +26277,11 @@
       "sha256": "a93d21ca89d5d0a99faed77059347433ab48b50b30142852d2a8b047cfa35a6f"
     },
     {
+      "path": "sinopsis/The Sims Legacy Collection.txt",
+      "size": 706,
+      "sha256": "4cbfe159edbe93a8ec1da4970eb8a79ae18b6e7f2ba50c19cf836806965b5821"
+    },
+    {
       "path": "sinopsis/The Sims™ 4.txt",
       "size": 904,
       "sha256": "6f9c6aec6279130862ca19d7a299282e4588251cb14e4aff8b01b41e81549eb6"
@@ -29575,6 +29610,11 @@
       "path": "datos/The Saboteur.txt",
       "size": 172,
       "sha256": "b54172398d702caf899f4383232dcf944a5a8f7911aa33dc5cba788d3592ea42"
+    },
+    {
+      "path": "datos/The Sims Legacy Collection.txt",
+      "size": 205,
+      "sha256": "bd89037279079ae683b6780216fbbafd005f7446641f61ecfe99fa8350178436"
     },
     {
       "path": "datos/The Sims™ 4.txt",

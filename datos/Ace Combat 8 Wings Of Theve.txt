@@ -1,10 +1,9 @@
 Año: 2026
-Género: Acción / Simulación / Combate Aéreo
-Tamaño: 117GB
+Género: Acción / First-person / Third-person / Combat aircraft
+Tamaño: 115.2 GB
 Modo: Singleplayer / Multiplayer
 Idioma: MULTI
-Fecha de incorporación: 27/10/2026
-Puntuación: 9,0
-Metacritic: 88
+Fecha de incorporación: 23/12/2026
+Puntuación: 8,9
+Metacritic: 
 Repacker: FitGirl
-Crack: Hypervisor

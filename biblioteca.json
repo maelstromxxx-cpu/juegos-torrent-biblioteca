@@ -382,6 +382,11 @@
       "sha256": "688c416651ee7fa1ec54d944a419966a76071bea624e19c563fc569b5896c5c7"
     },
     {
+      "path": "imagenes/Bulwark Evolution Falconeer Chronicles.webp",
+      "size": 17420,
+      "sha256": "65a976a25cdda21afce995f54e5fa91c1e068b273a6dd640f4a5e3b455f729ee"
+    },
+    {
       "path": "imagenes/Cabernet.webp",
       "size": 13052,
       "sha256": "e7bf6f19aaf6fbcfd2b8406fc5d0f9661957b3e4d659234e32e4c3ff093e7994"
@@ -445,6 +450,11 @@
       "path": "imagenes/Call Of Duty WWII Full.webp",
       "size": 43320,
       "sha256": "59c1316cc9b20501d2a35c2da38923c0f1ea26a28d3f30a8d52f7e164f3dcfb6"
+    },
+    {
+      "path": "imagenes/Cardfight Vanguard Dear Days 2.webp",
+      "size": 96460,
+      "sha256": "367e5e7f74a912a9c55e9b62dc69666a5c6267af1b39a0d0287bc0db33001ae4"
     },
     {
       "path": "imagenes/Carnaval Simulator.webp",
@@ -1282,6 +1292,11 @@
       "sha256": "0131b91df2d3752d75ac472d4c3284dd1e24f35ebe021a35c4c10ce82d9f0c21"
     },
     {
+      "path": "imagenes/Gym Nights.webp",
+      "size": 10090,
+      "sha256": "536fec35ff11097f0c439777c161fb24fdb098f601bae8e96ef5eb4079b41231"
+    },
+    {
       "path": "imagenes/Hail to the Rainbow.webp",
       "size": 19562,
       "sha256": "177b7cd83590358d522626deb169171624786593dc77864bb8f3c6cddb2c20d1"
@@ -1445,6 +1460,11 @@
       "path": "imagenes/Immortals of Aveum.webp",
       "size": 104110,
       "sha256": "2e79aa47e30061fa921dc4dedbbd8921b8f79c8a12e23c41798e64d091871620"
+    },
+    {
+      "path": "imagenes/In The Facade We Trust.webp",
+      "size": 8344,
+      "sha256": "bba645cd67f40d71d7750342f6915b734b01c18b91f273321e1e5b18c9c75fa0"
     },
     {
       "path": "imagenes/Incision.webp",
@@ -1712,6 +1732,11 @@
       "sha256": "26f27b5b9cc634ee218c5b576f475748f5ab4f775dccbce9a572e79ba476fb99"
     },
     {
+      "path": "imagenes/Matchbox Driving Adventures.webp",
+      "size": 41730,
+      "sha256": "002cd1a4e21167a800d4cd51fd2f511fabc72b3d23278f8f8f2e358297ab0ae6"
+    },
+    {
       "path": "imagenes/Max Payne 3 Complete Edition.webp",
       "size": 55470,
       "sha256": "b3f26a7ac9bfbb7796a0d63144d031590651cf71a4bab2b20ade038d76149e3d"
@@ -1755,6 +1780,11 @@
       "path": "imagenes/Metro Redux.webp",
       "size": 64298,
       "sha256": "48d8842ebbce9a615e80ddafa00e2e99e218fdf856797c84d3504a00a909864e"
+    },
+    {
+      "path": "imagenes/Microtopia.webp",
+      "size": 71598,
+      "sha256": "6840cc3760fd36362e0ff9f11bf1996e7138c6d537c20e51e441083069198195"
     },
     {
       "path": "imagenes/Middle-Earth Shadow of Mordor.webp",
@@ -1995,6 +2025,11 @@
       "path": "imagenes/Palworld.webp",
       "size": 43834,
       "sha256": "a6e0d449e5b2c82a70a23e81b144638e8b4e34dbaf8180d07f5716f8c23097f2"
+    },
+    {
+      "path": "imagenes/Panic in the Woods.webp",
+      "size": 18952,
+      "sha256": "a620bb0f6a607e3dd0ffcb3f4a26e9fbf41f67002137273c70a96e01c80c7bb6"
     },
     {
       "path": "imagenes/Papetura.webp",
@@ -2492,6 +2527,11 @@
       "sha256": "7480ee59930b7016a494552330024274793f16ce4bc48e30fd29549c6e630795"
     },
     {
+      "path": "imagenes/Soulbind Tales of the Underworld.webp",
+      "size": 21274,
+      "sha256": "198fb913d5ef44456f756b23c1d71744a322c664622f0fcccd2420ddf731b6d3"
+    },
+    {
       "path": "imagenes/Space Adventure Cobra The Awakening.webp",
       "size": 33744,
       "sha256": "84007e27398b2e6c448b9e406adcfb0bb1fd6f9a637013571fb99797ea1deb09"
@@ -2742,6 +2782,11 @@
       "sha256": "d1a22072bbbfcad5a3b8ddbdbb9afb7d01c91c1458412a4172b0646da9485fff"
     },
     {
+      "path": "imagenes/The Backrooms Mass Extinction.webp",
+      "size": 12686,
+      "sha256": "868264e7cacad61d6619aa97afebbe9ce85e912a307798d4bf74c7fd5018d957"
+    },
+    {
       "path": "imagenes/The Berlin Apartment.webp",
       "size": 34132,
       "sha256": "33b09628426bfe777048a5113ffb2a11e53fa76c728433074dc6461f222ce86d"
@@ -2787,6 +2832,11 @@
       "sha256": "1b316550f46f964c344dea91fa21744ead254385a42d7e10e829b26918fcd4ac"
     },
     {
+      "path": "imagenes/The Great War Western Front.webp",
+      "size": 21214,
+      "sha256": "39798ef7f2508d7245aa7ea8b0797d725a88d6a588095679e2445c6eda077a5e"
+    },
+    {
       "path": "imagenes/The House of the Dead Remake.webp",
       "size": 34846,
       "sha256": "c7025d18026f67fe463299586ac42f9fc7c58cb2dc9285d7b39b44bef3021444"
@@ -2805,6 +2855,16 @@
       "path": "imagenes/The Killing Stone.webp",
       "size": 9084,
       "sha256": "291acceaf2f38b7a628d3ecd530fb8ccf46c7066e65072f561dac9a678480aa0"
+    },
+    {
+      "path": "imagenes/The King Of Fighters XIII Global Match.webp",
+      "size": 77248,
+      "sha256": "9eb54c7204bcfe39f4d898fc5ad04b08b9da55140ffab0d062fa2650f8ea790e"
+    },
+    {
+      "path": "imagenes/The Last Farmer.webp",
+      "size": 20464,
+      "sha256": "a7632bc9da23e2912ab402a64c5f629b25804ed1d6270929d1a91e2ea514eab7"
     },
     {
       "path": "imagenes/The Last of Us Part I.webp",
@@ -3227,6 +3287,11 @@
       "sha256": "6c506860f2c1a7b8414241a6dffcb012eb03b391036a73cdd8b2e775146da999"
     },
     {
+      "path": "imagenes/World of Outlaws Dirt Racing 24.webp",
+      "size": 40330,
+      "sha256": "761084171400836d6ed8802643a41e019d510005febfd9cd1d32e2eafd7dd8ee"
+    },
+    {
       "path": "imagenes/World War Z Aftermath Deluxe Edition Viral State.webp",
       "size": 48592,
       "sha256": "0372e677b4743b832a4268e4e17a956cad2bf9746382323db5b2d310bd178d57"
@@ -3240,6 +3305,11 @@
       "path": "imagenes/WWE 2K26.webp",
       "size": 78690,
       "sha256": "5619d401406d6fda2bb9e77cd99b95fd961e60e7d3e767a3f3ba210be92eb77e"
+    },
+    {
+      "path": "imagenes/Wéko The Mask Gatherer.webp",
+      "size": 19560,
+      "sha256": "fbf05f8fe76bcda7149b70474cb11bf47218e7caee87cfe8900bbccaf2f1dcda"
     },
     {
       "path": "imagenes/Yasuke Simulator Digital Deluxe Edition.webp",
@@ -5522,6 +5592,36 @@
       "sha256": "0a38c5cfc34fbed4148c15c5914c3cedb903ba8ca54355e3ca39576d87d45ad7"
     },
     {
+      "path": "capturas/Bulwark Evolution Falconeer Chronicles/1.webp",
+      "size": 19864,
+      "sha256": "99c97cab6c12d0f8257ff3201268cd7010b1d68de909bcb2250adfba7fc6a09f"
+    },
+    {
+      "path": "capturas/Bulwark Evolution Falconeer Chronicles/2.webp",
+      "size": 28562,
+      "sha256": "805927a7540dc95567086bab88af3bfd132fa54d525b70423dbf17a3cdce8f15"
+    },
+    {
+      "path": "capturas/Bulwark Evolution Falconeer Chronicles/3.webp",
+      "size": 14354,
+      "sha256": "e066d3649fd3a77f2733f7bfbc835d9c513701acc01bc50b90e27aa148f88524"
+    },
+    {
+      "path": "capturas/Bulwark Evolution Falconeer Chronicles/4.webp",
+      "size": 8008,
+      "sha256": "682d12025cb6ead68b463c465baecfb4649a8216851022c10eaab18044c85d99"
+    },
+    {
+      "path": "capturas/Bulwark Evolution Falconeer Chronicles/5.webp",
+      "size": 20116,
+      "sha256": "5cea453deffa4dd52e6a4846b66f68ce0eadb3d1088cf3b8df964361e66c98fe"
+    },
+    {
+      "path": "capturas/Bulwark Evolution Falconeer Chronicles/6.webp",
+      "size": 30518,
+      "sha256": "94e4ebf6b40d4dc8b79e0522bbb5529a234d3fcf29bfd47a0c4378f4f856ce86"
+    },
+    {
       "path": "capturas/Cabernet/1.webp",
       "size": 12314,
       "sha256": "2d6a3e7cc1af9e1e32e6274a2f190fa9364d193ea3ce628b522d69772ebf656e"
@@ -5910,6 +6010,36 @@
       "path": "capturas/Call Of Duty WWII Full/06.webp",
       "size": 68992,
       "sha256": "0676e0fc9a03db1f14b8eafc4b2f898fc69340bfc0013bd0e3e07e4f5f3388dc"
+    },
+    {
+      "path": "capturas/Cardfight Vanguard Dear Days 2/1.webp",
+      "size": 54916,
+      "sha256": "35735385143945195a13f0fcdd802d0f40f0478148f805362f9f7c474f52809a"
+    },
+    {
+      "path": "capturas/Cardfight Vanguard Dear Days 2/2.webp",
+      "size": 27952,
+      "sha256": "e33a74333f60215c357f965daf4a94b9e2665bb473dca6955c6358dc7a1b958a"
+    },
+    {
+      "path": "capturas/Cardfight Vanguard Dear Days 2/3.webp",
+      "size": 35774,
+      "sha256": "e59975ad5ffd582da032e3683a48b2ca5151118b14e377dc811ba12c23fb1734"
+    },
+    {
+      "path": "capturas/Cardfight Vanguard Dear Days 2/4.webp",
+      "size": 30326,
+      "sha256": "dfabbeddc42e1420f9c02463d32af00d831349d141366bea4d6f9aeeaebccb65"
+    },
+    {
+      "path": "capturas/Cardfight Vanguard Dear Days 2/5.webp",
+      "size": 30832,
+      "sha256": "f069028f20eba3773c690838ef0517246dad177f6b9d29d46162c411f07b8d54"
+    },
+    {
+      "path": "capturas/Cardfight Vanguard Dear Days 2/6.webp",
+      "size": 20398,
+      "sha256": "0f4f631875901269a6f698a967b32f2ba8eebd0d381963a2f2ed7b4ec22bba5d"
     },
     {
       "path": "capturas/Carnaval Simulator/1.webp",
@@ -10962,6 +11092,36 @@
       "sha256": "1ce368bf982bb68192a5a3acf67e9981a02eca386091119038d89e2d8efd2c98"
     },
     {
+      "path": "capturas/Gym Nights/1.webp",
+      "size": 3298,
+      "sha256": "12656b6f60a3148aa1702dfe2a52639fa1fd413e39d51e2caa55e49070227cd6"
+    },
+    {
+      "path": "capturas/Gym Nights/2.webp",
+      "size": 7010,
+      "sha256": "ae37ecfaa10d77124b1f9ba80cce427c8160bc5506f749d57cb0deb19bcc8973"
+    },
+    {
+      "path": "capturas/Gym Nights/3.webp",
+      "size": 2094,
+      "sha256": "598495e665f0aeed236c5810b53d0eaaeb1178dd3d8505b05080d0f19ad98867"
+    },
+    {
+      "path": "capturas/Gym Nights/4.webp",
+      "size": 14928,
+      "sha256": "3567ffc87e76e948549da876aa12d9241fb16f07a9867c33d771e320076fef0f"
+    },
+    {
+      "path": "capturas/Gym Nights/5.webp",
+      "size": 2842,
+      "sha256": "7243925022a1368ccf4f125dd1da71dc22d8dcc6b9c9c2191b1208bd875e0088"
+    },
+    {
+      "path": "capturas/Gym Nights/6.webp",
+      "size": 4908,
+      "sha256": "b36d580f1b42522c0317eb345cc9d659658cf77c68eafc4c352452f96d989ec5"
+    },
+    {
       "path": "capturas/Hail to the Rainbow/1.webp",
       "size": 10566,
       "sha256": "547395c602680b928c43a952d86d9e129aa1230e6f42b4e85bf965411e346afe"
@@ -11960,6 +12120,36 @@
       "path": "capturas/Immortals of Aveum/6.webp",
       "size": 51144,
       "sha256": "71dbb70aab22f25cff9f929796be5fa0f29c6e2fae02aa40429adc536a7aa27b"
+    },
+    {
+      "path": "capturas/In The Facade We Trust/1.webp",
+      "size": 4032,
+      "sha256": "636a61aec8c322db9c12ea2499a31c821fb689d5c479f7dec87d71b0d58d6195"
+    },
+    {
+      "path": "capturas/In The Facade We Trust/2.webp",
+      "size": 5034,
+      "sha256": "6f23618e266d0d49f8808bbca02b0dc8fc40bef23eeb529a6eef4c7fc7832f98"
+    },
+    {
+      "path": "capturas/In The Facade We Trust/3.webp",
+      "size": 3062,
+      "sha256": "b1a04f103afeaaa69da13ff310521b0893e594c023502cd609891138ef83d563"
+    },
+    {
+      "path": "capturas/In The Facade We Trust/4.webp",
+      "size": 3444,
+      "sha256": "f14f136a9a876e4056af892cf01f23aaaf449f4ca62e99b9377f0e08a9bef7c9"
+    },
+    {
+      "path": "capturas/In The Facade We Trust/5.webp",
+      "size": 5510,
+      "sha256": "46d0126dd2a466ba418a8cb07632111d65c66e820eb199c6fc3dbfd240b809d0"
+    },
+    {
+      "path": "capturas/In The Facade We Trust/6.webp",
+      "size": 5688,
+      "sha256": "57f0f4e2801f83c84249c1f96e0c752261c3ddb07c628098c500490ca88378ef"
     },
     {
       "path": "capturas/Incision/1.webp",
@@ -13532,6 +13722,36 @@
       "sha256": "d6e50e410c47ee1f69249addd3ecc36623f369cd150e33631ed2a1fce670d240"
     },
     {
+      "path": "capturas/Matchbox Driving Adventures/1.webp",
+      "size": 31992,
+      "sha256": "989a43576d3f4588ef17c38fe476b1fb405af68552c5f00729841dda266939e0"
+    },
+    {
+      "path": "capturas/Matchbox Driving Adventures/2.webp",
+      "size": 36884,
+      "sha256": "bd24778b0bdf28a068e12a1f73fa69cdab226e396246b1d04fa7fb8ad9d45ead"
+    },
+    {
+      "path": "capturas/Matchbox Driving Adventures/3.webp",
+      "size": 29758,
+      "sha256": "1bff76d220a8cc0a7c008176f94d7351b4dc046ffdaa63d4a05e5a2032406d47"
+    },
+    {
+      "path": "capturas/Matchbox Driving Adventures/4.webp",
+      "size": 27780,
+      "sha256": "6011648263d55c3da080b3a355500061fda3eeeaaf8de4cfe4a67735cfe0df48"
+    },
+    {
+      "path": "capturas/Matchbox Driving Adventures/5.webp",
+      "size": 34228,
+      "sha256": "20651e5f4d2f2ade96225b1c8ee4f4c34f4bdf0daa695f711efb35e3110ac082"
+    },
+    {
+      "path": "capturas/Matchbox Driving Adventures/6.webp",
+      "size": 20326,
+      "sha256": "f894469d08e8d7d103188da31ab29e801592b7bebcca015345fb1a7b93fb6ae0"
+    },
+    {
       "path": "capturas/Max Payne 3 Complete Edition/1.webp",
       "size": 22896,
       "sha256": "ee1b73d997192e8f19e9c75e46f750c17b0c9a1ab1f5b957e7a1cdc9e56221ae"
@@ -13795,6 +14015,36 @@
       "path": "capturas/Metro Redux/6.webp",
       "size": 28390,
       "sha256": "addc675f0612612eba7fd13780f11f4898a30166bc07b155965f4367275d96a5"
+    },
+    {
+      "path": "capturas/Microtopia/1.webp",
+      "size": 46290,
+      "sha256": "a586dfb4f485bbd1644c1e8f991f37b4907b00badc9cf3574155ee592cc2ec6d"
+    },
+    {
+      "path": "capturas/Microtopia/2.webp",
+      "size": 54164,
+      "sha256": "b8ddcdbba03fd9e59201dd76a441a35d65318df627553a4d49109afd4710ae8b"
+    },
+    {
+      "path": "capturas/Microtopia/3.webp",
+      "size": 10266,
+      "sha256": "e0289699a978942a4d6f08fd7d62019d2dd1491dbd15b8bd7853fcc6664f423b"
+    },
+    {
+      "path": "capturas/Microtopia/4.webp",
+      "size": 30424,
+      "sha256": "c74c54daa6f243aa7a70863b4190d02f90d7d0037f94fccc1cea1f3c34d900a9"
+    },
+    {
+      "path": "capturas/Microtopia/5.webp",
+      "size": 57664,
+      "sha256": "59352571b65bcc167b64b6c46d63464b27fbc883c30db7d1b3c87a4068164e99"
+    },
+    {
+      "path": "capturas/Microtopia/6.webp",
+      "size": 32298,
+      "sha256": "d64f955c20a13cba7d04b51128ac2a63f2c91731f8c542a10b7bbc713bed0c84"
     },
     {
       "path": "capturas/Middle-Earth Shadow of Mordor/1.webp",
@@ -15220,6 +15470,36 @@
       "path": "capturas/Palworld/6.webp",
       "size": 31428,
       "sha256": "6edbe37a7d2bbd915d6a3559722d3060f78669eb8bdb92cf44da01b8d14ac2f8"
+    },
+    {
+      "path": "capturas/Panic in the Woods/1.webp",
+      "size": 11794,
+      "sha256": "4681fefe0c3a58afd7f8abbd997954a07f05f733f5cc569dabfd890366aaebc7"
+    },
+    {
+      "path": "capturas/Panic in the Woods/2.webp",
+      "size": 25350,
+      "sha256": "bd2cee78e3321880e9aa95084d41e2f1927bb049c872a508a9abf0364e71a330"
+    },
+    {
+      "path": "capturas/Panic in the Woods/3.webp",
+      "size": 8860,
+      "sha256": "bf3380dfb406cb69cd11632ae9dc9dfd740c419bdc2b39aae4cc0d17597c8261"
+    },
+    {
+      "path": "capturas/Panic in the Woods/4.webp",
+      "size": 7762,
+      "sha256": "c2c89407cd7130cd098fe0c2a32ba76ac6d6d0ef91253bf7d8d94a9da1a72456"
+    },
+    {
+      "path": "capturas/Panic in the Woods/5.webp",
+      "size": 4344,
+      "sha256": "b7497a8e31980d641b8e635a8d0b9dd19a538bf49d8c1ef22ab0ee67d94dc1ab"
+    },
+    {
+      "path": "capturas/Panic in the Woods/6.webp",
+      "size": 10692,
+      "sha256": "320df0d7e571e994a023bd865e5c38cdb612a9d17d2c6b4066ef5aba5a264c3e"
     },
     {
       "path": "capturas/Papetura/1.webp",
@@ -18187,6 +18467,36 @@
       "sha256": "ac7fab77e21bbd0157b21737938252b0015ad6d2747db6a08d08a3da08991df6"
     },
     {
+      "path": "capturas/Soulbind Tales of the Underworld/1.webp",
+      "size": 17278,
+      "sha256": "942a62937b76c55938b343e03387f344760fad8d3bf736c160bed66cd68cb19c"
+    },
+    {
+      "path": "capturas/Soulbind Tales of the Underworld/2.webp",
+      "size": 11396,
+      "sha256": "cf6863597715290820d25c0ced3d928074f160b0b97e69a48c7b250bf5f7c267"
+    },
+    {
+      "path": "capturas/Soulbind Tales of the Underworld/3.webp",
+      "size": 10496,
+      "sha256": "84edda98430ec002b3ae5e9f76c923f2d101328833c72ab70143f0eac015a76c"
+    },
+    {
+      "path": "capturas/Soulbind Tales of the Underworld/4.webp",
+      "size": 10434,
+      "sha256": "436112a5e84fbafd01b3b707ff0fd1d8906650251cecd52fd77a27c40f87ce5d"
+    },
+    {
+      "path": "capturas/Soulbind Tales of the Underworld/5.webp",
+      "size": 13992,
+      "sha256": "5704ace4beaa6f8e9654beca24ae575cc6daf28bb6f5668a6fea00e974fd75c0"
+    },
+    {
+      "path": "capturas/Soulbind Tales of the Underworld/6.webp",
+      "size": 16320,
+      "sha256": "a5ff2bff33464893fe67367f4ec514bb5fb14e1a9c61dc50c45b5b613a81cfd4"
+    },
+    {
       "path": "capturas/Space Adventure Cobra The Awakening/1.webp",
       "size": 21922,
       "sha256": "f2bdd4a28bc7a9c7c241a9dd024a8ce42cd690a730d298be239a972ab4958a5c"
@@ -19682,6 +19992,66 @@
       "sha256": "a4ed5a5487212183cbf0d12a304f6d721b79538c604e9b9ec0ec882a9454dac1"
     },
     {
+      "path": "capturas/The Backrooms Mass Extinction/1.webp",
+      "size": 4842,
+      "sha256": "84271456911d6014bf96cd19f929575348d1ca7ef0c2dbd4e5ee43e49fc3ea0f"
+    },
+    {
+      "path": "capturas/The Backrooms Mass Extinction/10.webp",
+      "size": 12546,
+      "sha256": "d43572073a7bf996e2203ac55eb74eef19574d931aecafe898a7c326bce3b6a5"
+    },
+    {
+      "path": "capturas/The Backrooms Mass Extinction/11.webp",
+      "size": 5626,
+      "sha256": "7eef85fe22724df1a86b3d9fe2eeea310aae4a681e51f210a3ff059b6837fb9e"
+    },
+    {
+      "path": "capturas/The Backrooms Mass Extinction/12.webp",
+      "size": 10460,
+      "sha256": "bb2561ca037bace5b2df606bb344b658d49383ff7f9f44d529f14e302076ed56"
+    },
+    {
+      "path": "capturas/The Backrooms Mass Extinction/2.webp",
+      "size": 6972,
+      "sha256": "4bd614775993d15af486968809ddc8b0b170c87fd35b75a2d677f9a7ef2797e8"
+    },
+    {
+      "path": "capturas/The Backrooms Mass Extinction/3.webp",
+      "size": 10906,
+      "sha256": "ce5eac35d2bf75b2b59eb70ad4044b957975918791df9935f4c9e90082883ea8"
+    },
+    {
+      "path": "capturas/The Backrooms Mass Extinction/4.webp",
+      "size": 6188,
+      "sha256": "85bca5e269ff1b1b72f60e04568c33cb31a845cbc3dc586ba7598182581f494d"
+    },
+    {
+      "path": "capturas/The Backrooms Mass Extinction/5.webp",
+      "size": 8016,
+      "sha256": "f0926eff9e7fe7f4e88b460347a24b65fe6c2047b59536438105d623f06d065a"
+    },
+    {
+      "path": "capturas/The Backrooms Mass Extinction/6.webp",
+      "size": 7096,
+      "sha256": "4b74f004c91aac7fc68e43caac56510145574b0cd1d3a649d48265da419386e5"
+    },
+    {
+      "path": "capturas/The Backrooms Mass Extinction/7.webp",
+      "size": 5312,
+      "sha256": "9feadd1034d3dd0160fca4674609b4e19e7ec74b92263c4ed687997a6f77829f"
+    },
+    {
+      "path": "capturas/The Backrooms Mass Extinction/8.webp",
+      "size": 5378,
+      "sha256": "2a7ff9254a783a06d8d80888d71bb9cc83a77ef3c6368f7b1a624d6989042bbe"
+    },
+    {
+      "path": "capturas/The Backrooms Mass Extinction/9.webp",
+      "size": 9384,
+      "sha256": "2751a5adb899970b6f2fee1b189856e882d44ae17fb6af4e605cb36fa6232c17"
+    },
+    {
       "path": "capturas/The Berlin Apartment/1.webp",
       "size": 19756,
       "sha256": "7fe24810c99edd066d99d4ba233260000b89fdd248a40ac6acb5eec460227a60"
@@ -19952,6 +20322,36 @@
       "sha256": "71e908440c6dd5bbd2662566952a150f78ad268f93d9de14096247ac92b00ff8"
     },
     {
+      "path": "capturas/The Great War Western Front/1.webp",
+      "size": 42604,
+      "sha256": "074f3a9d52dbfa0a54266884ef8f11b22b4f93fb133098ccca649752df8911a5"
+    },
+    {
+      "path": "capturas/The Great War Western Front/2.webp",
+      "size": 40620,
+      "sha256": "f6e709a4f0de2e6a065318f3fae707c6487d533c46bdaf708a4f7b5f60c12be3"
+    },
+    {
+      "path": "capturas/The Great War Western Front/3.webp",
+      "size": 42176,
+      "sha256": "07fa66d7e59751bd013c52608d7de4f84647d8597d2ef07e96f34ec888b2f95f"
+    },
+    {
+      "path": "capturas/The Great War Western Front/4.webp",
+      "size": 41732,
+      "sha256": "d4268904af217a4ab11e0e4bf8cfefc6d154cccb851c3f041aaa33787e2c07ef"
+    },
+    {
+      "path": "capturas/The Great War Western Front/5.webp",
+      "size": 43016,
+      "sha256": "2a62fd25210910be731293398a80b8564fbf5d36352d70e589b6251ab3dbe358"
+    },
+    {
+      "path": "capturas/The Great War Western Front/6.webp",
+      "size": 19992,
+      "sha256": "d31195c26ba68a48daa91eaad6f53f26c61a5d2237d965262105370265b7ecaf"
+    },
+    {
       "path": "capturas/The House of the Dead Remake/1.webp",
       "size": 20030,
       "sha256": "3ab3db2b05276e22caec2cc0a023b1a93f039cfdcd389c40fc6fb82c30a08cd1"
@@ -20070,6 +20470,66 @@
       "path": "capturas/The Killing Stone/6.webp",
       "size": 14994,
       "sha256": "a2effd4fef83c9bbda44ae98208a624a450e2ea0cf4cdb82885136070ca962db"
+    },
+    {
+      "path": "capturas/The King Of Fighters XIII Global Match/1.webp",
+      "size": 32800,
+      "sha256": "b0b7b7723d9bcf05f47f16e448d0c3ec9f344fb202ecb470efe665b9a9461344"
+    },
+    {
+      "path": "capturas/The King Of Fighters XIII Global Match/2.webp",
+      "size": 14052,
+      "sha256": "ec469d25dc649a8efc46441489ff6ec88c79d429632171f159da3943327014af"
+    },
+    {
+      "path": "capturas/The King Of Fighters XIII Global Match/3.webp",
+      "size": 45744,
+      "sha256": "1838d129ea299af27cdbd3d45416c87c13a512f31bbaf7c46489b1d977c8db9a"
+    },
+    {
+      "path": "capturas/The King Of Fighters XIII Global Match/4.webp",
+      "size": 23224,
+      "sha256": "c63e13256a2c7daa352a38c6b4eef6eaa74ce1cf4a44afb7b121b54030becffa"
+    },
+    {
+      "path": "capturas/The King Of Fighters XIII Global Match/5.webp",
+      "size": 27286,
+      "sha256": "e0001c7c0d42547765ee9bb4b0cbb129ad29545762ea8fabe52f69d1fe834d2a"
+    },
+    {
+      "path": "capturas/The King Of Fighters XIII Global Match/6.webp",
+      "size": 43226,
+      "sha256": "685af4f8b84bfde97e1a372135d0fdbffb76fcb287bf64b0cd64cc785f8ce2a2"
+    },
+    {
+      "path": "capturas/The Last Farmer/1.webp",
+      "size": 24224,
+      "sha256": "8f8c82b28e1a10cb25428926dd82578d7058cecda30d3b52052872d3cb7b3968"
+    },
+    {
+      "path": "capturas/The Last Farmer/2.webp",
+      "size": 13626,
+      "sha256": "2f3a23a9801f333906db555d00321e12602d58e047bd073c5cdcd78be1ad0d44"
+    },
+    {
+      "path": "capturas/The Last Farmer/3.webp",
+      "size": 19330,
+      "sha256": "c889182e4c37a8af466e13aa184c4af8b1ddc290204ab836b70f46d9eb38424c"
+    },
+    {
+      "path": "capturas/The Last Farmer/4.webp",
+      "size": 18698,
+      "sha256": "c26a3d73994ca29bfbe7c2eb662682e951e5e75cb63d9c453be71f0ade2423c3"
+    },
+    {
+      "path": "capturas/The Last Farmer/5.webp",
+      "size": 6470,
+      "sha256": "0c224473be9ce9086e96a838a5490ff1662fa99a858c7ed092c33a6f93f5ada2"
+    },
+    {
+      "path": "capturas/The Last Farmer/6.webp",
+      "size": 15712,
+      "sha256": "cc29649f3122bd11a0d3879cd407001ff0316d76656a2fc59e1adff467d1d2fa"
     },
     {
       "path": "capturas/The Last Of Us Part I/1.webp",
@@ -22592,6 +23052,36 @@
       "sha256": "e59b25035ab4c2a803d867e9178946816d96c51afa1a27815842878096292311"
     },
     {
+      "path": "capturas/World of Outlaws Dirt Racing 24/1.webp",
+      "size": 36894,
+      "sha256": "6bbc4f82df7c702ad95fa9db6de339bafc1850acf0867d64b65ac2adc5e8c781"
+    },
+    {
+      "path": "capturas/World of Outlaws Dirt Racing 24/2.webp",
+      "size": 45282,
+      "sha256": "1989d81f5f29e26f4acaf07c22c8fbc671e34d7d11f2684b73d1a58a99285ad4"
+    },
+    {
+      "path": "capturas/World of Outlaws Dirt Racing 24/3.webp",
+      "size": 34130,
+      "sha256": "a3c7975932836851d6efe561be865176dc83af9e59b8d6e84f0976dcd6feeb35"
+    },
+    {
+      "path": "capturas/World of Outlaws Dirt Racing 24/4.webp",
+      "size": 45960,
+      "sha256": "d1600ab7e6bc2c0bf59ab3d5f17bb3cccfd663247a635c4bb5f53b9003b38ec9"
+    },
+    {
+      "path": "capturas/World of Outlaws Dirt Racing 24/5.webp",
+      "size": 30346,
+      "sha256": "32c953faf43cd0657c8b32436c2043aa3fc12dcb01a3864fbef5753cc7193dad"
+    },
+    {
+      "path": "capturas/World of Outlaws Dirt Racing 24/6.webp",
+      "size": 35928,
+      "sha256": "77b73da6c9c1aad4b21c8dcc5843cc43d5687a938d6a969d62d674f9b0fa2c7f"
+    },
+    {
       "path": "capturas/World War Z Aftermath Deluxe Edition Viral State/1.webp",
       "size": 23480,
       "sha256": "7ba096a821b5382f96e8e515018a68e52f32586b931cfca294e816d35bf7d5d6"
@@ -22680,6 +23170,36 @@
       "path": "capturas/WWE 2K26/6.webp",
       "size": 23398,
       "sha256": "ffa7b2c43d41c6c39a39576d0936c6e2bf6bfcb4a5d87d2ae5015f535be2d040"
+    },
+    {
+      "path": "capturas/Wéko The Mask Gatherer/1.webp",
+      "size": 24222,
+      "sha256": "7cb0154f60378619fe9e3f3af8b7f89726d3d3c6823571959fbc5a5cd7ab9838"
+    },
+    {
+      "path": "capturas/Wéko The Mask Gatherer/2.webp",
+      "size": 21984,
+      "sha256": "3dbf3be350e0b11f7991f6782944ed3df06eac0ef9bd74a025657c07d20545a1"
+    },
+    {
+      "path": "capturas/Wéko The Mask Gatherer/3.webp",
+      "size": 20942,
+      "sha256": "97e1748f7ad804e51b147f4ce99ef5c9266726cb92782b98a3349ff3531b0a6a"
+    },
+    {
+      "path": "capturas/Wéko The Mask Gatherer/4.webp",
+      "size": 14234,
+      "sha256": "367839d47b4ba85e4a2c4bc70cbdc040358d6e2c3502412b4276b01343869725"
+    },
+    {
+      "path": "capturas/Wéko The Mask Gatherer/5.webp",
+      "size": 16448,
+      "sha256": "3bff0030aae36d992bc333225bb22a5eb1fe68e59bfb52c146fcca04040e8ef5"
+    },
+    {
+      "path": "capturas/Wéko The Mask Gatherer/6.webp",
+      "size": 19836,
+      "sha256": "b68160907bee1b035015f29ab025ddb9062c712d3081e338c32d2eb93ddbbea9"
     },
     {
       "path": "capturas/Yasuke Simulator Digital Deluxe Edition/1.webp",
@@ -23177,6 +23697,11 @@
       "sha256": "36a98275f1b8e7bd24aca0a6f69aaba7db19c6387835bb72a2d8a0879016d21c"
     },
     {
+      "path": "sinopsis/Bulwark Evolution Falconeer Chronicles.txt",
+      "size": 1321,
+      "sha256": "5e03c9e2fd70799b18bc5899e603e4f08391ab3d15340f39807d4ab0122bd8bd"
+    },
+    {
       "path": "sinopsis/Cabernet.txt",
       "size": 1371,
       "sha256": "8ba4010d528d6a689a42c47af63cbc2183f784a68aa7b9a8a21ec9f6e3e04183"
@@ -23240,6 +23765,11 @@
       "path": "sinopsis/Call Of Duty WWII Full.txt",
       "size": 1708,
       "sha256": "c16128485b478675a4990a28d7ed14168d9f2cb999bf7fa6fb05b28072896228"
+    },
+    {
+      "path": "sinopsis/Cardfight Vanguard Dear Days 2.txt",
+      "size": 376,
+      "sha256": "34a1ddbe8fa31d9ab389202d1e5b96ac93e0b155bd36390d359813ea09659264"
     },
     {
       "path": "sinopsis/Carnaval Simulator.txt",
@@ -24077,6 +24607,11 @@
       "sha256": "4d279037a914eb857d7d8fcaa1f7135980dbc0cab919ca7e5dd3755d5cca6cc8"
     },
     {
+      "path": "sinopsis/Gym Nights.txt",
+      "size": 393,
+      "sha256": "8e46b611f11a0ab0eb13b6e372ef4a7ceb178c3fa687feaf264b8aa06c20ea5b"
+    },
+    {
       "path": "sinopsis/Hail to the Rainbow.txt",
       "size": 1543,
       "sha256": "a798925fcbd743a79f3444d4328375013cbcdf95e45c08f4f7b1f7dd8cfc3c35"
@@ -24240,6 +24775,11 @@
       "path": "sinopsis/Immortals of Aveum.txt",
       "size": 501,
       "sha256": "ecdeb5c1fcba9538dfc880d64069debfe1520a4f223c6579b636ade29446a6a8"
+    },
+    {
+      "path": "sinopsis/In The Facade We Trust.txt",
+      "size": 1533,
+      "sha256": "1ee6bd51fd05c876942242ee4a0496e7734f04dfc4d2cb5e50c7d7c349a10795"
     },
     {
       "path": "sinopsis/Incision.txt",
@@ -24507,6 +25047,11 @@
       "sha256": "56d6a6852fff5a87fa57272b61fb8963131672867bad189a24c025f8701cd3b7"
     },
     {
+      "path": "sinopsis/Matchbox Driving Adventures.txt",
+      "size": 386,
+      "sha256": "586cfbb9cd91d8adde21c0f16f2c96133ed0eaa41b8bcee24f28761602069bc3"
+    },
+    {
       "path": "sinopsis/Max Payne 3 Complete Edition.txt",
       "size": 1087,
       "sha256": "ea940dfb439a469d09c23a60c345155ef6232985c2fde604524f97b9c50cf01b"
@@ -24550,6 +25095,11 @@
       "path": "sinopsis/Metro Redux.txt",
       "size": 471,
       "sha256": "4ff514fd0e019266373b042d39e6d3676f918a4f76717d489870d8b0fd118443"
+    },
+    {
+      "path": "sinopsis/Microtopia.txt",
+      "size": 1217,
+      "sha256": "48ab3edca600ebd171da0bc0e58ec32792873783f29a32f552967acfa4ab147c"
     },
     {
       "path": "sinopsis/Middle-Earth Shadow of Mordor.txt",
@@ -24790,6 +25340,11 @@
       "path": "sinopsis/Palworld.txt",
       "size": 572,
       "sha256": "2da64d5d2033c4684e2f7c0c815216f465c741b27c30114224b09ec934d3c993"
+    },
+    {
+      "path": "sinopsis/Panic in the Woods.txt",
+      "size": 535,
+      "sha256": "8519215c2aee41b3e0982757face04e800a0cfba2c04e05d489d3bc34e949b13"
     },
     {
       "path": "sinopsis/Papetura.txt",
@@ -25287,6 +25842,11 @@
       "sha256": "b1628fdaa707369420674adc86d24c5c8db55972eea3ba7cd4b5fa1c098c8c14"
     },
     {
+      "path": "sinopsis/Soulbind Tales of the Underworld.txt",
+      "size": 2001,
+      "sha256": "9ac722779e7f1c4aedf622488d69bbfc6efb23a6f531355505a64b3b8a2c1e9a"
+    },
+    {
       "path": "sinopsis/Space Adventure Cobra The Awakening.txt",
       "size": 2444,
       "sha256": "4b58f7431324fae95d644eb85a1477e7c13111d97a7c6156ec8341580d8c2dc5"
@@ -25537,6 +26097,11 @@
       "sha256": "668c53e463c6030b39e94f5a63ae4a0bdcd7c8d115d594f52a726ff1eade5237"
     },
     {
+      "path": "sinopsis/The Backrooms Mass Extinction.txt",
+      "size": 685,
+      "sha256": "a94b63309ae94cab279003dacdfcd9060813f20dcd4a0586f6af0cc460a5a324"
+    },
+    {
       "path": "sinopsis/The Berlin Apartment.txt",
       "size": 623,
       "sha256": "c0a1fd12bc867fe711ba2362fbed22b8c2d862f8e3f8365615966840f399fb44"
@@ -25582,6 +26147,11 @@
       "sha256": "e2b7d6238713a8ab045184272204dd835fdccc487349c6754cca610e22697e47"
     },
     {
+      "path": "sinopsis/The Great War Western Front.txt",
+      "size": 495,
+      "sha256": "d52d43af8648135f14b2325c25da6918d2171f0af1fb8ed238ac1cdd972c2c36"
+    },
+    {
       "path": "sinopsis/The House of the Dead Remake.txt",
       "size": 1390,
       "sha256": "d165746366328759047aa0776b495e81ebef8f24266cfea416c3024601d0cff2"
@@ -25600,6 +26170,16 @@
       "path": "sinopsis/The Killing Stone.txt",
       "size": 1495,
       "sha256": "cd7fb24ec19153f11fb662885c57ff6b77d8e63191af9e0f826daf54630e5a03"
+    },
+    {
+      "path": "sinopsis/The King Of Fighters XIII Global Match.txt",
+      "size": 412,
+      "sha256": "b7fcc8aa713e9f06233719d77d5e6336f8387b39e6f05650d11466896668fda2"
+    },
+    {
+      "path": "sinopsis/The Last Farmer.txt",
+      "size": 2500,
+      "sha256": "e04455a974f689ad6fdeb30dfe58d333607a81b0b728b20e06cc2c4fc355916b"
     },
     {
       "path": "sinopsis/The Last of Us Part I.txt",
@@ -26022,6 +26602,11 @@
       "sha256": "7140d33e4106acb4b81d52cf324e4745a673bd4e97f65521a1cf24cf2dcec3af"
     },
     {
+      "path": "sinopsis/World of Outlaws Dirt Racing 24.txt",
+      "size": 483,
+      "sha256": "c4e6b8fe9968ddf608b6c744e9991ad4cefb79d2ffcbbd52985bb0c37914a326"
+    },
+    {
       "path": "sinopsis/World War Z Aftermath Deluxe Edition Viral State.txt",
       "size": 1052,
       "sha256": "4bc110891e8188cf4c389e00dda714eec0619c439674732e936cf935dbe400b5"
@@ -26035,6 +26620,11 @@
       "path": "sinopsis/WWE 2K26.txt",
       "size": 7786,
       "sha256": "10e5c91592d29143d9636acf88386e3589e2b2b3c0972acc685765a17853387b"
+    },
+    {
+      "path": "sinopsis/Wéko The Mask Gatherer.txt",
+      "size": 1366,
+      "sha256": "376358b9d983794e02f2cc08841edc37aa6c9234d8ebdbe9fa46bd10745eb7f2"
     },
     {
       "path": "sinopsis/Yasuke Simulator Digital Deluxe Edition.txt",
@@ -26437,6 +27027,11 @@
       "sha256": "50212152984fb3d03f6860c315acb44bb1cbb3d52049c2d9ef80f8998d7e217b"
     },
     {
+      "path": "datos/Bulwark Evolution Falconeer Chronicles.txt",
+      "size": 195,
+      "sha256": "4d9eafbbe445462c301a330e2695414c5fa8435d281acfa2b1d428ad07e9c0cd"
+    },
+    {
       "path": "datos/Cabernet.txt",
       "size": 195,
       "sha256": "a451d869cad0448c3590aeb21317222664e14f8693067b712734b4a86d02a2d2"
@@ -26500,6 +27095,11 @@
       "path": "datos/Call Of Duty WWII Full.txt",
       "size": 199,
       "sha256": "5a596d5ff78760d836ead7ac1087ef53534b0fc8d5725617b85cea93b65d8cb0"
+    },
+    {
+      "path": "datos/Cardfight Vanguard Dear Days 2.txt",
+      "size": 225,
+      "sha256": "9c65db6da840143e39e4b10e28def86de89e6d5a85f48af065c632d61c87a8e7"
     },
     {
       "path": "datos/Carnaval Simulator.txt",
@@ -27337,6 +27937,11 @@
       "sha256": "6126f0f1e407afa6f81e4ed771f4f82515d07ca4851c9affdd5dd2924a86be2c"
     },
     {
+      "path": "datos/Gym Nights.txt",
+      "size": 197,
+      "sha256": "c296f82b71ce1a0db6144bfc52d7e0bc9c349c9da91fef1d502ec455c1646c5b"
+    },
+    {
       "path": "datos/Hail to the Rainbow.txt",
       "size": 216,
       "sha256": "355920b80cd907c778c5ebebe645bd07fd6934a21831f9fd1256875c14b20abe"
@@ -27500,6 +28105,11 @@
       "path": "datos/Immortals of Aveum.txt",
       "size": 214,
       "sha256": "001050f7febab2a25d9ea43ed8d3f4b2ff2a79add576ab4a5985ed6ca36f91df"
+    },
+    {
+      "path": "datos/In The Facade We Trust.txt",
+      "size": 184,
+      "sha256": "7a1b803ccad4a1d4245551540e26e581c78d37656de04f50967899d576ce63b1"
     },
     {
       "path": "datos/Incision.txt",
@@ -27767,6 +28377,11 @@
       "sha256": "af24e35d68a67d97e94328d3f0794c4f87e90e224e2764fefbfc78dac256cbb2"
     },
     {
+      "path": "datos/Matchbox Driving Adventures.txt",
+      "size": 205,
+      "sha256": "8c97642fe5ee4eecf8440adebae0058d55f7c0f482473b80dafeea5f4bc98ac7"
+    },
+    {
       "path": "datos/Max Payne 3 Complete Edition.txt",
       "size": 192,
       "sha256": "00114428dcf19fe38a955d77afc93b799d124e43f23b9c0a85863bd67e09c49e"
@@ -27810,6 +28425,11 @@
       "path": "datos/Metro Redux.txt",
       "size": 260,
       "sha256": "c76472bacd2f32adfb08b94913b8cdd98941b0b402329467e236cc3c4c251bbd"
+    },
+    {
+      "path": "datos/Microtopia.txt",
+      "size": 164,
+      "sha256": "27ac5056de922d54c4954189de7c7c40873d7a0244a2e2dc0d895fc8fe0ac9d3"
     },
     {
       "path": "datos/Middle-Earth Shadow of Mordor.txt",
@@ -28050,6 +28670,11 @@
       "path": "datos/Palworld.txt",
       "size": 229,
       "sha256": "b3e91473e18ac006aec6b56a82da0c7a473661e7629fd4337263991c4faeae35"
+    },
+    {
+      "path": "datos/Panic in the Woods.txt",
+      "size": 220,
+      "sha256": "ceaff0c55467aa5db3544e1b1cb14b7c06248ed920fed0dadd9c0b5533537692"
     },
     {
       "path": "datos/Papetura.txt",
@@ -28547,6 +29172,11 @@
       "sha256": "706686d0f2a13b477d8c67fcbd7cc85051da05d86324cc7b34e529adf3ef1a01"
     },
     {
+      "path": "datos/Soulbind Tales of the Underworld.txt",
+      "size": 187,
+      "sha256": "57b36825b04c49fd5288fdfc7b419c69c83f6ae2348a0b9b02819df42f5cc215"
+    },
+    {
       "path": "datos/Space Adventure Cobra The Awakening.txt",
       "size": 186,
       "sha256": "e9d43972f2910be3975463ddf7a9400576bec0a1fd75ffc92aca0bd092f95f82"
@@ -28797,6 +29427,11 @@
       "sha256": "eea2d790017b445321cf4cc4436b778c08376debb5d6b8a7f4064a97c86a718a"
     },
     {
+      "path": "datos/The Backrooms Mass Extinction.txt",
+      "size": 199,
+      "sha256": "930b6f2a356d06330f32d1b487a5fe4007b5c71bd667db708ac200e11ac6f422"
+    },
+    {
       "path": "datos/The Berlin Apartment.txt",
       "size": 176,
       "sha256": "a83393d1bd409f696e84deb026f9dbac18fcfc11e19e6b14e96f7d5366460fd8"
@@ -28842,6 +29477,11 @@
       "sha256": "a738b4e3e412f4f193b5e991a6a3a6e42a324a98bf380d549ec32e714b50cb65"
     },
     {
+      "path": "datos/The Great War Western Front.txt",
+      "size": 243,
+      "sha256": "f74ae42df5c4fc44a04166828db9da631323c66539373a1c4e056fbc3f56c3bb"
+    },
+    {
       "path": "datos/The House of the Dead Remake.txt",
       "size": 209,
       "sha256": "6764d7b8a6e00c1a78de0a9ec023d6f90ad3aa33cb927efba24484a589da494f"
@@ -28860,6 +29500,16 @@
       "path": "datos/The Killing Stone.txt",
       "size": 181,
       "sha256": "475b82a01a8edd8542c03d048df81c1b9a455afdad5c7318b80c63c0763277fc"
+    },
+    {
+      "path": "datos/The King Of Fighters XIII Global Match.txt",
+      "size": 194,
+      "sha256": "3dbff9380718b44add878c60b823022a1a4fd6403dcf8958514e0c40aae84626"
+    },
+    {
+      "path": "datos/The Last Farmer.txt",
+      "size": 238,
+      "sha256": "bfb64d1db18a487860f18588374420afc3674a19563c9e4566a49040fdec98a3"
     },
     {
       "path": "datos/The Last of Us Part I.txt",
@@ -29282,6 +29932,11 @@
       "sha256": "e3866568a9506af80f51882e8781e1a8f0ba8771ec25d55522571d11e540f3a0"
     },
     {
+      "path": "datos/World of Outlaws Dirt Racing 24.txt",
+      "size": 208,
+      "sha256": "0a49c163f8ceabae68413325b1ab2ee7cc318cc1c72aef3f46ef8a5a7318ba76"
+    },
+    {
       "path": "datos/World War Z Aftermath Deluxe Edition Viral State.txt",
       "size": 174,
       "sha256": "4856c202cd86c5b2b84b747ff0d7cc8981d12a13f875565d473436a6755abf8d"
@@ -29295,6 +29950,11 @@
       "path": "datos/WWE 2K26.txt",
       "size": 215,
       "sha256": "442f9a5dcae5597d55215fe4f5d911dfacf7890767ec4025b4a4b9d1833eac17"
+    },
+    {
+      "path": "datos/Wéko The Mask Gatherer.txt",
+      "size": 190,
+      "sha256": "e6efc6f1e55e337f127f9e9a724d0c6d3fd7320cf20d12060a64ff22ca6ee5b4"
     },
     {
       "path": "datos/Yasuke Simulator Digital Deluxe Edition.txt",

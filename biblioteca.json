@@ -147,6 +147,11 @@
       "sha256": "773130cda8596648f5513191847d33091e0934805956d001140802274d6d50bb"
     },
     {
+      "path": "imagenes/Artifice War Tactics.webp",
+      "size": 28310,
+      "sha256": "9db6bed70e0bf539b01b0f41fa37141442d0430c925754b1a9003b3983b223aa"
+    },
+    {
       "path": "imagenes/As Long As She Forgot.webp",
       "size": 29618,
       "sha256": "532e38c3838c1d9bcdb5d4ea84f266aa5b17237635456cb0ce6d2b7af5774641"
@@ -202,6 +207,11 @@
       "sha256": "9686c6eb8e01462d2260de38ec24b44084ebc09c991c3c576fd980ef5ea5a63f"
     },
     {
+      "path": "imagenes/Astral Throne.webp",
+      "size": 147082,
+      "sha256": "19e3f53cdc85b02bf1276cb2c481da1ccf6d531b6693d3b3febe287ed8354564"
+    },
+    {
       "path": "imagenes/Astro Bot.webp",
       "size": 24894,
       "sha256": "77fd9c3db647169566c4179f1497c59bc6f64f78a71019f9e4c0a94ab1dfc928"
@@ -230,6 +240,11 @@
       "path": "imagenes/Avatar Frontiers of Pandora Complete Edition.webp",
       "size": 36790,
       "sha256": "4e6ddfa742b3f1244905173496973f2db71675cec75dc7b6654a6d522ccd4daf"
+    },
+    {
+      "path": "imagenes/Backyard Boxing.webp",
+      "size": 24062,
+      "sha256": "542a40b7dac3629bc7c0fe18cc3466e2474d83d0c0a92e1a683134337c655854"
     },
     {
       "path": "imagenes/Baldurs Gate 3 Deluxe Edition.webp",
@@ -290,6 +305,11 @@
       "path": "imagenes/Bendy and the Dark Revival.webp",
       "size": 62340,
       "sha256": "d81263b38da242dbb08d8f67fa1a6bc8036b23e88acf3a31238a731bcffbae68"
+    },
+    {
+      "path": "imagenes/Big Helmet Heroes.webp",
+      "size": 42728,
+      "sha256": "5694f467de8f60fd117de5b143cc736e0b12d1d833cdc50a5dd696002de038bc"
     },
     {
       "path": "imagenes/Big Hops.webp",
@@ -512,6 +532,11 @@
       "sha256": "47c33e04a45fb07e40b88d5579ae3e39b8885fa92f1a6c59dbc31ad25ea52ca2"
     },
     {
+      "path": "imagenes/Commando Hero 2 First Blood.webp",
+      "size": 19378,
+      "sha256": "7b24c72ef2312317849cdd1494ca1c3e58a0c883d11ae962aca66cc987c66ee3"
+    },
+    {
       "path": "imagenes/Company of Heroes 3.webp",
       "size": 85322,
       "sha256": "50cc78fb42e955c7f182114c0ebe66b6e434370201ca490a5bed04d9897e1191"
@@ -617,6 +642,11 @@
       "sha256": "99b1200c137595e3c713539d8bb0a41cc7f9133aad3a1f218f614843c825acbd"
     },
     {
+      "path": "imagenes/Cursed Feed.webp",
+      "size": 14238,
+      "sha256": "e43e1cfbfd201314884471be5b39dbf9267f6669544556ca5af580d5f58804e1"
+    },
+    {
       "path": "imagenes/Cyberpunk 2077 Ultimate Edition.webp",
       "size": 25706,
       "sha256": "e5df2e454d6eab6629bce5bb7fd7de30894bfe9fc124784714ff31315f1a972c"
@@ -655,6 +685,11 @@
       "path": "imagenes/Dead Island.webp",
       "size": 76640,
       "sha256": "f87a5e4c123f2b0398655f2e8f9d994f7548837abb5b2274ec4efaa548788b57"
+    },
+    {
+      "path": "imagenes/Dead Season.webp",
+      "size": 24056,
+      "sha256": "07af402b6ebef8afbc0a30305f1a5797cb6524f440c58236b28e7cb73d64613c"
     },
     {
       "path": "imagenes/Dead Space (2023).webp",
@@ -802,6 +837,11 @@
       "sha256": "57b9fc4ade46fa9bc30bbe9038657aca9c97cd2133befc0e7c1b10a537f88d40"
     },
     {
+      "path": "imagenes/Door Kickers 2 Task Force North.webp",
+      "size": 48666,
+      "sha256": "e45348746f071b9f75a1c6dc05e182799f6e1f196a08dbf4bb427e075917328e"
+    },
+    {
       "path": "imagenes/Dragon Age Inquisition.webp",
       "size": 59954,
       "sha256": "05e3f69d103c1d5355a667f1258040ecc631b19c07449ab2ef9e166f3ab50fe3"
@@ -830,6 +870,11 @@
       "path": "imagenes/Dreadful River.webp",
       "size": 25902,
       "sha256": "562a7d8b6ed468c9f5db3a539dd1772aa3844212f917a454e9082ce8f1f67ca0"
+    },
+    {
+      "path": "imagenes/Dream Cage.webp",
+      "size": 13170,
+      "sha256": "2e3a55aea4193ca81206e980810cefb9390cc1265d6261f608ebbea414c81541"
     },
     {
       "path": "imagenes/DreamWorks Shrek 2 Remastered.webp",
@@ -1002,6 +1047,11 @@
       "sha256": "4c3bd0b42e10b81c48ce3956e481987d21d6e3485bef3bc30319aa5c2f403cdf"
     },
     {
+      "path": "imagenes/Fairy Tail 2.webp",
+      "size": 59126,
+      "sha256": "270f836271a020dd25d03cae861d1c6d07be600b9eb9e0d8619dd0e919769675"
+    },
+    {
       "path": "imagenes/Far Cry 3 Digital Deluxe Edition + Blood Dragon.webp",
       "size": 118688,
       "sha256": "6391850700f5cb5ee5a003fe9ff0c2dcea61011ab278533fd5739da35ca90b5a"
@@ -1050,6 +1100,11 @@
       "path": "imagenes/Firehawk FPV Drone Warfare Simulator.webp",
       "size": 17260,
       "sha256": "78931ee099819de9f469bb589c355aecc3dcc18354cad4fca91987a58ab5c4d8"
+    },
+    {
+      "path": "imagenes/Flash Doll.webp",
+      "size": 30504,
+      "sha256": "4d3d03994520494754324dd364f081e3f4939c6f2b36554871a615f3c37355c8"
     },
     {
       "path": "imagenes/Flick.webp",
@@ -1152,6 +1207,11 @@
       "sha256": "26b8de611983614832c96ee9980bcb75eeb53cfe3e9c37568ec64ea4dea95dce"
     },
     {
+      "path": "imagenes/Galactic Simulator.webp",
+      "size": 29140,
+      "sha256": "89338078292822a6e84f72c801f407b5e1a6afa1a8b91fef877237c78f106d62"
+    },
+    {
       "path": "imagenes/Gears of War 4.webp",
       "size": 110984,
       "sha256": "501c1491e0bcfd55b129139ff61a1df899170374a3bdd9550f919d000469dc9b"
@@ -1175,6 +1235,11 @@
       "path": "imagenes/Gears of War Reloaded.webp",
       "size": 68692,
       "sha256": "dc4a6e6c1ba2af5086079539c2c980281f59179a58a7c6709ca0f38e0dbb7461"
+    },
+    {
+      "path": "imagenes/Get Tilted!.webp",
+      "size": 18308,
+      "sha256": "9803614f4b64169f3b53545394807508a4682fe7d28227e1747834f99d71bfa0"
     },
     {
       "path": "imagenes/Ghost Of Tsushima.webp",
@@ -1387,6 +1452,11 @@
       "sha256": "7d775106a1a7d9046b596c712da1cdcb55bf2c27a5e9d05dfcb5f0271616386e"
     },
     {
+      "path": "imagenes/Hired 2 Die.webp",
+      "size": 21034,
+      "sha256": "2b9c7a074bd6bdb736d3b1a7551ec41ee5a56a642ff4c869460d66e69e07b176"
+    },
+    {
       "path": "imagenes/Hitman World of Assassination.webp",
       "size": 10338,
       "sha256": "97010317d7381ca8f9a4560fa802be4c849bf83466119e5097718b3df87195c9"
@@ -1492,6 +1562,11 @@
       "sha256": "6b29cfd812dc26dc36706d993424312c1ee8fc221ede7b6f9622793809cd47b0"
     },
     {
+      "path": "imagenes/Instruments of Destruction.webp",
+      "size": 57482,
+      "sha256": "0ee90fc13f722a7f8f944fd66689cc9589a5bce2044373832dd75ed37e4dc8f4"
+    },
+    {
       "path": "imagenes/Invincible VS.webp",
       "size": 51496,
       "sha256": "ba7b90fa71526e8cde729f626f8249699fbe44a20fcf5051c5e0bcfe31bb6007"
@@ -1530,6 +1605,11 @@
       "path": "imagenes/Just Xiangqi.webp",
       "size": 17282,
       "sha256": "f77a5d7eca95e5a6cce5760ef582630f369647a787b6c59cab8279350e73c012"
+    },
+    {
+      "path": "imagenes/Kamibako Mythology of Cube.webp",
+      "size": 35530,
+      "sha256": "56605a56e1709bd0b7f374795ab04046591d54eaa44a56ea6617f21ad035e585"
     },
     {
       "path": "imagenes/Keep Driving.webp",
@@ -1617,6 +1697,11 @@
       "sha256": "9fbcdbd15ee7c5833ca2893bf234bee38eafdda87cbf6cc64eee7f6f21233670"
     },
     {
+      "path": "imagenes/Let’s Cook Together 2.webp",
+      "size": 23906,
+      "sha256": "a17e983a1c1f7b25259502f14eddacb2bc92174f5472074511f4830cf0a8b69a"
+    },
+    {
       "path": "imagenes/Lies Of P.webp",
       "size": 40802,
       "sha256": "e06d38d3f93d4e798e7f5c2fa05d6c1c23d90c6e5aa7492bac21a68982e8a0f6"
@@ -1645,6 +1730,11 @@
       "path": "imagenes/Little Nightmares.webp",
       "size": 34328,
       "sha256": "f45021ae2908445f6ef7bf00133db772d4aab866835070c1b4f1ca22ecd89248"
+    },
+    {
+      "path": "imagenes/Locks.webp",
+      "size": 13410,
+      "sha256": "c3bcfd7ddaba46dafb8d397794c9c4594ad1f0b5b206d266480aa7a11f1f281c"
     },
     {
       "path": "imagenes/Log in.webp",
@@ -1812,6 +1902,11 @@
       "sha256": "74ba81affd38a89251e8e8e2a764cf7b8c3034ce032a780afe217b1915f1f8f6"
     },
     {
+      "path": "imagenes/Mind Over Magic.webp",
+      "size": 46092,
+      "sha256": "78fc077ad3442aaddb405d2dd6a57d1fcd94aa37f3581cd6f0eb1335e757e762"
+    },
+    {
       "path": "imagenes/Minecraft Dungeons II.webp",
       "size": 38144,
       "sha256": "722e9a7a84ec515097f6c919dcf85d5b63976e11bce500e23096a7195618599f"
@@ -1945,6 +2040,11 @@
       "path": "imagenes/Night Machine.webp",
       "size": 43972,
       "sha256": "0eb3e701ea5506b93627086b88d6ac812f296f701e0c02a065af7ac980cc25de"
+    },
+    {
+      "path": "imagenes/Night Slashers Remake.webp",
+      "size": 55334,
+      "sha256": "10757d1bf01df75328f3cd93ba6ce6c483f393561b81ea13767a179351245d35"
     },
     {
       "path": "imagenes/Nightfall Comes.webp",
@@ -2257,6 +2357,11 @@
       "sha256": "d11b47b1517ca72f6b48d1f68afcd25e59fba9ad8c6505b9bb89082cb15efe3d"
     },
     {
+      "path": "imagenes/Renaissance Kingdom Wars.webp",
+      "size": 23974,
+      "sha256": "2957806182343e7d1d6a6be075816d0aa90b2a2793a0c1a23d641e367318edd6"
+    },
+    {
       "path": "imagenes/Replaced Supporter Edition.webp",
       "size": 55458,
       "sha256": "b76aa1aa6f249435ed0afc5b8a48667af0710b5849062d4824e9d3496bef5e26"
@@ -2357,6 +2462,11 @@
       "sha256": "45f268587519aa35d52748e24f6701e95919e8bb9a5d05272e77c087ddd5723c"
     },
     {
+      "path": "imagenes/Runa & The Chaikurú Legacy.webp",
+      "size": 27274,
+      "sha256": "e78f4bdb42d3d8a111112e1f2d988b031bbef47521236f9a4a7a86e9e33b2038"
+    },
+    {
       "path": "imagenes/S.E.M.I. Side Effects May Include….webp",
       "size": 28298,
       "sha256": "8ba34eb345c18827ed8835cfa2f958d99642912e2b0f5905b2a70afa207eb686"
@@ -2412,6 +2522,11 @@
       "sha256": "3d798d08bbadf66b8ee1a1a0986405d6d51b07558888b237a1dde9bd85774f6a"
     },
     {
+      "path": "imagenes/Shadow of the Ninja Reborn.webp",
+      "size": 76254,
+      "sha256": "b8bc35b978a8bd2a0b40603802d71495811ee2fe4135b1e53458b093b574c7f4"
+    },
+    {
       "path": "imagenes/Shadows of Doubt.webp",
       "size": 102936,
       "sha256": "4d7013fcc64ad8c0d8d7115ca1f5529865b0e9dc1d2e808e2ae2ec2b51dc89e2"
@@ -2425,6 +2540,11 @@
       "path": "imagenes/Shin Megami Tensei III Nocturne HD Remaster.webp",
       "size": 48198,
       "sha256": "ccc5770d1a705448758ae4ad2098aecf0f625c9a3049d4fcf6aa00d5a4751fd6"
+    },
+    {
+      "path": "imagenes/Shujinkou.webp",
+      "size": 55200,
+      "sha256": "c973c84fe349865d153f3df8acf1f6eb157a6e53e28191d6936caba65691ea9c"
     },
     {
       "path": "imagenes/Silent Hill 2 Digital Deluxe Edition.webp",
@@ -2495,6 +2615,11 @@
       "path": "imagenes/Smells Like a Mushroom.webp",
       "size": 24860,
       "sha256": "72fad7e56cfb8cbaecd76a10b9bd7ef3e29992b922ffd911ddfeca7ee5e6497e"
+    },
+    {
+      "path": "imagenes/Smoking Gun.webp",
+      "size": 26680,
+      "sha256": "3e8a8007bc45e261bba1a197140e1424c38f934a6a65d690e5fff28e80e2a41c"
     },
     {
       "path": "imagenes/Sniper Elite 3.webp",
@@ -2722,9 +2847,19 @@
       "sha256": "d41f3080a3e809e6d609eea03bb43174843809242e92b54e2aeed40cff7d6bc7"
     },
     {
+      "path": "imagenes/Taiko no Tatsujin Rhythm Festival.webp",
+      "size": 77846,
+      "sha256": "2199bad9f09ed070a4cce11cb13959a9e9c15bfd960b646239bee16fd1f96db0"
+    },
+    {
       "path": "imagenes/Takeover 2 Deluxe Edition.webp",
       "size": 87494,
       "sha256": "ce7ff4734fb64b2d57c22480a9737bcdbcd69585cbcf2e74ae7315ca906bb428"
+    },
+    {
+      "path": "imagenes/Tales Beyond The Tomb The Last Vigil.webp",
+      "size": 22654,
+      "sha256": "c7e463b904b2ffe2b0b72b3cb35f07448c69c8552cfea54378245850aeb0c57a"
     },
     {
       "path": "imagenes/Tales of Xillia Remastered.webp",
@@ -2907,6 +3042,11 @@
       "sha256": "f616f666cc6b149ee877f9c4a19fa11279709e4f2dc89004a9358cc54b2b2d70"
     },
     {
+      "path": "imagenes/The Legend of Heroes Trails through Daybreak II.webp",
+      "size": 58506,
+      "sha256": "ff3e9123d1b7b2b639bf41a0ba5d28eba01292fdbeb9f14a34cb0fa99d9584ce"
+    },
+    {
       "path": "imagenes/The Legend of Zelda Tears of the Kingdom.webp",
       "size": 34750,
       "sha256": "db3cdcc79402d289a7909b429acb41e3dd6ce077d697f80886b36357fc52c7fe"
@@ -2955,6 +3095,11 @@
       "path": "imagenes/The Saboteur.webp",
       "size": 73862,
       "sha256": "c819d469054cbf90444f4ca0920ebd63551a34ea6e77661f90a6ab4129a471f0"
+    },
+    {
+      "path": "imagenes/The Sims 2 Legacy Collection.webp",
+      "size": 45742,
+      "sha256": "4171639cc4a76f88b6840b67235d1a8e787603066d4b23a258f6eb2111cb2acc"
     },
     {
       "path": "imagenes/The Sims Legacy Collection.webp",
@@ -3270,6 +3415,11 @@
       "path": "imagenes/Weird RPG 2.webp",
       "size": 17506,
       "sha256": "2523a9b8617e0df9ce81a65eebcbfa1049d5094b9d0db575f9044849dc4bb7ff"
+    },
+    {
+      "path": "imagenes/While Waiting.webp",
+      "size": 65232,
+      "sha256": "c4882a3392a80ce65ccf8a246a1916f0d40277667b3b6250c026d8b8e27abf44"
     },
     {
       "path": "imagenes/Wicked Seed.webp",
@@ -4227,6 +4377,36 @@
       "sha256": "932a57da32cce4224d6ed0f70d1cc222a485c061a5778a2e7e9c8e2718a64ed2"
     },
     {
+      "path": "capturas/Artifice War Tactics/1.webp",
+      "size": 21742,
+      "sha256": "4ed445adca5c7b4e862da7b00bf2546cb82d3ae3548adbc438bc1da0ebeb5979"
+    },
+    {
+      "path": "capturas/Artifice War Tactics/2.webp",
+      "size": 30896,
+      "sha256": "eaf1c5076fb85599dcc9d64de3f60654900c1b9114a57c1c8289b9c8a188d37e"
+    },
+    {
+      "path": "capturas/Artifice War Tactics/3.webp",
+      "size": 27628,
+      "sha256": "57b8515c4211d72db40130ba394a81c5c1709494918a8e6fcfb3a0749ece2b9b"
+    },
+    {
+      "path": "capturas/Artifice War Tactics/4.webp",
+      "size": 30606,
+      "sha256": "46c5c265766502178b1ec330a323997c57e66fabe67e61eee4ba7caf6f6b388f"
+    },
+    {
+      "path": "capturas/Artifice War Tactics/5.webp",
+      "size": 22642,
+      "sha256": "bd84bc82edfade9901508d5730dc8a093104c28180a97b1388cb8357ab2c0762"
+    },
+    {
+      "path": "capturas/Artifice War Tactics/6.webp",
+      "size": 26956,
+      "sha256": "4609e5fbd230927e1034c3c36bf1ef59f1620f96189ed1abe9d562e8a1fb09b2"
+    },
+    {
       "path": "capturas/As Long As She Forgot/1.webp",
       "size": 22480,
       "sha256": "c36b7818a3c107353d83d28eb8881a477193170abec7d10cfcb91e09bb07d3cb"
@@ -4557,6 +4737,36 @@
       "sha256": "46e3f0d55c769beee5e42da89cf3974f61d2fd22bcee2340be1076884c59a56d"
     },
     {
+      "path": "capturas/Astral Throne/1.webp",
+      "size": 36762,
+      "sha256": "8855c7c3a0faf05d589dc5ab88bbdf9ddfcc8c4cfa1d7635db6832b65e8308a9"
+    },
+    {
+      "path": "capturas/Astral Throne/2.webp",
+      "size": 25220,
+      "sha256": "16b5125af8f1d321dce5d6ce18b5dff970c9c66c29069d64cd60def90ab2501d"
+    },
+    {
+      "path": "capturas/Astral Throne/3.webp",
+      "size": 31896,
+      "sha256": "40f0ece4445d530ef3c454f144ce066ececce5cfd789901629c38bf5bbd8c283"
+    },
+    {
+      "path": "capturas/Astral Throne/4.webp",
+      "size": 12246,
+      "sha256": "3f3cf5018e742ce5d64d1d9f7aec0e014d52dc34076b4172557fbce5453a0316"
+    },
+    {
+      "path": "capturas/Astral Throne/5.webp",
+      "size": 24736,
+      "sha256": "d076a3361f4e643d694a349fa4941c36315a15b80fcd3db04b3a61a0430496b0"
+    },
+    {
+      "path": "capturas/Astral Throne/6.webp",
+      "size": 22992,
+      "sha256": "dbd562df2159e8a7f16812771ceccf74364bd338a5bde0557108ac65465d9f76"
+    },
+    {
       "path": "capturas/Astro Bot/1.webp",
       "size": 45882,
       "sha256": "922a230ff0411faee5cded0d3ef693d61ea9532df9f11630afa3b11ce2046b47"
@@ -4735,6 +4945,26 @@
       "path": "capturas/Avatar Frontiers of Pandora Complete Edition/6.webp",
       "size": 37062,
       "sha256": "30fe7bdab492592fad9fda8cd43d653a4e045cf7f822b5962ea84ef439fc5b9f"
+    },
+    {
+      "path": "capturas/Backyard Boxing/1.webp",
+      "size": 20596,
+      "sha256": "98094ea7d83fbe92aab925018baa756e1cd28dddad3c2f2e3d795395346077a2"
+    },
+    {
+      "path": "capturas/Backyard Boxing/2.webp",
+      "size": 20122,
+      "sha256": "d91e44bd0f554b905d767fec7508bc901f879f10d87d12eda800c29ad717874d"
+    },
+    {
+      "path": "capturas/Backyard Boxing/3.webp",
+      "size": 11584,
+      "sha256": "1c9f1268f7efa88ac9cafe91636547065324111f04dd07ba61bb2b4af1ade450"
+    },
+    {
+      "path": "capturas/Backyard Boxing/4.webp",
+      "size": 9906,
+      "sha256": "60527f06c0e27f8adebbf5a59c358706ca25c58e0ed8b503d959fedc54e1d081"
     },
     {
       "path": "capturas/Baldurs Gate 3 Deluxe Edition/1.webp",
@@ -5080,6 +5310,36 @@
       "path": "capturas/Bendy and the Dark Revival/6.webp",
       "size": 13972,
       "sha256": "a9c1535169dba32ebe8d3801339175aadbe225a92652d6ea5d38064efbb6e105"
+    },
+    {
+      "path": "capturas/Big Helmet Heroes/1.webp",
+      "size": 11842,
+      "sha256": "b4887cf31a6ee001638a4e7b72d7c5c8e11f8e70815ded4fe33ab96eabc3c4d8"
+    },
+    {
+      "path": "capturas/Big Helmet Heroes/2.webp",
+      "size": 28878,
+      "sha256": "8420ff27d6321dc7ac1df9173f8cdf47eea71921b97b8ed91f7a3c4297ce4dfb"
+    },
+    {
+      "path": "capturas/Big Helmet Heroes/3.webp",
+      "size": 32012,
+      "sha256": "cbdeabb4f0c67511ef464fcbac8429a8ef8ceb38498e0fcf7380c9458e6a53f4"
+    },
+    {
+      "path": "capturas/Big Helmet Heroes/4.webp",
+      "size": 26614,
+      "sha256": "0813f13dd08f5a2506fe832474a5ef6958ab7092d6c7cfab0653abf47ed9cf60"
+    },
+    {
+      "path": "capturas/Big Helmet Heroes/5.webp",
+      "size": 36904,
+      "sha256": "534ea19c01b0c896dc2cba63c3604dd7e2cca7e9f1b88dbf8dc64510ef320e5c"
+    },
+    {
+      "path": "capturas/Big Helmet Heroes/6.webp",
+      "size": 18906,
+      "sha256": "0549102dc9610210082a5bf9408049d9be35307c4aaea40bcd18b20ab4ca59ef"
     },
     {
       "path": "capturas/Big Hops/1.webp",
@@ -6402,6 +6662,36 @@
       "sha256": "b001ea6b13d43fabc3f7397a04bcda15a945b698dcbb020809902700f046dfae"
     },
     {
+      "path": "capturas/Commando Hero 2 First Blood/1.webp",
+      "size": 26786,
+      "sha256": "66b53553c489079e41babb207ee0e9960baf4fc12f90e353bff81e95aca5f891"
+    },
+    {
+      "path": "capturas/Commando Hero 2 First Blood/2.webp",
+      "size": 34496,
+      "sha256": "3a8f0ea4637d20ea1915e797e82dcd64681cc5036fa05daa8f620ddb38ac6261"
+    },
+    {
+      "path": "capturas/Commando Hero 2 First Blood/3.webp",
+      "size": 36876,
+      "sha256": "532b9ea9bcb784457f008d1a9c10ece0f0ce5e15ae17ad24a7f5ce2b475d694d"
+    },
+    {
+      "path": "capturas/Commando Hero 2 First Blood/4.webp",
+      "size": 33402,
+      "sha256": "a337a9e816d6751c9a784e24ed5466b4a05ab864cf950a3be1a37b0529e17e32"
+    },
+    {
+      "path": "capturas/Commando Hero 2 First Blood/5.webp",
+      "size": 24334,
+      "sha256": "28bfaf4baa96f335f85d99fcb321c43a79246afc417754adbded8afebf55daa0"
+    },
+    {
+      "path": "capturas/Commando Hero 2 First Blood/6.webp",
+      "size": 36356,
+      "sha256": "572b24ba2bfe55fab836883556981656d43e005beaeceeaf15716a591ab38639"
+    },
+    {
       "path": "capturas/Company of Heroes 3/1.webp",
       "size": 15868,
       "sha256": "96d291069b32dd509ca33b9225389d2b2e1aa303827ea1c1270b16f1bacd167a"
@@ -7042,6 +7332,36 @@
       "sha256": "bfab028822ea74e680018a4ac408c2122e489bc8eaf96c335ef93d9a4f88a900"
     },
     {
+      "path": "capturas/Cursed Feed/1.webp",
+      "size": 9590,
+      "sha256": "3e3d2570771a0e04451be372fdf068893978a50c379e1be61ee9cf91733bd12b"
+    },
+    {
+      "path": "capturas/Cursed Feed/2.webp",
+      "size": 7320,
+      "sha256": "84da02c74e76240379e4f716f8c1ab40d6b1f39ea274f9711bbad23f6b8a8e09"
+    },
+    {
+      "path": "capturas/Cursed Feed/3.webp",
+      "size": 13348,
+      "sha256": "434adf8cf170a62e832e7c5866222719371a4c39eb0ac2bd6851e921003c4b70"
+    },
+    {
+      "path": "capturas/Cursed Feed/4.webp",
+      "size": 3166,
+      "sha256": "4141fb2c054ae215ed5de9ac75b31cc66775f16ff6055c703517c17b254b94c0"
+    },
+    {
+      "path": "capturas/Cursed Feed/5.webp",
+      "size": 6506,
+      "sha256": "c1e73fcff41f505a9d4a39f8070aaadb1b802e05cfa1d2392bc8820d4607b7b5"
+    },
+    {
+      "path": "capturas/Cursed Feed/6.webp",
+      "size": 6610,
+      "sha256": "a1f9b421c884a3614df7d818a63ae6d3382ba9392c9e91526afc990bb5111c5a"
+    },
+    {
       "path": "capturas/Cyberpunk 2077 Ultimate Edition/1.webp",
       "size": 29398,
       "sha256": "a091a8fac320355bba40a83139e23ff0db8394f23e063e58641b7e366fb5f098"
@@ -7280,6 +7600,36 @@
       "path": "capturas/Dead Island 2/6.webp",
       "size": 20046,
       "sha256": "7f99560d7ca0645aa65c6a8db6e53da5eabdc357321005df1d36ac10a3cfb777"
+    },
+    {
+      "path": "capturas/Dead Season/1.webp",
+      "size": 14202,
+      "sha256": "10cb27369d18d1962249edc2e3122f1cf778c4c36ffd44f84c013fadc99a260b"
+    },
+    {
+      "path": "capturas/Dead Season/2.webp",
+      "size": 16002,
+      "sha256": "c496ed33074d98ae79bfff8737a3f61d90ed5fc7e1e0ac21a6c777d8b40c4a87"
+    },
+    {
+      "path": "capturas/Dead Season/3.webp",
+      "size": 16716,
+      "sha256": "cea66917332bce4afb50a42222505418b356d6abffc1d54b1aa8d99dce0e7ed1"
+    },
+    {
+      "path": "capturas/Dead Season/4.webp",
+      "size": 7832,
+      "sha256": "675810d641d018b3702571d56443865d6f24bd2bfe12b30190589873edb2cf28"
+    },
+    {
+      "path": "capturas/Dead Season/5.webp",
+      "size": 11878,
+      "sha256": "f74afb36a75a79d4ba9382079f03e5311ca51b1513e762b03a90121a1bf1505e"
+    },
+    {
+      "path": "capturas/Dead Season/6.webp",
+      "size": 6674,
+      "sha256": "05e68721099ba7dada1fcd0a2845ff4ed42aa24454040b9292f9f6916e109a98"
     },
     {
       "path": "capturas/Dead Space (2023)/1.webp",
@@ -8162,6 +8512,36 @@
       "sha256": "6641928982ae7acdee184184776109dce7b189e6bce52b0b60538bc1a29532d8"
     },
     {
+      "path": "capturas/Door Kickers 2 Task Force North/1.webp",
+      "size": 25828,
+      "sha256": "c971dd9b0a03868cff8c44917141396031f06063a3aead5e59a72421226cec2c"
+    },
+    {
+      "path": "capturas/Door Kickers 2 Task Force North/2.webp",
+      "size": 14080,
+      "sha256": "e3f4880aec6503265d29816396447066d5513c5476a7d018ee7cfb9867a32201"
+    },
+    {
+      "path": "capturas/Door Kickers 2 Task Force North/3.webp",
+      "size": 29608,
+      "sha256": "950e30a6e53e718600c75e636e64843981b642a6508b6c15ef52db52fcb1ee1d"
+    },
+    {
+      "path": "capturas/Door Kickers 2 Task Force North/4.webp",
+      "size": 25436,
+      "sha256": "d43345f7bae9da7336bf2359a2dc9dc310ea1795df9f322e648bdb2d9d895a17"
+    },
+    {
+      "path": "capturas/Door Kickers 2 Task Force North/5.webp",
+      "size": 22444,
+      "sha256": "6a66c6b0d87342f21ffaf7eac0fc8b36e0bf9e64948bc74c7e8f1e8169951526"
+    },
+    {
+      "path": "capturas/Door Kickers 2 Task Force North/6.webp",
+      "size": 34496,
+      "sha256": "4470640182dad7feb63750ddd554b7a32b8dde42fab3f0b6532c13a29dca4b43"
+    },
+    {
       "path": "capturas/Dragon Age Inquisition/1.webp",
       "size": 32142,
       "sha256": "da11ddb9f3e0bfc3fa336b40edf9a83264da2d92bb513bd390f2209e45e3ffb8"
@@ -8335,6 +8715,31 @@
       "path": "capturas/Dreadful River/6.webp",
       "size": 22448,
       "sha256": "dce34f662a9a6ed5bb4bb7cf0ef82f6b76d3f3f71833512824f69146489057b0"
+    },
+    {
+      "path": "capturas/Dream Cage/1.webp",
+      "size": 8350,
+      "sha256": "83f33db63aaefbbd1bdcc69dc9c2701376ed8f53da3b619acaa7fa552e312f26"
+    },
+    {
+      "path": "capturas/Dream Cage/2.webp",
+      "size": 5054,
+      "sha256": "ae562122e9fbb785ab5ff05fc3f33b8b6a1ca6d3c6a27bd35497b2e6cc780921"
+    },
+    {
+      "path": "capturas/Dream Cage/3.webp",
+      "size": 9144,
+      "sha256": "2f809e1e08f6616e1a3e4f126a029b61b3412ddd54d31368cfc0c80a06d9a232"
+    },
+    {
+      "path": "capturas/Dream Cage/4.webp",
+      "size": 10130,
+      "sha256": "c9fa324cb57ad274e6d6da199198fac5768e3396f3ee907bb05a71d12169bbde"
+    },
+    {
+      "path": "capturas/Dream Cage/5.webp",
+      "size": 5156,
+      "sha256": "c0e8a46cd5c4222b39324b50f923637304da9cf9ebf3dcbc1207d7f13bfd0ad4"
     },
     {
       "path": "capturas/DreamWorks Shrek 2 Remastered/1.webp",
@@ -9382,6 +9787,36 @@
       "sha256": "e70df7bd92dba7a449dc8b13d6b7ca248cdaa045afa57e687b090de6271853de"
     },
     {
+      "path": "capturas/Fairy Tail 2/1.webp",
+      "size": 20996,
+      "sha256": "84670b6153ce79bd4ded19a422820a00a5175c5dc69fdf046d2a68907b5623cb"
+    },
+    {
+      "path": "capturas/Fairy Tail 2/2.webp",
+      "size": 19774,
+      "sha256": "87436207d11af18dab94881e69df129a086828a8d4f14516316fce19a5dca0c7"
+    },
+    {
+      "path": "capturas/Fairy Tail 2/3.webp",
+      "size": 26154,
+      "sha256": "5186a49441e131053e37b909f3f91db92cb845031a27dbf191670fb60a00b068"
+    },
+    {
+      "path": "capturas/Fairy Tail 2/4.webp",
+      "size": 34086,
+      "sha256": "28d344d165e51b1137a9a83bf16c5cd8e9d035ce05c85e7ae92e0da0bc6c554c"
+    },
+    {
+      "path": "capturas/Fairy Tail 2/5.webp",
+      "size": 35512,
+      "sha256": "c7b91cd755a35b6ae58e368db99bea468610b357d689d47069555f4593b8fed5"
+    },
+    {
+      "path": "capturas/Fairy Tail 2/6.webp",
+      "size": 24082,
+      "sha256": "1a91165b29b52325ae3766da31c9cca86bbe81d5d7ffc18b585037042291ad23"
+    },
+    {
       "path": "capturas/Far Cry 3 Digital Deluxe Edition + Blood Dragon/1.webp",
       "size": 32648,
       "sha256": "fd728b4ddad8d226acc6dc778e0466d9fc68890f62bbfa2b4a0d4f96b3e16d32"
@@ -9670,6 +10105,36 @@
       "path": "capturas/Firehawk FPV Drone Warfare Simulator/6.webp",
       "size": 27248,
       "sha256": "e578dd60bb2159f7f6b8ea6726a730278777e37bd78ccabeb3c00a518c9ffe6c"
+    },
+    {
+      "path": "capturas/Flash Doll/1.webp",
+      "size": 17010,
+      "sha256": "78c390d90fec39733b3cd3dda3fbf436609cb653ae07a4f002788c62ef4ea5c5"
+    },
+    {
+      "path": "capturas/Flash Doll/2.webp",
+      "size": 16740,
+      "sha256": "efa254b96fcb3636b832c69a9a44b6084306b88e594d3f2857e5bcac7787b6fd"
+    },
+    {
+      "path": "capturas/Flash Doll/3.webp",
+      "size": 21084,
+      "sha256": "1d815bd7d961fb2b9437d127d156400567c93bb094457203e3e0ef6bb12eef0a"
+    },
+    {
+      "path": "capturas/Flash Doll/4.webp",
+      "size": 22216,
+      "sha256": "941d3db12c17a8a6daff985cec68a916e22369f221b74d962329ae777727b760"
+    },
+    {
+      "path": "capturas/Flash Doll/5.webp",
+      "size": 14748,
+      "sha256": "4e68426fbd821ed8bd5c41dcb78d2a8e77b07d603a3a3a4d8ae20685f27fdf29"
+    },
+    {
+      "path": "capturas/Flash Doll/6.webp",
+      "size": 15908,
+      "sha256": "4343bd87f8bee65d02bf4cb37bd6431007b9b6745d5a0cfab9c7b8e7bc5ab36b"
     },
     {
       "path": "capturas/Flick/1.webp",
@@ -10277,6 +10742,36 @@
       "sha256": "79724acffd21b09ac014a7d3074f5b28c90e1b2e845c4589f48f50cb22248bf1"
     },
     {
+      "path": "capturas/Galactic Simulator/1.webp",
+      "size": 36618,
+      "sha256": "ee1424764973d50a7f4b0027919f3efa105e9cdd56ec1b89759572a4a8d1f0c4"
+    },
+    {
+      "path": "capturas/Galactic Simulator/2.webp",
+      "size": 23278,
+      "sha256": "051e63d4c9057e4a5b3ce20f21b2cdf13874b98df97ce8095f93543dd7db4991"
+    },
+    {
+      "path": "capturas/Galactic Simulator/3.webp",
+      "size": 26374,
+      "sha256": "5e4b9878ded54de870a28fc72530fe57eb8e9e222b2c7b74a71340d4fcd0e416"
+    },
+    {
+      "path": "capturas/Galactic Simulator/4.webp",
+      "size": 30792,
+      "sha256": "8e2a7a54835913db0a1ce7e8d2e4ca91237c72e6653abdad093b837c20c31d3a"
+    },
+    {
+      "path": "capturas/Galactic Simulator/5.webp",
+      "size": 29126,
+      "sha256": "6c06c67a77f89ae6fbe6a96f47c0e9d49c68aed09f1d82350c8db36649ef741b"
+    },
+    {
+      "path": "capturas/Galactic Simulator/6.webp",
+      "size": 27242,
+      "sha256": "ee1a42d3eb82c3e00581e926b2ab33c054521d12042642959c81aec9581a1e32"
+    },
+    {
       "path": "capturas/Gears of War 4/1.webp",
       "size": 24662,
       "sha256": "56acae2e5b1331322ab4d8d9543796461eb932deba86fff63ef2f1083c0aad39"
@@ -10425,6 +10920,36 @@
       "path": "capturas/Gears of War Reloaded/6.webp",
       "size": 28160,
       "sha256": "8919714e833012dd70eb8e690dd6915c32f62fa2e90da4460e657b3671f62774"
+    },
+    {
+      "path": "capturas/Get Tilted!/1.webp",
+      "size": 7752,
+      "sha256": "655232c87e0d1b6e9afc04fecaa10a73997d1737ac5d64981f25a002acd72f31"
+    },
+    {
+      "path": "capturas/Get Tilted!/2.webp",
+      "size": 10472,
+      "sha256": "5abfb833bf9081bfd8045a9533dc93e4f1014efa89e842247622cd7caad38e12"
+    },
+    {
+      "path": "capturas/Get Tilted!/3.webp",
+      "size": 8264,
+      "sha256": "a7c587e718cf99c2290f10670d2e29a7f4424c3bf42bfa6318f1f9be2ed13c0a"
+    },
+    {
+      "path": "capturas/Get Tilted!/4.webp",
+      "size": 18356,
+      "sha256": "bab9ee1e8164feb8c24ed6fb1e2409f7be7a03408d95f04a96821207956fc624"
+    },
+    {
+      "path": "capturas/Get Tilted!/5.webp",
+      "size": 17550,
+      "sha256": "1a5139c423ff0de5c17082e62a6ba5c2749b689a70c7e553736b7157ae48da36"
+    },
+    {
+      "path": "capturas/Get Tilted!/6.webp",
+      "size": 20314,
+      "sha256": "4968a42c200c0a29314c6ba28e50df5ca156055a5c5307312e04da5d7f521a00"
     },
     {
       "path": "capturas/Ghost Of Tsushima/1.webp",
@@ -11712,6 +12237,36 @@
       "sha256": "328603f531bb1dbda7426c8ede0b432aee4e9f0625d79c4dfbfd945928866ff2"
     },
     {
+      "path": "capturas/Hired 2 Die/1.webp",
+      "size": 18440,
+      "sha256": "d7fef8369d2246743b1e5b6ca9da0311dae9b52214cbba446c0984b5b76bea46"
+    },
+    {
+      "path": "capturas/Hired 2 Die/2.webp",
+      "size": 6832,
+      "sha256": "19e817544f2c3e21ccf58c1adf35a416bd70d9d395001c684dcd9fcbd46881af"
+    },
+    {
+      "path": "capturas/Hired 2 Die/3.webp",
+      "size": 17440,
+      "sha256": "9cca6c2b314ce380c283566d59baaf74294a61cb6f47e6f5f50de038f4cb38d1"
+    },
+    {
+      "path": "capturas/Hired 2 Die/4.webp",
+      "size": 11142,
+      "sha256": "73d6c44c0dfaf2830f50f82f7898812dd64d89526d26e5478ebe8d12e9581cf5"
+    },
+    {
+      "path": "capturas/Hired 2 Die/5.webp",
+      "size": 17662,
+      "sha256": "8bb7d55608e0ee44c3d1749480773c23ee9840512ca37329c170e19fd48fb7ee"
+    },
+    {
+      "path": "capturas/Hired 2 Die/6.webp",
+      "size": 10960,
+      "sha256": "842fe5ef779a5eddaa921b0e0bdad707e4b398ee0a8f0390be976ec5abc80eaf"
+    },
+    {
       "path": "capturas/Hitman World of Assassination/1.webp",
       "size": 7732,
       "sha256": "689c50223e0b1eb00fd488780a2bd9a516696157bd2361ec2e3c0caa61487ce5"
@@ -12337,6 +12892,36 @@
       "sha256": "b0edaad60c834f58ab327e5b3d9e95670500de0e1b1ae3f5df592ac8bd8dc426"
     },
     {
+      "path": "capturas/Instruments of Destruction/1.webp",
+      "size": 24094,
+      "sha256": "9c2bdba9bf0fd9d19ea013e22570e9203ab3961947eb3f94d1aa9d0e2bf5f847"
+    },
+    {
+      "path": "capturas/Instruments of Destruction/2.webp",
+      "size": 16696,
+      "sha256": "6a0edcd69b4793845963fe02b11151c20c1579cf0ed25fc094b3708fb642bf04"
+    },
+    {
+      "path": "capturas/Instruments of Destruction/3.webp",
+      "size": 17316,
+      "sha256": "11e429aece5582b628c174c9b9f5f60f5ea86c41a24513fbb7af3aa5282073dc"
+    },
+    {
+      "path": "capturas/Instruments of Destruction/4.webp",
+      "size": 36472,
+      "sha256": "8e0b46c9a1bbb9e66f09384961362c949b54cd46c5b59338fb692e63b7887ed5"
+    },
+    {
+      "path": "capturas/Instruments of Destruction/5.webp",
+      "size": 15378,
+      "sha256": "2336774fdff4727f8ac46a838af67d19b402c7976f1fd94c2b030209928906f9"
+    },
+    {
+      "path": "capturas/Instruments of Destruction/6.webp",
+      "size": 23846,
+      "sha256": "bd180a7c23b52ff27647d9451c7cad179d19f13a62d6403d8a15d705403ac22b"
+    },
+    {
       "path": "capturas/Invincible VS/1.webp",
       "size": 29758,
       "sha256": "d3dde6cf910197666dd967b4c133dece2fe838f756960f7d05c2578eb5399b0b"
@@ -12575,6 +13160,36 @@
       "path": "capturas/Just Xiangqi/6.webp",
       "size": 8048,
       "sha256": "14ee68719153f7933991509a2db30cc0ae142d6448953fd128e4baf6b84a8646"
+    },
+    {
+      "path": "capturas/Kamibako Mythology of Cube/1.webp",
+      "size": 20910,
+      "sha256": "1eb1a0b56f0e7149a193846ef59afbd4dbad6265224820bc583ff72997fe8de8"
+    },
+    {
+      "path": "capturas/Kamibako Mythology of Cube/2.webp",
+      "size": 32938,
+      "sha256": "79ab5bc61d8937011c665829348253ad487b2fdeb19179b5c00670081e437bde"
+    },
+    {
+      "path": "capturas/Kamibako Mythology of Cube/3.webp",
+      "size": 34820,
+      "sha256": "a6861d064557a87974700e83e06db40bf711d8db1379483f1765d5f6275401a4"
+    },
+    {
+      "path": "capturas/Kamibako Mythology of Cube/4.webp",
+      "size": 15050,
+      "sha256": "cbee09b8f3d7fa221c43a6c7f69c834bc42142f83a09ed62f0fd935a51ced5e6"
+    },
+    {
+      "path": "capturas/Kamibako Mythology of Cube/5.webp",
+      "size": 29408,
+      "sha256": "67cb2fed2219ddce0e0eaf0b154424b164834979866f9cbecee89cce05647ac4"
+    },
+    {
+      "path": "capturas/Kamibako Mythology of Cube/6.webp",
+      "size": 26920,
+      "sha256": "2cc42be86b749cad23d30e38e7b22fdae6def86a31fd30d6458eff35dc9448d1"
     },
     {
       "path": "capturas/Keep Driving/1.webp",
@@ -13082,6 +13697,36 @@
       "sha256": "9e3776bcd2e5813c27e09f75f3548f0b092d6da8d314fffcccbef2dd47af21b8"
     },
     {
+      "path": "capturas/Let’s Cook Together 2/1.webp",
+      "size": 29994,
+      "sha256": "43414dfc3c135db533da3f7623cba4dd1fe473b6a03403f468330ed658cb7e2e"
+    },
+    {
+      "path": "capturas/Let’s Cook Together 2/2.webp",
+      "size": 33150,
+      "sha256": "4e78f1dee03372e3fcb5c28ecc2c1df06d3141e03aa416c3914cd689aadf474f"
+    },
+    {
+      "path": "capturas/Let’s Cook Together 2/3.webp",
+      "size": 32798,
+      "sha256": "b33679f2487044a883e45391284cebb84a88aa09f2d15ddb04205e13ad489e2e"
+    },
+    {
+      "path": "capturas/Let’s Cook Together 2/4.webp",
+      "size": 20292,
+      "sha256": "9fad49d6428bf8c7201b6a3b00bbe2ee6f0c5d12d80f14950cdaffb8bb3ae3c5"
+    },
+    {
+      "path": "capturas/Let’s Cook Together 2/5.webp",
+      "size": 32918,
+      "sha256": "365975ec7d8a9426e44af050b7a1ce84afb93a96b2f0cfe97d8cccc98593791e"
+    },
+    {
+      "path": "capturas/Let’s Cook Together 2/6.webp",
+      "size": 34360,
+      "sha256": "b97728d0665b43fd6e7eb9476b14b9d812746541cf2b7700ca22ccc90dbbd63e"
+    },
+    {
       "path": "capturas/Lies Of P/1.webp",
       "size": 13018,
       "sha256": "e5cf1d807635b405b86909a71bccc87fdec1692cc242259771a545c36775929f"
@@ -13270,6 +13915,36 @@
       "path": "capturas/Little Nightmares III/6.webp",
       "size": 5336,
       "sha256": "e4cab163358360bc6a7d053c8391d4eedd58ffe5ff53b633e53768028d4bcb20"
+    },
+    {
+      "path": "capturas/Locks/1.webp",
+      "size": 20044,
+      "sha256": "37d7467708dcad7974ad3f82439ebcdb83111e720aab42f75b2e4e8809521bd5"
+    },
+    {
+      "path": "capturas/Locks/2.webp",
+      "size": 14994,
+      "sha256": "5df0d17ddb0618c4a50e5c3e18824cc79fdfd502bbe04f8bebec3ab6d3fb4194"
+    },
+    {
+      "path": "capturas/Locks/3.webp",
+      "size": 32148,
+      "sha256": "642562026525ff51a4cc2e2a82066883b3d271f02ef578bb40a669bf41617766"
+    },
+    {
+      "path": "capturas/Locks/4.webp",
+      "size": 17786,
+      "sha256": "1efbb0f860870a1b5e3aa08b8910896be9bebec0d41e4a98b9e0de404b477abf"
+    },
+    {
+      "path": "capturas/Locks/5.webp",
+      "size": 13912,
+      "sha256": "8dcd7ca9a5312ad472886e461ce9873771ebec548927913c028629dea60feabb"
+    },
+    {
+      "path": "capturas/Locks/6.webp",
+      "size": 10182,
+      "sha256": "d1eb4fa91f32c6265a3e5e9dd4fb3bbd539deb259f3bcebe8c7804600d219da2"
     },
     {
       "path": "capturas/Log in/1.webp",
@@ -14227,6 +14902,36 @@
       "sha256": "19ab18bda14e439062583085f740192aa65ef8d2bac3041b0588d8ef849c2166"
     },
     {
+      "path": "capturas/Mind Over Magic/1.webp",
+      "size": 31160,
+      "sha256": "18791f0d0250fc44aca2a5c20bd58a2ba259e4c8e03477613b3b3457d75a7590"
+    },
+    {
+      "path": "capturas/Mind Over Magic/2.webp",
+      "size": 38752,
+      "sha256": "8e33593686c0316be282435f95075a133e56c47c0fef5c2570c396137c66c8b4"
+    },
+    {
+      "path": "capturas/Mind Over Magic/3.webp",
+      "size": 34418,
+      "sha256": "d6f1f5a14f9b80b6ce54314993ae5ab8077b842faa2967ac2e482d064bfb1e9a"
+    },
+    {
+      "path": "capturas/Mind Over Magic/4.webp",
+      "size": 24450,
+      "sha256": "d056b048d5472b8b1db170fe74f857948f43771d4a0f6c1d492edd11095eb2b0"
+    },
+    {
+      "path": "capturas/Mind Over Magic/5.webp",
+      "size": 19730,
+      "sha256": "fc26f0b956229e9663875e92834e867653fb4adf50452a78732ef7caaebe1b08"
+    },
+    {
+      "path": "capturas/Mind Over Magic/6.webp",
+      "size": 33400,
+      "sha256": "9b458c4dc7ca29dc1a83825344c538869535414ce0fa2ab49d2bd72142b0b0a6"
+    },
+    {
       "path": "capturas/Minecraft Dungeons II/1.webp",
       "size": 18344,
       "sha256": "61f75c4b9541c4057a96e089907511aabeb9a6fe045d65c6e0e011535abdb95b"
@@ -15020,6 +15725,36 @@
       "path": "capturas/Night Machine/6.webp",
       "size": 13092,
       "sha256": "8cfa012254f7e5181cacbc165ccf2933db9be127ac323c86c615fd3fdbed0384"
+    },
+    {
+      "path": "capturas/Night Slashers Remake/1.webp",
+      "size": 32570,
+      "sha256": "c913ecc0128af0bdaa68d16800fdfef5b8d55c4c48a56b5613bc9e5244080069"
+    },
+    {
+      "path": "capturas/Night Slashers Remake/2.webp",
+      "size": 40046,
+      "sha256": "151257bdad65b503af69f97fa77a1da462bad9c150b3105feb9a4f46d00eed54"
+    },
+    {
+      "path": "capturas/Night Slashers Remake/3.webp",
+      "size": 35164,
+      "sha256": "80088ac623373edf8ce34faa3cc49dca0ae0b0572142ff04bb9c7ddaf572a50b"
+    },
+    {
+      "path": "capturas/Night Slashers Remake/4.webp",
+      "size": 34354,
+      "sha256": "8d2b89da6b275c6c50a2f8f84250741ac03c41eed33e497896166d1922050819"
+    },
+    {
+      "path": "capturas/Night Slashers Remake/5.webp",
+      "size": 35206,
+      "sha256": "d4a61ed71cadccf6d93d8658c97664785aa3fdd596bb6c4343d96253b7cda364"
+    },
+    {
+      "path": "capturas/Night Slashers Remake/6.webp",
+      "size": 26772,
+      "sha256": "e61caa0a30e9b4ea65916869ae8ca0a559045c02cb90877be23f5d8a9e0ff946"
     },
     {
       "path": "capturas/Nightfall Comes/1.webp",
@@ -16862,6 +17597,36 @@
       "sha256": "3666d05e975457922986e17659434a3b9caae0291bba9aba0f81a5e04aa52adc"
     },
     {
+      "path": "capturas/Renaissance Kingdom Wars/1.webp",
+      "size": 33868,
+      "sha256": "1e52e516a638901c841599ca2bc798c7382116a270ccab61d799a560cde98b81"
+    },
+    {
+      "path": "capturas/Renaissance Kingdom Wars/2.webp",
+      "size": 43262,
+      "sha256": "c20cafa3c3201915e8fbec3c07a6e3391c7c59c3b27b01cf8520fc34ac99946a"
+    },
+    {
+      "path": "capturas/Renaissance Kingdom Wars/3.webp",
+      "size": 40690,
+      "sha256": "8953e6c143c6391bdd020a20bd25f78c2c2ab6c292675689c6f3aaeda966300f"
+    },
+    {
+      "path": "capturas/Renaissance Kingdom Wars/4.webp",
+      "size": 32682,
+      "sha256": "6051279df771405ec4cbcddd7ba65194e4cf545a452f7bb92b1b569cbc4a14a2"
+    },
+    {
+      "path": "capturas/Renaissance Kingdom Wars/5.webp",
+      "size": 39268,
+      "sha256": "7e3a2af362288d673583050099f669de539e847e7a1eb76856c37ce28ea11bc8"
+    },
+    {
+      "path": "capturas/Renaissance Kingdom Wars/6.webp",
+      "size": 34796,
+      "sha256": "657578f480312a6d4d553fa0b6596ca627bcadf840e19468a1ae092c1001655b"
+    },
+    {
       "path": "capturas/Replaced Supporter Edition/1.webp",
       "size": 8942,
       "sha256": "a2c36d31344e530db0b5452e46a2a6c7d0c4d36a8373db4df5235ae7e74c75a0"
@@ -17462,6 +18227,31 @@
       "sha256": "99c5ac2cabdcfc3a3cd1e854d8c3029c0dc548a26bad868be84efcf4d4a03bbd"
     },
     {
+      "path": "capturas/Runa & The Chaikurú Legacy/1.webp",
+      "size": 27702,
+      "sha256": "50ee4cf7885c284e5e19f792bc702037960d0a8cc4b2cb773132e9a0f43dab7b"
+    },
+    {
+      "path": "capturas/Runa & The Chaikurú Legacy/2.webp",
+      "size": 14446,
+      "sha256": "a1e5920a47d979c06e10bacd66a0b48a15bbca4bdefa187fa156e0d11da7fffd"
+    },
+    {
+      "path": "capturas/Runa & The Chaikurú Legacy/3.webp",
+      "size": 20512,
+      "sha256": "21171f89f7b1bf1b12829a789d01db759e693fdbd131e3d89645c21697cf7073"
+    },
+    {
+      "path": "capturas/Runa & The Chaikurú Legacy/4.webp",
+      "size": 10358,
+      "sha256": "82c4b08b2ebfc826e72b374e67cab858894811d47db3ec5ace468d1a17a09c28"
+    },
+    {
+      "path": "capturas/Runa & The Chaikurú Legacy/5.webp",
+      "size": 16948,
+      "sha256": "43d56fd1932c8bd365b96f3564dbf7cb2e63db9b0657c8df018c22be8844f40e"
+    },
+    {
       "path": "capturas/S.E.M.I. Side Effects May Include…/1.webp",
       "size": 36100,
       "sha256": "49687f3e53301adb477d0e45b2c388b2169edbf12524e76677ce9c1cbd0c2e11"
@@ -17787,6 +18577,36 @@
       "sha256": "16f5045a07f6de8154e08ed6b6a9c271ebf5cd2a190c5e3888b9fdb7cbd488a8"
     },
     {
+      "path": "capturas/Shadow of the Ninja Reborn/1.webp",
+      "size": 32316,
+      "sha256": "41656565545d7d93617c953013cea267053153065ab4f43e128cafc54ce62f13"
+    },
+    {
+      "path": "capturas/Shadow of the Ninja Reborn/2.webp",
+      "size": 20884,
+      "sha256": "26052460919f324f586694596d31f22cf8e19726b00569a6aad5b97f26c0a6eb"
+    },
+    {
+      "path": "capturas/Shadow of the Ninja Reborn/3.webp",
+      "size": 33498,
+      "sha256": "ce2010582f95807fbbb23e39a3e99ee7e16286d0a2bf2b2c0ae2322953fc955e"
+    },
+    {
+      "path": "capturas/Shadow of the Ninja Reborn/4.webp",
+      "size": 34314,
+      "sha256": "1e9749546e7dafb3e6c7f8f148fcfcc1c2b229b2aad43910e52e15ffd09ad31b"
+    },
+    {
+      "path": "capturas/Shadow of the Ninja Reborn/5.webp",
+      "size": 26794,
+      "sha256": "81e73dff95d57bff711bcee6b4ea2c4a88c98c264a76d3b491398370b303bf25"
+    },
+    {
+      "path": "capturas/Shadow of the Ninja Reborn/6.webp",
+      "size": 27198,
+      "sha256": "351beced98fb022c22b08896e88f4b996676c5c42a3c1a86d405ad762adc9a3a"
+    },
+    {
       "path": "capturas/Shadows of Doubt/1.webp",
       "size": 35390,
       "sha256": "51cf8005daf0b0fea9aeff235728c7c91ba1c8923ea4bfe330d849b3076c5c7f"
@@ -17875,6 +18695,36 @@
       "path": "capturas/Shin Megami Tensei III Nocturne HD Remaster/6.webp",
       "size": 17354,
       "sha256": "b1fda4ee76dd5c2512ad5bb4b49364ffd7872a966f185c52086ccf848c0f4ceb"
+    },
+    {
+      "path": "capturas/Shujinkou/1.webp",
+      "size": 32156,
+      "sha256": "cf1e68e2116687b000644cfa4167220b64416883ff6da1b137eb9a282e0c0a3b"
+    },
+    {
+      "path": "capturas/Shujinkou/2.webp",
+      "size": 26658,
+      "sha256": "68dabf976f0e247ad886dc2a6f23088433982274fed500223e48a1c879061125"
+    },
+    {
+      "path": "capturas/Shujinkou/3.webp",
+      "size": 20464,
+      "sha256": "7bb2d5713660138717533e18d1600a9267a39bb6558e727e1a66d7e9c3aa74c5"
+    },
+    {
+      "path": "capturas/Shujinkou/4.webp",
+      "size": 34644,
+      "sha256": "9887057642aab75b814cb423ff2374988ee77e7664f5cbe31a9b9169f992632c"
+    },
+    {
+      "path": "capturas/Shujinkou/5.webp",
+      "size": 34150,
+      "sha256": "264f5ca9b3e84269324615f057dfcc0ddeb965b284b53eb5330d116f1b91f4f3"
+    },
+    {
+      "path": "capturas/Shujinkou/6.webp",
+      "size": 14858,
+      "sha256": "5ac11d7a77a1611e84b561b8b6783a9483e07e6377bd707d56757f030d25199f"
     },
     {
       "path": "capturas/Silent Hill 2 Digital Deluxe Edition/1.webp",
@@ -18290,6 +19140,36 @@
       "path": "capturas/Smells Like a Mushroom/6.webp",
       "size": 16324,
       "sha256": "fe2da26dd5f0983c8867552bdd6ab3a887d9791d8e6cfae686d46c855d72b5b9"
+    },
+    {
+      "path": "capturas/Smoking Gun/1.webp",
+      "size": 36740,
+      "sha256": "b95f1c3eee3909f6eea1bc309914b67c2cf0c5bd2630bef55ef9484645c44165"
+    },
+    {
+      "path": "capturas/Smoking Gun/2.webp",
+      "size": 32878,
+      "sha256": "8da45eab9613b4645d4c78b3cb407c51f358b99d6cef00c666184731687e1ff7"
+    },
+    {
+      "path": "capturas/Smoking Gun/3.webp",
+      "size": 42644,
+      "sha256": "b6d57724fe845f4b0209292d4ba56465f87934485515daa84d6d3f16fcc215a8"
+    },
+    {
+      "path": "capturas/Smoking Gun/4.webp",
+      "size": 8646,
+      "sha256": "a9ca787cd53ec9e92555869c4fa6aecf90779afde8375b9e036d3e31e7aea525"
+    },
+    {
+      "path": "capturas/Smoking Gun/5.webp",
+      "size": 11334,
+      "sha256": "fa5911969207fa2643ba7b2660dd1c05d8c5358d35f91e583651a448d8654de1"
+    },
+    {
+      "path": "capturas/Smoking Gun/6.webp",
+      "size": 28952,
+      "sha256": "1b68760b84228ae71040762d5f329eb93c416e9917719e0150422ff3179cf458"
     },
     {
       "path": "capturas/Sniper Elite 3/1.webp",
@@ -19667,6 +20547,36 @@
       "sha256": "76ab35bc641b49c61006b5bcb9ac69529cf9afcaa8f2e8fab47bc3eaace79b43"
     },
     {
+      "path": "capturas/Taiko no Tatsujin Rhythm Festival/1.webp",
+      "size": 52504,
+      "sha256": "c7aa64deb8818f22e54007c15fbb54023a280b254b11e8fc68f3a4e941442c11"
+    },
+    {
+      "path": "capturas/Taiko no Tatsujin Rhythm Festival/2.webp",
+      "size": 49964,
+      "sha256": "c702914b7421f827ef430a6d22949402bfa293b726ed1da382af01ab6a083ff0"
+    },
+    {
+      "path": "capturas/Taiko no Tatsujin Rhythm Festival/3.webp",
+      "size": 34780,
+      "sha256": "a05110d5f73ff3a49594fa8a65242ba8d4c5c557ad763f4a55ff5931385193d9"
+    },
+    {
+      "path": "capturas/Taiko no Tatsujin Rhythm Festival/4.webp",
+      "size": 30206,
+      "sha256": "aee5d13a1dfbb2131063489fdfd420344888c55fe03be77a70d4bf66aa2a0746"
+    },
+    {
+      "path": "capturas/Taiko no Tatsujin Rhythm Festival/5.webp",
+      "size": 42352,
+      "sha256": "81fe4b3db1cf41f58ed8af73dac408fc0f96b5d07547779d27257736d96708a8"
+    },
+    {
+      "path": "capturas/Taiko no Tatsujin Rhythm Festival/6.webp",
+      "size": 44222,
+      "sha256": "feaa494107a5f8a699a8586518ffa919c202bb87539e4be0d9efbb9cae1ea507"
+    },
+    {
       "path": "capturas/Takeover 2 Deluxe Edition/1.webp",
       "size": 52502,
       "sha256": "7fdb583a4818b08ce7b8dfab7bff31bebe30ccaf5c3eb929e987fcb2e095ba86"
@@ -19695,6 +20605,36 @@
       "path": "capturas/Takeover 2 Deluxe Edition/6.webp",
       "size": 60668,
       "sha256": "3820f99c10d78fa2d0ca81a0af09c78a7e9de2e50741bd0b452c8bed1cbea30b"
+    },
+    {
+      "path": "capturas/Tales Beyond The Tomb The Last Vigil/1.webp",
+      "size": 12746,
+      "sha256": "5cca26b0656d455ec3e3de7c6040d12b0dbe2b7ec0fa620be74d49c62b234475"
+    },
+    {
+      "path": "capturas/Tales Beyond The Tomb The Last Vigil/2.webp",
+      "size": 5352,
+      "sha256": "ed7f8dbc505d034ba872b8ac6ea687cbeb452f039c1d9dc96d522da6391a7015"
+    },
+    {
+      "path": "capturas/Tales Beyond The Tomb The Last Vigil/3.webp",
+      "size": 11752,
+      "sha256": "2eacd64ea863c1e2131f88892737ee2c1832590a274e1f8ddfd0bd4087b0c3c3"
+    },
+    {
+      "path": "capturas/Tales Beyond The Tomb The Last Vigil/4.webp",
+      "size": 5946,
+      "sha256": "e8d824805eb5a31e059abccaa6114e12633bdc4cbfbb4dc44b97766100b30609"
+    },
+    {
+      "path": "capturas/Tales Beyond The Tomb The Last Vigil/5.webp",
+      "size": 6134,
+      "sha256": "b19afa0a850c9cc9ebaf8858edd8e8a327e488203c26fba6c8090df812946c87"
+    },
+    {
+      "path": "capturas/Tales Beyond The Tomb The Last Vigil/6.webp",
+      "size": 10288,
+      "sha256": "fdba6e45fdf315fb815e2f69065fb4482a491aee672bf5fa4e15dbe4e7882fbb"
     },
     {
       "path": "capturas/Tales of Xillia Remastered/1.webp",
@@ -20827,6 +21767,36 @@
       "sha256": "4140b7acefa809b023bbf86539b9d950f7333e47a262e9871ebc271c48bb7e3e"
     },
     {
+      "path": "capturas/The Legend of Heroes Trails through Daybreak II/1.webp",
+      "size": 22584,
+      "sha256": "2c2e38ce008822dfc1a2bc15c845457945409747baa54cb2f49d2a985d0f6566"
+    },
+    {
+      "path": "capturas/The Legend of Heroes Trails through Daybreak II/2.webp",
+      "size": 32468,
+      "sha256": "b6cc33c12a2374e65029d11bd08631072f4b205892cf869868d55a690c092e49"
+    },
+    {
+      "path": "capturas/The Legend of Heroes Trails through Daybreak II/3.webp",
+      "size": 20156,
+      "sha256": "9b9f0fe9b81c8ef85bcc8f269d6328a818310f0261eafe056ae712e6f6cf3fa9"
+    },
+    {
+      "path": "capturas/The Legend of Heroes Trails through Daybreak II/4.webp",
+      "size": 21398,
+      "sha256": "c45c82c7cc30f8efe18e88225b09d23128a239bfde6cfaf748d10b63fa9a2d8e"
+    },
+    {
+      "path": "capturas/The Legend of Heroes Trails through Daybreak II/5.webp",
+      "size": 16570,
+      "sha256": "46335b8cccbd9ef1a7a94efef9df1b3c95a3e6991dc03a57e7af4197419a05e5"
+    },
+    {
+      "path": "capturas/The Legend of Heroes Trails through Daybreak II/6.webp",
+      "size": 24650,
+      "sha256": "2830b1142aa160b65c4a10826460ed12a7d23a670c4ee31ae07570ce77601bdd"
+    },
+    {
       "path": "capturas/The Legend of Zelda Tears of the Kingdom/1.webp",
       "size": 28378,
       "sha256": "80a63b2953dfe4cb3ec5bf5448d0b2ec247310d12f3ada732009ed0de1aee022"
@@ -21115,6 +22085,31 @@
       "path": "capturas/The Saboteur/6.webp",
       "size": 25028,
       "sha256": "9f9764b65af9f9ca82f930cb25a424f6035bcd41bb47d7ab70464a8bca48fe51"
+    },
+    {
+      "path": "capturas/The Sims 2 Legacy Collection/1.webp",
+      "size": 10726,
+      "sha256": "fb44f117108983b476aa811f0f54dec9d7d7302e3238f0526d1b6ae5c2d72e10"
+    },
+    {
+      "path": "capturas/The Sims 2 Legacy Collection/2.webp",
+      "size": 27794,
+      "sha256": "438143d5fdc43ca13f3b7aa56f01b40721d6f0c8865309bf8d07f9a7bd5948b2"
+    },
+    {
+      "path": "capturas/The Sims 2 Legacy Collection/3.webp",
+      "size": 19544,
+      "sha256": "c7887cbb4bcaf141d59474cf0caeda2e6e38361869b0e2f1fda403ce532afe5d"
+    },
+    {
+      "path": "capturas/The Sims 2 Legacy Collection/4.webp",
+      "size": 20792,
+      "sha256": "d36fc0e94b0bf1280d2eb9b4cdc41df1a6ccf021120362d63f6dbf5b4fea43b3"
+    },
+    {
+      "path": "capturas/The Sims 2 Legacy Collection/5.webp",
+      "size": 16458,
+      "sha256": "5f1b71749e8a630335b46564ff63d905847dbee22a1a5d39cc05952099d33ab0"
     },
     {
       "path": "capturas/The Sims Legacy Collection/1.webp",
@@ -22997,6 +23992,36 @@
       "sha256": "326a47c3f3c091c34a3205903fc7d3da06fc09358b6da6b5bdd584b6d7200bb7"
     },
     {
+      "path": "capturas/While Waiting/1.webp",
+      "size": 42422,
+      "sha256": "88249f4eab06594022cfd93c712f1f2a0487c9150102bd3b4ddc4492717743dc"
+    },
+    {
+      "path": "capturas/While Waiting/2.webp",
+      "size": 20984,
+      "sha256": "59e7c33b993822bb43a8e40469e3c1e2bdf9d408df8cc7eab5231be449868b18"
+    },
+    {
+      "path": "capturas/While Waiting/3.webp",
+      "size": 26586,
+      "sha256": "9f7636ee85d589a3fd17768d71d09ffc7c80b9f001559487fd26a50956fa3094"
+    },
+    {
+      "path": "capturas/While Waiting/4.webp",
+      "size": 28566,
+      "sha256": "3325fb7ef7da151dd2174007df28b401be746121d8cfe4745d9f11233c1eae60"
+    },
+    {
+      "path": "capturas/While Waiting/5.webp",
+      "size": 23960,
+      "sha256": "5a2ee095604e61ae9a67595cc43d5b1295fbd9a429119b9e4a1289927bb2b896"
+    },
+    {
+      "path": "capturas/While Waiting/6.webp",
+      "size": 32052,
+      "sha256": "ff4758435ec5762cb09949f045c2ff27460b88b76537b8ce4b1979837b37d44f"
+    },
+    {
       "path": "capturas/Wicked Seed/1.webp",
       "size": 14326,
       "sha256": "70aa960fd5a8d3af68ebee03cb92bf56c3117f3816bcb7331f785f1347b36895"
@@ -23702,6 +24727,11 @@
       "sha256": "5f8b4f8bbab8b4b9f6b506df8fca389199fb8229b7a317a232f37163f162d9ff"
     },
     {
+      "path": "sinopsis/Artifice War Tactics.txt",
+      "size": 611,
+      "sha256": "78efa1f63649f3c02691b4470e38674ae4483f7a420ea37d837e80788e1fe7b7"
+    },
+    {
       "path": "sinopsis/As Long As She Forgot.txt",
       "size": 685,
       "sha256": "00ffb129a3054e23cdd7cdc556faf4f1151a0946bb2be3b9356510cd5e68f9ff"
@@ -23757,6 +24787,11 @@
       "sha256": "aa90971ed0a5362b42e18ea55a1cc2c8c25f405a7f1bbf85c39911d04d457797"
     },
     {
+      "path": "sinopsis/Astral Throne.txt",
+      "size": 700,
+      "sha256": "8b262ff2999f60120e5d35f5617451e5b5bab39e008e817f16ee9210e8f20f8e"
+    },
+    {
       "path": "sinopsis/Astro Bot.txt",
       "size": 495,
       "sha256": "254099f720914b5b23a7c523619575ab55da9a7cd3a019380f79e74b817019e6"
@@ -23785,6 +24820,11 @@
       "path": "sinopsis/Avatar Frontiers of Pandora Complete Edition.txt",
       "size": 2090,
       "sha256": "99e1b3ef7013f355c5ce0ed5ecb33bef491a3e0251dc82fdcbf521bcac5bc14b"
+    },
+    {
+      "path": "sinopsis/Backyard Boxing.txt",
+      "size": 610,
+      "sha256": "47b132035e02c9a6adcefd831cd18e074855bb8109b964486fb721ed5ff19931"
     },
     {
       "path": "sinopsis/Baldurs Gate 3 Deluxe Edition.txt",
@@ -23845,6 +24885,11 @@
       "path": "sinopsis/Bendy and the Dark Revival.txt",
       "size": 879,
       "sha256": "b38f2b1f1a436f20071009f83372f35dd63395a3e49d6bdadb056aec941005d7"
+    },
+    {
+      "path": "sinopsis/Big Helmet Heroes.txt",
+      "size": 3057,
+      "sha256": "40ebb3601e2e4ba2fc2f2d50191897105d7880cc9b1d3bad38eb032d97cfc5c4"
     },
     {
       "path": "sinopsis/Big Hops.txt",
@@ -24067,6 +25112,11 @@
       "sha256": "9170a9a914321c064804f758692a39b2b4f6c8c521893a9c4736904305e44669"
     },
     {
+      "path": "sinopsis/Commando Hero 2 First Blood.txt",
+      "size": 828,
+      "sha256": "ddf30f774fb0738be453582baee39b54f0df9b342d09130614003fa773c0b27c"
+    },
+    {
       "path": "sinopsis/Company of Heroes 3.txt",
       "size": 1244,
       "sha256": "53e48febb13bb065020b89306fa3311fcad57e784f7ea3497581bf7b054efc45"
@@ -24172,6 +25222,11 @@
       "sha256": "efab770dfc7d1e21a6598249cb3c4dee58fdd7b6f431dfbe727d90d74666b3e5"
     },
     {
+      "path": "sinopsis/Cursed Feed.txt",
+      "size": 1323,
+      "sha256": "af60c9c674345747752ee95f313b663eb968172889051d3c2a7eb1cfee330d13"
+    },
+    {
       "path": "sinopsis/Cyberpunk 2077 Ultimate Edition.txt",
       "size": 828,
       "sha256": "43e45c281a2d3c4c364f38acfc684d737f62a088c56228aff05a9c6e6759283d"
@@ -24210,6 +25265,11 @@
       "path": "sinopsis/Dead Island.txt",
       "size": 449,
       "sha256": "4fd6481e3658ac9b78a4395a1289d5c204c0ee3dee893f8344e419d75110518d"
+    },
+    {
+      "path": "sinopsis/Dead Season.txt",
+      "size": 2056,
+      "sha256": "7c5d1631ae55445704ac045fa44965ac5e4ae5360d75c16300e4eb178ea00a54"
     },
     {
       "path": "sinopsis/Dead Space (2023).txt",
@@ -24357,6 +25417,11 @@
       "sha256": "bc0de59fb05d8b3fbef1b89ab2d1d0bcf3a9b119a86e79f8d770887cc18b7447"
     },
     {
+      "path": "sinopsis/Door Kickers 2 Task Force North.txt",
+      "size": 3536,
+      "sha256": "4330f05f5e70c7322b59eab74939fe2af29687bf6e3c06ed3aefb7f06a4b8154"
+    },
+    {
       "path": "sinopsis/Dragon Age Inquisition.txt",
       "size": 577,
       "sha256": "055a5f70444c4c915dbb0b255740ce6053a6dd6da86c8778c48ec86b6244c6c5"
@@ -24385,6 +25450,11 @@
       "path": "sinopsis/Dreadful River.txt",
       "size": 769,
       "sha256": "e26f50c4b7fa1eef5e6038aab385b48f6ad2b0d23a3b959582be9519c84ae00b"
+    },
+    {
+      "path": "sinopsis/Dream Cage.txt",
+      "size": 1925,
+      "sha256": "7f5edb25de0d59c6e6d51013e10a1bc645fa55f76fe52be788daac2be16eee33"
     },
     {
       "path": "sinopsis/DreamWorks Shrek 2 Remastered.txt",
@@ -24557,6 +25627,11 @@
       "sha256": "2dc37d2f72264e71d56bec91e3dc3b124500721607400cd24d03036fdac40d0b"
     },
     {
+      "path": "sinopsis/Fairy Tail 2.txt",
+      "size": 1792,
+      "sha256": "620620ab1b404a5fe72f5fcfc8a94adc5a228a22d9946766c23cbdc563ece80c"
+    },
+    {
       "path": "sinopsis/Far Cry 3 Digital Deluxe Edition + Blood Dragon.txt",
       "size": 517,
       "sha256": "727af25c88ad678749c3a9ea73d440ae48776ddde1183ae1b4ff9ae5d41b4562"
@@ -24605,6 +25680,11 @@
       "path": "sinopsis/Firehawk FPV Drone Warfare Simulator.txt",
       "size": 364,
       "sha256": "11721f416ab405b75e6b1ce672f75c93cabd618c6a07a335316f4c568fb5de33"
+    },
+    {
+      "path": "sinopsis/Flash Doll.txt",
+      "size": 1772,
+      "sha256": "1aabc7a90fcb5df5284714ea5702695e4c11040059e5dbd764ab1e8de32f2465"
     },
     {
       "path": "sinopsis/Flick.txt",
@@ -24707,6 +25787,11 @@
       "sha256": "2846ae33864b909fc5c125436afe1bc277cfd73a1074e974e2abdce276105fae"
     },
     {
+      "path": "sinopsis/Galactic Simulator.txt",
+      "size": 3351,
+      "sha256": "d117e47309443d086f3c9210caa7b0c6fc92394a55d7f419ee8f4f2c15a1a9bd"
+    },
+    {
       "path": "sinopsis/Gears of War 4.txt",
       "size": 522,
       "sha256": "907ef6b0c39939c8069b0f2f3ce95d0ddb5d0263706596d7657256813388561b"
@@ -24730,6 +25815,11 @@
       "path": "sinopsis/Gears of War Reloaded.txt",
       "size": 1539,
       "sha256": "cb1d7f2fe45e70771822ddd66a43c6364ec661a1e1797b8543efafc0a129f803"
+    },
+    {
+      "path": "sinopsis/Get Tilted!.txt",
+      "size": 579,
+      "sha256": "8f22fc1e07c64070d03d7061bc5d077041375c115677dafc25adee0f5cb012e5"
     },
     {
       "path": "sinopsis/Ghost Of Tsushima.txt",
@@ -24942,6 +26032,11 @@
       "sha256": "57f7a1573f7d53baab18ae4927dca38c818efa0e38b44f3cf9025c67d9568b39"
     },
     {
+      "path": "sinopsis/Hired 2 Die.txt",
+      "size": 1693,
+      "sha256": "e08b7a0ee60d7e220b5317b658b2f6d6bb314fc88c34f2333587c8b84879f467"
+    },
+    {
       "path": "sinopsis/Hitman World of Assassination.txt",
       "size": 644,
       "sha256": "2dde71cfa16266a2348c8ef4c6e09b9a05444a49406f75bf0afb217eac5b506c"
@@ -25047,6 +26142,11 @@
       "sha256": "f6d83775e38d3b193d2c17ab0c4916d2c6a04dd2a885f4ed249c3a58adddeb51"
     },
     {
+      "path": "sinopsis/Instruments of Destruction.txt",
+      "size": 3093,
+      "sha256": "0632a074679260a230ae5bb8d1e51e9de0c88bfa2dc902e7237dc6e04d51057b"
+    },
+    {
       "path": "sinopsis/Invincible VS.txt",
       "size": 1067,
       "sha256": "ab21083eaad479a85150be857e1bb84d84c3b92625def49fdc677685ba5832e7"
@@ -25085,6 +26185,11 @@
       "path": "sinopsis/Just Xiangqi.txt",
       "size": 413,
       "sha256": "4ba8754679155ac6d18df625b6abec563acbf82ed0f4cd54cdd31f22a25915cf"
+    },
+    {
+      "path": "sinopsis/Kamibako Mythology of Cube.txt",
+      "size": 542,
+      "sha256": "83cf1831de0f20bc442231acd976c2a7be9e89f6cd19af353e54d7750499b024"
     },
     {
       "path": "sinopsis/Keep Driving.txt",
@@ -25172,6 +26277,11 @@
       "sha256": "4dafb388e15716d5a3f5f11542cd4a07d6df186175502b6c90d764a2a183c165"
     },
     {
+      "path": "sinopsis/Let’s Cook Together 2.txt",
+      "size": 3383,
+      "sha256": "cddc97d54e2ead46d9aedd411bd51ae3fe404ffcc7834013f46f6273fbe12c06"
+    },
+    {
       "path": "sinopsis/Lies Of P.txt",
       "size": 1014,
       "sha256": "75f74bcb3b42694eee2d268c152022eceb8f4186066fe9e60e2661c36c22189a"
@@ -25200,6 +26310,11 @@
       "path": "sinopsis/Little Nightmares.txt",
       "size": 517,
       "sha256": "8db79117a77e3d96e3c825d3df8230bac8f1cd54d8d1522ec8f80bdcb14bb0f0"
+    },
+    {
+      "path": "sinopsis/Locks.txt",
+      "size": 1581,
+      "sha256": "317f0c5907be01f00bf373209fbe13efd6b827836b7b5d83d6b93b17e62402d0"
     },
     {
       "path": "sinopsis/Log in.txt",
@@ -25367,6 +26482,11 @@
       "sha256": "f625578ac4b8f78a3fed4c14857c06234be717c0e04a96340afeb52991075c3d"
     },
     {
+      "path": "sinopsis/Mind Over Magic.txt",
+      "size": 502,
+      "sha256": "66aca0017c224d643a294a0dd3f81482a44a06d20218c603a29a839c5787dc79"
+    },
+    {
       "path": "sinopsis/Minecraft Dungeons II.txt",
       "size": 675,
       "sha256": "e85936cfc2adae53a6a3c4a8cceb154ff776f492c2fa90eb46854468df596114"
@@ -25500,6 +26620,11 @@
       "path": "sinopsis/Night Machine.txt",
       "size": 835,
       "sha256": "8cc560c62d9e843d7cff32c74605aea5422f016abd042d6ba3479a499a198dab"
+    },
+    {
+      "path": "sinopsis/Night Slashers Remake.txt",
+      "size": 2225,
+      "sha256": "12db5c1b08815ef275094248ec39175dd76d224893597f6188d61cf1a12102a7"
     },
     {
       "path": "sinopsis/Nightfall Comes.txt",
@@ -25812,6 +26937,11 @@
       "sha256": "e1d9daecf8e401e23498caa7ad71ebc58db114d0ef5d863f2f70f0ee60e2d186"
     },
     {
+      "path": "sinopsis/Renaissance Kingdom Wars.txt",
+      "size": 2814,
+      "sha256": "e5eabdebf87a19ab71438b9b53e743dfdf2f043436900a10e2987a9c243811e8"
+    },
+    {
       "path": "sinopsis/Replaced Supporter Edition.txt",
       "size": 476,
       "sha256": "db58f201b0cb279afe05c87068b1f9e4d5cd8448446dc3cc6d134eda62b27ad6"
@@ -25912,6 +27042,11 @@
       "sha256": "0a04a19bd5bb82195f13d966b03ecb3e9d348512222eb24bd67b2794d7cbfa69"
     },
     {
+      "path": "sinopsis/Runa & The Chaikurú Legacy.txt",
+      "size": 2087,
+      "sha256": "7a47e009ef544927ddde5978cddbe6cde24eaccd2d55d240ec94c86e044a1582"
+    },
+    {
       "path": "sinopsis/S.E.M.I. Side Effects May Include….txt",
       "size": 726,
       "sha256": "5391ae654a7d842f9fd5e16dfd1e8e710d85474b2fa2e44c5e2dfc2a5a0014dd"
@@ -25967,6 +27102,11 @@
       "sha256": "f3ed473848931bd796acb0e6c6b286581f7806dd9146af7224a8498662eecfe4"
     },
     {
+      "path": "sinopsis/Shadow of the Ninja Reborn.txt",
+      "size": 2954,
+      "sha256": "f50f7ef1a06194690540cc995086587a0ac68456f1cf3749e9b3210389621607"
+    },
+    {
       "path": "sinopsis/Shadows of Doubt.txt",
       "size": 784,
       "sha256": "ed95704553cc9e6ad513b767da7c0a4cdf3c69a55f7bc5821d28119616184d78"
@@ -25980,6 +27120,11 @@
       "path": "sinopsis/Shin Megami Tensei III Nocturne HD Remaster.txt",
       "size": 833,
       "sha256": "aec298e970e76206fe0b6131cfb4b42d2fa701216271d8c9be0310df3c4af9e5"
+    },
+    {
+      "path": "sinopsis/Shujinkou.txt",
+      "size": 4936,
+      "sha256": "6fb1d9c0744c2dc117e3e5e4b37f85bd8fcb84f050a58190ed7e7976a355a70d"
     },
     {
       "path": "sinopsis/Silent Hill 2 Digital Deluxe Edition.txt",
@@ -26050,6 +27195,11 @@
       "path": "sinopsis/Smells Like a Mushroom.txt",
       "size": 1977,
       "sha256": "86dea21f6d72b603d3d3aa1e5969ffc7fdc995687e4af18bf529c3d766a18689"
+    },
+    {
+      "path": "sinopsis/Smoking Gun.txt",
+      "size": 1420,
+      "sha256": "b438e7194a3dc07169439ece54a8ba9a5d80440cfcfce24cb8822468423b8e3a"
     },
     {
       "path": "sinopsis/Sniper Elite 3.txt",
@@ -26277,9 +27427,19 @@
       "sha256": "99fce5c926241046600ad049c1216900c763554d7f0f8f471a5d0c6b818defea"
     },
     {
+      "path": "sinopsis/Taiko no Tatsujin Rhythm Festival.txt",
+      "size": 1977,
+      "sha256": "6204d3b9a3fe96e4d8745c4d60af6da05739aefb369f43717397a9b2238f761b"
+    },
+    {
       "path": "sinopsis/Takeover 2 Deluxe Edition.txt",
       "size": 626,
       "sha256": "1cbb082f76dc628b33863fa7346c54b4c7e1888271e2dcbe061f9070eeb738c5"
+    },
+    {
+      "path": "sinopsis/Tales Beyond The Tomb The Last Vigil.txt",
+      "size": 1459,
+      "sha256": "e6ed37c77725dbcfe4ca375d6461a14d0741a0d28dc4971b3f3be2ae1ab6d791"
     },
     {
       "path": "sinopsis/Tales of Xillia Remastered.txt",
@@ -26462,6 +27622,11 @@
       "sha256": "b40728bcf302f1b7b8dd7323d644e71333a1bff37927aec9edb847f2983adb14"
     },
     {
+      "path": "sinopsis/The Legend of Heroes Trails through Daybreak II.txt",
+      "size": 10196,
+      "sha256": "7c137af328e973a3642a41477c3aa2aadf3c60cf955558136726dbf4dfd38703"
+    },
+    {
       "path": "sinopsis/The Legend of Zelda Tears of the Kingdom.txt",
       "size": 502,
       "sha256": "b6a04f2c5af7b28e402ef5cfec4fb491c8413fc4d6f80ff098695b4f8350d9b9"
@@ -26510,6 +27675,11 @@
       "path": "sinopsis/The Saboteur.txt",
       "size": 1411,
       "sha256": "a93d21ca89d5d0a99faed77059347433ab48b50b30142852d2a8b047cfa35a6f"
+    },
+    {
+      "path": "sinopsis/The Sims 2 Legacy Collection.txt",
+      "size": 1064,
+      "sha256": "58bddef9ba5a8d895cbe6c13ac1ea4fb5d6e9d9120e6d74a26973cdc986f8276"
     },
     {
       "path": "sinopsis/The Sims Legacy Collection.txt",
@@ -26827,6 +27997,11 @@
       "sha256": "b4067623e54298dffa9bddffe53a532aebeeb28d38a4abe61cb2b6ff844439c0"
     },
     {
+      "path": "sinopsis/While Waiting.txt",
+      "size": 1155,
+      "sha256": "c235727daa9d670b25ba94879ef04c4679727c9307681121ca7777abb08756a6"
+    },
+    {
       "path": "sinopsis/Wicked Seed.txt",
       "size": 260,
       "sha256": "61e22a81fa8495d67bf03bae98b679071f61f1e27535180eda2516e1cd88664f"
@@ -27067,6 +28242,11 @@
       "sha256": "6f1eb175a4833e68a9d71d3862afaccd4ea8e8623ae18d911b3fb6e0a9c4c82c"
     },
     {
+      "path": "datos/Artifice War Tactics.txt",
+      "size": 199,
+      "sha256": "a78e328ebbf27e704a2b0d90880f8d419ef998a66bef2997c9bfc8ed8c8de740"
+    },
+    {
       "path": "datos/As Long As She Forgot.txt",
       "size": 233,
       "sha256": "477bcdd14f8002347a8529e76e27d786056dbd5b310f679f9ce6efb66185002c"
@@ -27122,6 +28302,11 @@
       "sha256": "de39336b80b4a2067629d7fc7db92dda62d54727b96b16511db98f26abe90ef7"
     },
     {
+      "path": "datos/Astral Throne.txt",
+      "size": 193,
+      "sha256": "9ea42d8f9f4e847bd5041efa830a9e7464962f6b4cd75a21bc2da488751af7f3"
+    },
+    {
       "path": "datos/Astro Bot.txt",
       "size": 316,
       "sha256": "e16186f8613228b71c9a28fcbb4248acedbfcb2dd37a20f2f6b6d261a2aa118d"
@@ -27150,6 +28335,11 @@
       "path": "datos/Avatar Frontiers of Pandora Complete Edition.txt",
       "size": 182,
       "sha256": "0fa8cf45867fb2b84dc45854e9b686de098ac4b0ba803fcdb6f822df622796b2"
+    },
+    {
+      "path": "datos/Backyard Boxing.txt",
+      "size": 195,
+      "sha256": "bc85dc393cd5cdcb1fed164a145ea63555775693b4cf47722613c4c14dc84b20"
     },
     {
       "path": "datos/Baldurs Gate 3 Deluxe Edition.txt",
@@ -27210,6 +28400,11 @@
       "path": "datos/Bendy and the Dark Revival.txt",
       "size": 206,
       "sha256": "746fccd8e4ed46bbab35817ff5ef52445cbb36271405d844e91947e2bfbcc7ba"
+    },
+    {
+      "path": "datos/Big Helmet Heroes.txt",
+      "size": 205,
+      "sha256": "10afd62d6283cb94ab811d6940cb5ee8276b6d94214728bc74ab5097fa6b6415"
     },
     {
       "path": "datos/Big Hops.txt",
@@ -27432,6 +28627,11 @@
       "sha256": "aed1edef6029f09ab6863e26e3c4495c556942e8938ade457ffde09242b9bdbf"
     },
     {
+      "path": "datos/Commando Hero 2 First Blood.txt",
+      "size": 187,
+      "sha256": "ba84ccf87552866c3205d9919ec3566fa65292e4205b5b97f009531a2831882b"
+    },
+    {
       "path": "datos/Company of Heroes 3.txt",
       "size": 219,
       "sha256": "d6de0ffaae2a9c9b25cb1d0db3e9f3ab3a60103ec5340f4676ce642735beed7a"
@@ -27537,6 +28737,11 @@
       "sha256": "402658d28905d2ca67acd6f333cc68bb145f7e9f4351b7f39553e1de2e0cc584"
     },
     {
+      "path": "datos/Cursed Feed.txt",
+      "size": 186,
+      "sha256": "4751a8b3f56a03298b418cbec20cc1838e5097bf12af6e83cb60103f30d14d89"
+    },
+    {
       "path": "datos/Cyberpunk 2077 Ultimate Edition.txt",
       "size": 246,
       "sha256": "168862368270ce88ac7abae99577071f10d37c0c57700be376f3d39385fba5fe"
@@ -27575,6 +28780,11 @@
       "path": "datos/Dead Island.txt",
       "size": 255,
       "sha256": "0cd96e2621e9dd05b84a7e6b9b1fa02ff0b6a06766bf9b97f74df983f42a6dba"
+    },
+    {
+      "path": "datos/Dead Season.txt",
+      "size": 241,
+      "sha256": "a2170c223d8916883af26f9a1ba135b35bcde36ce730b95d221ceb3e5c9de544"
     },
     {
       "path": "datos/Dead Space (2023).txt",
@@ -27722,6 +28932,11 @@
       "sha256": "879f7333226a12ea7c9bfc34a333450b84473bec4992d19f9a45cfdb356432b9"
     },
     {
+      "path": "datos/Door Kickers 2 Task Force North.txt",
+      "size": 222,
+      "sha256": "7577df33af2f729f53d843cbe1a58a3823cb11a45e4f7773284b7d6acd4c1d08"
+    },
+    {
       "path": "datos/Dragon Age Inquisition.txt",
       "size": 245,
       "sha256": "5138f47e67f525b08b8cf86b0843759e9d09686baae3c26debff8b5609a5070a"
@@ -27750,6 +28965,11 @@
       "path": "datos/Dreadful River.txt",
       "size": 207,
       "sha256": "7072690446b6d4d0e08fe84a774e78c2369e54ccbf5ed382707200326d0041e3"
+    },
+    {
+      "path": "datos/Dream Cage.txt",
+      "size": 188,
+      "sha256": "9cec79f402a1157336c2cd89b53d30d0795b37cca733d3a2e065da4fbb51cd13"
     },
     {
       "path": "datos/DreamWorks Shrek 2 Remastered.txt",
@@ -27922,6 +29142,11 @@
       "sha256": "33a0d5826d62dd4badb0b2b3d21932dbb3a3967f4592b500fdc22fa82f4d8be1"
     },
     {
+      "path": "datos/Fairy Tail 2.txt",
+      "size": 212,
+      "sha256": "74706f935857860d905cb2b169da731fd77fbaa9aa1f7a52f8abcb92cd7339fe"
+    },
+    {
       "path": "datos/Far Cry 3 Digital Deluxe Edition + Blood Dragon.txt",
       "size": 186,
       "sha256": "b381b4fe6dbe473b4e7b9e9d0694c63d3411d59c6734b41ddadd830457443086"
@@ -27970,6 +29195,11 @@
       "path": "datos/Firehawk FPV Drone Warfare Simulator.txt",
       "size": 207,
       "sha256": "2098eb4ad7baea6539bb9d4cebc93992182272b32bca3e1a794b561636c6aa41"
+    },
+    {
+      "path": "datos/Flash Doll.txt",
+      "size": 201,
+      "sha256": "f52bbb1884ae50065b33b489fb12d0b30c9859a48f6018ff777a8258f6334027"
     },
     {
       "path": "datos/Flick.txt",
@@ -28072,6 +29302,11 @@
       "sha256": "282a71b3fd510583450010ae74155c8e3254e692528b69877fd971a4dcdceee2"
     },
     {
+      "path": "datos/Galactic Simulator.txt",
+      "size": 184,
+      "sha256": "34f0374af02be2d5f4714eb9de6e7e22e648a1098f2a94d78fc2ec3f1e7d943e"
+    },
+    {
       "path": "datos/Gears of War 4.txt",
       "size": 257,
       "sha256": "ad094e386e054a58c399b2a7f67f8233f8287e89aa77ce0e550896cd67d7657a"
@@ -28095,6 +29330,11 @@
       "path": "datos/Gears of War Reloaded.txt",
       "size": 216,
       "sha256": "45bc50b184b002a7ae63f2a83c96fdaccd332ab57ce0e8f6663ae3f2124e7998"
+    },
+    {
+      "path": "datos/Get Tilted!.txt",
+      "size": 190,
+      "sha256": "757cf6422274552596422321d30a81851e30833c9624176d67121a2c20e02268"
     },
     {
       "path": "datos/Ghost Of Tsushima.txt",
@@ -28307,6 +29547,11 @@
       "sha256": "0b5b5d2ff3e13cd651f7ad703accf505718661491460835ba8efc72ed032b81e"
     },
     {
+      "path": "datos/Hired 2 Die.txt",
+      "size": 206,
+      "sha256": "03ef30034d251f102405839dec6674c4eb0adbb9828045e7ade03ac0a509e1d7"
+    },
+    {
       "path": "datos/Hitman World of Assassination.txt",
       "size": 186,
       "sha256": "91d470733ac5f8e496afb41f7e4e6e20612a7b1834a9046af0b02155a7513785"
@@ -28412,6 +29657,11 @@
       "sha256": "b15cafd70465d222cc3091a581007d0347fe29e80425671f6b7db8af389a5685"
     },
     {
+      "path": "datos/Instruments of Destruction.txt",
+      "size": 205,
+      "sha256": "88f77dfdd2058b76cb4b77d215af004f89988a5054d5abcf272670c780e09001"
+    },
+    {
       "path": "datos/Invincible VS.txt",
       "size": 186,
       "sha256": "236754a2693ff413615064236cca31e25025f635c41ebbcdd4d0f06a0556700f"
@@ -28450,6 +29700,11 @@
       "path": "datos/Just Xiangqi.txt",
       "size": 186,
       "sha256": "6c83d47cd3d73d8cc0ceede6b6b60ed1765335ecee23d06a7674f9e78c431f1f"
+    },
+    {
+      "path": "datos/Kamibako Mythology of Cube.txt",
+      "size": 186,
+      "sha256": "e9c672376fb5cabb37241d2835b5dde4232b0c208f0046e0bb301421e60efb25"
     },
     {
       "path": "datos/Keep Driving.txt",
@@ -28537,6 +29792,11 @@
       "sha256": "1e9f6c99fd032597a4ff3fa669646654513a95f27cfbbe234a8652bacf6c89ba"
     },
     {
+      "path": "datos/Let’s Cook Together 2.txt",
+      "size": 192,
+      "sha256": "2ed1573af41eb316f15e14cfa4e8409dc56d7c835af7d4bac984610b55e89218"
+    },
+    {
       "path": "datos/Lies Of P.txt",
       "size": 193,
       "sha256": "7384eb57a14cb5c49f1a149b73a235086dc4523defceb52bdefa3df3e3e2b345"
@@ -28565,6 +29825,11 @@
       "path": "datos/Little Nightmares.txt",
       "size": 210,
       "sha256": "bc058aa4dfc8e516fcedf31bd3d11ab5e868c2fc2d96ad0d7c044a301829daca"
+    },
+    {
+      "path": "datos/Locks.txt",
+      "size": 195,
+      "sha256": "7c566eaef27b21101415ef4ed7ca41d752f647bac885e1c46ee2a04c06f0a546"
     },
     {
       "path": "datos/Log in.txt",
@@ -28732,6 +29997,11 @@
       "sha256": "39a5d77dc015463561bcbf076dbbeb06d0ed41c7984797e5e7b5bf383f8454e6"
     },
     {
+      "path": "datos/Mind Over Magic.txt",
+      "size": 209,
+      "sha256": "c34e32f66d3994c73f97403c5af171cd24bad2bcab55da635c4a2938e05a69f2"
+    },
+    {
       "path": "datos/Minecraft Dungeons II.txt",
       "size": 210,
       "sha256": "0cbd243440407924e856c18ec746cf8981dcb549c25edc8a27765ae2d9878701"
@@ -28865,6 +30135,11 @@
       "path": "datos/Night Machine.txt",
       "size": 212,
       "sha256": "6a26a13f3d09f5190330f70d15558c5a0e18db27eabeb5eb1b96d9fe68115198"
+    },
+    {
+      "path": "datos/Night Slashers Remake.txt",
+      "size": 212,
+      "sha256": "570916adfe9475c942b56000bfb1e258d06fd3062b13b9f011ff57a24970144a"
     },
     {
       "path": "datos/Nightfall Comes.txt",
@@ -29177,6 +30452,11 @@
       "sha256": "95d0afe06ffc6f95dd00dc67f14210600cc8b4e4adf2f50d84c3a6589a8f4f14"
     },
     {
+      "path": "datos/Renaissance Kingdom Wars.txt",
+      "size": 206,
+      "sha256": "e094a2a769c925dbf3617ab06d7d4b86fc49759a602f5375889a756884fde173"
+    },
+    {
       "path": "datos/Replaced Supporter Edition.txt",
       "size": 216,
       "sha256": "bceaccb90929a0d100ff36434e78ddbbe2ed7d218a73ea66656bd42adeeeba74"
@@ -29277,6 +30557,11 @@
       "sha256": "a5f08bcab04127bafc7415fba1c5e8388b61651c9ad7cb68e64886a4f8db281f"
     },
     {
+      "path": "datos/Runa & The Chaikurú Legacy.txt",
+      "size": 193,
+      "sha256": "e92be2b4625296cbafa6497a262d54322f825bb1a66a504c8d5f492d314c0ebe"
+    },
+    {
       "path": "datos/S.E.M.I. Side Effects May Include….txt",
       "size": 238,
       "sha256": "8d77794e3ac5b4a8cffa101476d13621375d5f3235f0ad24748ad4d207ad709e"
@@ -29332,6 +30617,11 @@
       "sha256": "c9f016ab4ab4c57889406e5d8d8375b136a8c8d3382b559727ccbb53e0194582"
     },
     {
+      "path": "datos/Shadow of the Ninja Reborn.txt",
+      "size": 201,
+      "sha256": "c96d2a5bdb001b2a459d40519dec0bb58fc4e48e80b637bf09c4b728f5d4874d"
+    },
+    {
       "path": "datos/Shadows of Doubt.txt",
       "size": 231,
       "sha256": "38fc5261feefb172ac1b829f9bdc90c19deb5ddb8698a82a3c58e1ec6e502283"
@@ -29345,6 +30635,11 @@
       "path": "datos/Shin Megami Tensei III Nocturne HD Remaster.txt",
       "size": 221,
       "sha256": "e71dcabe114c40e5392595328b1e2f2597d109ba9660624702213400053f78b5"
+    },
+    {
+      "path": "datos/Shujinkou.txt",
+      "size": 175,
+      "sha256": "aa65f6454ce85f9c231f7e71a261b01656008a9db0c5916f5d8347287d61e15f"
     },
     {
       "path": "datos/Silent Hill 2 Digital Deluxe Edition.txt",
@@ -29415,6 +30710,11 @@
       "path": "datos/Smells Like a Mushroom.txt",
       "size": 206,
       "sha256": "7e2bf0b03e9a60bb9789438549c6a01e3edcdde7f55858e77709f723734ac124"
+    },
+    {
+      "path": "datos/Smoking Gun.txt",
+      "size": 197,
+      "sha256": "3ca4d7ce4ac55538d9fd5d807630e3e7c77f54958b129d806b8c6d163ce9ac33"
     },
     {
       "path": "datos/Sniper Elite 3.txt",
@@ -29642,9 +30942,19 @@
       "sha256": "1791a9c5147ea80804990dd62c899ec0ea6eb465a219b1a52f4b57865faad77c"
     },
     {
+      "path": "datos/Taiko no Tatsujin Rhythm Festival.txt",
+      "size": 205,
+      "sha256": "0f1e735002cc7fbf62d4c17387b2f538d1b5771381cb8e9a405406b26c3915c4"
+    },
+    {
       "path": "datos/Takeover 2 Deluxe Edition.txt",
       "size": 223,
       "sha256": "01d1dfde7be20f6716d182c95c1116d0f46a3578392da778cb22dece274b6657"
+    },
+    {
+      "path": "datos/Tales Beyond The Tomb The Last Vigil.txt",
+      "size": 190,
+      "sha256": "d9ca0bbb91dc19914a793112f8bac9867bdc768a2070d0cc0ae9e6c8e906ac41"
     },
     {
       "path": "datos/Tales of Xillia Remastered.txt",
@@ -29827,6 +31137,11 @@
       "sha256": "810297103b0ca7f91a743147ddcf208c7bf84f2e0bbaad53b86685280739aa32"
     },
     {
+      "path": "datos/The Legend of Heroes Trails through Daybreak II.txt",
+      "size": 197,
+      "sha256": "b42b1246a23509491c7d86a3a60aee42190d0ff85d0c467f8cf758e222ae1e9d"
+    },
+    {
       "path": "datos/The Legend of Zelda Tears of the Kingdom.txt",
       "size": 225,
       "sha256": "884b395c89297dd3ffa5da295f685c8034673121829554baa348ec0ff7ff2cc9"
@@ -29875,6 +31190,11 @@
       "path": "datos/The Saboteur.txt",
       "size": 172,
       "sha256": "b54172398d702caf899f4383232dcf944a5a8f7911aa33dc5cba788d3592ea42"
+    },
+    {
+      "path": "datos/The Sims 2 Legacy Collection.txt",
+      "size": 205,
+      "sha256": "f60feb2a12a761943f0d8cde6a744498c69ff99aa63098074820ff9d7ee86c61"
     },
     {
       "path": "datos/The Sims Legacy Collection.txt",
@@ -30190,6 +31510,11 @@
       "path": "datos/Weird RPG 2.txt",
       "size": 189,
       "sha256": "7c7c38ad267bd18196ada06d1bb3528562c312d012514d3214a32a9288a31512"
+    },
+    {
+      "path": "datos/While Waiting.txt",
+      "size": 174,
+      "sha256": "f7a9b832808c36e7f2f49bea6626764b4fc453adc1d8245f63f58f04de952b7a"
     },
     {
       "path": "datos/Wicked Seed.txt",

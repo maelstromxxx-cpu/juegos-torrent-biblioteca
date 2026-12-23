@@ -1,0 +1,97 @@
+Galactic Simulator es un juego de tipo clicker basado en la paradoja de Fermi y la teoría del Gran Filtro. Los jugadores pueden simular la evolución de cuerpos celestes y civilizaciones en la galaxia desde la perspectiva de un observador.
+
+Paradoja de Fermi
+
+Hasta ahora, no hay evidencia confiable que sugiera que los extraterrestres hayan visitado la Tierra.
+
+— "¿Dónde están?"
+
+Ecuación de Drake
+
+N = R* × Fp × Ne × Fl × Fi × Fc × L
+
+N：El número de civilizaciones extraterrestres detectables en la galaxia.
+
+R*：La tasa de formación de estrellas en la galaxia.
+
+Fp：La fracción de esas estrellas que tienen sistemas planetarios.
+
+Ne：El número de planetas por sistema solar que tienen un ambiente adecuado para la vida orgánica.
+
+Fl：La fracción de esos planetas adecuados donde aparece vida orgánica.
+
+Fi：La fracción de los planetas con vida orgánica donde aparece vida inteligente.
+
+Fc：La probabilidad de que una civilización emita señales detectables.
+
+L：La duración de la civilización.
+
+La Ecuación de Drake nos ayuda a entender la probabilidad de la existencia de civilizaciones extraterrestres. Galactic Simulator implementa todos los componentes de esta fórmula.
+
+El Gran Filtro
+
+El Gran Filtro es la idea de que, en el desarrollo de la vida desde las primeras etapas de la abiogénesis hasta alcanzar los niveles más altos de desarrollo en la escala de Kardashev, hay una barrera en el desarrollo que hace que la vida extraterrestre detectable sea extremadamente rara. Según la teoría, Galactic Simulator define los siguientes Filtros Grandes (etapas evolutivas):
+
+•
+Sistemas estelares adecuados y planetas potencialmente habitables
+
+•
+Moléculas orgánicas (por ejemplo, ARN)
+
+•
+Células procariotas
+
+•
+Células eucariotas
+
+•
+Organismo multicelular
+
+•
+Organismo inteligente
+
+•
+Etapa tribal
+
+•
+Etapa civilizacional
+
+Las civilizaciones tienen una probabilidad de fallar en varias etapas del Gran Filtro.
+
+Niveles de Civilización (Escala de Kardashev)
+
+Una vez que un planeta alcanza la etapa de civilización, comienza a desarrollar su nivel de civilización, medido por la Escala de Kardashev.
+
+Planetas únicos
+
+Cada planeta tiene una apariencia única y datos físicos basados en el mundo real.
+
+Controles del Juego
+
+Si no estás familiarizado con el trasfondo teórico anterior, no te preocupes: el juego no es complicado. Hay solo unas pocas acciones clave de clic y proporciona explicaciones detalladas y opciones de autocompletar.
+
+Incluso sin ninguna entrada del jugador, la galaxia evolucionará por sí sola con el tiempo.
+
+Consejos sobre controles de la cámara en el juego: WASD para mover, Q/E para girar, Z/C para hacer zoom
+
+Modos de Juego
+
+•
+Modo Casual: La tasa de éxito de la mayoría de los eventos del juego y del Gran Filtro está establecida al 50%.
+
+•
+Modo realista: Tasas de éxito y datos más realistas para simular el mundo real.
+
+•
+Modo Sandbox: Sin uso ni generación de recursos, puede avanzar el tiempo del universo.
+
+Más funciones
+
+•
+El juego admite modo multijugador. ¡Crea una galaxia única con tus amigos!
+
+•
+Admite tablas de clasificación, permitiendo que jugadores de todo el mundo vean tu planeta único.
+
+•
+Admite el modo protector de pantalla para una impresionante exhibición de tu galaxia—¡mejor en pantalla completa!

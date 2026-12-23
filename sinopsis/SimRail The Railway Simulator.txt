@@ -1,0 +1,21 @@
+SimRail marca una nueva era en los simuladores ferroviarios. Física de conducción realista, escenarios generados a partir de datos geodésicos y un completo modo multijugador son solo algunos de los elementos que ofrece el juego.
+
+Súbete al tren...
+
+y recorre unos 500 km de rutas reales reproducidas con todo lujo de detalles. Elige entre modernos trenes europeos de alta velocidad, de largo recorrido y de cercanías, o viaja al pasado, hasta los años 80, y conduce una locomotora de vapor por el ferrocarril arenero de la Alta Silesia, la tierra socialista del carbón y el acero.
+
+Ponte a los mandos de trenes...
+
+de distintas épocas y llévalos con seguridad hasta la estación final, y a su hora. Los vehículos de vapor, diésel y eléctricos más emblemáticos emplean una física realista basada en una tecnología reservada hasta ahora a los simuladores profesionales de formación de maquinistas.
+
+Entra en el puesto de mando...
+
+y conviértete en jefe de circulación. Controla tu estación y establece el itinerario de cada tren respetando la normativa y el horario. Utiliza equipos de distintas épocas, pero recuerda que algo puede averiarse.
+
+Empieza una partida multijugador...
+
+y colabora con jugadores de todo el mundo como maquinista y como jefe de circulación, con comunicación en tiempo real. Hazte con el tren o con el puesto de mando que prefieras y vive una experiencia que no encontrarás en otros simuladores ferroviarios.
+
+La calidad gráfica...
+
+gracias al motor Unity, te permite perderte por completo en el mundo virtual. La hierba y los árboles se mueven según el viento, la meteorología dinámica trae charcos y ventisqueros de nieve, y un mundo vivo con pasajeros animados completa la experiencia, todo ello acompañado de escenarios aleatorios.

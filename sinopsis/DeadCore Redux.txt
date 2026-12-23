@@ -1,0 +1,6 @@
+DeadCore Redux es un juego de plataformas en primera persona que combina la exploración y el «speedrunning».
+Pondrá a prueba tus habilidades de plataformas y tu precisión mientras exploras una megaestructura futurista construida alrededor de una torre gigantesca. Explora caminos ocultos repletos de peligros, encuentra las Chispas originales y, quizá, pongas fin al ciclo actual.
+
+Tras una caída interminable a través de poderosas tormentas magnéticas... despiertas.
+
+Con la memoria borrada, empiezas a explorar el mundo que te rodea hasta que divisas la gigantesca Torre que emerge de la niebla.

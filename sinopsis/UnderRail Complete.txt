@@ -1,0 +1,5 @@
+Underrail es un juego de rol independiente isométrico por turnos de la vieja escuela que se centra en la exploración y el combate.
+
+El juego se desarrolla en un futuro lejano, cuando la vida en la superficie de la Tierra hace tiempo que se ha vuelto imposible y los restos de la humanidad habitan ahora en Underrail, un vasto sistema de estaciones de metro que, al parecer, son los últimos baluartes de una raza en declive.
+
+El jugador asume el control de uno de los habitantes de dicho estado-estación, cuya vida está a punto de volverse mucho más interesante y peligrosa, ya que nuestro protagonista se ve atrapado entre las facciones enfrentadas del Underrail, que luchan violentamente por sobrevivir en el duro entorno subterráneo.

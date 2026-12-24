@@ -73,8 +73,8 @@
     },
     {
       "path": "imagenes/Alan Wake Remastered.webp",
-      "size": 12506,
-      "sha256": "826e4677eaaa0c27900d8200004d0581de5680e65356a8da8e3b671c5df3dddd"
+      "size": 13930,
+      "sha256": "9a815b3453a88a6cbebefc83fd2841f8daa2ba6ff36bf07d89bd290e8a6ab363"
     },
     {
       "path": "imagenes/Aliens Dark Descent.webp",
@@ -410,6 +410,11 @@
       "path": "imagenes/Bulwark Evolution Falconeer Chronicles.webp",
       "size": 17420,
       "sha256": "65a976a25cdda21afce995f54e5fa91c1e068b273a6dd640f4a5e3b455f729ee"
+    },
+    {
+      "path": "imagenes/Burden of Command.webp",
+      "size": 17950,
+      "sha256": "3f11be40eed45fa5cdd0be7422902b45266745db2147c4c4af3e4bd2e46ba374"
     },
     {
       "path": "imagenes/Cabernet.webp",
@@ -1647,6 +1652,11 @@
       "sha256": "559d3f1f3d94487a8345f4b07efcf56c39722aaee9690e991e75d9cb58170521"
     },
     {
+      "path": "imagenes/Kingdom Come Deliverance.webp",
+      "size": 36062,
+      "sha256": "5da006499a186ec25dd61079c214ba03ff17e9a88332dfa91dca9483e2d36afe"
+    },
+    {
       "path": "imagenes/Kingdom Two Crowns.webp",
       "size": 62236,
       "sha256": "adbdf875e9f065e6092ac35bb8f8f6ee98aaa601580c3aa311a6f9e02da3aebe"
@@ -1675,6 +1685,11 @@
       "path": "imagenes/Last Half of Darkness.webp",
       "size": 24816,
       "sha256": "6af1e41a111210b1d97c55d303e2cc5a5f0a6381689c6c6afddb894bdda8cc60"
+    },
+    {
+      "path": "imagenes/Laysara Summit Kingdom.webp",
+      "size": 52840,
+      "sha256": "adfbf667cd69f4d3e2b23f0ec06a136faac376ab61a61221f08934aa70b6d689"
     },
     {
       "path": "imagenes/Le Mans Ultimate.webp",
@@ -2170,6 +2185,11 @@
       "path": "imagenes/Pariah.webp",
       "size": 37200,
       "sha256": "1d48fdc4c72fb57a7de444f582b6b00e3036781b8f89d02b9c647d0d6abc77b2"
+    },
+    {
+      "path": "imagenes/Pathologic 3.webp",
+      "size": 31644,
+      "sha256": "75fd79467b236890af6bd0fe8b128243d4059c9f7e35353d3ef4a5f9f46a9823"
     },
     {
       "path": "imagenes/PBA Pro Bowling 2027.webp",
@@ -2882,6 +2902,11 @@
       "sha256": "c7e463b904b2ffe2b0b72b3cb35f07448c69c8552cfea54378245850aeb0c57a"
     },
     {
+      "path": "imagenes/Tales of Berseria Remastered.webp",
+      "size": 68092,
+      "sha256": "c6713f4c7f58c46eea203d4a7f1ef088d80a83c962290a49c12b273b3257f0ef"
+    },
+    {
       "path": "imagenes/Tales of Xillia Remastered.webp",
       "size": 67190,
       "sha256": "bbde02ff4326906d848380fb375a24142c68bad9c14db4cdd35e2ecb784f8cbe"
@@ -3000,6 +3025,11 @@
       "path": "imagenes/The Elder Scrolls V Skyrim Anniversary Edition.webp",
       "size": 25794,
       "sha256": "3140be4e21647d2be552ae50bd7be8d70fcfeb81b6fffa942d97153c0be1a746"
+    },
+    {
+      "path": "imagenes/The False God’s Fold.webp",
+      "size": 36476,
+      "sha256": "741f0e785fac97cea1b396cd5daa6a349d63851011e3d01674c0460dc428957d"
     },
     {
       "path": "imagenes/The First Berserker Khazan Deluxe Edition.webp",
@@ -3152,6 +3182,11 @@
       "sha256": "11b7057f6cc3ce3b5872981d677f7f999e49391b4cc108f5cb09cb9d7ecfd93c"
     },
     {
+      "path": "imagenes/The Tall Man Tapes.webp",
+      "size": 18680,
+      "sha256": "1281a3ee51e3668ebea40302ff621c0376bfb64e3d0f6a114b1738b9bb05e620"
+    },
+    {
       "path": "imagenes/The Talos Principle 2.webp",
       "size": 73400,
       "sha256": "04c2a275650dda76268ca7b5c990916543387d902398d61c516ce94d6820b897"
@@ -3300,6 +3335,11 @@
       "path": "imagenes/Utawarerumono Past and Present Rediscovered.webp",
       "size": 33582,
       "sha256": "a30bd722e6febcc50586c2f9d0d523adef42d62ba51107e5a7d3cccf6326c5a1"
+    },
+    {
+      "path": "imagenes/Utawarerumono Zan 2.webp",
+      "size": 42122,
+      "sha256": "5aa74a252deeaf76b46117757d701162375fe7a6c3b9f3c891f2329cf594bbe3"
     },
     {
       "path": "imagenes/Vampire Survivors.webp",
@@ -3963,33 +4003,33 @@
     },
     {
       "path": "capturas/Alan Wake Remastered/1.webp",
-      "size": 19952,
-      "sha256": "27c133c60b74bfbf387b89c68fea989d4ec0ec48dacf2b4985eea3e066d3f19c"
+      "size": 8414,
+      "sha256": "63bfaef3fbafb30a117b65276278ad0cca713eebd5a7d052af23215aca07d527"
     },
     {
       "path": "capturas/Alan Wake Remastered/2.webp",
-      "size": 11442,
-      "sha256": "830f1c53ac31d7699c3e40069618f3fc96b11be3c630bf50938d3878a7451cdb"
+      "size": 11572,
+      "sha256": "4fcf74ce913ebb7b2d9ca98ddf7e89a5f6f042e5cbca5d18546a26f7b11cd877"
     },
     {
       "path": "capturas/Alan Wake Remastered/3.webp",
-      "size": 11372,
-      "sha256": "5b587653fa20bdfa2654979d2ffab4ae1fb9be2964c46a09b5a01a9a9f70763f"
+      "size": 10272,
+      "sha256": "bd1cfdb8bea6127cb302a94a6160d58bad9e1bc7b033d47fd5dd18d6e4616c7d"
     },
     {
       "path": "capturas/Alan Wake Remastered/4.webp",
-      "size": 7744,
-      "sha256": "72cb7fae35647be06af6ff4121d396623861afdf47809703a330ca9cf4748720"
+      "size": 15340,
+      "sha256": "a68e6a59929af6fe6c7b3f544b44bd82dcdda819c8e5700700d0e2f02a4440e7"
     },
     {
       "path": "capturas/Alan Wake Remastered/5.webp",
-      "size": 7710,
-      "sha256": "7c7be3aa4aa393f6ac7b0a6041e29697074e42b0e050102de3e205891266d15b"
+      "size": 10936,
+      "sha256": "7439de961d4ce9e7f1890e052b69d199cf248f2430cc43ae097651c6144739cc"
     },
     {
       "path": "capturas/Alan Wake Remastered/6.webp",
-      "size": 6918,
-      "sha256": "f8ca81169ed8aec41c5470c80a0f6795e0b7e191faa108a0a111a7779018750f"
+      "size": 11738,
+      "sha256": "e6b3e31f11e80c8d6dfc7eb7fa24f4f578261b0b5bfc7b3c62d740fa73814bad"
     },
     {
       "path": "capturas/Aliens Dark Descent/1.webp",
@@ -5975,6 +6015,36 @@
       "path": "capturas/Bulwark Evolution Falconeer Chronicles/6.webp",
       "size": 30518,
       "sha256": "94e4ebf6b40d4dc8b79e0522bbb5529a234d3fcf29bfd47a0c4378f4f856ce86"
+    },
+    {
+      "path": "capturas/Burden of Command/1.webp",
+      "size": 20216,
+      "sha256": "810d68f5b1ad9f9dc6e55ad7315cc41064477c2a437e655af4868ba0b1acdb5c"
+    },
+    {
+      "path": "capturas/Burden of Command/2.webp",
+      "size": 33268,
+      "sha256": "35362c09f92dfa16a3e931046eca052571a1d7953cbf0e5308b7708da0bbf342"
+    },
+    {
+      "path": "capturas/Burden of Command/3.webp",
+      "size": 27948,
+      "sha256": "04049f07c1f2e1f71fbb3bab1af039c756d799db7fb687bf313214d7c14f887e"
+    },
+    {
+      "path": "capturas/Burden of Command/4.webp",
+      "size": 20836,
+      "sha256": "7126956c3efa287281f07e2f86a1589dcdf87f8222e7cdffb970e70134198510"
+    },
+    {
+      "path": "capturas/Burden of Command/5.webp",
+      "size": 34042,
+      "sha256": "9802c01df8c8f35d586290b5bca300295f4e5a6a92dd2ba1f2886a06ae507798"
+    },
+    {
+      "path": "capturas/Burden of Command/6.webp",
+      "size": 17188,
+      "sha256": "65515d150223e7a4b2655b9ce3aa2b7ab0bc665ab66bac52d1897d34d47f54b8"
     },
     {
       "path": "capturas/Cabernet/1.webp",
@@ -13402,6 +13472,36 @@
       "sha256": "9fe4c44aaf09e520802af3c74d478bbf520f5a8c031ffce67a099c70da2a36dd"
     },
     {
+      "path": "capturas/Kingdom Come Deliverance/1.webp",
+      "size": 17674,
+      "sha256": "90649f01fbb0331dfe48f43e10126308113dd6971f7d0838b31a0fc589836697"
+    },
+    {
+      "path": "capturas/Kingdom Come Deliverance/2.webp",
+      "size": 38380,
+      "sha256": "24ee6235cd5677617a0f9fac1d8660a0fa34b607a189f80449d00237aad3b858"
+    },
+    {
+      "path": "capturas/Kingdom Come Deliverance/3.webp",
+      "size": 34990,
+      "sha256": "351219692017cce6ae0450b5c3aca9ce25181988e1143087f621b4bb1a4e251f"
+    },
+    {
+      "path": "capturas/Kingdom Come Deliverance/4.webp",
+      "size": 37252,
+      "sha256": "56fc7fd34eb06ae56e75b20f7d9567d25f7e54640ae10113e653be7ecb07ddaa"
+    },
+    {
+      "path": "capturas/Kingdom Come Deliverance/5.webp",
+      "size": 25884,
+      "sha256": "542a35b0ab1f670191a92f7c825459a5a7971363d9179caad83dc41615251c25"
+    },
+    {
+      "path": "capturas/Kingdom Come Deliverance/6.webp",
+      "size": 26182,
+      "sha256": "9db44e1ed3b8a108235c8047ab447e554ce7acded54b0a0f9a34e709d1a6e197"
+    },
+    {
       "path": "capturas/Kingdom Come Deliverance 2/1.webp",
       "size": 16454,
       "sha256": "afc736f9ebefd5da0eadfb157a9e5612dbf04c13fc42ecf35d3145bcaf9212a4"
@@ -13610,6 +13710,36 @@
       "path": "capturas/Last Half of Darkness/6.webp",
       "size": 13730,
       "sha256": "1292272e91c18689fddadeb02141a61c2c93c74aff5c16cd560705330335ad97"
+    },
+    {
+      "path": "capturas/Laysara Summit Kingdom/1.webp",
+      "size": 21890,
+      "sha256": "654e8c58e40fa5e32d6e652f6c13334de51df7285073ffc7fffe53af5cf45dab"
+    },
+    {
+      "path": "capturas/Laysara Summit Kingdom/2.webp",
+      "size": 46676,
+      "sha256": "72ce5644f8f1b615c4cbb52908eb5038cae833e967a14c622b08956fe943079f"
+    },
+    {
+      "path": "capturas/Laysara Summit Kingdom/3.webp",
+      "size": 34992,
+      "sha256": "ea7ef7906d34a2c3d1a95f255888bfd5d0eaf4313521b990675212c913371960"
+    },
+    {
+      "path": "capturas/Laysara Summit Kingdom/4.webp",
+      "size": 13106,
+      "sha256": "69a79e0b8cd49a7a8cd1fad16cbe24d59282fffc379f83424cf767afae2b144d"
+    },
+    {
+      "path": "capturas/Laysara Summit Kingdom/5.webp",
+      "size": 49102,
+      "sha256": "d5a3b9b4fb754dd3cc0f8759ab77f9c3580f96cac8ee9e3c0dc7d512fed3d933"
+    },
+    {
+      "path": "capturas/Laysara Summit Kingdom/6.webp",
+      "size": 59058,
+      "sha256": "510bb88e79903da3534dc211817923813a5d7f7f78e60a86dca515911534e407"
     },
     {
       "path": "capturas/Le Mans Ultimate/1.webp",
@@ -16540,6 +16670,36 @@
       "path": "capturas/Pariah/6.webp",
       "size": 26904,
       "sha256": "d781ca8383052b20e13ff6459ff27346c986fd1d769b516b2b75a603d02753ec"
+    },
+    {
+      "path": "capturas/Pathologic 3/1.webp",
+      "size": 8472,
+      "sha256": "d92520449e5a4d8c0a672643dee3e0ac46345c17d03f8bfbeb55c51fcd51077d"
+    },
+    {
+      "path": "capturas/Pathologic 3/2.webp",
+      "size": 10400,
+      "sha256": "8386b5390880f17f41004438b859fcee22945cb105efce801903da16712eef33"
+    },
+    {
+      "path": "capturas/Pathologic 3/3.webp",
+      "size": 15880,
+      "sha256": "29e3c9e1b341b3ebb64d519ce72ae2e18a369ed359ed59b4229009e06e8c548d"
+    },
+    {
+      "path": "capturas/Pathologic 3/4.webp",
+      "size": 23094,
+      "sha256": "bd4697d46941235ba07805047299e3a0eae82118b57745a430025ee95cd34271"
+    },
+    {
+      "path": "capturas/Pathologic 3/5.webp",
+      "size": 19770,
+      "sha256": "35b74f5bc3edb94a095edbabe5c52a67e9335888cbdc683a551887190509bcf5"
+    },
+    {
+      "path": "capturas/Pathologic 3/6.webp",
+      "size": 9768,
+      "sha256": "7b7675a688ef86e18dcb148d39b901205144218b7c7ea778352f832b93dddabd"
     },
     {
       "path": "capturas/PBA Pro Bowling 2027/1.webp",
@@ -20787,6 +20947,36 @@
       "sha256": "fdba6e45fdf315fb815e2f69065fb4482a491aee672bf5fa4e15dbe4e7882fbb"
     },
     {
+      "path": "capturas/Tales of Berseria Remastered/1.webp",
+      "size": 13400,
+      "sha256": "2bc63c0ca127569054228f47509c950ddafa4418c022f895a77f7148c6a85960"
+    },
+    {
+      "path": "capturas/Tales of Berseria Remastered/2.webp",
+      "size": 21346,
+      "sha256": "f3b12bcd4b22556c54bd61212436c005e817ce6740de265e97de3115a81b2208"
+    },
+    {
+      "path": "capturas/Tales of Berseria Remastered/3.webp",
+      "size": 14678,
+      "sha256": "e914c3e865a12dc7f53f71120383a2ba2fee015528d0c5ce9f10f3273f9a645b"
+    },
+    {
+      "path": "capturas/Tales of Berseria Remastered/4.webp",
+      "size": 24076,
+      "sha256": "8c0d92c873780dfc9b22c6bcdf66b26fe82496dc3ca5ed6f3088dbadb4ed272b"
+    },
+    {
+      "path": "capturas/Tales of Berseria Remastered/5.webp",
+      "size": 25720,
+      "sha256": "e97b029c2c919afeecfe40543ab35793c87f2a25a1cf86359b27ba230d6bdb19"
+    },
+    {
+      "path": "capturas/Tales of Berseria Remastered/6.webp",
+      "size": 20534,
+      "sha256": "a611b110b10b0efb3cd4c30bee878a47a639703c96e3669be4ddb1ba7671e1be"
+    },
+    {
       "path": "capturas/Tales of Xillia Remastered/1.webp",
       "size": 22072,
       "sha256": "ac3897000175b0432156cac7eaf3a714c73dcd673e5ddb87d5be896c9d088aa5"
@@ -21535,6 +21725,36 @@
       "path": "capturas/The Elder Scrolls V Skyrim Anniversary Edition/6.webp",
       "size": 46308,
       "sha256": "190eb6048aedc5a0f346321fd7148f6cc190dc153604a16eda49efb1b6b75389"
+    },
+    {
+      "path": "capturas/The False God’s Fold/1.webp",
+      "size": 33280,
+      "sha256": "0afd3a9e1d9888ef02c9bdc891bc7ab989ab1a1b41cdc6fe860a60444172255b"
+    },
+    {
+      "path": "capturas/The False God’s Fold/2.webp",
+      "size": 30450,
+      "sha256": "75f7a05be0d25db2d3d8f7a031a71deabf54b872114bcb6b6381793625238e22"
+    },
+    {
+      "path": "capturas/The False God’s Fold/3.webp",
+      "size": 27986,
+      "sha256": "91965b8642478832c9f72491ad565c630aec2ea65acf6e1e56f0a50935849e57"
+    },
+    {
+      "path": "capturas/The False God’s Fold/4.webp",
+      "size": 25394,
+      "sha256": "6514b92cf5897892090bf9095dbf9b701de83bbad959cfc53da8f7244c54a36c"
+    },
+    {
+      "path": "capturas/The False God’s Fold/5.webp",
+      "size": 29092,
+      "sha256": "72cceb7c1694b3798eadca83aa76a9a1f1c679b5a13a5be0a3be0da13ee6cb60"
+    },
+    {
+      "path": "capturas/The False God’s Fold/6.webp",
+      "size": 36022,
+      "sha256": "d3f0651e0c4d31e0baa57d7da994cdd3f575a03a17f984b7f9659e2efe58ccc0"
     },
     {
       "path": "capturas/The First Berserker Khazan Deluxe Edition/1.webp",
@@ -22432,6 +22652,36 @@
       "sha256": "181e885af828130f12446db251c474523d42ef3cd60750e1c008e984c48308a0"
     },
     {
+      "path": "capturas/The Tall Man Tapes/1.webp",
+      "size": 67014,
+      "sha256": "58caea4fc51077e5f2f7f89508594b8d3f81916642a9c7f8c514cdbc7198b599"
+    },
+    {
+      "path": "capturas/The Tall Man Tapes/2.webp",
+      "size": 72196,
+      "sha256": "40271ffd5972731d8bd742f5be8830f2f0d8e84a1a143b5d4543ccca0a788a34"
+    },
+    {
+      "path": "capturas/The Tall Man Tapes/3.webp",
+      "size": 2382,
+      "sha256": "cc582b9ac8e6019b786cfa799ae0c1a0ec0aa7a38bbc6b4aebf9d91ccebdd75e"
+    },
+    {
+      "path": "capturas/The Tall Man Tapes/4.webp",
+      "size": 52398,
+      "sha256": "11a256672c788dcb18aa42352e8adcb7cc62e4533ed459a1cdc4e87cced5e039"
+    },
+    {
+      "path": "capturas/The Tall Man Tapes/5.webp",
+      "size": 17746,
+      "sha256": "45e3bffa1f551a3df6dcc2f5668b4208a3f2a0cc1f40cba1eb27b4e07eade5ac"
+    },
+    {
+      "path": "capturas/The Tall Man Tapes/6.webp",
+      "size": 18744,
+      "sha256": "c9e5b9cbc8a50bdda5d345221765ea7f338082aa21d6d4e5df65f8e73b962c05"
+    },
+    {
       "path": "capturas/The Talos Principle 2/1.webp",
       "size": 41688,
       "sha256": "f021eb22c1f35591ab37647eee4195a20456fb1f0516bee8d8aec4615f96eefb"
@@ -23320,6 +23570,36 @@
       "path": "capturas/Utawarerumono Past and Present Rediscovered/6.webp",
       "size": 34702,
       "sha256": "14348cdc1c290ee0eb1e9aac8f7c00cf19f368d47a55c0f00abd5b77d58ef78b"
+    },
+    {
+      "path": "capturas/Utawarerumono Zan 2/1.webp",
+      "size": 20700,
+      "sha256": "8cb0466a718f5d0ba4e5297c257a7db19551414445f9fa3763ca6c9bb30a7647"
+    },
+    {
+      "path": "capturas/Utawarerumono Zan 2/2.webp",
+      "size": 23498,
+      "sha256": "41ab5a6b2348666982dd27cb45e86ecedca725678fb7dd6ed01d37d9f3e7dac1"
+    },
+    {
+      "path": "capturas/Utawarerumono Zan 2/3.webp",
+      "size": 23330,
+      "sha256": "24b2819b39eabf6bc38e554225a7a3d873e770812b7957b14a6e8da0734e793c"
+    },
+    {
+      "path": "capturas/Utawarerumono Zan 2/4.webp",
+      "size": 21444,
+      "sha256": "02347e76490aa4fcf4319d37903898baa74bb138923bff2119325d71ca5302aa"
+    },
+    {
+      "path": "capturas/Utawarerumono Zan 2/5.webp",
+      "size": 20174,
+      "sha256": "ef1f0934cab5f09c60e7a2e6e17fa63a0bc159cc2fda5b9eabfac3bfd1a6e27e"
+    },
+    {
+      "path": "capturas/Utawarerumono Zan 2/6.webp",
+      "size": 21748,
+      "sha256": "cf4bfbea63815e59289f4ab78ed868d93dbcf04547f8e9da629a7b598c5162b4"
     },
     {
       "path": "capturas/Vampire Survivors/1.webp",
@@ -24863,8 +25143,8 @@
     },
     {
       "path": "sinopsis/Alan Wake Remastered.txt",
-      "size": 1029,
-      "sha256": "625fa492cfb87d7c134c163f4a9a901123e3fb05e131cda4c893c22e9db3cac1"
+      "size": 384,
+      "sha256": "d7a18952904538ff4682a6cffdf679290cdcfed7a09c30c03556df837026408e"
     },
     {
       "path": "sinopsis/Aliens Dark Descent.txt",
@@ -25200,6 +25480,11 @@
       "path": "sinopsis/Bulwark Evolution Falconeer Chronicles.txt",
       "size": 1321,
       "sha256": "5e03c9e2fd70799b18bc5899e603e4f08391ab3d15340f39807d4ab0122bd8bd"
+    },
+    {
+      "path": "sinopsis/Burden of Command.txt",
+      "size": 390,
+      "sha256": "a79f5dbf8a47368cf42c3cf8d54204326bdf270d1a24de7993d36c3f09c0e5ca"
     },
     {
       "path": "sinopsis/Cabernet.txt",
@@ -26437,6 +26722,11 @@
       "sha256": "6114d3064d106c1d5b521634ad08674c0f8bbd7d7c3b956fa26f3e40af60bc6b"
     },
     {
+      "path": "sinopsis/Kingdom Come Deliverance.txt",
+      "size": 2427,
+      "sha256": "ea7ff26a58aeb2844ff816755d3f58a8f52c884653339300336e068ae6142f45"
+    },
+    {
       "path": "sinopsis/Kingdom Two Crowns.txt",
       "size": 1718,
       "sha256": "df6ba1c2e544d0576f7c295a0c7efb5e4fc6da9650a85c550a29fad6cc7791e4"
@@ -26465,6 +26755,11 @@
       "path": "sinopsis/Last Half of Darkness.txt",
       "size": 546,
       "sha256": "7a89dba137b6ad071b589c489ffec84598d1eec660a69bfa3fb8f0c316f8ddc6"
+    },
+    {
+      "path": "sinopsis/Laysara Summit Kingdom.txt",
+      "size": 2716,
+      "sha256": "55518cc2acc9a18fa52584f541538da366db071ff31492443c80502d4bb382e9"
     },
     {
       "path": "sinopsis/Le Mans Ultimate.txt",
@@ -26960,6 +27255,11 @@
       "path": "sinopsis/Pariah.txt",
       "size": 491,
       "sha256": "4609c4a5a16d8bc9ee4da6eb3c30d4ca3eb5bf460a156fd623c4d8bc24e57ec2"
+    },
+    {
+      "path": "sinopsis/Pathologic 3.txt",
+      "size": 2249,
+      "sha256": "085c0d3697e003e1ac9271d48bd7046305c4e3e1e525ffb9c6d1ccbdf09fcadc"
     },
     {
       "path": "sinopsis/PBA Pro Bowling 2027.txt",
@@ -27672,6 +27972,11 @@
       "sha256": "e6ed37c77725dbcfe4ca375d6461a14d0741a0d28dc4971b3f3be2ae1ab6d791"
     },
     {
+      "path": "sinopsis/Tales of Berseria Remastered.txt",
+      "size": 1530,
+      "sha256": "386aea2bb6252fef44303cbec3dcafe063bc5e601b6f0e7d44033beea1d1ba74"
+    },
+    {
       "path": "sinopsis/Tales of Xillia Remastered.txt",
       "size": 893,
       "sha256": "4a72b94095028d04bcdc457c11efcb059a93661bd6c01ff6027fbbbd11b9fd79"
@@ -27790,6 +28095,11 @@
       "path": "sinopsis/The Elder Scrolls V Skyrim Anniversary Edition.txt",
       "size": 980,
       "sha256": "646c6245223a134f50e1b960fec718100b109df9f00371d5785909378084f671"
+    },
+    {
+      "path": "sinopsis/The False God’s Fold.txt",
+      "size": 1429,
+      "sha256": "5df610d1a15d6ce0e91cda04f823720370c0b347446df84246fd94b0cc914d1e"
     },
     {
       "path": "sinopsis/The First Berserker Khazan Deluxe Edition.txt",
@@ -27942,6 +28252,11 @@
       "sha256": "eff04088efac4f3d05381db6a344c4a23ea47349a4cace2aef685c18a6027348"
     },
     {
+      "path": "sinopsis/The Tall Man Tapes.txt",
+      "size": 771,
+      "sha256": "ed46bdd6ba2e7236ca8c045a2f76a835fcf81e67bf30e178a3a3f24cc4fb2887"
+    },
+    {
       "path": "sinopsis/The Talos Principle 2.txt",
       "size": 1114,
       "sha256": "9be3eca256deb0a78f9f056bb93982f1a40c1865acd0f20e0b93632da987d646"
@@ -28090,6 +28405,11 @@
       "path": "sinopsis/Utawarerumono Past and Present Rediscovered.txt",
       "size": 1268,
       "sha256": "c0162c66956ac455099c072ee452005790916feacc13bee09ec5b5de85094137"
+    },
+    {
+      "path": "sinopsis/Utawarerumono Zan 2.txt",
+      "size": 1635,
+      "sha256": "8b1eb837459083082e211e69ec4ddf310f869ccb9f5cbb73e0c274b8e68b6e5c"
     },
     {
       "path": "sinopsis/Vampire Survivors.txt",
@@ -28408,8 +28728,8 @@
     },
     {
       "path": "datos/Alan Wake Remastered.txt",
-      "size": 202,
-      "sha256": "a3bf5c1dea363e3572a1ad5581de51dd69e093d353e6e580d8240adbc64dfe1e"
+      "size": 199,
+      "sha256": "c96c0c6d549ccd2386cce31a06350aa7046676bade11506ada90479d03d87717"
     },
     {
       "path": "datos/Aliens Dark Descent.txt",
@@ -28745,6 +29065,11 @@
       "path": "datos/Bulwark Evolution Falconeer Chronicles.txt",
       "size": 195,
       "sha256": "4d9eafbbe445462c301a330e2695414c5fa8435d281acfa2b1d428ad07e9c0cd"
+    },
+    {
+      "path": "datos/Burden of Command.txt",
+      "size": 207,
+      "sha256": "d094378da14f7c7ef78538fec95064f1307f5a3c6d908656285d3e0be233b536"
     },
     {
       "path": "datos/Cabernet.txt",
@@ -29982,6 +30307,11 @@
       "sha256": "21c053df736c4e5250dc70fc19c5fd99b196d1460e853ae63645dc47918e3b6d"
     },
     {
+      "path": "datos/Kingdom Come Deliverance.txt",
+      "size": 205,
+      "sha256": "1a4c034bd535866fb9255342f0e78b0a5a7a4218cdbc3f82cb45f6ecb3593db3"
+    },
+    {
       "path": "datos/Kingdom Two Crowns.txt",
       "size": 242,
       "sha256": "f85fe6bc556f0d86f4d0eaf7fc1716af926a8d17c7c0b409145fda92904d3c4f"
@@ -30010,6 +30340,11 @@
       "path": "datos/Last Half of Darkness.txt",
       "size": 178,
       "sha256": "65d46bed6fc4d623ee875a80669a66ffccbd252072d563455858fb1ee83d1e25"
+    },
+    {
+      "path": "datos/Laysara Summit Kingdom.txt",
+      "size": 193,
+      "sha256": "8066b9c987dc8a6323ed98015c512c436c24be153a63e9e99258bce39fa0f15a"
     },
     {
       "path": "datos/Le Mans Ultimate.txt",
@@ -30505,6 +30840,11 @@
       "path": "datos/Pariah.txt",
       "size": 216,
       "sha256": "bcee6b0cce174309d254a4aa6868ab8f1555147d063ce202e8db86385b42e7af"
+    },
+    {
+      "path": "datos/Pathologic 3.txt",
+      "size": 212,
+      "sha256": "bef2f0bfc4d5af4bb336afbedab733f4ef74e5136979d121fd86c3809ac699da"
     },
     {
       "path": "datos/PBA Pro Bowling 2027.txt",
@@ -31217,6 +31557,11 @@
       "sha256": "d9ca0bbb91dc19914a793112f8bac9867bdc768a2070d0cc0ae9e6c8e906ac41"
     },
     {
+      "path": "datos/Tales of Berseria Remastered.txt",
+      "size": 209,
+      "sha256": "7b9f5f36a24d931c04b5e42a8fe061266d01685b46bc4363cae4f8e8ef7509a5"
+    },
+    {
       "path": "datos/Tales of Xillia Remastered.txt",
       "size": 227,
       "sha256": "93e646cf9775b482907bd63b3f66d5d327a76c96ca6d4464764a5a69e41a49af"
@@ -31335,6 +31680,11 @@
       "path": "datos/The Elder Scrolls V Skyrim Anniversary Edition.txt",
       "size": 158,
       "sha256": "c52fc277c97042ab62acafc7a2bccf8822a150ad2b22fbcb40673b7480fe2aad"
+    },
+    {
+      "path": "datos/The False God’s Fold.txt",
+      "size": 178,
+      "sha256": "a1e781ebf9a95c15e602bd73040c155df072406e977fa1ca11302bb0f6d22c7c"
     },
     {
       "path": "datos/The First Berserker Khazan Deluxe Edition.txt",
@@ -31487,6 +31837,11 @@
       "sha256": "6a5d2ec39ff8b0a5bb03c527f17dda3fcfdffa022b35ae03940ee305cae2289d"
     },
     {
+      "path": "datos/The Tall Man Tapes.txt",
+      "size": 190,
+      "sha256": "b7d52aaed93ed456ecc84ff34ab4e94da432062d880dda954dc7d55bc0f6578b"
+    },
+    {
       "path": "datos/The Talos Principle 2.txt",
       "size": 213,
       "sha256": "19f15a77bb1d168d73cc88703fc5d042f5a8b990148307053cfaa0ff0ed633ba"
@@ -31635,6 +31990,11 @@
       "path": "datos/Utawarerumono Past and Present Rediscovered.txt",
       "size": 211,
       "sha256": "b38df8691b0ddb3e3d5360a15daeb315d6831fe7fe71627403506d16ba1fcf18"
+    },
+    {
+      "path": "datos/Utawarerumono Zan 2.txt",
+      "size": 201,
+      "sha256": "24982845de3be87a4fc88dc0c5c9abf0cf6d62b0b4b5fe7e88ba25a603ff0d31"
     },
     {
       "path": "datos/Vampire Survivors.txt",

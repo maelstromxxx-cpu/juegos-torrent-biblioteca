@@ -1,0 +1,9 @@
+The False God's Fold es un juego de batalla de cartas por turnos con elementos Roguelike que combina las reglas tradicionales del póquer con la construcción de mazos.
+Aquí, cada carta jugada es un desafío al destino.
+
+Elige al mercenario de sangre de hierro para dominar el campo de batalla con fuerza, conviértete en el assassin de las sombras para manipular trucos con facilidad, o domina al mago elemental para controlar la furia de la naturaleza. Cada clase cuenta con un grupo de cartas único, mecánicas principales y una ruta de progresión: tu clase determina tu estrategia.
+
+Las batallas se basan en combinaciones de póquer clásicas (pares, escaleras, flor, full, etc.). Cada combinación completada genera energía, utilizada para activar múltiples cartas de acción específicas de la clase. Combinar hábilmente tu mano te permite activar múltiples habilidades consecutivamente, enabling espectaculares combos.
+El versátil sistema de objetos further amplía tus opciones tácticas. Cada partida es un博弈 de estrategia e imprevisibilidad.
+
+La travesía de aventura se genera automáticamente; los caminos, encuentros y eventos son todos desconocidos. Podrías enfrentarte a cazadores de almas en templos antiguos o someterte a la prueba de triple partida en Valle Tormentoso. Los recursos son limitados y las decisiones son reyes: solo aquellos que se adapten con flexibilidad podrán alcanzar la verdad.

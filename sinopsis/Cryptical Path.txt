@@ -1,0 +1,13 @@
+¿Cansado de otros rogue-lites donde la generación aleatoria parece una broma? ¡Bienvenido a Cryptical Path, donde las tornas han cambiado! Olvídate de los caprichos de las mazmorras procedurales: aquí, tú eres el maestro Arquitecto.
+
+Cryptical Path no es solo otro rogue-lite; te permite construir las salas que deseas y manipular la mazmorra en la que te encuentras. Es el primer roguelite-constructor, donde puedes expresar tu creatividad a través de miles de posibilidades. Forja tu camino a través de salas meticulosamente elegidas, esculpiendo una aventura que refleje tu estilo y estrategia distintivos.
+
+Recupera el control de las ominosas profundidades del Hexium, una prisión forjada por tus propias manos para confinar almas malvadas. Desentraña los misterios de tu creación y navega por un paisaje traicionero, donde cada sombra oculta una amenaza potencial, y cada paso adelante te acerca a la ira de aquellos que has condenado a una eternidad de oscuridad.
+
+• Roguelite-constructor: La capacidad de diseñar tu mazmorra, aumentando la rejugabilidad y el control que tienes en cada partida.
+
+• Mundo inmersivo: Explora un hermoso juego de desplazamiento lateral en 3D.
+
+• Acción vertiginosa: encarna al Arquitecto, un personaje dinámico que puede esquivar, correr y atacar en un abrir y cerrar de ojos.
+
+• Progreso constante: Desbloquea poderosos objetos y elige qué talentos dominar.

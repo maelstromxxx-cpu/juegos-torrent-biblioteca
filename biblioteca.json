@@ -607,6 +607,11 @@
       "sha256": "506238022544f2920ed927a533483a0b13f8215c06d82ef98d4993cf2e5a43e0"
     },
     {
+      "path": "imagenes/Cryptical Path.webp",
+      "size": 43730,
+      "sha256": "4663e365b83522098385482af8f46d056f000d52943abcfcc0f89f1f82cc068e"
+    },
+    {
       "path": "imagenes/Crysis 2 Remastered.webp",
       "size": 43106,
       "sha256": "49fb6b0530be189b919bf2944891c32c2c775b5bf6abf7afb3fe03c96ef3e452"
@@ -727,6 +732,11 @@
       "sha256": "efa9b2a99e3660dd31add8f33a79cea0ce45bb43e79a158ba79539b59a5eaa42"
     },
     {
+      "path": "imagenes/Deliver Us Mars.webp",
+      "size": 59126,
+      "sha256": "dada154b9eacf0dbeee608b812984ce1eed30364f7ea78ebd26ea6bf10861a4b"
+    },
+    {
       "path": "imagenes/Demon Tides.webp",
       "size": 69080,
       "sha256": "b673b0a73f270eef349302d7639774045ed6dbfd300593a58801ecec5836d314"
@@ -755,6 +765,11 @@
       "path": "imagenes/Destroy All Humans!.webp",
       "size": 62520,
       "sha256": "c456a3d56603994a692ce62f30d7c8c18fcf826a0f0ec52fe7a4ac47af355376"
+    },
+    {
+      "path": "imagenes/DeTechtive 2112.webp",
+      "size": 19834,
+      "sha256": "4f9ed5e02acbd086ca6084bb7d89ef47854400facab526571d79e0f1d8510c04"
     },
     {
       "path": "imagenes/Detroit Become Human.webp",
@@ -2367,6 +2382,11 @@
       "sha256": "b76aa1aa6f249435ed0afc5b8a48667af0710b5849062d4824e9d3496bef5e26"
     },
     {
+      "path": "imagenes/ReSetna.webp",
+      "size": 29712,
+      "sha256": "781eeb9fd2b16b9bcfc890bf13735a74b0c7d67b187a37496e1686c62bdb7278"
+    },
+    {
       "path": "imagenes/Reshine.webp",
       "size": 28880,
       "sha256": "bbfec9a8dfe6379295d2cfe19a834bf93fbf36cb4635d34d05b090c08daf41f2"
@@ -2882,6 +2902,11 @@
       "sha256": "1ce3bf56440406e170a21e0da350adce8771c91dd81dbc8febcf661b48f44c61"
     },
     {
+      "path": "imagenes/Techno Banter.webp",
+      "size": 38704,
+      "sha256": "473611c6bcd84a69cca17e34e4bdba8376bd007994b0bf00cae253d7a7b3d73d"
+    },
+    {
       "path": "imagenes/Tekken 7 Ultimate Edition.webp",
       "size": 86312,
       "sha256": "78a535f0eef6b56ec7e1aeba68469458409bbae4651d3868f713242eed038098"
@@ -3115,6 +3140,11 @@
       "path": "imagenes/The Sinking City 2 Premium Edition.webp",
       "size": 63980,
       "sha256": "cf2b1d28ea4af30a3ab37394adde14384d29d3af6b9632631f8934f77b247d0b"
+    },
+    {
+      "path": "imagenes/The Stone of Madness.webp",
+      "size": 45482,
+      "sha256": "a9a089505a8e3b2638c89d774227cde4b0d561865b1ad375ec6c5c059d4cf2ff"
     },
     {
       "path": "imagenes/The Strange City.webp",
@@ -7122,6 +7152,36 @@
       "sha256": "ad1a9c89a07ce00d13ea8092d74240560d5f5bbf83efcfcbff1cc2003abbe6c5"
     },
     {
+      "path": "capturas/Cryptical Path/1.webp",
+      "size": 16604,
+      "sha256": "eb9fb723590acbf87ca0c02543e1602f504080156c6fb6c0e1ae52f86530cba3"
+    },
+    {
+      "path": "capturas/Cryptical Path/2.webp",
+      "size": 14568,
+      "sha256": "74e4482a8319d201b89a2efa7a3408d5f0203bb4ade1c93ce362d765dcff67cd"
+    },
+    {
+      "path": "capturas/Cryptical Path/3.webp",
+      "size": 19516,
+      "sha256": "7bc44cca1e602fe8ac8b6325ddf5d2e84383741cb3dd446f6bf3854008873d78"
+    },
+    {
+      "path": "capturas/Cryptical Path/4.webp",
+      "size": 15932,
+      "sha256": "d7f767e653ecaf84f377d56e4d91381d950c7aa54e12e16b6416ca6f6fdcc29d"
+    },
+    {
+      "path": "capturas/Cryptical Path/5.webp",
+      "size": 17146,
+      "sha256": "b768a3d92c5310308b43584d2597349e49218a25937faf8999f59ea737b023a0"
+    },
+    {
+      "path": "capturas/Cryptical Path/6.webp",
+      "size": 12058,
+      "sha256": "8893aac62533f5f20ed4fe6c14a765c4336ea8d97c392c1c19dcf320000110b1"
+    },
+    {
       "path": "capturas/Crysis/1.webp",
       "size": 21172,
       "sha256": "331c78edcbf72b7a2937d0c76076f2f7faadc6eed8f0b4d9b36153017817600c"
@@ -7852,6 +7912,36 @@
       "sha256": "bdc92f689f985e8fa43e7bbb7f2bbacb69ade7c3d6695ab9186c62a1ed2062ca"
     },
     {
+      "path": "capturas/Deliver Us Mars/1.webp",
+      "size": 15308,
+      "sha256": "e5979ebac5466dd611e7cb2c2ceff2d043413442c47489fdeb50a3856d6cf9d3"
+    },
+    {
+      "path": "capturas/Deliver Us Mars/2.webp",
+      "size": 31104,
+      "sha256": "c1b0e58a77f19132b1d7ad8ca08907c475c297c2e2c85d5518979c79d3d2e85e"
+    },
+    {
+      "path": "capturas/Deliver Us Mars/3.webp",
+      "size": 17116,
+      "sha256": "464a580fc00a35c598ff2957d1bea5917ee92d245c7012e2491616a4d9018c21"
+    },
+    {
+      "path": "capturas/Deliver Us Mars/4.webp",
+      "size": 12986,
+      "sha256": "b01611bd7781f4197d23a850a0a509158697c6b31fe73a0e4fc8042d974dffd0"
+    },
+    {
+      "path": "capturas/Deliver Us Mars/5.webp",
+      "size": 22786,
+      "sha256": "b9accc1a28fc87560a8c2eaae8a3ce70ad39da2043dbbb10b80daadb5dd91dd0"
+    },
+    {
+      "path": "capturas/Deliver Us Mars/6.webp",
+      "size": 19868,
+      "sha256": "fba5061ceafc967e4c3519984740965d85b548d5bc695c0bd8e4d5decbec7b65"
+    },
+    {
       "path": "capturas/Demon Tides/1.webp",
       "size": 31408,
       "sha256": "f138eeb8078733dedb643fdf7b1ec54e45cfa64893dab24479b69436a99d560d"
@@ -8030,6 +8120,36 @@
       "path": "capturas/Destroy All Humans! 2 Reprobed/6.webp",
       "size": 7352,
       "sha256": "ff0757ac79ce98f99e9bac4f1c1226ef0f663a27e7f0842cf1c145289b4108cd"
+    },
+    {
+      "path": "capturas/DeTechtive 2112/1.webp",
+      "size": 27490,
+      "sha256": "6736dc7564ba4965ab3795ef3be8dc4fc2c2fb2778d3f88e24ea41c5d0755f58"
+    },
+    {
+      "path": "capturas/DeTechtive 2112/2.webp",
+      "size": 11762,
+      "sha256": "6e1561203ac779d9ffd8511a7e66e06aa87f32004bc9ecd34d05a0a02d514b30"
+    },
+    {
+      "path": "capturas/DeTechtive 2112/3.webp",
+      "size": 12412,
+      "sha256": "682c081bb2ae64fdfd041cd760a1eddcc3a923670c313ad99ea3e94d97477846"
+    },
+    {
+      "path": "capturas/DeTechtive 2112/4.webp",
+      "size": 21710,
+      "sha256": "bdc1f7b67b1109e26e7d4d2ee307ea726af75201bd0846c6182daca2d9906338"
+    },
+    {
+      "path": "capturas/DeTechtive 2112/5.webp",
+      "size": 11916,
+      "sha256": "df37da79e0b487c071c3147a0fbb93563d49e87ac6c6a06f306202243e128328"
+    },
+    {
+      "path": "capturas/DeTechtive 2112/6.webp",
+      "size": 34238,
+      "sha256": "54e45bf9f5afa7068194f21ad017f24641ccfc8886759ea435e12644c8e2ca83"
     },
     {
       "path": "capturas/Detroit Become Human/1.webp",
@@ -17657,6 +17777,36 @@
       "sha256": "7b69401629bddd33313fd87a48cedfee9938b11c05cc170272028b7fb6ed9f39"
     },
     {
+      "path": "capturas/ReSetna/1.webp",
+      "size": 12118,
+      "sha256": "ec6fe8347d8e113a83db79fe560b52bf724c4c8ebf222280e4d53e18ff819b4c"
+    },
+    {
+      "path": "capturas/ReSetna/2.webp",
+      "size": 16502,
+      "sha256": "9758cde3ad1b94b62f0607acc0e5b3db1c50d81fc68a4b9d7d5e7e748ba93ad1"
+    },
+    {
+      "path": "capturas/ReSetna/3.webp",
+      "size": 27266,
+      "sha256": "3da502c8b52955f612b796c5269fc4f70e78b9cbda13453df6c910896a4b73d4"
+    },
+    {
+      "path": "capturas/ReSetna/4.webp",
+      "size": 24400,
+      "sha256": "4e7a08c5012546c7653afa26e5b7a5123ebb720a584bdd101a7a67c4c48029fe"
+    },
+    {
+      "path": "capturas/ReSetna/5.webp",
+      "size": 22234,
+      "sha256": "af25c88d2c0ee0ec57a9a31c9904072ebd3d289e2ff3c2c54474ac8cff858db6"
+    },
+    {
+      "path": "capturas/ReSetna/6.webp",
+      "size": 20612,
+      "sha256": "f496a5f010e1934b23d4b4db2ea93a07215a78bcd2d1c183903fccc658ad2e93"
+    },
+    {
       "path": "capturas/Reshine/1.webp",
       "size": 18358,
       "sha256": "3b9eece9a105683ffd3d3cb0e98f766556d271304b83777c0308f34a7f4888e5"
@@ -20757,6 +20907,36 @@
       "sha256": "ca4c46460cf83fbe23227de851ee400e7bf235c45c779da64d1d0a9217f1d492"
     },
     {
+      "path": "capturas/Techno Banter/1.webp",
+      "size": 11916,
+      "sha256": "5e4428c5d32cdb8a51875d0bd3f521cf14f48869f41a3b2abfc6e45860243855"
+    },
+    {
+      "path": "capturas/Techno Banter/2.webp",
+      "size": 16152,
+      "sha256": "5bbb7fee450ab243c4e6e38be04dfc51036082985021303134d196825b05319d"
+    },
+    {
+      "path": "capturas/Techno Banter/3.webp",
+      "size": 19442,
+      "sha256": "9d7d6992d2b68a6faff7afb04312d98fdd25af09cea6a132625499385c00f187"
+    },
+    {
+      "path": "capturas/Techno Banter/4.webp",
+      "size": 9186,
+      "sha256": "d869ab7895b18079e3b718f573f99969423fb96d7e5a9c01654649612ecf3462"
+    },
+    {
+      "path": "capturas/Techno Banter/5.webp",
+      "size": 14408,
+      "sha256": "b296f2a53789867ac06ad38c70771ef5d1e26dc6911088ed85b748bb515ed223"
+    },
+    {
+      "path": "capturas/Techno Banter/6.webp",
+      "size": 11154,
+      "sha256": "d391c8737d084b1e84035306c0f54f3a50d54042c71e2860e4a18410f4985a04"
+    },
+    {
       "path": "capturas/Tekken 7 Ultimate Edition/1.webp",
       "size": 33442,
       "sha256": "b02ecf6d479a2ab4ec74fba3a7261bd7bd42299231a747841784633463d77161"
@@ -22190,6 +22370,36 @@
       "path": "capturas/The Sinking City 2 Premium Edition/6.webp",
       "size": 10478,
       "sha256": "ca6606ea6c6d53f7ba1c22e52b992a27df8949c223093e4eeb9693ab1c4b62a3"
+    },
+    {
+      "path": "capturas/The Stone of Madness/1.webp",
+      "size": 25770,
+      "sha256": "3ad98cfac3596c1546bfe68ff372475b32d375823ac238e4cdb05923a700e094"
+    },
+    {
+      "path": "capturas/The Stone of Madness/2.webp",
+      "size": 38132,
+      "sha256": "9332d0c7dde767ff236ebfdf5d647efc135cca31d1ffcb968ce48cc8892348ba"
+    },
+    {
+      "path": "capturas/The Stone of Madness/3.webp",
+      "size": 31000,
+      "sha256": "a34b2db2db47c73c13a4cade16b48c792a042b739a915260ac839ad168ea6f81"
+    },
+    {
+      "path": "capturas/The Stone of Madness/4.webp",
+      "size": 45594,
+      "sha256": "713af352cd5d07ad387e757d7f3ba8d165f03541217ba945fd74cdb9e49019e7"
+    },
+    {
+      "path": "capturas/The Stone of Madness/5.webp",
+      "size": 42096,
+      "sha256": "ea6644e5c55acb6bfeec5c458430aa6bb3f7ed5400c6bc06eec5dd8b27c06e76"
+    },
+    {
+      "path": "capturas/The Stone of Madness/6.webp",
+      "size": 38060,
+      "sha256": "d07b78d374f588b5264fb86e7c91251fc20c3f6266a8c6d4e58435e73a4fbd71"
     },
     {
       "path": "capturas/The Strange City/1.webp",
@@ -25187,6 +25397,11 @@
       "sha256": "c11bd181dd1e8fe3fdce49a3238fbf040c63bc0614da535b8fd017de4d921fff"
     },
     {
+      "path": "sinopsis/Cryptical Path.txt",
+      "size": 1418,
+      "sha256": "1c64e7d8e1faca08932ea24a9c2e8585ac22e06101665b19286fe0cbd71a8906"
+    },
+    {
       "path": "sinopsis/Crysis 2 Remastered.txt",
       "size": 386,
       "sha256": "c0f15e7e9a9361e702d3faad1c9b95150ae448a0c5b55b1463dddcec32183aa8"
@@ -25307,6 +25522,11 @@
       "sha256": "ea8c94803e6064d25ef0a337429bb4f42859829ad6c3d94ec0dbaf6ef6694f21"
     },
     {
+      "path": "sinopsis/Deliver Us Mars.txt",
+      "size": 1606,
+      "sha256": "28dcbd64b41febf0f0ab2d5a4fcb20f022be42a770f7bf6b96fc1d5d1637bd2b"
+    },
+    {
       "path": "sinopsis/Demon Tides.txt",
       "size": 942,
       "sha256": "337c37a332a395a7a7e1caee0a9b315008c103161feb8b66db857656470d3cb9"
@@ -25335,6 +25555,11 @@
       "path": "sinopsis/Destroy All Humans!.txt",
       "size": 1035,
       "sha256": "3b902c2240f9e03e41e1b4dd57e00fc9b1098f7f1bf43125eb822d26cd8c25d7"
+    },
+    {
+      "path": "sinopsis/DeTechtive 2112.txt",
+      "size": 549,
+      "sha256": "869f7b28dbcee481d65fa3e59afaa6ea140cda64b5a28c48d0a63d30fce107eb"
     },
     {
       "path": "sinopsis/Detroit Become Human.txt",
@@ -26947,6 +27172,11 @@
       "sha256": "db58f201b0cb279afe05c87068b1f9e4d5cd8448446dc3cc6d134eda62b27ad6"
     },
     {
+      "path": "sinopsis/ReSetna.txt",
+      "size": 545,
+      "sha256": "8e17a930ed3a2f308c2f098cc5d3522743c78f62df6e24b46aee3192d0cc57d9"
+    },
+    {
       "path": "sinopsis/Reshine.txt",
       "size": 1103,
       "sha256": "4572315dc61377d031c78e3c1058dae3ff7f428bc0a5d66136a9b0cadc66365a"
@@ -27462,6 +27692,11 @@
       "sha256": "137d27d06feb174fd47b45864114628d3a00da4bc936b5800a2547d7a9523686"
     },
     {
+      "path": "sinopsis/Techno Banter.txt",
+      "size": 2466,
+      "sha256": "a4a33a713326f6fd860d48d1a5449879b1905b64a29291505228e962099bf1ce"
+    },
+    {
       "path": "sinopsis/Tekken 7 Ultimate Edition.txt",
       "size": 1010,
       "sha256": "1d9f32792423965dc722eb1edaae4dbf7a86a0a29c0b6f2cc0a1b6e0ac76eeb0"
@@ -27695,6 +27930,11 @@
       "path": "sinopsis/The Sinking City 2 Premium Edition.txt",
       "size": 347,
       "sha256": "574662752878e67f9939645d97533b7490b7426b5cd65ced39fd6842eef54b85"
+    },
+    {
+      "path": "sinopsis/The Stone of Madness.txt",
+      "size": 2783,
+      "sha256": "97002f291558f595d38f736343c9e0d64f0acfbd1c8952688e1f1156dcfa0cf3"
     },
     {
       "path": "sinopsis/The Strange City.txt",
@@ -28702,6 +28942,11 @@
       "sha256": "17b17a153567b8eafb5b3875f843a983686c99739a5dd7d4437fc32b7beacf4f"
     },
     {
+      "path": "datos/Cryptical Path.txt",
+      "size": 207,
+      "sha256": "be68db85d36642a1125c11ed3b5a23590fb0ea8a4a10ad400eb473aeb79a2064"
+    },
+    {
       "path": "datos/Crysis 2 Remastered.txt",
       "size": 185,
       "sha256": "8a2ff28a323171f3e6223cd5c0d9d6887d2e03dfb2f1712913d9b551eed4791a"
@@ -28822,6 +29067,11 @@
       "sha256": "59bc8c8f4a682c58032f03dd94401ae22ffeee0a1049348d5d1d8485ab3ebfb0"
     },
     {
+      "path": "datos/Deliver Us Mars.txt",
+      "size": 188,
+      "sha256": "763d38ee31742a37f8908bd8a5e39f6b922f45ccad74a51005c3b6c68a12afd7"
+    },
+    {
       "path": "datos/Demon Tides.txt",
       "size": 205,
       "sha256": "53ac07713cb9096031bd8b490a4e9485e6a2e97163d6bfcd5662ebf144f7e001"
@@ -28850,6 +29100,11 @@
       "path": "datos/Destroy All Humans!.txt",
       "size": 211,
       "sha256": "1f7a4a6a61198dfc47e1117570e296326fde2dfc8b360cee902c4681c4f85544"
+    },
+    {
+      "path": "datos/DeTechtive 2112.txt",
+      "size": 214,
+      "sha256": "02846a8cdc93f4fb347d79f41d9c2c9a4eaa8e04ad189b1bc963080a0d96650f"
     },
     {
       "path": "datos/Detroit Become Human.txt",
@@ -30462,6 +30717,11 @@
       "sha256": "bceaccb90929a0d100ff36434e78ddbbe2ed7d218a73ea66656bd42adeeeba74"
     },
     {
+      "path": "datos/ReSetna.txt",
+      "size": 200,
+      "sha256": "d5fe92d873020e6537d6bb1994a312723a560268f16cbf117379c8bf81d3ec74"
+    },
+    {
       "path": "datos/Reshine.txt",
       "size": 209,
       "sha256": "e04e0c0941d9dabcfdd519e1de2d0a474663f38631107b697d01574ffe637bfd"
@@ -30977,6 +31237,11 @@
       "sha256": "2fddda05768ca9058315484bfb3cb9b89606a7f9719c726b3c94ee63dc75d5b8"
     },
     {
+      "path": "datos/Techno Banter.txt",
+      "size": 182,
+      "sha256": "9f3bd2051e0187fe41302dbe582723b5c701551371fe4232fba8aee5d9436826"
+    },
+    {
       "path": "datos/Tekken 7 Ultimate Edition.txt",
       "size": 204,
       "sha256": "bfc3c1479800605addece87a8b87f6d891b66e37c9f43c8439a3a8dccb5f0544"
@@ -31210,6 +31475,11 @@
       "path": "datos/The Sinking City 2 Premium Edition.txt",
       "size": 197,
       "sha256": "d74638b0552b799433e4c408d83053d6f9ec0b26a96b80f22f18d26cbeb09436"
+    },
+    {
+      "path": "datos/The Stone of Madness.txt",
+      "size": 227,
+      "sha256": "956d31dfe4c347223871c82c8661688a802cf8986cebc4c2095852631b006778"
     },
     {
       "path": "datos/The Strange City.txt",

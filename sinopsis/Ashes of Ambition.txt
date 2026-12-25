@@ -1,0 +1,13 @@
+Empieza desde cero, sube hasta la cima.
+
+Eres un antiguo operador de las Fuerzas Especiales huido, atrapado tras las líneas enemigas, donde el precio de la libertad es la eliminación de un objetivo clave. Sobrevivir es solo el principio; cada paso que das es una preparación para la misión final.
+
+Encuentra tu camino en un mundo abierto masivo donde nada es fácil. Consigue tus recursos, repara los sistemas desactivados y construye la infraestructura necesaria para financiar tu guerra. Desde la gestión de redes energéticas hasta el comercio de equipos, cada decisión da forma a tu propio camino.
+
+• ⚡ Financia tu misión (Craft y Energía): Debes desbloquear los equipos y vehículos avanzados necesarios para alcanzar tu objetivo final. Para ello, recoge recursos, repara los sistemas averiados y construye tu propia infraestructura generando energía. Gestionar las redes eléctricas y producir la tecnología necesaria (craft) es el único camino que te llevará a la victoria.
+
+• 🔫 Dinámica de supervivencia: Debes vigilar constantemente las necesidades básicas como el hambre y la sed. Cada muerte tiene un precio.
+
+• 🎯 Progresión orientada al objetivo: Cumple la misión principal que se te ha asignado para recuperar tu libertad. Gestiona tus recursos.
+
+• 🗺️ Mundo abierto y Producción: Conduce tu coche en un mapa masivo, caza ciervos en la naturaleza, tala árboles y recolecta minerales. Construye tu base, genera electricidad y saquea recursos.

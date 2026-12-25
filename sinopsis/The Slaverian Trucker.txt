@@ -1,0 +1,51 @@
+Slaverian Trucker es un juego de simulación de supervivencia/camiones/vida en el que tu misión es ganar suficiente dinero para sobrevivir y aumentar tu patrimonio en las duras tierras semipostapocalípticas de Slaveria, realizando trabajos legales e ilegales, mientras mantienes, arreglas, construyes, reparas y pones a punto tus camiones, coches y otros vehículos. El juego se centra en la libertad y permite al jugador hacer cualquier cosa que también pueda hacer en la vida real. Por ejemplo: trabajar para empresas, emborracharse, comerciar, traficar con sustancias ilegales, hurgar en el páramo, participar en carreras callejeras, participar en rallyes, cazar, asistir a carreras de perros, participar en duelos de pulso, realizar misiones y tareas, encontrar vehículos abandonados, comprar y personalizar, tunear camiones/coches y otros vehículos.
+
+Características:
+
+- Narcotráfico
+
+- Consumo de tabaco, alcohol y drogas
+
+- Ambiente de Europa del Este
+
+- Mundo abierto
+
+- Ciclo Día-noche
+
+- sin GPS.
+
+- Supervivencia
+
+- trabajos mensajería
+
+- Carroñero
+
+- Cazar
+
+- Arrancones
+
+- De aparcamiento
+
+- Misiones y tareas
+
+- Carroñero
+
+- Carreras de perros, duelo de brazos
+
+- Negociación
+
+- Mundo semipostapocalíptico
+
+- Carreteras pavimentadas y de tierra auténticas de Europa del Este con tráfico generado por IA
+
+- Montaje y personalización ilimitados de camiones/coches
+
+- Bares y tiendas
+
+- Elementos del juego de rol
+
+- Policías corruptos
+
+- Compatibilidad parcial con mandos (solo para conducir)
+
+- Soporte volante

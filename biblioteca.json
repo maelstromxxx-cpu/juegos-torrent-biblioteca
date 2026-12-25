@@ -1572,6 +1572,11 @@
       "sha256": "bba645cd67f40d71d7750342f6915b734b01c18b91f273321e1e5b18c9c75fa0"
     },
     {
+      "path": "imagenes/Inazuma Eleven Victory Road.webp",
+      "size": 66246,
+      "sha256": "a0dbe5d9c3d1512d3607c2fdb5e2e341f71c59025da8f1de2c96d104d89afe9e"
+    },
+    {
       "path": "imagenes/Incision.webp",
       "size": 146038,
       "sha256": "5b0c5f6fa8b324604d789d5a5f4d250a8c88f17e376d4b630302fc31d2a5e58e"
@@ -1947,6 +1952,11 @@
       "sha256": "722e9a7a84ec515097f6c919dcf85d5b63976e11bce500e23096a7195618599f"
     },
     {
+      "path": "imagenes/Mini Cozy Room.webp",
+      "size": 17852,
+      "sha256": "992392ca4cf14aa0330f4eda0e2289f32e175ec32e26ab9f5f46420c045faec5"
+    },
+    {
       "path": "imagenes/MIO Memories in Orbit.webp",
       "size": 64294,
       "sha256": "56da3eb2c8b95c643e9f20058cfaf4610fa4ac2a1d877bc92b02686d00f109c8"
@@ -1955,6 +1965,11 @@
       "path": "imagenes/Mirror’s Edge Catalyst.webp",
       "size": 32728,
       "sha256": "c55f7cce26088b8755a39253c94a178467875bc3df1be2b55540dcbf9375db6f"
+    },
+    {
+      "path": "imagenes/Mitnal.webp",
+      "size": 31660,
+      "sha256": "608931e93af8610ebf0fff06d4c8d5284680d50f6d71c0c9127720753bc683b6"
     },
     {
       "path": "imagenes/Mixtape.webp",
@@ -3082,6 +3097,11 @@
       "sha256": "9eb54c7204bcfe39f4d898fc5ad04b08b9da55140ffab0d062fa2650f8ea790e"
     },
     {
+      "path": "imagenes/The Last Citadel.webp",
+      "size": 30440,
+      "sha256": "11f129cce7cb1e3396321edcb44b80f9e0acf0d0ec8ef913817bd4c40b3f9d69"
+    },
+    {
       "path": "imagenes/The Last Farmer.webp",
       "size": 20464,
       "sha256": "a7632bc9da23e2912ab402a64c5f629b25804ed1d6270929d1a91e2ea514eab7"
@@ -3175,6 +3195,11 @@
       "path": "imagenes/The Sinking City 2 Premium Edition.webp",
       "size": 63980,
       "sha256": "cf2b1d28ea4af30a3ab37394adde14384d29d3af6b9632631f8934f77b247d0b"
+    },
+    {
+      "path": "imagenes/The Slaverian Trucker.webp",
+      "size": 46512,
+      "sha256": "e6e672252dd34d1ba97245751050c7f3e304fa3300b33bb2640f80b35023beaa"
     },
     {
       "path": "imagenes/The Stone of Madness.webp",
@@ -13032,6 +13057,36 @@
       "sha256": "57f0f4e2801f83c84249c1f96e0c752261c3ddb07c628098c500490ca88378ef"
     },
     {
+      "path": "capturas/Inazuma Eleven Victory Road/1.webp",
+      "size": 27870,
+      "sha256": "cb68485b88de4181604a91900b29a915c3246345b288afa7e485ebd3d3500de1"
+    },
+    {
+      "path": "capturas/Inazuma Eleven Victory Road/2.webp",
+      "size": 31482,
+      "sha256": "50dfad73c7de7cab38a58eca0f7b50dd27122a8e8015f5efd493c56d580ea46c"
+    },
+    {
+      "path": "capturas/Inazuma Eleven Victory Road/3.webp",
+      "size": 32294,
+      "sha256": "703766711429a0bee385b55f4d81174139dd904aa1d683327565b4dd3c9c8cfc"
+    },
+    {
+      "path": "capturas/Inazuma Eleven Victory Road/4.webp",
+      "size": 17034,
+      "sha256": "8e171223d73dba2864ee255555e994e173809078d9697a95401a412ae2d076c8"
+    },
+    {
+      "path": "capturas/Inazuma Eleven Victory Road/5.webp",
+      "size": 25660,
+      "sha256": "0342b10db2b72ce8b42d64823b2f61a3792b3de0fcb87d4548bba8f1e21a897a"
+    },
+    {
+      "path": "capturas/Inazuma Eleven Victory Road/6.webp",
+      "size": 41452,
+      "sha256": "a793f1462f45e5861d720f772c021a2982e8d11667b88c6e24c9ee861120acc1"
+    },
+    {
       "path": "capturas/Incision/1.webp",
       "size": 29298,
       "sha256": "9d014bbefc1ecec2a3197ca84adf38b0c62cb866627dd34009c3fc110555dafd"
@@ -15252,6 +15307,31 @@
       "sha256": "d41396382ad35e9129374e5fb913fa015c81baac3f3d615a6dd3f5cb329c17d4"
     },
     {
+      "path": "capturas/Mini Cozy Room/1.webp",
+      "size": 10844,
+      "sha256": "febd6ed48ec2b27ecb630bf939e910618aad2bf51642b92a1d5c05c1d64ee1af"
+    },
+    {
+      "path": "capturas/Mini Cozy Room/2.webp",
+      "size": 29732,
+      "sha256": "6b6a7af826f6b1ddc4e945c0af82b916e338764ae730da4805cb279fccd8545e"
+    },
+    {
+      "path": "capturas/Mini Cozy Room/3.webp",
+      "size": 19750,
+      "sha256": "ad5cd29b145751f0a1c499623d2bca23117167ba183d5eba1b8e422936c185eb"
+    },
+    {
+      "path": "capturas/Mini Cozy Room/4.webp",
+      "size": 15254,
+      "sha256": "4afd208602fb3d62828aa3bb410602faaa8dc9e772eca67a45650035c3970255"
+    },
+    {
+      "path": "capturas/Mini Cozy Room/5.webp",
+      "size": 17194,
+      "sha256": "c4ff248d9295171adde997d5070ada53a3444c8f76702eb3ad1255968042ebfd"
+    },
+    {
       "path": "capturas/MIO Memories in Orbit/1.webp",
       "size": 34978,
       "sha256": "88886c6fe7ad7f5298cf6de6e7a9ce0360dd0919ef69a988375b327b147a2fa4"
@@ -15310,6 +15390,36 @@
       "path": "capturas/Mirror’s Edge Catalyst/6.webp",
       "size": 16622,
       "sha256": "7b5a38aeed209c08c0bcab74f3c6c635fa6ac9a3cce23948473f271616f40d37"
+    },
+    {
+      "path": "capturas/Mitnal/1.webp",
+      "size": 11464,
+      "sha256": "21db6a58d4fddfdff1d6820d01b105b42a622537c506738896b3575a0c4061d4"
+    },
+    {
+      "path": "capturas/Mitnal/2.webp",
+      "size": 15744,
+      "sha256": "782f8afad8c517e5ec96103ab8044a37c439e35b4d072ec9ff999281a792218c"
+    },
+    {
+      "path": "capturas/Mitnal/3.webp",
+      "size": 14010,
+      "sha256": "3465c34e8a00ebf92f187d52ce4a803f89cac372be1b8fc40812829776bb5ae2"
+    },
+    {
+      "path": "capturas/Mitnal/4.webp",
+      "size": 28042,
+      "sha256": "6b4b0be2192ad59983a4f9fe9439e19af2b0cc1aba01725f8a2ffd8f9f266a89"
+    },
+    {
+      "path": "capturas/Mitnal/5.webp",
+      "size": 30796,
+      "sha256": "5d12024ff45524edaea73db8af30609a63f30876020bf96930a00e08b9d43ec6"
+    },
+    {
+      "path": "capturas/Mitnal/6.webp",
+      "size": 29556,
+      "sha256": "23ffaa1a77d1f4d370501db46338929d5a460c05ad2c96207db4e0bf910bac55"
     },
     {
       "path": "capturas/Mixtape/1.webp",
@@ -22067,6 +22177,36 @@
       "sha256": "685af4f8b84bfde97e1a372135d0fdbffb76fcb287bf64b0cd64cc785f8ce2a2"
     },
     {
+      "path": "capturas/The Last Citadel/1.webp",
+      "size": 19212,
+      "sha256": "6559daa2d38009d1d4997cd0451c49cbe72e4850d8730f31e100ba9f6f4736d1"
+    },
+    {
+      "path": "capturas/The Last Citadel/2.webp",
+      "size": 16718,
+      "sha256": "ce16a531704026859787f499d0b099fe52e9d2fc65c9b0cfdaefdfed66c8c2ae"
+    },
+    {
+      "path": "capturas/The Last Citadel/3.webp",
+      "size": 26066,
+      "sha256": "d47db94a923e3a672329c7da5468a0282e0bcc1143b7eb8a0257d5817ba00175"
+    },
+    {
+      "path": "capturas/The Last Citadel/4.webp",
+      "size": 32652,
+      "sha256": "0ec766938f8e6353bc12c9da9bb3e08852ead79601ad1966cc9030e728c6f68d"
+    },
+    {
+      "path": "capturas/The Last Citadel/5.webp",
+      "size": 20728,
+      "sha256": "4da67514c2796990a6f507c851c1aca4108a989606488d24a263c7a9fc96ad6f"
+    },
+    {
+      "path": "capturas/The Last Citadel/6.webp",
+      "size": 9644,
+      "sha256": "e9a84ab5c0b12ca809569f34c13a2d4a0a3b30f79829b12b8ead0cbabcce75e8"
+    },
+    {
       "path": "capturas/The Last Farmer/1.webp",
       "size": 24224,
       "sha256": "8f8c82b28e1a10cb25428926dd82578d7058cecda30d3b52052872d3cb7b3968"
@@ -22630,6 +22770,36 @@
       "path": "capturas/The Sinking City 2 Premium Edition/6.webp",
       "size": 10478,
       "sha256": "ca6606ea6c6d53f7ba1c22e52b992a27df8949c223093e4eeb9693ab1c4b62a3"
+    },
+    {
+      "path": "capturas/The Slaverian Trucker/1.webp",
+      "size": 24638,
+      "sha256": "af0f145ed9cfa66162942d3630debec1e2092892cf60d5c596a4a070c2716576"
+    },
+    {
+      "path": "capturas/The Slaverian Trucker/2.webp",
+      "size": 26966,
+      "sha256": "f909841a0c1056b3de46d6f22fb03cf7bed734864b3a9cef3d697e7c4cfe5d28"
+    },
+    {
+      "path": "capturas/The Slaverian Trucker/3.webp",
+      "size": 29808,
+      "sha256": "a52cbadcfd007455b0a4ca788bb4f6ce33a3b62369b0e5f595ffa5409ce25d30"
+    },
+    {
+      "path": "capturas/The Slaverian Trucker/4.webp",
+      "size": 22276,
+      "sha256": "f71dec44348ee1a54e327dfedaaa088861dcd3938214cfe79bcdf9da87f547a2"
+    },
+    {
+      "path": "capturas/The Slaverian Trucker/5.webp",
+      "size": 39504,
+      "sha256": "30b819e95d774e249c9eea07f21997ab2b522ae93be16eefba49525f9a822321"
+    },
+    {
+      "path": "capturas/The Slaverian Trucker/6.webp",
+      "size": 27168,
+      "sha256": "222177f75d4c6c3c9a599f58dcaa48be981db5801eec1fd80e5b0e011af7be93"
     },
     {
       "path": "capturas/The Stone of Madness/1.webp",
@@ -26712,6 +26882,11 @@
       "sha256": "1ee6bd51fd05c876942242ee4a0496e7734f04dfc4d2cb5e50c7d7c349a10795"
     },
     {
+      "path": "sinopsis/Inazuma Eleven Victory Road.txt",
+      "size": 1693,
+      "sha256": "add48d796836f545e047552b472c212b262b3bad1c9849db03459d67964cea86"
+    },
+    {
       "path": "sinopsis/Incision.txt",
       "size": 500,
       "sha256": "524cac47e69f6109f9dd4235493adb742f3cb4ad4b2c78f3fcc41145d34412ba"
@@ -27087,6 +27262,11 @@
       "sha256": "e85936cfc2adae53a6a3c4a8cceb154ff776f492c2fa90eb46854468df596114"
     },
     {
+      "path": "sinopsis/Mini Cozy Room.txt",
+      "size": 339,
+      "sha256": "2e07dd6fdfc709eced628d280a06eebdfb6fa117bc708ea2c9f194b6725c995d"
+    },
+    {
       "path": "sinopsis/MIO Memories in Orbit.txt",
       "size": 1022,
       "sha256": "2abecb23537b4058b0aa9d5ddcd1f16994241035dfae56b15c23d970b4df8780"
@@ -27095,6 +27275,11 @@
       "path": "sinopsis/Mirror’s Edge Catalyst.txt",
       "size": 640,
       "sha256": "20a66859b1380564ee435836f02330ee528956029b197c503cc97baa1469ba70"
+    },
+    {
+      "path": "sinopsis/Mitnal.txt",
+      "size": 2002,
+      "sha256": "2e46d6ba0ba332cd2e6e32e8cc815ded09e585b631d6d60abd357b14600383f2"
     },
     {
       "path": "sinopsis/Mixtape.txt",
@@ -28222,6 +28407,11 @@
       "sha256": "b7fcc8aa713e9f06233719d77d5e6336f8387b39e6f05650d11466896668fda2"
     },
     {
+      "path": "sinopsis/The Last Citadel.txt",
+      "size": 1373,
+      "sha256": "5ecf32fe3712a1dd53346a841cd732e35bd158434a9a5b322a1147bea487c9bf"
+    },
+    {
       "path": "sinopsis/The Last Farmer.txt",
       "size": 2500,
       "sha256": "e04455a974f689ad6fdeb30dfe58d333607a81b0b728b20e06cc2c4fc355916b"
@@ -28315,6 +28505,11 @@
       "path": "sinopsis/The Sinking City 2 Premium Edition.txt",
       "size": 347,
       "sha256": "574662752878e67f9939645d97533b7490b7426b5cd65ced39fd6842eef54b85"
+    },
+    {
+      "path": "sinopsis/The Slaverian Trucker.txt",
+      "size": 1541,
+      "sha256": "30408ab2dfbdb4eb948100dda3ae588dc18a916b6c7db07e60ffb4aa366d5c49"
     },
     {
       "path": "sinopsis/The Stone of Madness.txt",
@@ -30307,6 +30502,11 @@
       "sha256": "7a1b803ccad4a1d4245551540e26e581c78d37656de04f50967899d576ce63b1"
     },
     {
+      "path": "datos/Inazuma Eleven Victory Road.txt",
+      "size": 206,
+      "sha256": "455eb28833d886990225f97b4a154728bf4c04ba37618b3f71ec5c4bdb48307c"
+    },
+    {
       "path": "datos/Incision.txt",
       "size": 208,
       "sha256": "0a0f28fb98b3771942b6bba076b662b13a5bbfec93080e9b1f4ff178f54d8011"
@@ -30682,6 +30882,11 @@
       "sha256": "0cbd243440407924e856c18ec746cf8981dcb549c25edc8a27765ae2d9878701"
     },
     {
+      "path": "datos/Mini Cozy Room.txt",
+      "size": 197,
+      "sha256": "807f13cffc4a65100a8db2b7b75bd41bdca84a8aaad707963ee13fd8d32058bd"
+    },
+    {
       "path": "datos/MIO Memories in Orbit.txt",
       "size": 206,
       "sha256": "aab9afb315f421eb3a4ab5a3d2ce0be5200ce4e3a7a87080cb8167bc4e1b90d4"
@@ -30690,6 +30895,11 @@
       "path": "datos/Mirror’s Edge Catalyst.txt",
       "size": 213,
       "sha256": "4e085152a657d77391e3a8210567238eaffe39af9b8dda6d5196a579b5e9d5d3"
+    },
+    {
+      "path": "datos/Mitnal.txt",
+      "size": 190,
+      "sha256": "1ae4d9c6d31ad75a4aa120bb3d28743506b6641fe396df9436bfd86596ff1235"
     },
     {
       "path": "datos/Mixtape.txt",
@@ -31817,6 +32027,11 @@
       "sha256": "3dbff9380718b44add878c60b823022a1a4fd6403dcf8958514e0c40aae84626"
     },
     {
+      "path": "datos/The Last Citadel.txt",
+      "size": 225,
+      "sha256": "750cce6461b489c81aef8247a961580f22111881ae13fa13214daa290015ffab"
+    },
+    {
       "path": "datos/The Last Farmer.txt",
       "size": 238,
       "sha256": "bfb64d1db18a487860f18588374420afc3674a19563c9e4566a49040fdec98a3"
@@ -31910,6 +32125,11 @@
       "path": "datos/The Sinking City 2 Premium Edition.txt",
       "size": 197,
       "sha256": "d74638b0552b799433e4c408d83053d6f9ec0b26a96b80f22f18d26cbeb09436"
+    },
+    {
+      "path": "datos/The Slaverian Trucker.txt",
+      "size": 244,
+      "sha256": "3f6960b3d8a45508eb33c372a3daa4185a246954cd91cf513c625a67696b2e37"
     },
     {
       "path": "datos/The Stone of Madness.txt",

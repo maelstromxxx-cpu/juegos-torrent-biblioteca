@@ -2282,6 +2282,11 @@
       "sha256": "7f31419974d37ebeb370ccfd85a912415eb5da53154398db77caffea496ce14e"
     },
     {
+      "path": "imagenes/Paranormasight The Mermaid’s Curse.webp",
+      "size": 61316,
+      "sha256": "04026c58a6440e19ff77d5eac403f813da031b3220deb788f10833e6af7b8b9b"
+    },
+    {
       "path": "imagenes/Pariah.webp",
       "size": 37200,
       "sha256": "1d48fdc4c72fb57a7de444f582b6b00e3036781b8f89d02b9c647d0d6abc77b2"
@@ -17422,6 +17427,36 @@
       "sha256": "1b03d5deca3377e325bb550e17e44beaec1f42f0e2ac8c2c537746258453584d"
     },
     {
+      "path": "capturas/Paranormasight The Mermaid’s Curse/1.webp",
+      "size": 15628,
+      "sha256": "694bd011d044f2cc0cd6f20bb702774175397339d73bf3eb8f6566b4f6930d64"
+    },
+    {
+      "path": "capturas/Paranormasight The Mermaid’s Curse/2.webp",
+      "size": 30812,
+      "sha256": "9852f976248313ca6e952ce01a96099c475fea8b41b216403ed1e4fde24a9edc"
+    },
+    {
+      "path": "capturas/Paranormasight The Mermaid’s Curse/3.webp",
+      "size": 31370,
+      "sha256": "7b7eb1bacd6266988e93c4813480f6fb69183405dc6cbe3bf1325fba091d78b9"
+    },
+    {
+      "path": "capturas/Paranormasight The Mermaid’s Curse/4.webp",
+      "size": 26198,
+      "sha256": "9d440d81fb69777291f8637ff8925c9f03c310ce88a4b5dd8daeba5765b29799"
+    },
+    {
+      "path": "capturas/Paranormasight The Mermaid’s Curse/5.webp",
+      "size": 19310,
+      "sha256": "636a46c6d72d71b4009c264e9e9717c6bd1cf1a1fcc5e3e14e8dcf62839cdb87"
+    },
+    {
+      "path": "capturas/Paranormasight The Mermaid’s Curse/6.webp",
+      "size": 31832,
+      "sha256": "3a23136b79df06d56eea96432f8030de9422ba95d2f677ffc0964dfd6172a8d4"
+    },
+    {
       "path": "capturas/Pariah/1.webp",
       "size": 29178,
       "sha256": "c791aa60e690fba36c0801d4521d017bd7dfe6afde710a1502a1d5c5a688ea16"
@@ -28617,6 +28652,11 @@
       "sha256": "1213394cc5d4aa75b387fcd753088813b60f427e6611d435d8f8a3d10de21e17"
     },
     {
+      "path": "sinopsis/Paranormasight The Mermaid’s Curse.txt",
+      "size": 1579,
+      "sha256": "1f265a1ffedcf87d6827872d80ce6ea6c702d41fa534f1b1d672d3586479d5ef"
+    },
+    {
       "path": "sinopsis/Pariah.txt",
       "size": 491,
       "sha256": "4609c4a5a16d8bc9ee4da6eb3c30d4ca3eb5bf460a156fd623c4d8bc24e57ec2"
@@ -32385,6 +32425,11 @@
       "path": "datos/Papetura.txt",
       "size": 181,
       "sha256": "a337dfe028a2001660c09d0642f2de8a67b86d6e582181288a194d51f2fae144"
+    },
+    {
+      "path": "datos/Paranormasight The Mermaid’s Curse.txt",
+      "size": 174,
+      "sha256": "2cbd93f11194debf4bc0aef393944ec85712426bcf2fb91ecec48b9ee1e05f50"
     },
     {
       "path": "datos/Pariah.txt",

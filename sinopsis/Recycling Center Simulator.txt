@@ -1,0 +1,19 @@
+Negocia con los clientes para conseguir materias primas
+
+Utiliza el ordenador para regatear con la gente de la ciudad que vende sus residuos para comprar productos baratos.
+
+Recoge materias primas de los lugares donde compras
+
+Recoge los residuos, para reunir materias primas.
+
+Separa las materias primas para reciclarlas
+
+Lleva los productos recolectados a tu fábrica y clasifícalos por tipo en la máquina clasificadora
+
+Producción
+
+Vuelva a poner la materia prima en producción para fabricar productos más valiosos
+
+Expandir la fábrica
+
+Venda productos nuevos y más valiosos y amplíe su fábrica

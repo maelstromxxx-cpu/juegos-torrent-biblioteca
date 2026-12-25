@@ -1,0 +1,30 @@
+SE LLEVA EN LA SANGRE
+
+Children of Morta es un juego de acción RPG en el que los personajes se desenvuelven en un entorno rogue-lite en el que no solo jugarás con uno de ellos, si no con los miembros de una extraordinaria familia de héroes. Machaca a las hordas de enemigos que habitan en mazmorras, cuevas y tierras que se generan progresivamente. Guía a los Bergsons, con sus virtudes y defectos, en su lucha contra la Corrupción que les acecha.
+CARACTERÍSTICAS
+
+El COOPERATIVO EN LÍNEA ya está disponible, ¡así que ahora puedes jugar con algún amigo que viva lejos! Lo encontrarás en la historia y en el modo Pruebas familiares (Family Trials), y te permitirá formar un equipo para enfrentaros a la corrupción mano a mano. ¡También tienes la posibilidad de jugar en cooperativo local!
+
+JUGABILIDAD
+
+En cuanto a la experiencia de juego, se trata de una combinación entre el género RPG de aventura y acción, los juegos rogue-lite y los juegos hack and slash. Al subir de nivel, no solo evolucionarán los personajes por separado, sino también la familia. No hay muerte permanente, y puedes alternar entre los miembros de la familia para explorar las mazmorras.
+
+HISTORIA
+
+La historia tiene lugar en unas tierras muy lejanas, pero aborda temas y emociones muy comunes para todos nosotros: el amor, la esperanza, la incertidumbre, la nostalgia, las pérdidas de seres queridos... y los sacrificios que hacemos para salvar a quienes más nos importan. En definitiva, se trata de una familiar de héroes que se enfrenta a una oscuridad que les atrapa.
+
+EXPLORA LAS MAZMORRAS
+
+Todas las mazmorras del juego se generan a medida que vas avanzando, lo que significa que serán diferentes en cada aventura. Cada mazmorra puede tener entre dos y cuatro niveles, y cada una tendrá su propio jefe final. Siempre podrás volver a mazmorras que ya hayas visitado para obtener puntos de experiencia adicionales o completar misiones secundarias.
+
+PERSONAJES Y HABILIDADES
+
+O jogo tem de tudo, desde ataques à distância, encantamentos, bloqueios, atordoamentos, cura, evasão e habilidades passivas para descobrir, desbloquear e melhorar. Podes escolher um de sete membros da família, cada um com as suas habilidades próprias. John, o pai, é um guerreiro protetor com uma espada e um escudo. A filha mais velha, Linda, é uma arqueira exímia. O Kevin é um lutador de poucas palavras cujas facas são letais. A Lucy é uma feiticeira de fogo vivaz e corajosa. O Mark é um lutador de artes marciais cuidadoso. E o Joey esmaga os inimigos com uma marreta. Por fim, Apan é boa a curar e a defender.
+
+DISEÑO
+
+La combinación perfecta entre el pixel art hecho a mano y las animaciones hechas por fotogramas aderezadas con las técnicas modernas de iluminación permiten crear el fabuloso y peligroso mundo de Children of Morta.
+
+MAPA DE RUTA DE DESARROLLO COMPLETADO
+
+El antiguo mapa de ruta de desarrollo ha llegado a su fin. Gracias a él, el juego cuenta ahora con una gran cantidad de contenido nuevo, ¡como personajes, objetos, mecánicas y mucho más! Hemos alcanzado el último punto, Fellowship Sanctuary: una actualización gratuita que permite a dos jugadores jugar de manera online y cooperativa. El online cooperativo está disponible en todos los modos de juego (Historia principal y Pruebas familiares) y, al igual que el cooperativo local, ofrece numerosos estilos de juego, ya que todos los guerreros de Children of Morta cuentan con un estilo de lucha diferente.

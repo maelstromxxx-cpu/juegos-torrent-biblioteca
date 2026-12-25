@@ -372,6 +372,11 @@
       "sha256": "84c962a0da9f0608b7a6fe5acf221e80d01ebff0d16a4779395b1257d4625074"
     },
     {
+      "path": "imagenes/Book Smugglers.webp",
+      "size": 35050,
+      "sha256": "159dee6b49c631bed6d33b1ce2bf8296eeb6ade5e612a7068ea1c4eebfaf6382"
+    },
+    {
       "path": "imagenes/Bramble The Mountain King.webp",
       "size": 57062,
       "sha256": "c3f471d5873d3f3dfc9173098ca1234bd2482302b7e73f1d767c5cb17f2920a4"
@@ -515,6 +520,11 @@
       "path": "imagenes/Chernobylite.webp",
       "size": 28840,
       "sha256": "42e5b20c883dba27e5fa5245442afdc772a8f305524fe8b4b0a78f91a93f5b56"
+    },
+    {
+      "path": "imagenes/Children of Morta.webp",
+      "size": 120928,
+      "sha256": "1839e28ff6fdb784d6a6d3d31bbf6ace0729a42f7ef6362c731e279d7142e1f8"
     },
     {
       "path": "imagenes/Cities Skylines II.webp",
@@ -685,6 +695,11 @@
       "path": "imagenes/Days Gone.webp",
       "size": 22240,
       "sha256": "6e69165670c2f1e8af03f06b0f16c6a96b4eb72818344da29a21bfeb10e7a787"
+    },
+    {
+      "path": "imagenes/Dead in Antares.webp",
+      "size": 22774,
+      "sha256": "9691f67ee9a1806a3f08fa00ae1b525a94dbae25b5389ae524658b77177e5fa2"
     },
     {
       "path": "imagenes/Dead Island 2.webp",
@@ -1842,6 +1857,11 @@
       "sha256": "4de12c45ab36623ae46a05b438f3c76af12a35fc3cd37076f1e2a2829457e327"
     },
     {
+      "path": "imagenes/Manairons.webp",
+      "size": 20586,
+      "sha256": "2b0bd065ab26f3aaf9f293de120980cc5dba3e7f37af1f2b47c7e2eb8d6476df"
+    },
+    {
       "path": "imagenes/Mario Kart World.webp",
       "size": 52312,
       "sha256": "a007d377eebba3702293d0a0f576fe4dc371aa238638b248f4e283fc1ad55964"
@@ -2237,6 +2257,11 @@
       "sha256": "70698bff88f944e125bcd3f23b5aa36819a546f6a7e0bfdc5c9390d8b6e23388"
     },
     {
+      "path": "imagenes/Placid Plastic Deck A Quiet Quest.webp",
+      "size": 27866,
+      "sha256": "3ca061956720f11294e9f666f53ce5ff513b860497942ddedc5bc6bbf6791f88"
+    },
+    {
       "path": "imagenes/Planet of Lana II Children Of The Lead.webp",
       "size": 30068,
       "sha256": "e082abab504a0ea1e3398d66916e6170026feba4bb01cdd151d667bd63a77dc7"
@@ -2380,6 +2405,11 @@
       "path": "imagenes/REANIMAL.webp",
       "size": 21770,
       "sha256": "9d5424d432529659632347085c3bffecab9d1eb59bae9e5a51ccea6ebab7ae4f"
+    },
+    {
+      "path": "imagenes/Recycling Center Simulator.webp",
+      "size": 46244,
+      "sha256": "668502c3dfae119af8f1f4c162ce8ac7de038a861700904801afc8b7051f48e7"
     },
     {
       "path": "imagenes/Red Dead Redemption 2 Ultimate Edition.webp",
@@ -2560,6 +2590,11 @@
       "path": "imagenes/Screamer.webp",
       "size": 48880,
       "sha256": "90f7ba0fb62635f8dcd425f3cc466504aad7c92c1e721c6b93a661a5570f6d5c"
+    },
+    {
+      "path": "imagenes/Seclusa.webp",
+      "size": 12318,
+      "sha256": "37f6327134eb4fa6791fd68eb8c4aeb895f0316b52b5b0ac3d2ac916ca6d1cce"
     },
     {
       "path": "imagenes/Sekiro Shadows Die Twice.webp",
@@ -3565,6 +3600,11 @@
       "path": "imagenes/Witch Cabin Cleanup.webp",
       "size": 33692,
       "sha256": "fa2285fb09851d82d5ff901b7c889effecd52731f80657f9ffc3e01e5e0f3084"
+    },
+    {
+      "path": "imagenes/WiZmans World Re Try.webp",
+      "size": 172308,
+      "sha256": "9e175cfeb7cb448c951e1c08154a6007d55188011b843b81abddc3074f8efff7"
     },
     {
       "path": "imagenes/Wonderfall.webp",
@@ -5812,6 +5852,36 @@
       "sha256": "5b66cfa35e55a9f7296d3f976b7ad9c5b42593442c1b471806bb2ac5c3d30909"
     },
     {
+      "path": "capturas/Book Smugglers/1.webp",
+      "size": 20642,
+      "sha256": "6d18fa5239e52e9d7ca66b79372e24e5fc2569ddd3efd8183dc37b2010b62352"
+    },
+    {
+      "path": "capturas/Book Smugglers/2.webp",
+      "size": 14128,
+      "sha256": "c8158caa46b985edee2d7f9670ef5e1928e2a4a4a1b6fa1187d88ddcce843029"
+    },
+    {
+      "path": "capturas/Book Smugglers/3.webp",
+      "size": 17886,
+      "sha256": "82d6ae931d38d9f8142b3b13d6def2af21767765ba3944463dd00639777fd6c8"
+    },
+    {
+      "path": "capturas/Book Smugglers/4.webp",
+      "size": 23282,
+      "sha256": "85f6748afbf3a9c0dc0cbe5c4ca4fdf55d8cf2aad86e3844e9e07e0aaefff14d"
+    },
+    {
+      "path": "capturas/Book Smugglers/5.webp",
+      "size": 16406,
+      "sha256": "02a66c21ee207b677e7b8317e6f28329ed80598f6c9077dc351b8de21ad76bde"
+    },
+    {
+      "path": "capturas/Book Smugglers/6.webp",
+      "size": 16154,
+      "sha256": "06ec79c8e2ed51792fb183dd773cc9a8ac4099c67b7ce9ec8ba90b0f3a550c8b"
+    },
+    {
       "path": "capturas/Bramble The Mountain King/1.webp",
       "size": 18398,
       "sha256": "cfd8e94c9ea799c13d267716ee65297939fa0c9756a88ff253b2202842c9ffbe"
@@ -6675,6 +6745,36 @@
       "path": "capturas/Chernobylite/6.webp",
       "size": 16894,
       "sha256": "d188dda90d157cff9c6df5b5ccceb28390075eed698c10b85ee7ba36a6125c3c"
+    },
+    {
+      "path": "capturas/Children of Morta/1.webp",
+      "size": 22638,
+      "sha256": "a50426091f72d15b5543267dbfae1e70c0c8ad246c36540d47555a38de68cd23"
+    },
+    {
+      "path": "capturas/Children of Morta/2.webp",
+      "size": 16868,
+      "sha256": "02633eb9ccacdba05df72b8d6dd14c2e61eca21f19c146e0aec312b627301f03"
+    },
+    {
+      "path": "capturas/Children of Morta/3.webp",
+      "size": 20632,
+      "sha256": "c133d1088d62518dda5717bc44332fb807c7836d590a3bc2d44d7e6152eebe5c"
+    },
+    {
+      "path": "capturas/Children of Morta/4.webp",
+      "size": 15202,
+      "sha256": "b84fba98bffb7c117fa961245b732a8fcc27ac2138510733de2d8ef31d0b3712"
+    },
+    {
+      "path": "capturas/Children of Morta/5.webp",
+      "size": 23516,
+      "sha256": "bb3e49cc04249457b33ca54a4d124468f80413d8eac924fb90c58e1b4dda6977"
+    },
+    {
+      "path": "capturas/Children of Morta/6.webp",
+      "size": 20224,
+      "sha256": "40183ca5b06010cd963a3ced24c460415884c37e725197a3d5789fd3ec8ab5b9"
     },
     {
       "path": "capturas/Cities Skylines/1.webp",
@@ -7705,6 +7805,36 @@
       "path": "capturas/Days Gone/6.webp",
       "size": 15876,
       "sha256": "12018cc3eef754f91fa818e52f4157ffff62677dcd571d3f048283d803ea173a"
+    },
+    {
+      "path": "capturas/Dead in Antares/1.webp",
+      "size": 35426,
+      "sha256": "279de1de1041964d58e33ba284e6e1280504f5c30a7c543c510b33f470b140d0"
+    },
+    {
+      "path": "capturas/Dead in Antares/2.webp",
+      "size": 20632,
+      "sha256": "50c09b56dab34d3757f99ba323e871a96d526140135d388b14ede072af7d18a7"
+    },
+    {
+      "path": "capturas/Dead in Antares/3.webp",
+      "size": 31698,
+      "sha256": "b53f4490c9e9ac5f7b17ced8d938a1d9029d90bf58385756f423f223f35651eb"
+    },
+    {
+      "path": "capturas/Dead in Antares/4.webp",
+      "size": 25738,
+      "sha256": "624d51e121e241988ec21a8f0629e601b648c62915bc4c2ecd00b94ae88a94fe"
+    },
+    {
+      "path": "capturas/Dead in Antares/5.webp",
+      "size": 27090,
+      "sha256": "db12b1ddbe76ca2b555c70628e2b71ee121cc4ebb2de4c45afebe5c6a6723694"
+    },
+    {
+      "path": "capturas/Dead in Antares/6.webp",
+      "size": 23684,
+      "sha256": "6e557efbc2c3f6ad37d7675aa6d7ffbe14467f99d7d55973e3a3cec63d1a8064"
     },
     {
       "path": "capturas/Dead Island/1.webp",
@@ -14657,6 +14787,36 @@
       "sha256": "04f94217fee1ee9089c557b15f1f86f76317e534c616b85800ca952d5248aaa2"
     },
     {
+      "path": "capturas/Manairons/1.webp",
+      "size": 15684,
+      "sha256": "c2c0b2a340739ab49620d73e0bfc5d8b864cbaf8dbd9cde41eab41d9cf95aa58"
+    },
+    {
+      "path": "capturas/Manairons/2.webp",
+      "size": 19542,
+      "sha256": "0c67c5b564def6786c179cf61be0e3d2f1d5584419bf0c30aab362c939b0aff1"
+    },
+    {
+      "path": "capturas/Manairons/3.webp",
+      "size": 16922,
+      "sha256": "a4641c415a8e1e4922f11654117a3a7b8311e05e71f671c657085599c542a847"
+    },
+    {
+      "path": "capturas/Manairons/4.webp",
+      "size": 22986,
+      "sha256": "2c383b72a376ccfc54c5ca7106b6f35a7769063f958335c6622ca44f4f38a8e0"
+    },
+    {
+      "path": "capturas/Manairons/5.webp",
+      "size": 15856,
+      "sha256": "51b1ac87d5dff688604c77a9167ed57d6d4efd6f18de9d29aa42fd523107d1de"
+    },
+    {
+      "path": "capturas/Manairons/6.webp",
+      "size": 19152,
+      "sha256": "855dba0335ed975c5095469843bcc48f1f5c828fc6a7173907d19f3c5abd8bcf"
+    },
+    {
       "path": "capturas/Mario Kart World/1.webp",
       "size": 22902,
       "sha256": "8ca377825cd06f66beafa4e5e162de1bd7e9f56b30c7d277f18e2de3acda0ed9"
@@ -16997,6 +17157,36 @@
       "sha256": "f71af92e6066d3832125c1e20ef0e8e1794e3a8ae9a0a9b492ddb1248b2c8e89"
     },
     {
+      "path": "capturas/Placid Plastic Deck A Quiet Quest/1.webp",
+      "size": 30682,
+      "sha256": "e64b8761c64ac20bfeca20a092e83102dd2a291925af3f4c7f745a22f8204afa"
+    },
+    {
+      "path": "capturas/Placid Plastic Deck A Quiet Quest/2.webp",
+      "size": 34684,
+      "sha256": "5c18c0ffecb1044083cb41721c6941794e06cb2f3e19938b85d22d40cf92b36c"
+    },
+    {
+      "path": "capturas/Placid Plastic Deck A Quiet Quest/3.webp",
+      "size": 29446,
+      "sha256": "57ae8bd716da1ba2f41428b538a29408aad7b66db27123381c685604d3de81b2"
+    },
+    {
+      "path": "capturas/Placid Plastic Deck A Quiet Quest/4.webp",
+      "size": 31064,
+      "sha256": "20a3fc869b6aa88b4c71949c8b4476058aa263a69444d9afe027ec3a385525f3"
+    },
+    {
+      "path": "capturas/Placid Plastic Deck A Quiet Quest/5.webp",
+      "size": 25646,
+      "sha256": "669da48e06cd6625d2743868df0deb298b62671d9b8c284b2961d61d8a95a5a1"
+    },
+    {
+      "path": "capturas/Placid Plastic Deck A Quiet Quest/6.webp",
+      "size": 29722,
+      "sha256": "4a3cb5bf48c3b2241765cf266432f44ff7602a358e35faa471e2df8d92a55056"
+    },
+    {
       "path": "capturas/Planet of Lana/1.webp",
       "size": 15904,
       "sha256": "d27d97f44f0132f2f1a0c0e75e51f30ee86e9bae458dc6c228c46c4bba872856"
@@ -17850,6 +18040,36 @@
       "path": "capturas/REANIMAL/6.webp",
       "size": 3554,
       "sha256": "821a9288b97d747f61418c4db16ea0ddb406992c17001a0e28315c491bc24dd3"
+    },
+    {
+      "path": "capturas/Recycling Center Simulator/1.webp",
+      "size": 22366,
+      "sha256": "038601a1409f6bf8886587bba173ac6d2a74544abf8ff65b8ec7396fad12a863"
+    },
+    {
+      "path": "capturas/Recycling Center Simulator/2.webp",
+      "size": 32808,
+      "sha256": "ceb67a2db0a3c1f1ae318b1e0bc6188186841323c92fa59ac0efbd1e07694805"
+    },
+    {
+      "path": "capturas/Recycling Center Simulator/3.webp",
+      "size": 17922,
+      "sha256": "60cc20ce63521332ff5819e6d8918b73b558f15c8e52bb7e44dc4d9aafba2351"
+    },
+    {
+      "path": "capturas/Recycling Center Simulator/4.webp",
+      "size": 25902,
+      "sha256": "dfb56b18e99ab06b554375495815e21675974a8de8d62b9b1879f3b402d93773"
+    },
+    {
+      "path": "capturas/Recycling Center Simulator/5.webp",
+      "size": 25970,
+      "sha256": "a531d1a5c4bf301c83fed8c16535dee9e970689521f92f9028b514a5be59a4c8"
+    },
+    {
+      "path": "capturas/Recycling Center Simulator/6.webp",
+      "size": 30928,
+      "sha256": "3fb740471dae3556591c817fd3659db7970e6e382227310259071a626ab51c8f"
     },
     {
       "path": "capturas/Red Dead Redemption/1.webp",
@@ -18920,6 +19140,36 @@
       "path": "capturas/Screamer/6.webp",
       "size": 30284,
       "sha256": "74dec4f62cbfc9683980c7fdc38813b818b16de1767ed406c8f30bb4aceaf064"
+    },
+    {
+      "path": "capturas/Seclusa/1.webp",
+      "size": 13052,
+      "sha256": "b6d81acdda37ca54f030f77a201d41799d93825fdec4d31744c1873a8566730b"
+    },
+    {
+      "path": "capturas/Seclusa/2.webp",
+      "size": 14018,
+      "sha256": "077f21ed55e7ebc2cb4571fcb3000f413b12aaa28f4a8adc4d6cbe48aa1f9310"
+    },
+    {
+      "path": "capturas/Seclusa/3.webp",
+      "size": 15530,
+      "sha256": "26b493304a30660aa133d9cfed4bcc645b02cc2035ff1d858f6829951c237f2b"
+    },
+    {
+      "path": "capturas/Seclusa/4.webp",
+      "size": 31666,
+      "sha256": "48a59c2593f9568b85fd719d28ac703dad80aed5c9d6d2f2647b82b15590e837"
+    },
+    {
+      "path": "capturas/Seclusa/5.webp",
+      "size": 8104,
+      "sha256": "d1dfe03f035c37b4ac92000c280b4141aeb42c2a9ca275c47b18862070a717cb"
+    },
+    {
+      "path": "capturas/Seclusa/6.webp",
+      "size": 13410,
+      "sha256": "4e8ef70f0cd1b27b286ab6ed51396f32ebbf074546d97317b64f7009b2739014"
     },
     {
       "path": "capturas/Sekiro Shadows Die Twice/1.webp",
@@ -24987,6 +25237,31 @@
       "sha256": "bb645b33dae14502da421ccc3c6f225d2b3d66a8309f4c2906efb35fb12ead72"
     },
     {
+      "path": "capturas/WiZmans World Re Try/1.webp",
+      "size": 21946,
+      "sha256": "ba47ff939ddf109b5a91688191845e7bba676f7fc58a4f57089ed5a1e994a624"
+    },
+    {
+      "path": "capturas/WiZmans World Re Try/2.webp",
+      "size": 20510,
+      "sha256": "66a1b0aa631a47299a9f0a466a479f6c70e4c10c5097099c1f95b5360b7a73a3"
+    },
+    {
+      "path": "capturas/WiZmans World Re Try/3.webp",
+      "size": 17558,
+      "sha256": "3fc8b3b60cfadaa884d14710ffda8b52a4f52269209cfbd0fac2af7beaa2431c"
+    },
+    {
+      "path": "capturas/WiZmans World Re Try/4.webp",
+      "size": 15664,
+      "sha256": "0ddaf8342fd54db1835c4f4e84c8ca0b7d60d2bd763d22a14798832f3b59653d"
+    },
+    {
+      "path": "capturas/WiZmans World Re Try/5.webp",
+      "size": 42298,
+      "sha256": "7f5f850c1e897be0774a87afa3ca00b633150c3cfbe792ef7ca2edaf7a58ac8b"
+    },
+    {
       "path": "capturas/Wonderfall/1.webp",
       "size": 14450,
       "sha256": "6b7775896ac30908debdf3692a460a114906f4882aa7da844b80c9bea55eadfb"
@@ -25682,6 +25957,11 @@
       "sha256": "b6f8a0577910c6aefa66aac227b1f9214d6293478a93c26934a5a9ebc02f1899"
     },
     {
+      "path": "sinopsis/Book Smugglers.txt",
+      "size": 1080,
+      "sha256": "203f8eb04ebd4abf595bb1e4f53c3647433965ef26318080afaa2a1fc6ff3828"
+    },
+    {
       "path": "sinopsis/Bramble The Mountain King.txt",
       "size": 1127,
       "sha256": "50296b6f1071418f436fd25fdb237a15d171418657bef87eefb09d70b6b4003f"
@@ -25825,6 +26105,11 @@
       "path": "sinopsis/Chernobylite.txt",
       "size": 701,
       "sha256": "72e0f382ae8e9f985f815ec5ce8cf95b85f726f8c5a1a013e2f2cff21224eb37"
+    },
+    {
+      "path": "sinopsis/Children of Morta.txt",
+      "size": 3489,
+      "sha256": "8592764c6fd52a5f5254eb7e8dd5398ae0fab9a89365ec5532d42151c078239e"
     },
     {
       "path": "sinopsis/Cities Skylines II.txt",
@@ -25995,6 +26280,11 @@
       "path": "sinopsis/Days Gone.txt",
       "size": 587,
       "sha256": "9f5422b905f328c892c2a8bd79db5c4ee9ecf6ca7550b9788aee8b22deb52dce"
+    },
+    {
+      "path": "sinopsis/Dead in Antares.txt",
+      "size": 5687,
+      "sha256": "815ece29a02c6f30e449e038159dade53994253fe186c5f947b8c5079dddd9d8"
     },
     {
       "path": "sinopsis/Dead Island 2.txt",
@@ -27152,6 +27442,11 @@
       "sha256": "35d4f988b3303e6d3d757209b715c450f689ca2eb0e9a4199e6ef14f6adf2c27"
     },
     {
+      "path": "sinopsis/Manairons.txt",
+      "size": 2051,
+      "sha256": "ca2eecc1c3af49026d691926f443a331ad76c9669cf81ee32ae94b0c85cec3e6"
+    },
+    {
       "path": "sinopsis/Mario Kart World.txt",
       "size": 468,
       "sha256": "07edc4e5a92aecbefa99d4c5f9c97a33b2265163f28bb0418133cdbcf8696de6"
@@ -27547,6 +27842,11 @@
       "sha256": "afbf92b005ef9c723b7256f050a49936885f0edbdb7f1c448071cc96c62370da"
     },
     {
+      "path": "sinopsis/Placid Plastic Deck A Quiet Quest.txt",
+      "size": 1619,
+      "sha256": "2fee6cde736440306c5665d8418ea7e2b48a37d2764c4a9a27c2f824f5459c6f"
+    },
+    {
       "path": "sinopsis/Planet of Lana II Children Of The Lead.txt",
       "size": 455,
       "sha256": "3d1c42104b7fbc059df2486756ccf9eb44623f3a5b94a2beaeedbc9d04efef59"
@@ -27690,6 +27990,11 @@
       "path": "sinopsis/REANIMAL.txt",
       "size": 471,
       "sha256": "c696144ffeeb90851304efea46562e3a34a085a5283c33f9da60157a127f34f3"
+    },
+    {
+      "path": "sinopsis/Recycling Center Simulator.txt",
+      "size": 606,
+      "sha256": "e1c2a625e3f8dd65a891eb79b8c0868aed828832cb105db6ec8d8c1e6a49586d"
     },
     {
       "path": "sinopsis/Red Dead Redemption 2 Ultimate Edition.txt",
@@ -27870,6 +28175,11 @@
       "path": "sinopsis/Screamer.txt",
       "size": 1670,
       "sha256": "2fb9e97a8bbaa4a9cb097e0fece2b8c9fb90e36b329d2193e29e4b71fb0b866c"
+    },
+    {
+      "path": "sinopsis/Seclusa.txt",
+      "size": 2084,
+      "sha256": "76cafd68c7d27cf3dad7005a60043790948ba41f451ea4f854a2d04026dbb6db"
     },
     {
       "path": "sinopsis/Sekiro Shadows Die Twice.txt",
@@ -28877,6 +29187,11 @@
       "sha256": "071e7dab218741eff43d6ec910865392033962f90f3cd03ae6f3a73b5aebf9c1"
     },
     {
+      "path": "sinopsis/WiZmans World Re Try.txt",
+      "size": 3079,
+      "sha256": "fb3f17ed2848bbd20b389caee4d8698a881cc70c53a595a70595973037193ef8"
+    },
+    {
       "path": "sinopsis/Wonderfall.txt",
       "size": 1947,
       "sha256": "428a52817cd8f895b1f9b339d5b98f4b527266f3f7f99fb8946f424a4134822b"
@@ -29302,6 +29617,11 @@
       "sha256": "2dc42ea79d6aa44ee79796a809e58c1931c498e9541efca81014915fe4ff148e"
     },
     {
+      "path": "datos/Book Smugglers.txt",
+      "size": 174,
+      "sha256": "f65046f686772177da9f974da1041cb0807934cb6fd9445821fefb8765cf0326"
+    },
+    {
       "path": "datos/Bramble The Mountain King.txt",
       "size": 209,
       "sha256": "8179ea3a8de77d759b564f3f927a8516f8d4aecb8843e9f1ff3d8be0bfe6ccf3"
@@ -29445,6 +29765,11 @@
       "path": "datos/Chernobylite.txt",
       "size": 270,
       "sha256": "7ce6b3415934d0f667daf20b948718a23b4d3e9119f0584cd7414e0009d966f3"
+    },
+    {
+      "path": "datos/Children of Morta.txt",
+      "size": 208,
+      "sha256": "1fafda7a3c7aa8c95b94a11a1d83a576d9ef9662e41852beae51c84167e93a01"
     },
     {
       "path": "datos/Cities Skylines II.txt",
@@ -29615,6 +29940,11 @@
       "path": "datos/Days Gone.txt",
       "size": 173,
       "sha256": "67448b1bd57c4e32c6e85d47813b15188b7febeecd5da77a77e191259eb6df89"
+    },
+    {
+      "path": "datos/Dead in Antares.txt",
+      "size": 217,
+      "sha256": "830c32f7836c7cb556c0ea66cf2a8e45d7c35e0afb108b56a155f478dfb652da"
     },
     {
       "path": "datos/Dead Island 2.txt",
@@ -30772,6 +31102,11 @@
       "sha256": "e91e38871795679285238d1de3fc5aa959341fed4780294a2a31501905f551da"
     },
     {
+      "path": "datos/Manairons.txt",
+      "size": 197,
+      "sha256": "f82a9ea56870f4e5decc5a5666b39ad03dbe9ed260ab6511d283e01b62b2341e"
+    },
+    {
       "path": "datos/Mario Kart World.txt",
       "size": 258,
       "sha256": "ee8c9777055260012eecc9beb16336ec6456c27e0ff03289c864ff42634b9dc7"
@@ -31167,6 +31502,11 @@
       "sha256": "8d22c2431ff70190b0cdecb4a036d073dc26c414085554fbb3799f6a5335c110"
     },
     {
+      "path": "datos/Placid Plastic Deck A Quiet Quest.txt",
+      "size": 202,
+      "sha256": "1fadd751ebdb6d4d1dec454a448d8bf9afa1d5545b574f3c491e21a3a65ce93c"
+    },
+    {
       "path": "datos/Planet of Lana II Children Of The Lead.txt",
       "size": 209,
       "sha256": "b0073e1ec972e119919074f0b7c7507d58b9f05e5c8a72eb42c48a725b6f04a4"
@@ -31310,6 +31650,11 @@
       "path": "datos/REANIMAL.txt",
       "size": 177,
       "sha256": "b48f5deabaeb632e66ce47471cfa1fbad2a5d79c087562427ee1688647a30b59"
+    },
+    {
+      "path": "datos/Recycling Center Simulator.txt",
+      "size": 181,
+      "sha256": "9aa74cc84daa983e4d04aa8711a47bb95fb7eb358516809c850e3380d35d01fb"
     },
     {
       "path": "datos/Red Dead Redemption 2 Ultimate Edition.txt",
@@ -31490,6 +31835,11 @@
       "path": "datos/Screamer.txt",
       "size": 220,
       "sha256": "ba975b46196e313afd1d48724aa243bf5c0bf3d674cb84a085d063f0a4241de6"
+    },
+    {
+      "path": "datos/Seclusa.txt",
+      "size": 178,
+      "sha256": "b5b4b99016e534e28edc0048f81ff1b7d80e2e234a508ae0d4ea39afa048d765"
     },
     {
       "path": "datos/Sekiro Shadows Die Twice.txt",
@@ -32495,6 +32845,11 @@
       "path": "datos/Witch Cabin Cleanup.txt",
       "size": 197,
       "sha256": "aaaa4659f41c59d93f39778c15b5dd9ab57444df7cb455af97b311f5c0151f84"
+    },
+    {
+      "path": "datos/WiZmans World Re Try.txt",
+      "size": 199,
+      "sha256": "cb194d2b26911a9ce8633bbd110971a9171303bbeee721a4adba95a09768e722"
     },
     {
       "path": "datos/Wonderfall.txt",

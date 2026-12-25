@@ -837,6 +837,11 @@
       "sha256": "e24efe1c505364374add915392a97f0095f98bd6265b76072a9d314ca08d8d05"
     },
     {
+      "path": "imagenes/Digger Galactic Treasures.webp",
+      "size": 16828,
+      "sha256": "291e058f6e38a5a4ef62f445a9a796c400e1d2da429abc5ae2392013947393f9"
+    },
+    {
       "path": "imagenes/Dinkum Official Soundtrack Edition.webp",
       "size": 62808,
       "sha256": "8589b9b193e230198dabf0886b1eb47933837c2375944f174413ecf925f4083c"
@@ -1737,6 +1742,11 @@
       "sha256": "fa19ac35b19194417472833e968ab304cba87f17c73a1a83240a79a52ddd9c44"
     },
     {
+      "path": "imagenes/Kletka.webp",
+      "size": 25626,
+      "sha256": "ddf6aa0506f8ea4d8ee53157b29b8e6906d4e60c7563444f3b8392ff661aca45"
+    },
+    {
       "path": "imagenes/Knights of Honor II Sovereign.webp",
       "size": 51472,
       "sha256": "eda701514827a0d4603d86faf36c577a8e9a05aad12aa20e8adf1e69cd553794"
@@ -2395,6 +2405,11 @@
       "path": "imagenes/Pure Pool Pro.webp",
       "size": 15372,
       "sha256": "e3e75659d8a359cece7ada73a7a2574748fe9e2e9f4ebfd013feab45c85fc16c"
+    },
+    {
+      "path": "imagenes/PurrPlate.webp",
+      "size": 32822,
+      "sha256": "1c18ace21e0fb0783db9eb0fb181d24e22c1c0d9e85a8f57ed5b947e914218fc"
     },
     {
       "path": "imagenes/Quake Enhanced.webp",
@@ -8752,6 +8767,36 @@
       "sha256": "6c7e18454cd64b55fe81ef067a9f06e8db4876ae48e1cc685fdec72f0ad4d732"
     },
     {
+      "path": "capturas/Digger Galactic Treasures/1.webp",
+      "size": 23536,
+      "sha256": "21801b6793a503cf945f49eb42b692b14ee7f68014333e596c66e4e45544e552"
+    },
+    {
+      "path": "capturas/Digger Galactic Treasures/2.webp",
+      "size": 13814,
+      "sha256": "5ecfa6063aa332b30b40a81fa858bfd4dd2af3a27e5129611eeb6ea84ba3b8fb"
+    },
+    {
+      "path": "capturas/Digger Galactic Treasures/3.webp",
+      "size": 22992,
+      "sha256": "84ed22b7993c4c52ad85bcf5eaba1f23d2e9f994c96b21f95ae1ee1ce02a912f"
+    },
+    {
+      "path": "capturas/Digger Galactic Treasures/4.webp",
+      "size": 21516,
+      "sha256": "ba7db33cb032a7a05ecdbecc42b15698f802b1f7176463bde0537d83fb8b4f62"
+    },
+    {
+      "path": "capturas/Digger Galactic Treasures/5.webp",
+      "size": 17264,
+      "sha256": "d48b08d721279b78d24fc4cd3e79719bcfac7a9ad5165d98af83875a4f321a64"
+    },
+    {
+      "path": "capturas/Digger Galactic Treasures/6.webp",
+      "size": 8596,
+      "sha256": "1c504d006699ec00d0056a893eeec8e9b2ba652f658e4a0176a3b5abe65370f3"
+    },
+    {
       "path": "capturas/Dinkum Official Soundtrack Edition/1.webp",
       "size": 54810,
       "sha256": "0932b7d7f9bbc1ef9f10443d86ee66fd4fbfa300355289cb208262feff19f986"
@@ -14182,6 +14227,36 @@
       "sha256": "4070c8ae208cfae5554b183a14c8c260775d25b625133a7081e8315b24488fe0"
     },
     {
+      "path": "capturas/Kletka/1.webp",
+      "size": 21344,
+      "sha256": "78bec11f00f9c78ec01a14a4ed4adddfb0505106c71a027049453dca5c0cda58"
+    },
+    {
+      "path": "capturas/Kletka/2.webp",
+      "size": 6930,
+      "sha256": "965fab4d53a40d224bf95cce728b2964e9861543454d92cb71626352adb4e5ce"
+    },
+    {
+      "path": "capturas/Kletka/3.webp",
+      "size": 21722,
+      "sha256": "0dddafd50b5c99921ce9343e42ee38a217cf6bc0abf0681c7b59efc2b8c37e6f"
+    },
+    {
+      "path": "capturas/Kletka/4.webp",
+      "size": 9272,
+      "sha256": "c11be024171ea30d2064b7cf02a25ae323f14e4bdba2f822a8f073b09ffff215"
+    },
+    {
+      "path": "capturas/Kletka/5.webp",
+      "size": 32748,
+      "sha256": "210a7282cc9617d145b3de7a549dee80292105e2ccc5bc96932af6908af8fa40"
+    },
+    {
+      "path": "capturas/Kletka/6.webp",
+      "size": 26322,
+      "sha256": "7094fb3a289e548c0607c604f85b9d6a994a17b5f0dc65e16b5309f424a8551d"
+    },
+    {
       "path": "capturas/Knights of Honor II Sovereign/1.webp",
       "size": 48802,
       "sha256": "b8ff73c2ddaf471717e0071286341f116838955703620bbb30f1e1deecd1509c"
@@ -18065,6 +18140,36 @@
       "path": "capturas/Pure Pool Pro/5.webp",
       "size": 21998,
       "sha256": "f408fb05f9a233783825bdf511cde7a7d48636d9e1dbd04aa4a198911e4951d5"
+    },
+    {
+      "path": "capturas/PurrPlate/1.webp",
+      "size": 43432,
+      "sha256": "fb0de3fdf9db28063677d24771d4cc439ecb19ebbf7abb9b6160835ab7c1b795"
+    },
+    {
+      "path": "capturas/PurrPlate/2.webp",
+      "size": 38170,
+      "sha256": "c5c0b746a65d507f056d23162c32cf93fc8a49d19104ac5af1d639332a6890fa"
+    },
+    {
+      "path": "capturas/PurrPlate/3.webp",
+      "size": 42150,
+      "sha256": "390721d6baa01f0ee9f9eb10ba0f8895b22ef03f19efb744678cefd80d3675bb"
+    },
+    {
+      "path": "capturas/PurrPlate/4.webp",
+      "size": 35792,
+      "sha256": "b833a3afe5226c3937c9320b7811007770bdaa010d4f9f37f1986be3937306dc"
+    },
+    {
+      "path": "capturas/PurrPlate/5.webp",
+      "size": 36704,
+      "sha256": "7bde788872f36a548129e7adce18798e21f5600ec70c130e784ad5c31e503541"
+    },
+    {
+      "path": "capturas/PurrPlate/6.webp",
+      "size": 31274,
+      "sha256": "76d43e80f56e9b03b575ffdd038b6f45d806ca8077353e490f1d812d92385dcf"
     },
     {
       "path": "capturas/Quake Enhanced/1.webp",
@@ -27067,6 +27172,11 @@
       "sha256": "6dae115cbe7340343961474f51c448bded75fbd6c7958a7486b25e0124ab517a"
     },
     {
+      "path": "sinopsis/Digger Galactic Treasures.txt",
+      "size": 1374,
+      "sha256": "dbed84d76649c1af98508dc288bd1eaaf660618b340278d6b711bfa57642e6f2"
+    },
+    {
       "path": "sinopsis/Dinkum Official Soundtrack Edition.txt",
       "size": 1066,
       "sha256": "f8f7f2d0e36dd68d049f3f595d50715cd9d6486be2f55e8fa52bde2b1bbda348"
@@ -27967,6 +28077,11 @@
       "sha256": "2977deab58147c74f7cbb61d760487ab5e41f2ef4b2cd74d7e2483209d6ee502"
     },
     {
+      "path": "sinopsis/Kletka.txt",
+      "size": 1045,
+      "sha256": "7ce548f18eb663301943d1fb70e0d91e71eb50defe15dc18b257ba8ec888e7b6"
+    },
+    {
       "path": "sinopsis/Knights of Honor II Sovereign.txt",
       "size": 697,
       "sha256": "82a47fe9e3b1fc860dcfc40da7053d078bfb83b6a966ad189f28cb5117cb6bf4"
@@ -28625,6 +28740,11 @@
       "path": "sinopsis/Pure Pool Pro.txt",
       "size": 3173,
       "sha256": "3e36b0dc3f75e180be6be368b0f58bf157826e88661c335fdb48f2477776a546"
+    },
+    {
+      "path": "sinopsis/PurrPlate.txt",
+      "size": 929,
+      "sha256": "fb3eaed969160f0fc6ddd5e4415e5de9a50b8a0f8895e73cf999ab5214d4d70b"
     },
     {
       "path": "sinopsis/Quake Enhanced.txt",
@@ -30822,6 +30942,11 @@
       "sha256": "ad04643382d28c7110cf29eb820355b969f3b98a254af6ef4f919eef42965d92"
     },
     {
+      "path": "datos/Digger Galactic Treasures.txt",
+      "size": 209,
+      "sha256": "7a1eb205eb9f38791da1de316be4349a56cd0fbdd423086c53e6c144c1062698"
+    },
+    {
       "path": "datos/Dinkum Official Soundtrack Edition.txt",
       "size": 213,
       "sha256": "484823a7dd8f77369053655b74c040fc378c61c1e4be2ad200e16595be239084"
@@ -31722,6 +31847,11 @@
       "sha256": "a3c7cf3c870c3dd15fefee8c5b557107deff5862bd20b98af55268aac41d8505"
     },
     {
+      "path": "datos/Kletka.txt",
+      "size": 205,
+      "sha256": "1e03fb2fe8383543a9e938c63e7f0cb020bda43387afeba0307d33f2f06c9739"
+    },
+    {
       "path": "datos/Knights of Honor II Sovereign.txt",
       "size": 194,
       "sha256": "fb8e0fa8da37444f1602cf40008b81be2e293deef4303733a9f5bd49a343eee6"
@@ -32380,6 +32510,11 @@
       "path": "datos/Pure Pool Pro.txt",
       "size": 201,
       "sha256": "d3f57f8d2ae5e556cad35e943fe8ac4e03530cd3991e1092cc438d26a4a64461"
+    },
+    {
+      "path": "datos/PurrPlate.txt",
+      "size": 168,
+      "sha256": "8f031ae51bfadae7388e4df0201dcfb567ed453676a85dec25ecff87e4e4a392"
     },
     {
       "path": "datos/Quake Enhanced.txt",

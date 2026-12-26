@@ -597,6 +597,11 @@
       "sha256": "fdc032cfac0473fef9001724fc81fe6aa6e65b715b243910bcb9fc335ecae301"
     },
     {
+      "path": "imagenes/City Tales Medieval Era.webp",
+      "size": 18292,
+      "sha256": "541a23bfd6c155ff807fa5e49ecb3e48931dcc626c8210b60d1fea37cac8f073"
+    },
+    {
       "path": "imagenes/Clair Obscur Expedition 33  Deluxe Edition.webp",
       "size": 65498,
       "sha256": "7953451b1871f0e6a56cf3a0b007d69d686b073811cc5dd61c6a0ebcde944534"
@@ -820,6 +825,11 @@
       "path": "imagenes/Deadly Days Roadtrip.webp",
       "size": 69626,
       "sha256": "adea3a09f24cea49c079db4285bf09e12265eb2013a12d4e259fc02e25574ea4"
+    },
+    {
+      "path": "imagenes/Deadzone Rogue.webp",
+      "size": 42692,
+      "sha256": "f4bec6f29cf52515e2e82068c6e24bfa99c746877ad6244cdd62afd83dcfc0bf"
     },
     {
       "path": "imagenes/Dear me, I was….webp",
@@ -1255,6 +1265,11 @@
       "path": "imagenes/Fear The Timeloop.webp",
       "size": 16194,
       "sha256": "97021e744196e05f5ec2c0c503c0c09bf6e4142fd1e86da44783a1ea5e57626f"
+    },
+    {
+      "path": "imagenes/Feastopia.webp",
+      "size": 29348,
+      "sha256": "30301258b16c76293d0077538bf0547b627e8c78d1896ed4b7c96d5c2d4594c5"
     },
     {
       "path": "imagenes/FIFA EA SPORTS FC 27.webp",
@@ -2162,6 +2177,11 @@
       "sha256": "74ba81affd38a89251e8e8e2a764cf7b8c3034ce032a780afe217b1915f1f8f6"
     },
     {
+      "path": "imagenes/Millennium Dream.webp",
+      "size": 35216,
+      "sha256": "17740143e8a5d804c2b8b2973b8b742a63b9e0b0d2ca3dc45010312bded23079"
+    },
+    {
       "path": "imagenes/Mind Over Magic.webp",
       "size": 46092,
       "sha256": "78fc077ad3442aaddb405d2dd6a57d1fcd94aa37f3581cd6f0eb1335e757e762"
@@ -2365,6 +2385,11 @@
       "path": "imagenes/Northgard.webp",
       "size": 26830,
       "sha256": "1b4ca4c24221bc76c11fef664bd47b78b9d82d3e6ea112bfaae607da4336eace"
+    },
+    {
+      "path": "imagenes/Novus Orbis.webp",
+      "size": 30862,
+      "sha256": "876d27e682854cf5ec56821ed656e0dad59dc5286b0b0a2db9d8960671f10ad9"
     },
     {
       "path": "imagenes/Nymphomaniac Sex Addict.webp",
@@ -2640,6 +2665,11 @@
       "path": "imagenes/Railway Empire 2 Deluxe Edition.webp",
       "size": 88900,
       "sha256": "247bb725cd09bf2903f855cea47e1a062d3e5d4371cb6de5ea80e32cfa78413e"
+    },
+    {
+      "path": "imagenes/Rainbow Gate.webp",
+      "size": 27604,
+      "sha256": "fea6abffcfda077f078b239f6ba8718e8ffc5b63433c0c52612b9bc0a395e18a"
     },
     {
       "path": "imagenes/Ranch Simulator Build, Farm, Hunt.webp",
@@ -3342,6 +3372,11 @@
       "sha256": "802e82c103642c62ec387170791a4101e2c6f9349bbee0f02f21baef86502b3a"
     },
     {
+      "path": "imagenes/The 9th Charnel.webp",
+      "size": 19832,
+      "sha256": "8bb9e052fa9059284a54dc67f9ebd4a43ce1f39acbcafb97ff4c4621d1149b55"
+    },
+    {
       "path": "imagenes/The Adventures of Elliot The Millennium Tales.webp",
       "size": 104758,
       "sha256": "17f5b60a5ddbe23b912fa7d315601ff7ef2f730ded017ef5c5dba806acf2c214"
@@ -3510,6 +3545,11 @@
       "path": "imagenes/The Outer Worlds 2.webp",
       "size": 66266,
       "sha256": "8b6279e7ae4dcbd0ea05999d90ddafd2fa8cd71f81330b3f35b3221ba6be789f"
+    },
+    {
+      "path": "imagenes/The Perfect Pencil.webp",
+      "size": 22012,
+      "sha256": "fc9e2f3c3d3cc3deaa084739a6afbbe1b4aa1d7b12c945b0acfa011779458362"
     },
     {
       "path": "imagenes/The Relic First Guardian.webp",
@@ -7577,6 +7617,36 @@
       "sha256": "c1a42f1ebd770a93d7e3fbb2cabe75d49f01100e5a2a7f7ba94f83e96fc64525"
     },
     {
+      "path": "capturas/City Tales Medieval Era/1.webp",
+      "size": 45846,
+      "sha256": "ad1e62d057852233f5c58d32360bcdf4420b8319f38ed87af51e4821cfa8840c"
+    },
+    {
+      "path": "capturas/City Tales Medieval Era/2.webp",
+      "size": 37662,
+      "sha256": "821c562a17aa6672b5ef17f64ab325e99ab26747f9010a7077ef7372d43e4b5f"
+    },
+    {
+      "path": "capturas/City Tales Medieval Era/3.webp",
+      "size": 42806,
+      "sha256": "af212f2cce53ea6678551f2a68c39636e270031165a7102bd40e5f0a44a4a5e4"
+    },
+    {
+      "path": "capturas/City Tales Medieval Era/4.webp",
+      "size": 44332,
+      "sha256": "9ab88d2333783669a5d72b2a9e11f9451a2b124f29c64aecdf3c158f5a3f40c3"
+    },
+    {
+      "path": "capturas/City Tales Medieval Era/5.webp",
+      "size": 24164,
+      "sha256": "f7a55d09d759800c864657fda5ae855f82acfe5f0fd3ce05f79c6ef9cce580fd"
+    },
+    {
+      "path": "capturas/City Tales Medieval Era/6.webp",
+      "size": 44046,
+      "sha256": "d22a14a2d087b8376361f6c664758ce59d290688375a2350a4d424f461b25c92"
+    },
+    {
       "path": "capturas/Clair Obscur Expedition 33  Deluxe Edition/1.webp",
       "size": 31962,
       "sha256": "bb0cc2017bdcfcf8dacefc90fe87da110b9fdb247fb905b04d9276658267e894"
@@ -8940,6 +9010,36 @@
       "path": "capturas/Deadly Days Roadtrip/8.webp",
       "size": 53058,
       "sha256": "60d85eb3a1c22baba4f76c1f73d32a5e50fe497cc79f86ac6d8d491627fe74e1"
+    },
+    {
+      "path": "capturas/Deadzone Rogue/1.webp",
+      "size": 30744,
+      "sha256": "3e7296b3eaccb6c6f9067c8cb80e5ce6cd98c26e99fb9861f8349c8bc8d95d33"
+    },
+    {
+      "path": "capturas/Deadzone Rogue/2.webp",
+      "size": 16834,
+      "sha256": "5c57665754e7d191552c3bd1c82cca08d904f85564c6e2d8779cf6ea5d5754c9"
+    },
+    {
+      "path": "capturas/Deadzone Rogue/3.webp",
+      "size": 24292,
+      "sha256": "4dc8d420f121b2faa2acc25ba5ff4aa4ba6a7aa2fda030db91cbc57e9ff6cc0d"
+    },
+    {
+      "path": "capturas/Deadzone Rogue/4.webp",
+      "size": 18046,
+      "sha256": "3184e9db8d7fb2d26d711ad3b2fbcd10dc63b2b9e0b7209e6bb7011e13b6c5c8"
+    },
+    {
+      "path": "capturas/Deadzone Rogue/5.webp",
+      "size": 30834,
+      "sha256": "bb94c22134abb237c2f0b32f0749b70630aae67700c83c2bd5804c67425087a7"
+    },
+    {
+      "path": "capturas/Deadzone Rogue/6.webp",
+      "size": 18648,
+      "sha256": "ae5c4a46012347bdad20b3c7cfa5c97ba72f6d1ef308a8a9ffeca7d7fa0db092"
     },
     {
       "path": "capturas/Dear me, I was…/1.webp",
@@ -11550,6 +11650,36 @@
       "path": "capturas/Fear The Timeloop/6.webp",
       "size": 7052,
       "sha256": "eb372f8eb42471976ca0b8ff2029534bd75674251cf1517e1b14bd93d1491eea"
+    },
+    {
+      "path": "capturas/Feastopia/1.webp",
+      "size": 60874,
+      "sha256": "62b90816d7a8a8a1c151f3002b0991dbd26e54941df126ceb3f464d529ac9b3a"
+    },
+    {
+      "path": "capturas/Feastopia/2.webp",
+      "size": 59998,
+      "sha256": "99ede94b122c0bbbbda95b5a349ada4d5820cc2b3613b7d1e0a611f21a4922a5"
+    },
+    {
+      "path": "capturas/Feastopia/3.webp",
+      "size": 63696,
+      "sha256": "67c722eea857154f8c950bfe00d1f5dd78ccc666485d36a7e70deaedff02f6ff"
+    },
+    {
+      "path": "capturas/Feastopia/4.webp",
+      "size": 62728,
+      "sha256": "ca4edd32442b2e7090c8f9e0af1c812c8916f8f4b62a210c14abc1c64ccd7182"
+    },
+    {
+      "path": "capturas/Feastopia/5.webp",
+      "size": 65462,
+      "sha256": "8b0d31ec2c96007c7720965e362b97a23ecd9fce3cc35291315ff708e5f7d907"
+    },
+    {
+      "path": "capturas/Feastopia/6.webp",
+      "size": 59844,
+      "sha256": "5d8e386d5c1608a2f3d544e09fcaf4d6cbf85a693d498c62659db38e38de2a46"
     },
     {
       "path": "capturas/FIFA EA SPORTS FC 27/1.webp",
@@ -16977,6 +17107,36 @@
       "sha256": "19ab18bda14e439062583085f740192aa65ef8d2bac3041b0588d8ef849c2166"
     },
     {
+      "path": "capturas/Millennium Dream/1.webp",
+      "size": 11876,
+      "sha256": "fd7529fb2ddaedebd9714ffc1cd7fbb164d62a412cb47f06a26b9a24add30b2b"
+    },
+    {
+      "path": "capturas/Millennium Dream/2.webp",
+      "size": 34056,
+      "sha256": "23b486742a7835ee43646a3a34fa1a38a4568755afc3d7aa205e10ce45b4b9fa"
+    },
+    {
+      "path": "capturas/Millennium Dream/3.webp",
+      "size": 18838,
+      "sha256": "b028e65ce204b75bd9a127833424c743dc5bb294e12e273a3d166365b961a791"
+    },
+    {
+      "path": "capturas/Millennium Dream/4.webp",
+      "size": 5432,
+      "sha256": "61dd170542eb22bb579cdd73bd7d02d2fd0dee83cef242e82a4eb4705fffa586"
+    },
+    {
+      "path": "capturas/Millennium Dream/5.webp",
+      "size": 9876,
+      "sha256": "c4557e15a9a12daf09b4e0e70b3e89c3cc78d6e634a0b992f1b6c0549f1b13b9"
+    },
+    {
+      "path": "capturas/Millennium Dream/6.webp",
+      "size": 12616,
+      "sha256": "9b68d4ecd1cf5b4a587fb127db8c22f01eb3126e4d5de4069e0b865630eb9af6"
+    },
+    {
       "path": "capturas/Mind Over Magic/1.webp",
       "size": 31160,
       "sha256": "18791f0d0250fc44aca2a5c20bd58a2ba259e4c8e03477613b3b3457d75a7590"
@@ -18195,6 +18355,36 @@
       "path": "capturas/Northgard/6.webp",
       "size": 21988,
       "sha256": "c3cd0e052334bb2128e5dc1c7f0bf500c31dd3ce25748907a69094ea93d4a4c9"
+    },
+    {
+      "path": "capturas/Novus Orbis/1.webp",
+      "size": 34732,
+      "sha256": "9585bb0d8b63d29cbebec2ecafa84b4e9f08bb5dc9e7aad50cce41cf9deae673"
+    },
+    {
+      "path": "capturas/Novus Orbis/2.webp",
+      "size": 25348,
+      "sha256": "7e2ef8aac86efa7a9f3778d4dedff3ef8829abd279fb57c08cebd83df1bdc440"
+    },
+    {
+      "path": "capturas/Novus Orbis/3.webp",
+      "size": 34904,
+      "sha256": "e859c10fb27769e7517a348550a92aceb0d5b3179c557bd6e7db465702ab6e76"
+    },
+    {
+      "path": "capturas/Novus Orbis/4.webp",
+      "size": 18346,
+      "sha256": "95cc07d5f425086f8e2c5933363cd591cc10351155d9bca3091ee8d3254c6839"
+    },
+    {
+      "path": "capturas/Novus Orbis/5.webp",
+      "size": 13102,
+      "sha256": "f412abeba979e5d35e68e638560d100c86c8bc09f3968f1eeaec8f1554799761"
+    },
+    {
+      "path": "capturas/Novus Orbis/6.webp",
+      "size": 15520,
+      "sha256": "e4fd20b3486697d1c66c729ade3be0c1d49ea797c4aec7bfb59ddd9c7e8bf566"
     },
     {
       "path": "capturas/Nymphomaniac Sex Addict/1.webp",
@@ -19810,6 +20000,36 @@
       "path": "capturas/Railway Empire 2 Deluxe Edition/6.webp",
       "size": 35056,
       "sha256": "6aa958bc574127d3712fef70ffefe045ca0d83d0488caabe949c5ca38e7f1131"
+    },
+    {
+      "path": "capturas/Rainbow Gate/1.webp",
+      "size": 9616,
+      "sha256": "633e84e9a882fa4fb5c4a43944e6d8da4d0cf955e7637741ad6fdd3e7411c96d"
+    },
+    {
+      "path": "capturas/Rainbow Gate/2.webp",
+      "size": 3594,
+      "sha256": "ca9d33deea90eb2366ed7657afecb4dc3c439ecbf138c855601dbce954ea46b9"
+    },
+    {
+      "path": "capturas/Rainbow Gate/3.webp",
+      "size": 8118,
+      "sha256": "85a784714fe5994dc2307eab4d6c5b03fd645dc880950d4692b2022982459b87"
+    },
+    {
+      "path": "capturas/Rainbow Gate/4.webp",
+      "size": 8848,
+      "sha256": "bb9d6920e189ddf595abcd2ea8848898d36b1c8059cd34faec5c75e6d4901a6b"
+    },
+    {
+      "path": "capturas/Rainbow Gate/5.webp",
+      "size": 17098,
+      "sha256": "06c673e021641a62c04642c910e0e9b4f417748d04989d1237bdd69747efe09a"
+    },
+    {
+      "path": "capturas/Rainbow Gate/6.webp",
+      "size": 12082,
+      "sha256": "082b23582f9bd4b1277a9543f165c986d4a0c3dcc1682e55b45f14fa742f1f7e"
     },
     {
       "path": "capturas/Ranch Simulator Build, Farm, Hunt/1.webp",
@@ -24042,6 +24262,36 @@
       "sha256": "e000dbbe5c8b8d74506f132340c2d5c30e6557a9b17f156f992c8ddbf5af2306"
     },
     {
+      "path": "capturas/The 9th Charnel/1.webp",
+      "size": 16226,
+      "sha256": "5faf1e7b1de8e3d0a70dd565a267d573a6b40d8a73f2e6a947a18674850995d3"
+    },
+    {
+      "path": "capturas/The 9th Charnel/2.webp",
+      "size": 9592,
+      "sha256": "1014d78c406adb231fb34726fe2219da7e8a7429929d6a38043af9ffc7a30284"
+    },
+    {
+      "path": "capturas/The 9th Charnel/3.webp",
+      "size": 16058,
+      "sha256": "a558d708d4ebd7fda97be5f2308c43cacc79fc2eb0e57cb233727a931c29d1a6"
+    },
+    {
+      "path": "capturas/The 9th Charnel/4.webp",
+      "size": 6944,
+      "sha256": "47ab718e122380e4c2e50325fa4ec1133a27918407eba4d61541691ea7c2ef0b"
+    },
+    {
+      "path": "capturas/The 9th Charnel/5.webp",
+      "size": 4066,
+      "sha256": "7380ce850a924c50eea6c85727270a28fe24805b6de2a1bb9e5abdda436e54cc"
+    },
+    {
+      "path": "capturas/The 9th Charnel/6.webp",
+      "size": 12646,
+      "sha256": "766072bf6256c632d3dfe8e2a6f44f63d93593106c510bdb7e417db3cb43f7d1"
+    },
+    {
       "path": "capturas/The Adventures of Elliot The Millennium Tales/1.webp",
       "size": 21198,
       "sha256": "053cc22ce45551fb43b717e7a5f15ea83cb67c613d6971ddfd9ac6191f41d21a"
@@ -25100,6 +25350,36 @@
       "path": "capturas/The Outer Worlds 2/6.webp",
       "size": 19254,
       "sha256": "8f087a491bb567a3540c73a60b529ebf507ba87324ea69935081f1b53bec845b"
+    },
+    {
+      "path": "capturas/The Perfect Pencil/1.webp",
+      "size": 32606,
+      "sha256": "b2d6b6d391ba236166e51e97c9c78651380ddf47042f66848bcb64d405efbfd3"
+    },
+    {
+      "path": "capturas/The Perfect Pencil/2.webp",
+      "size": 16848,
+      "sha256": "bfbe3e576616ad1907cec39e16e2b998fc5137a62ad6576e91570855b05ed0c8"
+    },
+    {
+      "path": "capturas/The Perfect Pencil/3.webp",
+      "size": 13256,
+      "sha256": "3519a38c95cca8246d1c1928b5d437f2d7cfef344e3bf40dcf13565cbe015cc4"
+    },
+    {
+      "path": "capturas/The Perfect Pencil/4.webp",
+      "size": 11102,
+      "sha256": "018b8799677f7010628a9585013fba214b2f4fd036172c98a754e34f583de6df"
+    },
+    {
+      "path": "capturas/The Perfect Pencil/5.webp",
+      "size": 14928,
+      "sha256": "22723cc89b53a5f127ffd56e824fc2583dc404cc14a24d7c445625d34cc92c06"
+    },
+    {
+      "path": "capturas/The Perfect Pencil/6.webp",
+      "size": 9668,
+      "sha256": "78edf58d0feb481999e69d966815f901f97092e56e846b3d10fdf3dc645791cb"
     },
     {
       "path": "capturas/The Relic First Guardian/1.webp",
@@ -28837,6 +29117,11 @@
       "sha256": "124614568b1a55b2aa8403d4ed87cefd76ff2a14303edb96870cba523b5b3405"
     },
     {
+      "path": "sinopsis/City Tales Medieval Era.txt",
+      "size": 2363,
+      "sha256": "faab8d90797bdeda6d80265e2bf037aeabe1b6b37f90c70e9b1930550471b793"
+    },
+    {
       "path": "sinopsis/Clair Obscur Expedition 33  Deluxe Edition.txt",
       "size": 794,
       "sha256": "4031e6950778f4c362585a1ca914df7b117a481850e392eea4bd19d881559aee"
@@ -29060,6 +29345,11 @@
       "path": "sinopsis/Deadly Days Roadtrip.txt",
       "size": 851,
       "sha256": "0ad9abeb844df2131e46271d0ed15cb803a296db8f4b9c5b4bb61137844c4852"
+    },
+    {
+      "path": "sinopsis/Deadzone Rogue.txt",
+      "size": 1789,
+      "sha256": "94cdbd73b176852aaebddc597c5f5fcf452cf7c78aad8ebb43bc8742b24809fb"
     },
     {
       "path": "sinopsis/Dear me, I was….txt",
@@ -29495,6 +29785,11 @@
       "path": "sinopsis/Fear The Timeloop.txt",
       "size": 1350,
       "sha256": "ff59f4ff89635da07c06c3c51719b63a57581b40fc32c84e4ab0489b4271f516"
+    },
+    {
+      "path": "sinopsis/Feastopia.txt",
+      "size": 2333,
+      "sha256": "72634bbf8e81a765b4cb35689e1e7086ffa8718986d8d11bedded11505a012ba"
     },
     {
       "path": "sinopsis/FIFA EA SPORTS FC 27.txt",
@@ -30402,6 +30697,11 @@
       "sha256": "f625578ac4b8f78a3fed4c14857c06234be717c0e04a96340afeb52991075c3d"
     },
     {
+      "path": "sinopsis/Millennium Dream.txt",
+      "size": 2271,
+      "sha256": "1e4d0ca2b925c7f32972f1b89b6522a2000cd77acc2dc748534c8e59de513291"
+    },
+    {
       "path": "sinopsis/Mind Over Magic.txt",
       "size": 502,
       "sha256": "66aca0017c224d643a294a0dd3f81482a44a06d20218c603a29a839c5787dc79"
@@ -30605,6 +30905,11 @@
       "path": "sinopsis/Northgard.txt",
       "size": 409,
       "sha256": "7dc6a606881aac2399183dea7ec294b9587380a6ab3027d6dd3e3f77dfa20104"
+    },
+    {
+      "path": "sinopsis/Novus Orbis.txt",
+      "size": 2475,
+      "sha256": "39af6534c0a6ebd30cd15320afa82911b20c349d9b77b17df0a8370609364c6f"
     },
     {
       "path": "sinopsis/Nymphomaniac Sex Addict.txt",
@@ -30880,6 +31185,11 @@
       "path": "sinopsis/Railway Empire 2 Deluxe Edition.txt",
       "size": 1726,
       "sha256": "88e870a7d1d822c0b0b5c2e852952c1d26a54d529e12b2f6dcae66147b50397b"
+    },
+    {
+      "path": "sinopsis/Rainbow Gate.txt",
+      "size": 1520,
+      "sha256": "f337ae8d46dcf703826254be27d1233653c0132eb13d5c91f1d93262ec2aaac9"
     },
     {
       "path": "sinopsis/Ranch Simulator Build, Farm, Hunt.txt",
@@ -31582,6 +31892,11 @@
       "sha256": "3207965cb72fe8ffeee2c14a23c0f96a04ed57ea832dd61c20201c3a404c3cac"
     },
     {
+      "path": "sinopsis/The 9th Charnel.txt",
+      "size": 2605,
+      "sha256": "55762854626ae0555ea5b3fb360db8d64adeb0538fc36bd319b5c165c3926ff3"
+    },
+    {
       "path": "sinopsis/The Adventures of Elliot The Millennium Tales.txt",
       "size": 586,
       "sha256": "63c32980850e92a4b6039fb12563266956d4615650f0c178667e013b3886f04c"
@@ -31750,6 +32065,11 @@
       "path": "sinopsis/The Outer Worlds 2.txt",
       "size": 868,
       "sha256": "4bb1bd94072f5554533b6235ee7f996ac6432f5ca03fdeb4b074ae49bf8f0720"
+    },
+    {
+      "path": "sinopsis/The Perfect Pencil.txt",
+      "size": 1723,
+      "sha256": "2cee54ad6b4e523a626e5692c7f03c5ba9202eb1f09e3c305cd87546c4022ece"
     },
     {
       "path": "sinopsis/The Relic First Guardian.txt",
@@ -32877,6 +33197,11 @@
       "sha256": "a032cee3b9e4b8add9ea3fc75dc4a02873e31b8d4dfee34ee32d29bbc67d4720"
     },
     {
+      "path": "datos/City Tales Medieval Era.txt",
+      "size": 183,
+      "sha256": "04a66f243f77010169c3da5a58197d1e2fa63b6c0a6ca0f096a7183743ec7854"
+    },
+    {
       "path": "datos/Clair Obscur Expedition 33  Deluxe Edition.txt",
       "size": 176,
       "sha256": "d44d7e5d00eebb5c3828603c80980f83634ae29e8a71423c65b684768d8a4f3c"
@@ -33100,6 +33425,11 @@
       "path": "datos/Deadly Days Roadtrip.txt",
       "size": 217,
       "sha256": "8f71e4e3a7cc1e51c51a3358335511fedcb065d29c0c122d633260e3d1287608"
+    },
+    {
+      "path": "datos/Deadzone Rogue.txt",
+      "size": 201,
+      "sha256": "8bb882e3e3f227400ee564687902e2e39eafbab786f87a0b19339482051b337a"
     },
     {
       "path": "datos/Dear me, I was….txt",
@@ -33535,6 +33865,11 @@
       "path": "datos/Fear The Timeloop.txt",
       "size": 204,
       "sha256": "10580c5a1a3d1bf17f8e178f972a5106430721ebb37fffbffcd1e4060a5db9d6"
+    },
+    {
+      "path": "datos/Feastopia.txt",
+      "size": 189,
+      "sha256": "6d05311672111872ba637db2ccdc44a41ac76702d0d405f51d545fd08cb5e6f5"
     },
     {
       "path": "datos/FIFA EA SPORTS FC 27.txt",
@@ -34442,6 +34777,11 @@
       "sha256": "39a5d77dc015463561bcbf076dbbeb06d0ed41c7984797e5e7b5bf383f8454e6"
     },
     {
+      "path": "datos/Millennium Dream.txt",
+      "size": 182,
+      "sha256": "a96481e79585b3463c65dbb06827cac58b2d49ef739523764620d9a45068f1db"
+    },
+    {
       "path": "datos/Mind Over Magic.txt",
       "size": 209,
       "sha256": "c34e32f66d3994c73f97403c5af171cd24bad2bcab55da635c4a2938e05a69f2"
@@ -34645,6 +34985,11 @@
       "path": "datos/Northgard.txt",
       "size": 216,
       "sha256": "37e50740872b0364e307464c4a9955c33031980ceaa70532278aa33e8ec7c886"
+    },
+    {
+      "path": "datos/Novus Orbis.txt",
+      "size": 185,
+      "sha256": "b20204b8efc1669c28c02f3b9b23e6123d1fbafe19404d2bfd5957e05d23c80b"
     },
     {
       "path": "datos/Nymphomaniac Sex Addict.txt",
@@ -34920,6 +35265,11 @@
       "path": "datos/Railway Empire 2 Deluxe Edition.txt",
       "size": 193,
       "sha256": "c297b80d8cb943d6ad192b5e5bfcb3965e67dcc950fd5ad395db468b9b5110bd"
+    },
+    {
+      "path": "datos/Rainbow Gate.txt",
+      "size": 211,
+      "sha256": "86144a097461b20059adad6a425d7f48b568ebbb8b0250b7aee001518d08c034"
     },
     {
       "path": "datos/Ranch Simulator Build, Farm, Hunt.txt",
@@ -35622,6 +35972,11 @@
       "sha256": "fbbc1e4f038b46796ced262e4a96ea6341ceb89a086ee804471e7fc718318990"
     },
     {
+      "path": "datos/The 9th Charnel.txt",
+      "size": 202,
+      "sha256": "17a91f3ba34430dc2c4b5ef2e482f9733b36abed7dffa456b6cae25348545d70"
+    },
+    {
       "path": "datos/The Adventures of Elliot The Millennium Tales.txt",
       "size": 237,
       "sha256": "21630c6957202c4021f103c66d4d8ddd165581b5c71bb4d4ae3d3ae52a50fc4f"
@@ -35790,6 +36145,11 @@
       "path": "datos/The Outer Worlds 2.txt",
       "size": 221,
       "sha256": "c9df90f723cba6a8c3603701a03398459a7e880c673102f2460528d2d944f910"
+    },
+    {
+      "path": "datos/The Perfect Pencil.txt",
+      "size": 200,
+      "sha256": "695a0ff4a2091b2aee0f6ff3bdf8e341393f2ed2bee5bf543c279f975e696ddb"
     },
     {
       "path": "datos/The Relic First Guardian.txt",

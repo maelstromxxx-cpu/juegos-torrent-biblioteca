@@ -1,0 +1,9 @@
+Año: 2026
+Género: Cartas / Side / 2D / Por turnos
+Tamaño: 253 MB
+Modo: Singleplayer
+Idioma: MULTI
+Fecha de incorporación: 26/12/2026
+Puntuación: 8,2
+Metacritic: 
+Repacker: FitGirl

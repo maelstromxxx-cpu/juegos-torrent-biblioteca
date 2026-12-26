@@ -3402,6 +3402,11 @@
       "sha256": "bbde02ff4326906d848380fb375a24142c68bad9c14db4cdd35e2ecb784f8cbe"
     },
     {
+      "path": "imagenes/Talisman.webp",
+      "size": 64722,
+      "sha256": "55baa2a7f30c5fc4931930b57a2798772beff7fb301bf213f3cec8be5b45750c"
+    },
+    {
       "path": "imagenes/Tank Squad.webp",
       "size": 29880,
       "sha256": "adb9d406094041f665c38834fc4eda6fd226183a3bfbeaa4ca60ec37140af6f5"
@@ -24572,6 +24577,36 @@
       "sha256": "66d424646bb4898df1cd398a24aad49f6911e154c3945edeb591d939a45eff5e"
     },
     {
+      "path": "capturas/Talisman/1.webp",
+      "size": 4364,
+      "sha256": "f7bf5414dab1d32d4da42254f453c56cffec957aa5f99ce89f5fce44b1f8d5b0"
+    },
+    {
+      "path": "capturas/Talisman/2.webp",
+      "size": 7302,
+      "sha256": "e328019287a38c19aeb912fda8723576804769d52c06d171c7f81f796dc03bdd"
+    },
+    {
+      "path": "capturas/Talisman/3.webp",
+      "size": 7092,
+      "sha256": "538034078dc00f0c87de1bff97d97444c13b9fbb5727ce2bf6daf136179976a2"
+    },
+    {
+      "path": "capturas/Talisman/4.webp",
+      "size": 18102,
+      "sha256": "fe2a887aa14430918e579ef2a15e502b983dbaf1b605800aa8177d5bdd97ab35"
+    },
+    {
+      "path": "capturas/Talisman/5.webp",
+      "size": 26800,
+      "sha256": "363338787b5f022cb22f8fbb4a88fc5117a434fd3d3b096935c797fd8a3e12aa"
+    },
+    {
+      "path": "capturas/Talisman/6.webp",
+      "size": 41610,
+      "sha256": "a7cea5df4ed0342a2bc033365efce721f2be33ae5c04a0600125e8477ef35d7e"
+    },
+    {
       "path": "capturas/Tank Squad/1.webp",
       "size": 30904,
       "sha256": "75a9b8e7e112c18068854d2a57763ed0db06c950c18669c7bcc86c7afd07c6b9"
@@ -32827,6 +32862,11 @@
       "sha256": "4a72b94095028d04bcdc457c11efcb059a93661bd6c01ff6027fbbbd11b9fd79"
     },
     {
+      "path": "sinopsis/Talisman.txt",
+      "size": 3505,
+      "sha256": "25f9df16dec0f1005111f46bd87fd6323dbfecff9ded91e99f5b364211d2c463"
+    },
+    {
       "path": "sinopsis/Tank Squad.txt",
       "size": 984,
       "sha256": "d1b00b3e6978c437755c450166dfb3619b992fa8b7f73e6828cc7a7d55bf943c"
@@ -37035,6 +37075,11 @@
       "path": "datos/Tales of Xillia Remastered.txt",
       "size": 227,
       "sha256": "93e646cf9775b482907bd63b3f66d5d327a76c96ca6d4464764a5a69e41a49af"
+    },
+    {
+      "path": "datos/Talisman.txt",
+      "size": 195,
+      "sha256": "5940d698f138090f8e0e245606bbf7f70b61762cd1da2606aeccd9ee1b271e96"
     },
     {
       "path": "datos/Tank Squad.txt",

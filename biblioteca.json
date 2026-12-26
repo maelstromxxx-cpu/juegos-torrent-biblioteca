@@ -1902,6 +1902,11 @@
       "sha256": "6b60b7159bac0d0c11bf2d4e3d7d7063dabb153158c93b2bf3b6dc16c8e68e99"
     },
     {
+      "path": "imagenes/Machine Tower 2984.webp",
+      "size": 23906,
+      "sha256": "9c0a69245545ecf844b80010b932317bf86e33cad1d8898aadafa82f7ea9ab21"
+    },
+    {
       "path": "imagenes/Mad Max.webp",
       "size": 60700,
       "sha256": "afbc54fa71823ca4355eb45a8578b08d489efda0d9c6673fc0a0332ac7a698c3"
@@ -15245,6 +15250,36 @@
       "path": "capturas/Lust ‘n Dead/6.webp",
       "size": 11458,
       "sha256": "85d1defc2f5900fd542334b646a38794252ba80de706273d59e14537538cf470"
+    },
+    {
+      "path": "capturas/Machine Tower 2984/1.webp",
+      "size": 11416,
+      "sha256": "06042e39fa2073832c0d282c61a85076bafa15731c0bfbcf64e3c43793325cc6"
+    },
+    {
+      "path": "capturas/Machine Tower 2984/2.webp",
+      "size": 12826,
+      "sha256": "aec5959392d2f5f7aa2b49431f815b4ff33bb7422bdb11458b437d736fb43b36"
+    },
+    {
+      "path": "capturas/Machine Tower 2984/3.webp",
+      "size": 6890,
+      "sha256": "7dade84fa8d6c56281ad8e4dffca876bda13689c887373e5a94bae0a22d803f4"
+    },
+    {
+      "path": "capturas/Machine Tower 2984/4.webp",
+      "size": 7568,
+      "sha256": "7749dd9a4efe6d50ed08aebe6814fdbf6ff75432785b6c979cb82e62987e5316"
+    },
+    {
+      "path": "capturas/Machine Tower 2984/5.webp",
+      "size": 7338,
+      "sha256": "32849b36709d11b26c2fb8eb9d4a5f7127e6d5ef4a900b02ebf278a18c7437f1"
+    },
+    {
+      "path": "capturas/Machine Tower 2984/6.webp",
+      "size": 7362,
+      "sha256": "dd91f4ddac61e78c9abdb7f09b3d9adf4d096feb63707ceb91d73a747cc97359"
     },
     {
       "path": "capturas/Mad Max/1.webp",
@@ -28787,6 +28822,11 @@
       "sha256": "f23e4c9dd0b91e423de46a4759c755ab5fb5425d89f6726272317e177063d22f"
     },
     {
+      "path": "sinopsis/Machine Tower 2984.txt",
+      "size": 382,
+      "sha256": "4155423d65bba8d90916dc49ea26e591be1f01f4fa9ec4228f45f543f2c26999"
+    },
+    {
       "path": "sinopsis/Mad Max.txt",
       "size": 660,
       "sha256": "845dbab5256a06c36e661e4ae1a53d2cc9a93b749239467a8243338c65b4d557"
@@ -32635,6 +32675,11 @@
       "path": "datos/Lust ‘n Dead.txt",
       "size": 187,
       "sha256": "b6f3c823a4de4486484be13e34b5436e80e7e650d046ead391bbd88c65de7dce"
+    },
+    {
+      "path": "datos/Machine Tower 2984.txt",
+      "size": 193,
+      "sha256": "ca3f6707d8bdf9d02f7dd87e080367a978024e187a72d7ae43e6183346b87f99"
     },
     {
       "path": "datos/Mad Max.txt",

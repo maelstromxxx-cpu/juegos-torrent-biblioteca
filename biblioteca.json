@@ -857,6 +857,11 @@
       "sha256": "f8502cd3c8a61003ae349aba6aa852e65e7e3a185fcda8e0c2643902962debe3"
     },
     {
+      "path": "imagenes/Disciples Domination.webp",
+      "size": 43356,
+      "sha256": "87560f9161f9c07e14328cad69658dce4f976ab84c70da3f2279d491b76ba19d"
+    },
+    {
       "path": "imagenes/Disco Elysium.webp",
       "size": 40018,
       "sha256": "277fa4840a8cb5d8a1c3cfe0e19dabee68563c2d7419d8fc3aa37766990c3948"
@@ -2707,6 +2712,11 @@
       "sha256": "b8bc35b978a8bd2a0b40603802d71495811ee2fe4135b1e53458b093b574c7f4"
     },
     {
+      "path": "imagenes/Shadowgate 2.webp",
+      "size": 34178,
+      "sha256": "68538669b9c91920e1e677b380112eebae46db721159978af308ba3aaecfbce5"
+    },
+    {
       "path": "imagenes/Shadows of Doubt.webp",
       "size": 102936,
       "sha256": "4d7013fcc64ad8c0d8d7115ca1f5529865b0e9dc1d2e808e2ae2ec2b51dc89e2"
@@ -3427,6 +3437,11 @@
       "sha256": "e5dd042425dca9a4da2ebadf03d26b2c68eec6b1d8640bca0e1ee6569d74f1ae"
     },
     {
+      "path": "imagenes/Total War Rome II.webp",
+      "size": 35084,
+      "sha256": "43f1da96a4d7832d2273f3f079f5aca8baf271e6067b7fa74354351cc2d882e2"
+    },
+    {
       "path": "imagenes/Toto’s Journey.webp",
       "size": 15308,
       "sha256": "cde5e124d79ed2e5115b2bd36d8581a8e9342967576ae17a94c51e74d01d8189"
@@ -3470,6 +3485,11 @@
       "path": "imagenes/TurretGirls.webp",
       "size": 33122,
       "sha256": "34c29e12df58baf665a5c439daa33fe300d8430b982501df9ef313e4f22f4fd9"
+    },
+    {
+      "path": "imagenes/Unbound.webp",
+      "size": 12376,
+      "sha256": "df0f7b17ac6f81aca93631fb5c54e599d4fc6f37afcb875971e05c8ee5b57394"
     },
     {
       "path": "imagenes/Uncharted Legacy of Thieves Collection.webp",
@@ -8890,6 +8910,36 @@
       "path": "capturas/DIRT 5/6.webp",
       "size": 28652,
       "sha256": "06b2146dd79b7a9487c33cecda8e475ad1ed161236d78fedf3f3eb935f3f81f9"
+    },
+    {
+      "path": "capturas/Disciples Domination/1.webp",
+      "size": 29534,
+      "sha256": "d613a92fffe2a12d255339b126cc193bd20b1a53cdc8ceeea308ed68d2dbf3fc"
+    },
+    {
+      "path": "capturas/Disciples Domination/2.webp",
+      "size": 19768,
+      "sha256": "7534a8c0e1bcb858e9f71b7e1b8c1be73147d2d7524b96afcd014d60b7191dfb"
+    },
+    {
+      "path": "capturas/Disciples Domination/3.webp",
+      "size": 28934,
+      "sha256": "1855e31bd3818b71a8d03edc8173d1b7bea9d938b4f34afc83166587c786bca0"
+    },
+    {
+      "path": "capturas/Disciples Domination/4.webp",
+      "size": 17224,
+      "sha256": "c087e819426326f7373fe86724d91f520b1bb048f0562ed4aa6937c125c3a7b9"
+    },
+    {
+      "path": "capturas/Disciples Domination/5.webp",
+      "size": 15170,
+      "sha256": "bf5ec1f69634a2c1d980bdf1979fc8114a8664d2918521bb483912eb35a9f0c4"
+    },
+    {
+      "path": "capturas/Disciples Domination/6.webp",
+      "size": 21584,
+      "sha256": "ca0a8ca9bca571f6e54f90a274da3b854e719620be589f65293c2dbc36ad3e76"
     },
     {
       "path": "capturas/Disco Elysium/1.webp",
@@ -19932,6 +19982,36 @@
       "sha256": "351beced98fb022c22b08896e88f4b996676c5c42a3c1a86d405ad762adc9a3a"
     },
     {
+      "path": "capturas/Shadowgate 2/1.webp",
+      "size": 24132,
+      "sha256": "bf06aee6bc828610f28b52eb616e51bfd53c1492b3ff2cac62ac97408f9f0fd9"
+    },
+    {
+      "path": "capturas/Shadowgate 2/2.webp",
+      "size": 19744,
+      "sha256": "c5d23fb04c52f1fd934592bf54da62bc729c66346a0bdae7cb146906db142663"
+    },
+    {
+      "path": "capturas/Shadowgate 2/3.webp",
+      "size": 18898,
+      "sha256": "f792d82eabf558aabfec65fec7717d08e7eb45f4c53b764a96d51f75036517a8"
+    },
+    {
+      "path": "capturas/Shadowgate 2/4.webp",
+      "size": 25210,
+      "sha256": "041b1521c3cce3be6995163ae1ed1c828cd52b9a2178de299147cb6188011de7"
+    },
+    {
+      "path": "capturas/Shadowgate 2/5.webp",
+      "size": 22810,
+      "sha256": "3ed089c68ac9c7dcdb7f928ce42502d1fe3d67a401dab633db574c03bcdb927a"
+    },
+    {
+      "path": "capturas/Shadowgate 2/6.webp",
+      "size": 23416,
+      "sha256": "9cea5ffe60e234fea9d01c4910d377a06e2b700f24980c49757944ab2c3be7ae"
+    },
+    {
       "path": "capturas/Shadows of Doubt/1.webp",
       "size": 35390,
       "sha256": "51cf8005daf0b0fea9aeff235728c7c91ba1c8923ea4bfe330d849b3076c5c7f"
@@ -24282,6 +24362,36 @@
       "sha256": "5cb63ed67c91273cd806a7aa54046bbbba0463107fed18ac1ab6c52e99e13360"
     },
     {
+      "path": "capturas/Total War Rome II/1.webp",
+      "size": 33628,
+      "sha256": "812798d23fc5d74fda0c3eca21b151e5c0f6920948405a57ee43480fbcab9b9f"
+    },
+    {
+      "path": "capturas/Total War Rome II/2.webp",
+      "size": 36354,
+      "sha256": "149119ea44145565d0d880664cbe1d1c2ca8b8463f29cc1eabbe32141a47df38"
+    },
+    {
+      "path": "capturas/Total War Rome II/3.webp",
+      "size": 24916,
+      "sha256": "ab79b633d7e6d41624937aea4280c7e605108883b9efbb7da701483bb73ac1c5"
+    },
+    {
+      "path": "capturas/Total War Rome II/4.webp",
+      "size": 32842,
+      "sha256": "feb394ed710bc07e86d64726a1d18900e201a1a8b928d8d5ea7cbf4162a9fd46"
+    },
+    {
+      "path": "capturas/Total War Rome II/5.webp",
+      "size": 34968,
+      "sha256": "99931f2d56a8be196dd9383b0582ccda11b14d38f0e33a5c393890968c54f51b"
+    },
+    {
+      "path": "capturas/Total War Rome II/6.webp",
+      "size": 33412,
+      "sha256": "f18edec7a12af4982104915155c8eac52255a7243c3dcf6c8106b6d4dd02ec47"
+    },
+    {
       "path": "capturas/Toto’s Journey/1.webp",
       "size": 49614,
       "sha256": "eb550ac9e7a3c01384699b2fc3b0932bc972d195238c16904fe16d0d3cd0a11c"
@@ -24550,6 +24660,36 @@
       "path": "capturas/TurretGirls/6.webp",
       "size": 40668,
       "sha256": "3b424b3faca9929d5deba283102c73b5c82eec38ebfd5662e1285565ad72bc32"
+    },
+    {
+      "path": "capturas/Unbound/1.webp",
+      "size": 4598,
+      "sha256": "e09b5d816d31b22acdb7e2e144e93f4458242cdf9fd92c035b76da8e0133818b"
+    },
+    {
+      "path": "capturas/Unbound/2.webp",
+      "size": 12002,
+      "sha256": "f66d90ad0550e165d628667fa7b6a683857e6fa24ca42850e3fdf3b61475af7b"
+    },
+    {
+      "path": "capturas/Unbound/3.webp",
+      "size": 5062,
+      "sha256": "5734fc5b3b4f64b72aeddc12a7508c4c930fc043b0c294c90145337100f4d6c8"
+    },
+    {
+      "path": "capturas/Unbound/4.webp",
+      "size": 7096,
+      "sha256": "842c6cb2073182bff85d046d2e39ec0923fd8db48e1844088073cff9735ea7a0"
+    },
+    {
+      "path": "capturas/Unbound/5.webp",
+      "size": 4026,
+      "sha256": "191a080ce5e4e10f49175c4611c5a57196becb3bae07bd4e1ff45a06686cd345"
+    },
+    {
+      "path": "capturas/Unbound/6.webp",
+      "size": 5884,
+      "sha256": "0510a9385c2b180edaa3fae47efed501c5a53c894020231022b0e4d5cb6c3c2a"
     },
     {
       "path": "capturas/Uncharted Legacy of Thieves Collection/1.webp",
@@ -27227,6 +27367,11 @@
       "sha256": "b313da92c67121721f87c6ea0fcce18c0ad20eb37686fe5f3a0e96608d9dd841"
     },
     {
+      "path": "sinopsis/Disciples Domination.txt",
+      "size": 2930,
+      "sha256": "23d596cb00124412bcf8ac39615d7e0be437b78901503f0190cae224a8177a0a"
+    },
+    {
       "path": "sinopsis/Disco Elysium.txt",
       "size": 1197,
       "sha256": "4ab5976023f533b03410e6bf658d56b3fb2b84a26d4155fdbd097a50723541fb"
@@ -29077,6 +29222,11 @@
       "sha256": "f50f7ef1a06194690540cc995086587a0ac68456f1cf3749e9b3210389621607"
     },
     {
+      "path": "sinopsis/Shadowgate 2.txt",
+      "size": 1841,
+      "sha256": "30f813f3773042e72f4069eee61952b402695aef124b99e0fa22d1fed882c14a"
+    },
+    {
       "path": "sinopsis/Shadows of Doubt.txt",
       "size": 784,
       "sha256": "ed95704553cc9e6ad513b767da7c0a4cdf3c69a55f7bc5821d28119616184d78"
@@ -29797,6 +29947,11 @@
       "sha256": "2f9e88b57f921c103a45bf3ebd184f8d1f1558c0563b110ad1f8385d12bebfa8"
     },
     {
+      "path": "sinopsis/Total War Rome II.txt",
+      "size": 818,
+      "sha256": "301891dccaf8713fc5a906ff55c50ee37adb3266648763c8369ba57d328c3777"
+    },
+    {
       "path": "sinopsis/Toto’s Journey.txt",
       "size": 977,
       "sha256": "cfe57873702d8d3d284e43fb5e1aba5930aedff87544d32778f857b6471e826a"
@@ -29840,6 +29995,11 @@
       "path": "sinopsis/TurretGirls.txt",
       "size": 2093,
       "sha256": "41dbe8bd74de347ed8d6f5c0bc82b3e92a6b2ba0dc215e68c91840777d8edd5f"
+    },
+    {
+      "path": "sinopsis/Unbound.txt",
+      "size": 372,
+      "sha256": "84e531405a947dff4f7725a0bc355734397d80bc6173bfac00334a0d984b2a16"
     },
     {
       "path": "sinopsis/Uncharted Legacy of Thieves Collection.txt",
@@ -31000,6 +31160,11 @@
       "path": "datos/DIRT 5.txt",
       "size": 224,
       "sha256": "d1045e102295b0eb4c9e968f3cfde991e24da8d49bf799cd87617c4cd9370e2a"
+    },
+    {
+      "path": "datos/Disciples Domination.txt",
+      "size": 193,
+      "sha256": "5c748353ef728ddb53ce1b0349dfa7c847cf6222dd301cf472fcd46d10030a01"
     },
     {
       "path": "datos/Disco Elysium.txt",
@@ -32852,6 +33017,11 @@
       "sha256": "c96d2a5bdb001b2a459d40519dec0bb58fc4e48e80b637bf09c4b728f5d4874d"
     },
     {
+      "path": "datos/Shadowgate 2.txt",
+      "size": 195,
+      "sha256": "9137f94cf8fc4cc82a8757b46f488185db4e5d06e708758ce9fbc62d4db30b5a"
+    },
+    {
       "path": "datos/Shadows of Doubt.txt",
       "size": 231,
       "sha256": "38fc5261feefb172ac1b829f9bdc90c19deb5ddb8698a82a3c58e1ec6e502283"
@@ -33572,6 +33742,11 @@
       "sha256": "99e881e59a304b7b527f9e4a6a4819845835b9bec174c857282099516b288dae"
     },
     {
+      "path": "datos/Total War Rome II.txt",
+      "size": 205,
+      "sha256": "705fccbd520aa432f002a7b75d059342b66a726bf0b39e4e5d4fafa08dceb9b4"
+    },
+    {
       "path": "datos/Toto’s Journey.txt",
       "size": 202,
       "sha256": "f8a3d2b49e6c62ce04972b6bd3078799de78d449b2c87e1065f3113837b7ac68"
@@ -33615,6 +33790,11 @@
       "path": "datos/TurretGirls.txt",
       "size": 178,
       "sha256": "4de5f0a6e1a89886f8f42d99f01bf09431faa54ea8a70a28df04a29035d72bcf"
+    },
+    {
+      "path": "datos/Unbound.txt",
+      "size": 208,
+      "sha256": "9147354919713571a8f2a3ecaf3ac3d61614a384a59589e26fd2120670938843"
     },
     {
       "path": "datos/Uncharted Legacy of Thieves Collection.txt",

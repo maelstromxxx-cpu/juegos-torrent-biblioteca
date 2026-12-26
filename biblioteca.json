@@ -832,6 +832,11 @@
       "sha256": "405e85a7d4cc26df91f8b7571ce01fa7cfd00de26d5a8afc2b516288e79a417b"
     },
     {
+      "path": "imagenes/Deadline Delivery.webp",
+      "size": 15780,
+      "sha256": "9ce9d697c305b61229d70da50d0b1f0430c32f433bd7f0ddbeea43d0900b0b45"
+    },
+    {
       "path": "imagenes/Deadly Days Roadtrip.webp",
       "size": 69626,
       "sha256": "adea3a09f24cea49c079db4285bf09e12265eb2013a12d4e259fc02e25574ea4"
@@ -9155,6 +9160,36 @@
       "path": "capturas/DeadCore Redux/6.webp",
       "size": 23802,
       "sha256": "85553834f06282c1b578c5c7e2cc31994597f546fc72294dcff7992ba4139b2b"
+    },
+    {
+      "path": "capturas/Deadline Delivery/1.webp",
+      "size": 16498,
+      "sha256": "9f4c8781c6b6f009dde45317fc57f4fb3b3d9051df3602e40077a7fec79fcbc2"
+    },
+    {
+      "path": "capturas/Deadline Delivery/2.webp",
+      "size": 17726,
+      "sha256": "37a69291f1db176aea1fb4dc8d0d2fe0abfc25167cd6838e85195b02a6d4a4c7"
+    },
+    {
+      "path": "capturas/Deadline Delivery/3.webp",
+      "size": 15714,
+      "sha256": "de5bbd74c5c174216562e652c8634c2cafa9343e6d144a6cebc7079662882d50"
+    },
+    {
+      "path": "capturas/Deadline Delivery/4.webp",
+      "size": 19536,
+      "sha256": "2ecf13aba723af72011d64846ed10386f945664c3fb6d970a27fdf1ece8bf7a9"
+    },
+    {
+      "path": "capturas/Deadline Delivery/5.webp",
+      "size": 8572,
+      "sha256": "eb870105bbb252515db0af37f4afeb5bea49bba56c7516e45d9a730f8e69dd70"
+    },
+    {
+      "path": "capturas/Deadline Delivery/6.webp",
+      "size": 13506,
+      "sha256": "3a3b655a30388c71f916497a996967bf900d18990c07970746ba2060ff734d79"
     },
     {
       "path": "capturas/Deadly Days Roadtrip/1.webp",
@@ -30222,6 +30257,11 @@
       "sha256": "423149184fd92ad9a4a945b1440802bfa712aef65ccfe5413ea557c3df78a421"
     },
     {
+      "path": "sinopsis/Deadline Delivery.txt",
+      "size": 643,
+      "sha256": "1cd9d9a9d6bb4b0e80961d9c8f0e08a93e84984afbb69c95e5200d80e35a1a47"
+    },
+    {
       "path": "sinopsis/Deadly Days Roadtrip.txt",
       "size": 851,
       "sha256": "0ad9abeb844df2131e46271d0ed15cb803a296db8f4b9c5b4bb61137844c4852"
@@ -34425,6 +34465,11 @@
       "path": "datos/DeadCore Redux.txt",
       "size": 213,
       "sha256": "cb9f3b171d2938dd08eeed8910e5c925145238ea0f6f58d03d1dad02857145d0"
+    },
+    {
+      "path": "datos/Deadline Delivery.txt",
+      "size": 205,
+      "sha256": "568a5ca1afe8981aa0a19d1f4af9c12fdb3119d085aa23b0bcbfaf9fb0c755df"
     },
     {
       "path": "datos/Deadly Days Roadtrip.txt",

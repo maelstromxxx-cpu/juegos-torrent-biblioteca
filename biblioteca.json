@@ -77,6 +77,11 @@
       "sha256": "cd710f43e11be69419f8e6e81ee48a750713e73751a3341290dc02d91ab66b8c"
     },
     {
+      "path": "imagenes/Alaloth Champions of The Four Kingdoms.webp",
+      "size": 97942,
+      "sha256": "7ba20af25dc1be0a16a401787f9e79b961e65213439d5852d06b6863706bd6bc"
+    },
+    {
       "path": "imagenes/Alan Wake 2.webp",
       "size": 46236,
       "sha256": "878c49b7d8f442c39856aab500dd2e428e609231fbfaf285b088b763f326672c"
@@ -737,6 +742,11 @@
       "sha256": "e5df2e454d6eab6629bce5bb7fd7de30894bfe9fc124784714ff31315f1a972c"
     },
     {
+      "path": "imagenes/Dark Auction.webp",
+      "size": 81628,
+      "sha256": "fb1977e8c0d9ffa30557f9fad5c8886db32fadcf25cac8bc6e39186ff6e521dc"
+    },
+    {
       "path": "imagenes/Dark Envoy Director’s Cut.webp",
       "size": 23952,
       "sha256": "112b3903bd3d3cfee40227abddb57bb1d528b5b403330e279475a816ce065e07"
@@ -992,6 +1002,11 @@
       "sha256": "c7494fc2854ff2048187d04308e4d6cb372024d95421a93bf78da64191000a3f"
     },
     {
+      "path": "imagenes/Dragon Quest VII Reimagined.webp",
+      "size": 75010,
+      "sha256": "97ee82a9c2ac244fa928303e42965cbe45a82e15c78a9255b73e3935245b64e7"
+    },
+    {
       "path": "imagenes/Dragons Dogma 2 Deluxe Edition.webp",
       "size": 72432,
       "sha256": "e0695451d5f1e7390fc6f9eed73f525cf65feffd5bce883c33af1b94d40cabc9"
@@ -1137,6 +1152,11 @@
       "sha256": "735603fee10715f2d1f52b1fe679984973dda5bd4ca7c3a6a8cd634a5ecff69d"
     },
     {
+      "path": "imagenes/Erma The Game.webp",
+      "size": 35108,
+      "sha256": "27132827ef53aa52f503d20018eb4f19607871b54d6d5b3d38e6d763adb99968"
+    },
+    {
       "path": "imagenes/Escape Academy 2 Back 2 School.webp",
       "size": 35554,
       "sha256": "5d7aa354628225cd3256cbaf43485c450915a969bcb7e7fc47ce40577d26cf72"
@@ -1197,6 +1217,11 @@
       "sha256": "270f836271a020dd25d03cae861d1c6d07be600b9eb9e0d8619dd0e919769675"
     },
     {
+      "path": "imagenes/Fantasy Life i The Girl Who Steals Time.webp",
+      "size": 56096,
+      "sha256": "6e03f0bba52f1d499642a45184f638cb8c8e82318b6fbc7dfd756e77e3e9f11a"
+    },
+    {
       "path": "imagenes/Far Cry 3 Digital Deluxe Edition + Blood Dragon.webp",
       "size": 118688,
       "sha256": "6391850700f5cb5ee5a003fe9ff0c2dcea61011ab278533fd5739da35ca90b5a"
@@ -1225,6 +1250,11 @@
       "path": "imagenes/Farming Simulator 25 Year 1 Bundle.webp",
       "size": 78776,
       "sha256": "f1e2ecaedbe99f6302f5f4f1b6eaf2a549aac0a004343a8fa09b2be48f7c185e"
+    },
+    {
+      "path": "imagenes/Fear The Timeloop.webp",
+      "size": 16194,
+      "sha256": "97021e744196e05f5ec2c0c503c0c09bf6e4142fd1e86da44783a1ea5e57626f"
     },
     {
       "path": "imagenes/FIFA EA SPORTS FC 27.webp",
@@ -1987,6 +2017,11 @@
       "sha256": "afbc54fa71823ca4355eb45a8578b08d489efda0d9c6673fc0a0332ac7a698c3"
     },
     {
+      "path": "imagenes/Maelstrom The Battle for Earth Begins Enhanced.webp",
+      "size": 17528,
+      "sha256": "132c499310d6f303af02507769fb3b8d9a7fe943ff064ac32789d1d9253e2eb0"
+    },
+    {
       "path": "imagenes/Mafia 3.webp",
       "size": 63854,
       "sha256": "b7b9791230f3a38dd9a3e633af265b653461ea829be7a5b6b0c88887a6ea053b"
@@ -2337,6 +2372,11 @@
       "sha256": "b3ee14a752d8d247e3c09d285882cfcad45be7fc841f545be23f892dd616138f"
     },
     {
+      "path": "imagenes/Occupy Mars The Game.webp",
+      "size": 26930,
+      "sha256": "af7e17a5b008dae38e38319e057f26473444494ce3b395b3acf40653d7c5453b"
+    },
+    {
       "path": "imagenes/OH DEMON! Fix my TV.webp",
       "size": 26920,
       "sha256": "abd11edbe75968918ee64e8b3a631c89f6cfa6784fc9ced6a5421e797126f6c8"
@@ -2415,6 +2455,11 @@
       "path": "imagenes/Paranormasight The Mermaid’s Curse.webp",
       "size": 61316,
       "sha256": "04026c58a6440e19ff77d5eac403f813da031b3220deb788f10833e6af7b8b9b"
+    },
+    {
+      "path": "imagenes/Parcel Simulator.webp",
+      "size": 20888,
+      "sha256": "d1f872a35ac1c822ff20e84e7ed553368687d79442dcddaa57ed31992444e5cb"
     },
     {
       "path": "imagenes/Pariah.webp",
@@ -3567,6 +3612,11 @@
       "sha256": "d09038a29586dae078381828f825ddc7161e84afbde70fedecc9e2fd800418a9"
     },
     {
+      "path": "imagenes/Three Kingdoms Mushouden.webp",
+      "size": 37302,
+      "sha256": "62c11bde7bb34403b6c13ee20dc88059afabcbc5138f0da564fd8aaac235c982"
+    },
+    {
       "path": "imagenes/Tiny Robots Portal Escape.webp",
       "size": 47706,
       "sha256": "0516ea92b9ce65e98ec738b12eb8db63f1ba287b11d8824edfa2f8a28672f217"
@@ -4440,6 +4490,36 @@
       "path": "capturas/AI Limit Deluxe Edition/5.webp",
       "size": 8808,
       "sha256": "55d3d62dfb11358c61eec208b17fc663d367a117c7e4ea35bd07e2972bc8495b"
+    },
+    {
+      "path": "capturas/Alaloth Champions of The Four Kingdoms/1.webp",
+      "size": 26226,
+      "sha256": "96339a8ac25d9f60033f2e77c9d2bca7f2a0f394f4b2663e50a399d393902f5c"
+    },
+    {
+      "path": "capturas/Alaloth Champions of The Four Kingdoms/2.webp",
+      "size": 27188,
+      "sha256": "8e37b43ca5a96e101ae6e503a9956e6d42be02e80d00512ea898b1ce4464cbf2"
+    },
+    {
+      "path": "capturas/Alaloth Champions of The Four Kingdoms/3.webp",
+      "size": 42320,
+      "sha256": "6497fff3490607b847d7a64d63ee0e653c8fccf180fecae14d54b9082338fb18"
+    },
+    {
+      "path": "capturas/Alaloth Champions of The Four Kingdoms/4.webp",
+      "size": 42246,
+      "sha256": "cfb57d9e13eeefb2580f8ab4cc83cca66c7d7c69b7c48469926c224d1ffacf67"
+    },
+    {
+      "path": "capturas/Alaloth Champions of The Four Kingdoms/5.webp",
+      "size": 59132,
+      "sha256": "331f785091a40470c3da2845163cd11323a4b7998a0eae16781f86a07623f64a"
+    },
+    {
+      "path": "capturas/Alaloth Champions of The Four Kingdoms/6.webp",
+      "size": 23372,
+      "sha256": "e419b3eb5af57ad3815ae6d6eac3358b4d1d8e8224cb960df953db7d4dd7220b"
     },
     {
       "path": "capturas/Alan Wake 2/1.webp",
@@ -8377,6 +8457,36 @@
       "sha256": "b3ae4c75963f77bd3086841c77318a3f685af848cd623b3dc13e71898bc418da"
     },
     {
+      "path": "capturas/Dark Auction/1.webp",
+      "size": 11812,
+      "sha256": "0564cbc509389fab313396737ee7efcfb0ec7ba0981b2319d7c68f2296260b2b"
+    },
+    {
+      "path": "capturas/Dark Auction/2.webp",
+      "size": 12706,
+      "sha256": "3546d187648be7135786ba297881a6a5abb690e8643ade67031e39bb0892b2c7"
+    },
+    {
+      "path": "capturas/Dark Auction/3.webp",
+      "size": 13866,
+      "sha256": "3baea1f69e19f9d53c22317d383dcaf74bfa7ef643f0a92cc32361393289137e"
+    },
+    {
+      "path": "capturas/Dark Auction/4.webp",
+      "size": 17504,
+      "sha256": "6bebab73bfc85737e91cac4b0587746b0250a93a3f2ed012b9ac8eed67256232"
+    },
+    {
+      "path": "capturas/Dark Auction/5.webp",
+      "size": 13106,
+      "sha256": "abb2b2a218b836614f36646222c06334487fc12b052e0df643941533594843ea"
+    },
+    {
+      "path": "capturas/Dark Auction/6.webp",
+      "size": 32284,
+      "sha256": "82f524e680dc569541757fff448416df92c6eab2948f71d97418858b2a16b72b"
+    },
+    {
       "path": "capturas/Dark Envoy Director’s Cut/1.webp",
       "size": 43404,
       "sha256": "589e22f92e64db2c30da3aa548d915d94f924c1ca385d12e7b6dcb9d46feae66"
@@ -9912,6 +10022,36 @@
       "sha256": "beb6fef14af9ec3c6cdb627293bd6e8b2251002d51d87bff3573489d5cc49f7c"
     },
     {
+      "path": "capturas/Dragon Quest VII Reimagined/1.webp",
+      "size": 22198,
+      "sha256": "be5402a96161f2c940c8ac315588e741237956f2cbd9bf17edd138be3e706168"
+    },
+    {
+      "path": "capturas/Dragon Quest VII Reimagined/2.webp",
+      "size": 35016,
+      "sha256": "422df12860d086466ab599e56b6ae72fc4059eba474265ced900a3c719a2749b"
+    },
+    {
+      "path": "capturas/Dragon Quest VII Reimagined/3.webp",
+      "size": 33662,
+      "sha256": "25fc7ed80ff2e8cb4d3b37b265522380ded93eb200467e47c762e3db5c0ffcfa"
+    },
+    {
+      "path": "capturas/Dragon Quest VII Reimagined/4.webp",
+      "size": 21758,
+      "sha256": "c90a75eb8ba176902576b7f1bf55768149e4c231af3724cfcc4096d2f07711fb"
+    },
+    {
+      "path": "capturas/Dragon Quest VII Reimagined/5.webp",
+      "size": 34906,
+      "sha256": "26078cd3c96a74ebf10c90cd37bfbca6adf3b5776c4ffe1eecd7e9da6e34b56e"
+    },
+    {
+      "path": "capturas/Dragon Quest VII Reimagined/6.webp",
+      "size": 15546,
+      "sha256": "58be178d36f8e0d9a8b9cf8f218394132ed4e278070015040ed171ce02ff6438"
+    },
+    {
       "path": "capturas/Dragons Dogma 2 Deluxe Edition/1.webp",
       "size": 39642,
       "sha256": "7ed031a0c59f3a5fd898217f28f8e40c3afe3ce478e081159398726e2ed46c76"
@@ -10772,6 +10912,31 @@
       "sha256": "71fe6da15f086c443f088124711233b85be2392d51d3a3ebd446aede4b602ddb"
     },
     {
+      "path": "capturas/Erma The Game/1.webp",
+      "size": 31708,
+      "sha256": "ba3a3729da2c8fa0ae33b0d70efbba828def79ea6e9975a4ddcd1e0043ee4786"
+    },
+    {
+      "path": "capturas/Erma The Game/2.webp",
+      "size": 18504,
+      "sha256": "206c96edd7efe4e824871366dbffdb63ec5c47be3d856702e8be2b2052e95d3c"
+    },
+    {
+      "path": "capturas/Erma The Game/3.webp",
+      "size": 23876,
+      "sha256": "8f7dcd392509e6fc6fd0063e85407c400eb99b1c9903d9609eb75743ffedbc54"
+    },
+    {
+      "path": "capturas/Erma The Game/4.webp",
+      "size": 21064,
+      "sha256": "8cd292df7279864cd53296ddf92fa45f89a9d26306e95391d524ad1e8a7d3f09"
+    },
+    {
+      "path": "capturas/Erma The Game/5.webp",
+      "size": 14864,
+      "sha256": "c1f5cb8fc08666f8f0a7059c6e7f9967fb276e90f29005ddc73f7aa2d7d48bd0"
+    },
+    {
       "path": "capturas/Escape Academy 2 Back 2 School/1.webp",
       "size": 18488,
       "sha256": "d34578b888d727d573d0da9fbe86c0fa67f032978557582c5b7ba0fc92e23e09"
@@ -11162,6 +11327,36 @@
       "sha256": "1a91165b29b52325ae3766da31c9cca86bbe81d5d7ffc18b585037042291ad23"
     },
     {
+      "path": "capturas/Fantasy Life i The Girl Who Steals Time/1.webp",
+      "size": 34210,
+      "sha256": "719e227545ff9bfd9fa419ef7d59337a4d34aa0795a2c2424de8aa93698bdbac"
+    },
+    {
+      "path": "capturas/Fantasy Life i The Girl Who Steals Time/2.webp",
+      "size": 24066,
+      "sha256": "a3389717a9cf011a2c9bce17fac847d9edc0d925ecc33217fff66aff0bb07a2f"
+    },
+    {
+      "path": "capturas/Fantasy Life i The Girl Who Steals Time/3.webp",
+      "size": 29636,
+      "sha256": "00caf82207e2f30671fbfb799026230ec1c299b903add14ad0ab141f8e0f1f08"
+    },
+    {
+      "path": "capturas/Fantasy Life i The Girl Who Steals Time/4.webp",
+      "size": 35490,
+      "sha256": "7044aac8012e18a6c874d39f74257213b34b018e7cfcc8e2218180f4dde5d842"
+    },
+    {
+      "path": "capturas/Fantasy Life i The Girl Who Steals Time/5.webp",
+      "size": 29118,
+      "sha256": "61dfec9850aeb34be94dfabbf6164bf7aa1cccf3488cf4168b86c749bc8c7913"
+    },
+    {
+      "path": "capturas/Fantasy Life i The Girl Who Steals Time/6.webp",
+      "size": 22198,
+      "sha256": "0ad605ab7b0879166a719f6aab432fd82c19bff0183486eef006f10aa488eb5f"
+    },
+    {
       "path": "capturas/Far Cry 3 Digital Deluxe Edition + Blood Dragon/1.webp",
       "size": 32648,
       "sha256": "fd728b4ddad8d226acc6dc778e0466d9fc68890f62bbfa2b4a0d4f96b3e16d32"
@@ -11330,6 +11525,36 @@
       "path": "capturas/Farming Simulator 25 Year 1 Bundle/5.webp",
       "size": 32248,
       "sha256": "60402172ac5930cf91b1b63b5ad05ec3872122a11c46b9ced03f0702de26570f"
+    },
+    {
+      "path": "capturas/Fear The Timeloop/1.webp",
+      "size": 9492,
+      "sha256": "6887d4715d13bb162c79b5aa26261a42eee6c45f735501bb651796968857f026"
+    },
+    {
+      "path": "capturas/Fear The Timeloop/2.webp",
+      "size": 11056,
+      "sha256": "78a5e7e79982033964b94d55fb898033eac5af96e509290eb8fc869f8b4cd9e0"
+    },
+    {
+      "path": "capturas/Fear The Timeloop/3.webp",
+      "size": 18330,
+      "sha256": "7497fe7436b60ae6c061c9443c31ca3f4c2b24e9f0d31a72275cf35998b782f4"
+    },
+    {
+      "path": "capturas/Fear The Timeloop/4.webp",
+      "size": 32726,
+      "sha256": "d3fd142cf9d4902631144d2745d227fede21647cfe00de6455980d53084c7d24"
+    },
+    {
+      "path": "capturas/Fear The Timeloop/5.webp",
+      "size": 12720,
+      "sha256": "4fc2bc5445399cf20e93186ae8057412cd3bab9a13b48b4e91102faf80f93fa5"
+    },
+    {
+      "path": "capturas/Fear The Timeloop/6.webp",
+      "size": 7052,
+      "sha256": "eb372f8eb42471976ca0b8ff2029534bd75674251cf1517e1b14bd93d1491eea"
     },
     {
       "path": "capturas/FIFA EA SPORTS FC 27/1.webp",
@@ -15897,6 +16122,36 @@
       "sha256": "ec96341a166e7c57396a915212d09958eba9a0b3d5a13b939a1690b144089dc9"
     },
     {
+      "path": "capturas/Maelstrom The Battle for Earth Begins Enhanced/1.webp",
+      "size": 21382,
+      "sha256": "4640411f4eafb8698f7790c72062051ac023a35a1ff2a520ad8a6cd9f9c88822"
+    },
+    {
+      "path": "capturas/Maelstrom The Battle for Earth Begins Enhanced/2.webp",
+      "size": 21742,
+      "sha256": "8a3c27b8da27769c09c04727cdb353ff10e996e1d9cb1fa8b2996244812c873d"
+    },
+    {
+      "path": "capturas/Maelstrom The Battle for Earth Begins Enhanced/3.webp",
+      "size": 37248,
+      "sha256": "a05b1657294ae9612f788e8cb75a9bc87ad72ab66b744baf4cc33d1cd55d21f9"
+    },
+    {
+      "path": "capturas/Maelstrom The Battle for Earth Begins Enhanced/4.webp",
+      "size": 25788,
+      "sha256": "5b71a91f8940e283442b5f25c6731974c1a2687b5e5f0cd3a245232d359671fc"
+    },
+    {
+      "path": "capturas/Maelstrom The Battle for Earth Begins Enhanced/5.webp",
+      "size": 24154,
+      "sha256": "26e32329460832e9cde85b3f7d50ce836fd612127780ebead65a1b2c010f3916"
+    },
+    {
+      "path": "capturas/Maelstrom The Battle for Earth Begins Enhanced/6.webp",
+      "size": 23888,
+      "sha256": "f80bc08fccc1f46ad856561bf4d4ba6b99b3d4605602b2b93f6189b24d05c3da"
+    },
+    {
       "path": "capturas/Mafia/1.webp",
       "size": 25436,
       "sha256": "a9592e72f861c2f345f9ba4cd08d44f3fc3ef768a4ba74c15d4238eaa26450be"
@@ -17977,6 +18232,36 @@
       "sha256": "6fbc7a49f58edf11f1a956c88b9e8b5495f1aa2951bc51c3eb9b5de593f35659"
     },
     {
+      "path": "capturas/Occupy Mars The Game/1.webp",
+      "size": 21892,
+      "sha256": "4e1583e4f6d4cd634fc6a978a833afc847e480e6e5efb0efafa5d787fbd67bec"
+    },
+    {
+      "path": "capturas/Occupy Mars The Game/2.webp",
+      "size": 20318,
+      "sha256": "899f6743d1f857490b5dbd52892046b09d1c710a10e3981560143844c8e18727"
+    },
+    {
+      "path": "capturas/Occupy Mars The Game/3.webp",
+      "size": 22534,
+      "sha256": "aff487853b14d74e619ea90532911cf47a93793c2b2d4e30e95ee5e863e9f9d7"
+    },
+    {
+      "path": "capturas/Occupy Mars The Game/4.webp",
+      "size": 18350,
+      "sha256": "2918d38d3b1017e73d9482d29d8865dfcff6ba29dfe53b7a653454a911d896c3"
+    },
+    {
+      "path": "capturas/Occupy Mars The Game/5.webp",
+      "size": 20630,
+      "sha256": "8abec6e84832464bf75ce8703536d2b84f5104d2380e8270711245bd1a270f99"
+    },
+    {
+      "path": "capturas/Occupy Mars The Game/6.webp",
+      "size": 11564,
+      "sha256": "878e47e9bc0964c47c9d6c45bf3d9fa5c302144a84d371f8afec031a28f5c792"
+    },
+    {
       "path": "capturas/OH DEMON! Fix my TV/1.webp",
       "size": 8250,
       "sha256": "75e32fa071ef14b7eb4dd6e53338e6d6d05c90f5791bbaeac6f3e7f8d6e970b1"
@@ -18450,6 +18735,36 @@
       "path": "capturas/Paranormasight The Mermaid’s Curse/6.webp",
       "size": 31832,
       "sha256": "3a23136b79df06d56eea96432f8030de9422ba95d2f677ffc0964dfd6172a8d4"
+    },
+    {
+      "path": "capturas/Parcel Simulator/1.webp",
+      "size": 22608,
+      "sha256": "cc4fc4cc1159697e1fed99f64e4495a99415d2513d15f16c70b6686d1a5e6375"
+    },
+    {
+      "path": "capturas/Parcel Simulator/2.webp",
+      "size": 20070,
+      "sha256": "218aaa419c4d48d7fbc353614a22b8fbe634ddffc2fcea0f688bdcc943088c84"
+    },
+    {
+      "path": "capturas/Parcel Simulator/3.webp",
+      "size": 11454,
+      "sha256": "d654cd275dc112db674632b855481a1a64e455f8477edd2127583729aa48a07d"
+    },
+    {
+      "path": "capturas/Parcel Simulator/4.webp",
+      "size": 18198,
+      "sha256": "c595ae7c78f4b751bce0a1629e810bdb956cce87fba6c2f461c5f38f9f58f82f"
+    },
+    {
+      "path": "capturas/Parcel Simulator/5.webp",
+      "size": 16174,
+      "sha256": "cf5eab85ffb8cca57c17498afde14973847c73ee0fbe2263f1269ed4afcd532d"
+    },
+    {
+      "path": "capturas/Parcel Simulator/6.webp",
+      "size": 15482,
+      "sha256": "9bcc36cb91d8fcaf4d2d9aa9d815171e2ed328e183c0429b69ee3d0fa3b9eb21"
     },
     {
       "path": "capturas/Pariah/1.webp",
@@ -25372,6 +25687,36 @@
       "sha256": "80066c057357e18281f889a25b63bcc618ca2c437666d2cbee4b34d5ca057eaa"
     },
     {
+      "path": "capturas/Three Kingdoms Mushouden/1.webp",
+      "size": 19364,
+      "sha256": "abf34ac9b63cd2db32d83b235a4c3756e6f1602985e1ad62fc66353deb3b9491"
+    },
+    {
+      "path": "capturas/Three Kingdoms Mushouden/2.webp",
+      "size": 16420,
+      "sha256": "49fb3793bee71736972c82e766065c2ba1cd103c5343335a136e13d89c51b4d3"
+    },
+    {
+      "path": "capturas/Three Kingdoms Mushouden/3.webp",
+      "size": 26880,
+      "sha256": "e62bc2cc63fac3844869c6115798627265c547ca0cd71fbbd9d6244c373e5d2d"
+    },
+    {
+      "path": "capturas/Three Kingdoms Mushouden/4.webp",
+      "size": 10218,
+      "sha256": "693c6860c61c9d3ef0bdd93576162a51688a92413056295fcaeb1228eb366045"
+    },
+    {
+      "path": "capturas/Three Kingdoms Mushouden/5.webp",
+      "size": 21978,
+      "sha256": "4a3c05225510d772c1260467aefb573ab1e7beed28ba09e418bc8f8c6e8eb18a"
+    },
+    {
+      "path": "capturas/Three Kingdoms Mushouden/6.webp",
+      "size": 17284,
+      "sha256": "cd616d128a47283235bff1457c7d6786571b511bba5fe858136b5fff7345dc25"
+    },
+    {
       "path": "capturas/Tiny Robots Portal Escape/1.webp",
       "size": 26632,
       "sha256": "cef1cb0b8ed0cc22dbc903842b31a7df126077a2cde7b944ffd7a316f4d63a2f"
@@ -28007,6 +28352,11 @@
       "sha256": "037613c1c93cc476707094fa517bb7a3a5e613d11840b68076a5a2259e0fda72"
     },
     {
+      "path": "sinopsis/Alaloth Champions of The Four Kingdoms.txt",
+      "size": 3204,
+      "sha256": "d185eb8c5e0f03d7a8eab6ce653f342544b9a29305b479b6a15908c433b21850"
+    },
+    {
       "path": "sinopsis/Alan Wake 2.txt",
       "size": 950,
       "sha256": "1856c4219d6277feadb011934bafc640c652eb5883c121e5ec7e6c7c21c7ad38"
@@ -28667,6 +29017,11 @@
       "sha256": "43e45c281a2d3c4c364f38acfc684d737f62a088c56228aff05a9c6e6759283d"
     },
     {
+      "path": "sinopsis/Dark Auction.txt",
+      "size": 3563,
+      "sha256": "7cd9286e53477e02ac8a71bfc0b9f8ac690acddb1849b15c9045402718db3e00"
+    },
+    {
       "path": "sinopsis/Dark Envoy Director’s Cut.txt",
       "size": 410,
       "sha256": "b51ef1cf863e5fc872ce45d2b80abc6ee22f9e93d9cd3f7a3df5a1b3d05e56d3"
@@ -28922,6 +29277,11 @@
       "sha256": "5458c11dceab4050747fe878715282224901afc8e477cb0d559f108f86926a9f"
     },
     {
+      "path": "sinopsis/Dragon Quest VII Reimagined.txt",
+      "size": 3061,
+      "sha256": "717b7624a6abcd401e73b752c62e2c8362383f91bcbf7129c6187edb0ede39b5"
+    },
+    {
       "path": "sinopsis/Dragons Dogma 2 Deluxe Edition.txt",
       "size": 287,
       "sha256": "808cbc56f74d839e82bbd20904dfe8957899f4d7664d389a34dd532e99a5dd03"
@@ -29067,6 +29427,11 @@
       "sha256": "ce4e4d869674195b10ec912cca15266be9817132ed9d3a6621279475584aa0d0"
     },
     {
+      "path": "sinopsis/Erma The Game.txt",
+      "size": 2230,
+      "sha256": "6463884fb1c24b0693d97581913bb1439c618b0eb05e13e75d61bcb2b3c4162c"
+    },
+    {
       "path": "sinopsis/Escape Academy 2 Back 2 School.txt",
       "size": 641,
       "sha256": "7b60bbb9d4bae85b9fdf9783b8430eac04727065ffc5b30728810a263766f418"
@@ -29127,6 +29492,11 @@
       "sha256": "620620ab1b404a5fe72f5fcfc8a94adc5a228a22d9946766c23cbdc563ece80c"
     },
     {
+      "path": "sinopsis/Fantasy Life i The Girl Who Steals Time.txt",
+      "size": 2348,
+      "sha256": "2d246f1e9241e22a936628f4743c0de0e2c4f27bfb95af35ea9067c27a7a6a1b"
+    },
+    {
       "path": "sinopsis/Far Cry 3 Digital Deluxe Edition + Blood Dragon.txt",
       "size": 517,
       "sha256": "727af25c88ad678749c3a9ea73d440ae48776ddde1183ae1b4ff9ae5d41b4562"
@@ -29155,6 +29525,11 @@
       "path": "sinopsis/Farming Simulator 25 Year 1 Bundle.txt",
       "size": 494,
       "sha256": "94d46bdfe03c00d0da05cff7ffe18bce131af18a03661cea92055e83e5e02a4e"
+    },
+    {
+      "path": "sinopsis/Fear The Timeloop.txt",
+      "size": 1350,
+      "sha256": "ff59f4ff89635da07c06c3c51719b63a57581b40fc32c84e4ab0489b4271f516"
     },
     {
       "path": "sinopsis/FIFA EA SPORTS FC 27.txt",
@@ -29917,6 +30292,11 @@
       "sha256": "845dbab5256a06c36e661e4ae1a53d2cc9a93b749239467a8243338c65b4d557"
     },
     {
+      "path": "sinopsis/Maelstrom The Battle for Earth Begins Enhanced.txt",
+      "size": 2330,
+      "sha256": "c872ea8208b88f42386f40ef1cb55774be977585353e47ec62b51ca743013c81"
+    },
+    {
       "path": "sinopsis/Mafia 3.txt",
       "size": 825,
       "sha256": "8fab1e0f6c67c6c5f9c29bd2dfe81f424c984f1e4ba27a5f7918f9880c56d051"
@@ -30267,6 +30647,11 @@
       "sha256": "7902b5b91b7e0d9469860eaf0734d8495fbb4c9999abfcf971577bf7d3fe0181"
     },
     {
+      "path": "sinopsis/Occupy Mars The Game.txt",
+      "size": 2750,
+      "sha256": "69411c33a95bf769bde6ebfae08144c6249021fab1b23fcdd2e97f648c6fe01f"
+    },
+    {
       "path": "sinopsis/OH DEMON! Fix my TV.txt",
       "size": 1300,
       "sha256": "bde54220b8a448a42a2c1bfd0e3648153d705beaba57bd0290fb19bdb8136f9f"
@@ -30345,6 +30730,11 @@
       "path": "sinopsis/Paranormasight The Mermaid’s Curse.txt",
       "size": 1579,
       "sha256": "1f265a1ffedcf87d6827872d80ce6ea6c702d41fa534f1b1d672d3586479d5ef"
+    },
+    {
+      "path": "sinopsis/Parcel Simulator.txt",
+      "size": 1435,
+      "sha256": "b0c8331e312d23a58ea1a86a86a277b05d80427d3ca9dbb2fc2aeea90dc63e73"
     },
     {
       "path": "sinopsis/Pariah.txt",
@@ -31497,6 +31887,11 @@
       "sha256": "39978c97725c5c62710d0b0f898c2642c2d65b42fea96da51f95980885c61d59"
     },
     {
+      "path": "sinopsis/Three Kingdoms Mushouden.txt",
+      "size": 4368,
+      "sha256": "12d19741417ca48163b00d0daa50c31af56ac195112134e35df0244a1358aa33"
+    },
+    {
       "path": "sinopsis/Tiny Robots Portal Escape.txt",
       "size": 1663,
       "sha256": "44fedbe2fb032b832a7150b00f11262ca5c3c567334a2563ce1fb666a560d425"
@@ -32000,6 +32395,11 @@
       "path": "datos/AI Limit Deluxe Edition.txt",
       "size": 206,
       "sha256": "fb4ba3b73fe5b5d2b3274b207a647aba00ad1cf7b3eb41ed6388fcedbaecf367"
+    },
+    {
+      "path": "datos/Alaloth Champions of The Four Kingdoms.txt",
+      "size": 204,
+      "sha256": "d020b9b681d7e41bda67d307f01759c4fd4f9a60b5f250bf4628c41cb51d6bef"
     },
     {
       "path": "datos/Alan Wake 2.txt",
@@ -32662,6 +33062,11 @@
       "sha256": "168862368270ce88ac7abae99577071f10d37c0c57700be376f3d39385fba5fe"
     },
     {
+      "path": "datos/Dark Auction.txt",
+      "size": 191,
+      "sha256": "4c3dd02efba501bc61eb3a1019c25436c984768fe20a175a56cfc83dc776ef14"
+    },
+    {
       "path": "datos/Dark Envoy Director’s Cut.txt",
       "size": 212,
       "sha256": "46974921325cc4b2946fafa218f8657f770b78823fb7300d75e22c4fac0a51a6"
@@ -32917,6 +33322,11 @@
       "sha256": "94f51e8c2500880337acd3c9edae8a4e0c466cedadfd204371865ed24b9f807a"
     },
     {
+      "path": "datos/Dragon Quest VII Reimagined.txt",
+      "size": 195,
+      "sha256": "b48f3e661a4bc506124666a16cc33eb1c17c82992b1416d6f2662df3bffd7e10"
+    },
+    {
       "path": "datos/Dragons Dogma 2 Deluxe Edition.txt",
       "size": 193,
       "sha256": "c9d04a42ac81a353a026fdf48d8a8c8f1a8b75cdfa92b459bf90382f2490b2a0"
@@ -33062,6 +33472,11 @@
       "sha256": "d5efdbdfade1c05362fde353b91bee36ce991d84b9f6866a05655b0908c4ffdf"
     },
     {
+      "path": "datos/Erma The Game.txt",
+      "size": 185,
+      "sha256": "21e5282806f8cfbb383fa627defcc660a4626a59d2b6ee2a99762c8d4a9f9246"
+    },
+    {
       "path": "datos/Escape Academy 2 Back 2 School.txt",
       "size": 218,
       "sha256": "3b08bbd44b21c722be669bc37c4fc2b13088112ea6ba25015649db9d2e8a88b5"
@@ -33122,6 +33537,11 @@
       "sha256": "74706f935857860d905cb2b169da731fd77fbaa9aa1f7a52f8abcb92cd7339fe"
     },
     {
+      "path": "datos/Fantasy Life i The Girl Who Steals Time.txt",
+      "size": 194,
+      "sha256": "911d583b09ce7995d5aec3b2709a4ccc7420e631ec2a96b4b9fbb32616fadde9"
+    },
+    {
       "path": "datos/Far Cry 3 Digital Deluxe Edition + Blood Dragon.txt",
       "size": 186,
       "sha256": "b381b4fe6dbe473b4e7b9e9d0694c63d3411d59c6734b41ddadd830457443086"
@@ -33150,6 +33570,11 @@
       "path": "datos/Farming Simulator 25 Year 1 Bundle.txt",
       "size": 202,
       "sha256": "9066577474a45914d1f9630f80694fbb56d7089ab075494397e8de1ec2b0cc89"
+    },
+    {
+      "path": "datos/Fear The Timeloop.txt",
+      "size": 204,
+      "sha256": "10580c5a1a3d1bf17f8e178f972a5106430721ebb37fffbffcd1e4060a5db9d6"
     },
     {
       "path": "datos/FIFA EA SPORTS FC 27.txt",
@@ -33912,6 +34337,11 @@
       "sha256": "b6e29357d04f9cdc17495972f34274381ab14fa3844e74637404014a5337393c"
     },
     {
+      "path": "datos/Maelstrom The Battle for Earth Begins Enhanced.txt",
+      "size": 226,
+      "sha256": "ab6b1c6ef75656850fa2292e9a8fe2d0ddd0215a3b84d13627d0144a1c25b9ad"
+    },
+    {
       "path": "datos/Mafia 3.txt",
       "size": 230,
       "sha256": "dbe3df5dcf7199ef9e936ce72ea97abbcfcfadcb08c2670b0ee0c729d974ce0c"
@@ -34262,6 +34692,11 @@
       "sha256": "b929f5f3af0779a0ea1407eff0d44c867b75759ddd644070f0d5c5d56f77c432"
     },
     {
+      "path": "datos/Occupy Mars The Game.txt",
+      "size": 223,
+      "sha256": "ff3f8e351533ef1fb68f3e75e5a008d52fe68294f493c861b82494119dc15925"
+    },
+    {
       "path": "datos/OH DEMON! Fix my TV.txt",
       "size": 183,
       "sha256": "c5d32934f486c5d64caee70fbd2b69f89d13e600f43e648698614e1813c2baca"
@@ -34340,6 +34775,11 @@
       "path": "datos/Paranormasight The Mermaid’s Curse.txt",
       "size": 174,
       "sha256": "2cbd93f11194debf4bc0aef393944ec85712426bcf2fb91ecec48b9ee1e05f50"
+    },
+    {
+      "path": "datos/Parcel Simulator.txt",
+      "size": 178,
+      "sha256": "9456bf90d84ffdc4186b0429ba58e006b4f04483c1e8b7853738d75a41013898"
     },
     {
       "path": "datos/Pariah.txt",
@@ -35490,6 +35930,11 @@
       "path": "datos/Theatre of War Rearmed.txt",
       "size": 215,
       "sha256": "432e167264511e8446c997172505b54331319151ceda4210634e6dba5aa39932"
+    },
+    {
+      "path": "datos/Three Kingdoms Mushouden.txt",
+      "size": 175,
+      "sha256": "b8606d29f1effb0ba3fb135c94fa95c649b7add67f7a25360dfed6c866ab03d2"
     },
     {
       "path": "datos/Tiny Robots Portal Escape.txt",

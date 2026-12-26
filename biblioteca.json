@@ -752,6 +752,11 @@
       "sha256": "f87a5e4c123f2b0398655f2e8f9d994f7548837abb5b2274ec4efaa548788b57"
     },
     {
+      "path": "imagenes/Dead Pets A Punk Rock Slice of Life Sim.webp",
+      "size": 34668,
+      "sha256": "169af090371183d3b64609e670d464dbeadb1a89916f7e2a9940e7fbf2b96d89"
+    },
+    {
       "path": "imagenes/Dead Season.webp",
       "size": 24056,
       "sha256": "07af402b6ebef8afbc0a30305f1a5797cb6524f440c58236b28e7cb73d64613c"
@@ -1135,6 +1140,11 @@
       "path": "imagenes/Evil West.webp",
       "size": 107282,
       "sha256": "5e46b575977582053b18d44d9fd3257ca8788b87f9d0fde485eb0efb082f26b2"
+    },
+    {
+      "path": "imagenes/Executive Assault 2.webp",
+      "size": 20420,
+      "sha256": "d1eb79c0bc200a1c5d099e74fb889ba1a28bb76243ab35cf7f7e3d99c0ebd2cd"
     },
     {
       "path": "imagenes/Factorio.webp",
@@ -2032,6 +2042,11 @@
       "sha256": "48d8842ebbce9a615e80ddafa00e2e99e218fdf856797c84d3504a00a909864e"
     },
     {
+      "path": "imagenes/Mewgenics.webp",
+      "size": 59156,
+      "sha256": "98d5ce2bef48cbf94f5be17591a5d8e6aad52bcf59c779d4f5aef553b3098a90"
+    },
+    {
       "path": "imagenes/Microtopia.webp",
       "size": 71598,
       "sha256": "6840cc3760fd36362e0ff9f11bf1996e7138c6d537c20e51e441083069198195"
@@ -2105,6 +2120,11 @@
       "path": "imagenes/Monster Prom 4 Monster Con.webp",
       "size": 90882,
       "sha256": "e4a84bef9893c39cc15091dc3e52d2eb8a96baedf334c691ac71048e2092178f"
+    },
+    {
+      "path": "imagenes/Monterey Jack.webp",
+      "size": 14194,
+      "sha256": "66e775967e854140414b4efc1827cf1b68b534bf0f9ad7b639a9ce37741b870b"
     },
     {
       "path": "imagenes/Mortal Kombat 1 Khaos Reigns Kollection Definitive Edition.webp",
@@ -3492,6 +3512,11 @@
       "sha256": "e5dd042425dca9a4da2ebadf03d26b2c68eec6b1d8640bca0e1ee6569d74f1ae"
     },
     {
+      "path": "imagenes/Total War Pharaoh Dynasties.webp",
+      "size": 23596,
+      "sha256": "b7046a20cd7ace2b56d3204efb5c4e27431253c88595c98d3fa8963ac6e58a66"
+    },
+    {
       "path": "imagenes/Total War Rome II.webp",
       "size": 35084,
       "sha256": "43f1da96a4d7832d2273f3f079f5aca8baf271e6067b7fa74354351cc2d882e2"
@@ -3500,6 +3525,11 @@
       "path": "imagenes/Toto’s Journey.webp",
       "size": 15308,
       "sha256": "cde5e124d79ed2e5115b2bd36d8581a8e9342967576ae17a94c51e74d01d8189"
+    },
+    {
+      "path": "imagenes/Touhou Danmaku Kagura Phantasia Lost.webp",
+      "size": 42214,
+      "sha256": "5246ff464b611045a69496e0a963549e0d94e18326e315c1ef824314ec112f00"
     },
     {
       "path": "imagenes/Town to City.webp",
@@ -3745,6 +3775,11 @@
       "path": "imagenes/Welcome to Doll Town.webp",
       "size": 109866,
       "sha256": "2dbba062d8c53cc01878f6bd94c1a415a579575653b3a26f352cd52c95d93b75"
+    },
+    {
+      "path": "imagenes/Westwood Shadows.webp",
+      "size": 11050,
+      "sha256": "6bbb5863bc8642844cf0d440c14b3b9de248a1697c192501b79b95f23d62ffe9"
     },
     {
       "path": "imagenes/While Waiting.webp",
@@ -8332,6 +8367,36 @@
       "sha256": "7f99560d7ca0645aa65c6a8db6e53da5eabdc357321005df1d36ac10a3cfb777"
     },
     {
+      "path": "capturas/Dead Pets A Punk Rock Slice of Life Sim/1.webp",
+      "size": 24502,
+      "sha256": "569e10e95dc185fcb782051f56779f20f6232f3ae067d30d16931d1649b29bf7"
+    },
+    {
+      "path": "capturas/Dead Pets A Punk Rock Slice of Life Sim/2.webp",
+      "size": 11748,
+      "sha256": "5de655d84b7818609c6f6c603cce82bdbe33296620290470e39fe024e2a23a3c"
+    },
+    {
+      "path": "capturas/Dead Pets A Punk Rock Slice of Life Sim/3.webp",
+      "size": 22138,
+      "sha256": "7a0a98ad57eef233c6e82e53944da33ab1bfc86e83d66dbdc5dfb96f0cd0d23a"
+    },
+    {
+      "path": "capturas/Dead Pets A Punk Rock Slice of Life Sim/4.webp",
+      "size": 28524,
+      "sha256": "75b010d25da28b9a73b3e2744965f24b9d4387c43c5cbdf2b4533efd3f666120"
+    },
+    {
+      "path": "capturas/Dead Pets A Punk Rock Slice of Life Sim/5.webp",
+      "size": 21466,
+      "sha256": "15fc9a337f4469d4068f94c10f8957c3126674eb1f2836e6933c691805bc6a10"
+    },
+    {
+      "path": "capturas/Dead Pets A Punk Rock Slice of Life Sim/6.webp",
+      "size": 10614,
+      "sha256": "0e70f995611ddbc323656d72c1f42708d1c40fdb46acf84c92d7bc5c97b460cf"
+    },
+    {
       "path": "capturas/Dead Season/1.webp",
       "size": 14202,
       "sha256": "10cb27369d18d1962249edc2e3122f1cf778c4c36ffd44f84c013fadc99a260b"
@@ -10665,6 +10730,36 @@
       "path": "capturas/Evil West/6.webp",
       "size": 31294,
       "sha256": "1abf9a05537896f191aa073e34e3697c2d3431d8801c99f4322cd72042566964"
+    },
+    {
+      "path": "capturas/Executive Assault 2/1.webp",
+      "size": 40192,
+      "sha256": "16fb974f15cd3a92014b95f97a9fb3c189cab422ec4cf0f81677617fb9f6c74d"
+    },
+    {
+      "path": "capturas/Executive Assault 2/2.webp",
+      "size": 47410,
+      "sha256": "7fd9c257e3e840ec113e4d71cf464b2ce3c3d7a5ce77456bfc75f8b4b9c08078"
+    },
+    {
+      "path": "capturas/Executive Assault 2/3.webp",
+      "size": 30720,
+      "sha256": "20dfc8c0af8694fbd6cc0fce10f3069df0ac98175e6278ee3b8556cbf3408897"
+    },
+    {
+      "path": "capturas/Executive Assault 2/4.webp",
+      "size": 27550,
+      "sha256": "ed5f8b9000182a80bea66370dcf01f6ae9837a36e873f427ba4c90b6a3c2ee61"
+    },
+    {
+      "path": "capturas/Executive Assault 2/5.webp",
+      "size": 37176,
+      "sha256": "ba5c9c85128c20dbdae73c36e2ca4c1291751438e0ae19460f49e5effa590662"
+    },
+    {
+      "path": "capturas/Executive Assault 2/6.webp",
+      "size": 17796,
+      "sha256": "0645ca950df4ff5a800623a8d44166cd33dc6f34f34e381cf2226d196cf14513"
     },
     {
       "path": "capturas/Factorio/1.webp",
@@ -16027,6 +16122,36 @@
       "sha256": "addc675f0612612eba7fd13780f11f4898a30166bc07b155965f4367275d96a5"
     },
     {
+      "path": "capturas/Mewgenics/1.webp",
+      "size": 24158,
+      "sha256": "dc401f76597d540f2cdb65091e2d42f89b223f4aea639abc9d7187101a956829"
+    },
+    {
+      "path": "capturas/Mewgenics/2.webp",
+      "size": 30000,
+      "sha256": "10cf9a13585143873cdfd4427b21437b678f6e37600261b5b328701740a340af"
+    },
+    {
+      "path": "capturas/Mewgenics/3.webp",
+      "size": 10324,
+      "sha256": "96910b5c63daa4a76b4c68fbf537b610607eb6ad2a27f2c238431c69a75f66fe"
+    },
+    {
+      "path": "capturas/Mewgenics/4.webp",
+      "size": 25352,
+      "sha256": "34b17276a1e5de0b67ca0dd9a6ceb9f6b37d8429cc136ff5e3be3d6b22a27b7e"
+    },
+    {
+      "path": "capturas/Mewgenics/5.webp",
+      "size": 29698,
+      "sha256": "5af082bd737e1cd5d2bdb625034df2516c46546f83495960b180285fb2a89a38"
+    },
+    {
+      "path": "capturas/Mewgenics/6.webp",
+      "size": 21502,
+      "sha256": "001478c71746d0604b5e91560fc3d694afbd581b4fbf229547b721f6a0d87d87"
+    },
+    {
       "path": "capturas/Microtopia/1.webp",
       "size": 46290,
       "sha256": "a586dfb4f485bbd1644c1e8f991f37b4907b00badc9cf3574155ee592cc2ec6d"
@@ -16465,6 +16590,36 @@
       "path": "capturas/Monster Prom 4 Monster Con/6.webp",
       "size": 42992,
       "sha256": "7fa35d242a7289576f87d52fa1e3daeba4a8365591fb1a5131d3de0fb654b780"
+    },
+    {
+      "path": "capturas/Monterey Jack/1.webp",
+      "size": 9684,
+      "sha256": "0619e1c60055364bf2e185ec02e4dc97b3d3cdb9701d4a15a4cd63fdf8bd1584"
+    },
+    {
+      "path": "capturas/Monterey Jack/2.webp",
+      "size": 15806,
+      "sha256": "1684a6d146ddbfec5a905c588d4c705017ef99350bf80f9dbc1806eb231b108f"
+    },
+    {
+      "path": "capturas/Monterey Jack/3.webp",
+      "size": 12934,
+      "sha256": "2980228ae8801f5199de4e1c8bb627e8626bb3265a338b26b18917ac313c8347"
+    },
+    {
+      "path": "capturas/Monterey Jack/4.webp",
+      "size": 11330,
+      "sha256": "04679cdeecc5baec815ca66dda80e0c806dc61f7519e6b9ae8d118e92c707011"
+    },
+    {
+      "path": "capturas/Monterey Jack/5.webp",
+      "size": 5448,
+      "sha256": "28c2ba5985dd4bd4034b51c2dd986565af974b06528ce4f158d15095ff48f2dd"
+    },
+    {
+      "path": "capturas/Monterey Jack/6.webp",
+      "size": 16890,
+      "sha256": "5ed89a53620b6794647b843ca54624a971b07c8190f8f76c90edfe88528c72b1"
     },
     {
       "path": "capturas/Mortal Kombat 1 Khaos Reigns Kollection Definitive Edition/1.webp",
@@ -24747,6 +24902,36 @@
       "sha256": "5cb63ed67c91273cd806a7aa54046bbbba0463107fed18ac1ab6c52e99e13360"
     },
     {
+      "path": "capturas/Total War Pharaoh Dynasties/1.webp",
+      "size": 12012,
+      "sha256": "bcc7693477aafec95cecbada6b333ef457aa36aa4e8cdfd212ea381546c18908"
+    },
+    {
+      "path": "capturas/Total War Pharaoh Dynasties/2.webp",
+      "size": 18882,
+      "sha256": "929677f568c24a64f3b7c539daadc234a0e1bd188722d8fa26a9395c2321e1c6"
+    },
+    {
+      "path": "capturas/Total War Pharaoh Dynasties/3.webp",
+      "size": 29226,
+      "sha256": "e789168ced438d1f0b25580393cc842164531294dedfb74a12ca232101c95a15"
+    },
+    {
+      "path": "capturas/Total War Pharaoh Dynasties/4.webp",
+      "size": 28804,
+      "sha256": "ea51e96f9de50ba5ac9bc84423a8f2688e04310317ae171e58caf56e0022699e"
+    },
+    {
+      "path": "capturas/Total War Pharaoh Dynasties/5.webp",
+      "size": 27236,
+      "sha256": "734115d532680f71ab1e359dc5ee179635c142845bab0413c7d325096b39602e"
+    },
+    {
+      "path": "capturas/Total War Pharaoh Dynasties/6.webp",
+      "size": 9396,
+      "sha256": "3d63478b3eabf26d80fc8008c9c9693516442176e1e994c6033c67b303a72135"
+    },
+    {
       "path": "capturas/Total War Rome II/1.webp",
       "size": 33628,
       "sha256": "812798d23fc5d74fda0c3eca21b151e5c0f6920948405a57ee43480fbcab9b9f"
@@ -24805,6 +24990,36 @@
       "path": "capturas/Toto’s Journey/6.webp",
       "size": 25422,
       "sha256": "1286f115134f75101f35bf495d6f6efbec6054290a38502e03f0cfdfe23cdec8"
+    },
+    {
+      "path": "capturas/Touhou Danmaku Kagura Phantasia Lost/1.webp",
+      "size": 43558,
+      "sha256": "2e10dff4daff4cee0cad8cb526db6e52d2667fdd957f44de44ff8219fccc3aba"
+    },
+    {
+      "path": "capturas/Touhou Danmaku Kagura Phantasia Lost/2.webp",
+      "size": 34760,
+      "sha256": "f49b70975e489c245efb258c61f53a5382a37cdc7324134687eace2ef056683b"
+    },
+    {
+      "path": "capturas/Touhou Danmaku Kagura Phantasia Lost/3.webp",
+      "size": 29136,
+      "sha256": "740fa769f2b72a8ce7378b1fce19d8f050cad77e2d497027ad72f3cc7a06abaa"
+    },
+    {
+      "path": "capturas/Touhou Danmaku Kagura Phantasia Lost/4.webp",
+      "size": 24998,
+      "sha256": "4a493a196d246898afac68f1e571b4083b08dbb32a631f402b5119f2d08a5097"
+    },
+    {
+      "path": "capturas/Touhou Danmaku Kagura Phantasia Lost/5.webp",
+      "size": 35148,
+      "sha256": "76c3bca508627a6e8bb6796c0d112a99b38cb64b84d0b2b0df1d31c295818a3f"
+    },
+    {
+      "path": "capturas/Touhou Danmaku Kagura Phantasia Lost/6.webp",
+      "size": 36922,
+      "sha256": "e668ce0146f1ef559c2dfcf9f10ca225eaff918c0f8f8e6894315fe872c46b91"
     },
     {
       "path": "capturas/Town to City/1.webp",
@@ -26277,6 +26492,36 @@
       "sha256": "0460c9dcbee1fca2668e0052d4ea61a516af4ef3452a2ce35404a93e511008f8"
     },
     {
+      "path": "capturas/Westwood Shadows/1.webp",
+      "size": 11420,
+      "sha256": "2c7cc25e4be2e0597f27964e6ec752b879fc0f09f398b685a3494058def082fa"
+    },
+    {
+      "path": "capturas/Westwood Shadows/2.webp",
+      "size": 25012,
+      "sha256": "f96728f29f506df11c16eb3b6817077b2ffdec8f054df7f310113537bb514a71"
+    },
+    {
+      "path": "capturas/Westwood Shadows/3.webp",
+      "size": 24866,
+      "sha256": "7338e93a5f4c65163cf7d6d1f66bfdf743ac8796c5f8fadfaea882c081470322"
+    },
+    {
+      "path": "capturas/Westwood Shadows/4.webp",
+      "size": 14982,
+      "sha256": "0d284c679441c579b1a24dbf07c4f73c1549c7058768d638822bda14f6b29bd0"
+    },
+    {
+      "path": "capturas/Westwood Shadows/5.webp",
+      "size": 21522,
+      "sha256": "bcf76cf61b835333f11aea410a366ae24dea876a5ff57a3c9318c2fa6ad2f131"
+    },
+    {
+      "path": "capturas/Westwood Shadows/6.webp",
+      "size": 12272,
+      "sha256": "9c4b8e47512cca27d2fea81880da88161c2d6c7aa2d20429a06fbdd9b1a9b10f"
+    },
+    {
       "path": "capturas/While Waiting/1.webp",
       "size": 42422,
       "sha256": "88249f4eab06594022cfd93c712f1f2a0487c9150102bd3b4ddc4492717743dc"
@@ -27672,6 +27917,11 @@
       "sha256": "4fd6481e3658ac9b78a4395a1289d5c204c0ee3dee893f8344e419d75110518d"
     },
     {
+      "path": "sinopsis/Dead Pets A Punk Rock Slice of Life Sim.txt",
+      "size": 3299,
+      "sha256": "3c738284843c24e84b28d8345127d065976e683485f78cf0457743298dca2a3c"
+    },
+    {
       "path": "sinopsis/Dead Season.txt",
       "size": 2056,
       "sha256": "7c5d1631ae55445704ac045fa44965ac5e4ae5360d75c16300e4eb178ea00a54"
@@ -28055,6 +28305,11 @@
       "path": "sinopsis/Evil West.txt",
       "size": 1263,
       "sha256": "dd128cab95a842a906ffb15e4b647f60b5e9ee11b393039c60a77d052da24542"
+    },
+    {
+      "path": "sinopsis/Executive Assault 2.txt",
+      "size": 3975,
+      "sha256": "747ca7c9f019cbed0cc13848fc90eeed33ab0e9cd740678358d1f40c431fea11"
     },
     {
       "path": "sinopsis/Factorio.txt",
@@ -28952,6 +29207,11 @@
       "sha256": "4ff514fd0e019266373b042d39e6d3676f918a4f76717d489870d8b0fd118443"
     },
     {
+      "path": "sinopsis/Mewgenics.txt",
+      "size": 2542,
+      "sha256": "9ec91fb6cf32a9f41dec665cabeb1eaed7ca4f279a574bb3a56143aa8703c5f9"
+    },
+    {
       "path": "sinopsis/Microtopia.txt",
       "size": 1217,
       "sha256": "48ab3edca600ebd171da0bc0e58ec32792873783f29a32f552967acfa4ab147c"
@@ -29025,6 +29285,11 @@
       "path": "sinopsis/Monster Prom 4 Monster Con.txt",
       "size": 1042,
       "sha256": "175ac7649bc6c990f8f038fd99b73bf6976e7ce49e2e5e18c3bf21e73212e1e5"
+    },
+    {
+      "path": "sinopsis/Monterey Jack.txt",
+      "size": 1488,
+      "sha256": "7f9fdd621eafc82e25b5a0b66bfd9bb33fd671834506855fca8bb6cb8b4371fd"
     },
     {
       "path": "sinopsis/Mortal Kombat 1 Khaos Reigns Kollection Definitive Edition.txt",
@@ -30412,6 +30677,11 @@
       "sha256": "2f9e88b57f921c103a45bf3ebd184f8d1f1558c0563b110ad1f8385d12bebfa8"
     },
     {
+      "path": "sinopsis/Total War Pharaoh Dynasties.txt",
+      "size": 1733,
+      "sha256": "f33810d9c45d2bffd6b9a7131532659cc097cc89e16db58f5f0fd9f7532acceb"
+    },
+    {
       "path": "sinopsis/Total War Rome II.txt",
       "size": 818,
       "sha256": "301891dccaf8713fc5a906ff55c50ee37adb3266648763c8369ba57d328c3777"
@@ -30420,6 +30690,11 @@
       "path": "sinopsis/Toto’s Journey.txt",
       "size": 977,
       "sha256": "cfe57873702d8d3d284e43fb5e1aba5930aedff87544d32778f857b6471e826a"
+    },
+    {
+      "path": "sinopsis/Touhou Danmaku Kagura Phantasia Lost.txt",
+      "size": 4178,
+      "sha256": "a41f19ea4d96d6e34f1984ff8a755b615feaf5bc4be89b1c0c3c15ab8a8984af"
     },
     {
       "path": "sinopsis/Town to City.txt",
@@ -30665,6 +30940,11 @@
       "path": "sinopsis/Welcome to Doll Town.txt",
       "size": 1455,
       "sha256": "2fee5c4ea87b989d65c39ca11e3037eb208d084a6882f96faaf5784d469ce9a6"
+    },
+    {
+      "path": "sinopsis/Westwood Shadows.txt",
+      "size": 2446,
+      "sha256": "ebe85609cd4b77142c5ba56e897331c49c4957848c66029e2d95e5365d330dc6"
     },
     {
       "path": "sinopsis/While Waiting.txt",
@@ -31527,6 +31807,11 @@
       "sha256": "0cd96e2621e9dd05b84a7e6b9b1fa02ff0b6a06766bf9b97f74df983f42a6dba"
     },
     {
+      "path": "datos/Dead Pets A Punk Rock Slice of Life Sim.txt",
+      "size": 190,
+      "sha256": "f552951c702840dc85d77e96ae6ccc64e9be85d73013e9b74ad385b2230ea1e0"
+    },
+    {
       "path": "datos/Dead Season.txt",
       "size": 241,
       "sha256": "a2170c223d8916883af26f9a1ba135b35bcde36ce730b95d221ceb3e5c9de544"
@@ -31910,6 +32195,11 @@
       "path": "datos/Evil West.txt",
       "size": 230,
       "sha256": "a8b0c811fb42d966b9c4e5dffc3e0187139102423f1355a0a17bb075515580fc"
+    },
+    {
+      "path": "datos/Executive Assault 2.txt",
+      "size": 254,
+      "sha256": "de93ab578ef2237cc44f23426d5f8481be7c169d45db74f03edd3f207014879e"
     },
     {
       "path": "datos/Factorio.txt",
@@ -32807,6 +33097,11 @@
       "sha256": "c76472bacd2f32adfb08b94913b8cdd98941b0b402329467e236cc3c4c251bbd"
     },
     {
+      "path": "datos/Mewgenics.txt",
+      "size": 213,
+      "sha256": "6c334f922e62b0c783d97e4dfd0a193a62b9c3ea24caeaf205d21fe01b35d870"
+    },
+    {
       "path": "datos/Microtopia.txt",
       "size": 164,
       "sha256": "27ac5056de922d54c4954189de7c7c40873d7a0244a2e2dc0d895fc8fe0ac9d3"
@@ -32880,6 +33175,11 @@
       "path": "datos/Monster Prom 4 Monster Con.txt",
       "size": 209,
       "sha256": "4428dada754adf2507a92b27c6e098f87693fda57c061e5b3ef45dea11674fa2"
+    },
+    {
+      "path": "datos/Monterey Jack.txt",
+      "size": 185,
+      "sha256": "db929c47e72c6cbf5b92cb1d7349bfa39c90d55047df69c9860f6bc6e739cefb"
     },
     {
       "path": "datos/Mortal Kombat 1 Khaos Reigns Kollection Definitive Edition.txt",
@@ -34267,6 +34567,11 @@
       "sha256": "99e881e59a304b7b527f9e4a6a4819845835b9bec174c857282099516b288dae"
     },
     {
+      "path": "datos/Total War Pharaoh Dynasties.txt",
+      "size": 244,
+      "sha256": "c7753684d4cca08038e820355d7fd8bfaa037a2070497cfb46f62d7d7112cf17"
+    },
+    {
       "path": "datos/Total War Rome II.txt",
       "size": 205,
       "sha256": "705fccbd520aa432f002a7b75d059342b66a726bf0b39e4e5d4fafa08dceb9b4"
@@ -34275,6 +34580,11 @@
       "path": "datos/Toto’s Journey.txt",
       "size": 202,
       "sha256": "f8a3d2b49e6c62ce04972b6bd3078799de78d449b2c87e1065f3113837b7ac68"
+    },
+    {
+      "path": "datos/Touhou Danmaku Kagura Phantasia Lost.txt",
+      "size": 184,
+      "sha256": "384923246ba1781044f36716362ff67c746c92b057bb8b4b49bc19344e68c21a"
     },
     {
       "path": "datos/Town to City.txt",
@@ -34520,6 +34830,11 @@
       "path": "datos/Welcome to Doll Town.txt",
       "size": 211,
       "sha256": "ffae253a1b94d41a09a259dd157d18743ac119787c6b0709d3253b465bba40f8"
+    },
+    {
+      "path": "datos/Westwood Shadows.txt",
+      "size": 190,
+      "sha256": "9ac37335b4a70d45f5c0419145e9ba9db1bbefa5613457de5a518f88972f850f"
     },
     {
       "path": "datos/While Waiting.txt",

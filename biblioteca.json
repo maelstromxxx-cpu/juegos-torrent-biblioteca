@@ -2512,6 +2512,11 @@
       "sha256": "247bb725cd09bf2903f855cea47e1a062d3e5d4371cb6de5ea80e32cfa78413e"
     },
     {
+      "path": "imagenes/Ranch Simulator Build, Farm, Hunt.webp",
+      "size": 63976,
+      "sha256": "7e6d544eefd4bda18c87de771f8d4915445c68cb77c8c69db89ecd158f115326"
+    },
+    {
       "path": "imagenes/Ranger’s Path National Park Simulator.webp",
       "size": 84826,
       "sha256": "98e8bcb37a67b54bda012b3dbec26ff51be4bcd42201ec645808069cf3c86961"
@@ -3395,11 +3400,6 @@
       "path": "imagenes/The Sims 2 Legacy Collection.webp",
       "size": 45742,
       "sha256": "4171639cc4a76f88b6840b67235d1a8e787603066d4b23a258f6eb2111cb2acc"
-    },
-    {
-      "path": "imagenes/The Sims 4.webp",
-      "size": 70056,
-      "sha256": "45b8cb931044092bbc9e9fbea31924754c89fab7616015c302c46c25f4025b18"
     },
     {
       "path": "imagenes/The Sims Legacy Collection.webp",
@@ -18897,6 +18897,66 @@
       "sha256": "6aa958bc574127d3712fef70ffefe045ca0d83d0488caabe949c5ca38e7f1131"
     },
     {
+      "path": "capturas/Ranch Simulator Build, Farm, Hunt/1.webp",
+      "size": 32626,
+      "sha256": "25023b9bee008e1c4b430ca2b3c092d3013a8b4782877dc794251c1d4dceeb91"
+    },
+    {
+      "path": "capturas/Ranch Simulator Build, Farm, Hunt/10.webp",
+      "size": 44566,
+      "sha256": "d87e572e113803d53d83fe304ce4434b2fea798319596101fd8f3784ef3647cb"
+    },
+    {
+      "path": "capturas/Ranch Simulator Build, Farm, Hunt/11.webp",
+      "size": 44960,
+      "sha256": "09e81c950d248c23623bafbfd89d974b4f2537a3567082d97bf51c0d52de8193"
+    },
+    {
+      "path": "capturas/Ranch Simulator Build, Farm, Hunt/12.webp",
+      "size": 17674,
+      "sha256": "28fc725f7a2c56ec32ffc6cd9da38066b61df82ef373c6bb3ae2f7e43ff4f019"
+    },
+    {
+      "path": "capturas/Ranch Simulator Build, Farm, Hunt/2.webp",
+      "size": 35510,
+      "sha256": "4365bf4ecd01c7daa3a7edace03e28903e46a7eea5312dcbdf4fc543f048558f"
+    },
+    {
+      "path": "capturas/Ranch Simulator Build, Farm, Hunt/3.webp",
+      "size": 51602,
+      "sha256": "b654e768e3e7bb8c87cac3b9e1c9b40b63e2b47476755d6e6212dbe034e4b00a"
+    },
+    {
+      "path": "capturas/Ranch Simulator Build, Farm, Hunt/4.webp",
+      "size": 44566,
+      "sha256": "d87e572e113803d53d83fe304ce4434b2fea798319596101fd8f3784ef3647cb"
+    },
+    {
+      "path": "capturas/Ranch Simulator Build, Farm, Hunt/5.webp",
+      "size": 44960,
+      "sha256": "09e81c950d248c23623bafbfd89d974b4f2537a3567082d97bf51c0d52de8193"
+    },
+    {
+      "path": "capturas/Ranch Simulator Build, Farm, Hunt/6.webp",
+      "size": 17674,
+      "sha256": "28fc725f7a2c56ec32ffc6cd9da38066b61df82ef373c6bb3ae2f7e43ff4f019"
+    },
+    {
+      "path": "capturas/Ranch Simulator Build, Farm, Hunt/7.webp",
+      "size": 32626,
+      "sha256": "25023b9bee008e1c4b430ca2b3c092d3013a8b4782877dc794251c1d4dceeb91"
+    },
+    {
+      "path": "capturas/Ranch Simulator Build, Farm, Hunt/8.webp",
+      "size": 35510,
+      "sha256": "4365bf4ecd01c7daa3a7edace03e28903e46a7eea5312dcbdf4fc543f048558f"
+    },
+    {
+      "path": "capturas/Ranch Simulator Build, Farm, Hunt/9.webp",
+      "size": 51602,
+      "sha256": "b654e768e3e7bb8c87cac3b9e1c9b40b63e2b47476755d6e6212dbe034e4b00a"
+    },
+    {
       "path": "capturas/Ranger’s Path National Park Simulator/1.webp",
       "size": 12272,
       "sha256": "d106ee99e651cb1cfe9520024c3f0d90982ab940c4aaee8382f4f01f87425e60"
@@ -24240,31 +24300,6 @@
       "path": "capturas/The Sims 2 Legacy Collection/5.webp",
       "size": 16458,
       "sha256": "5f1b71749e8a630335b46564ff63d905847dbee22a1a5d39cc05952099d33ab0"
-    },
-    {
-      "path": "capturas/The Sims 4/1.webp",
-      "size": 26272,
-      "sha256": "b88ad429725998b21ac9266404ed51c008c6cb201343ef771e7e95bf11b200a8"
-    },
-    {
-      "path": "capturas/The Sims 4/2.webp",
-      "size": 37276,
-      "sha256": "69c1634f6258ca98ee69beeb9479cbfb630fcee462fd222c6c3885a3556dd659"
-    },
-    {
-      "path": "capturas/The Sims 4/3.webp",
-      "size": 18070,
-      "sha256": "90f6a1d27b8af92d58c85fc740310e6767d997dcab98b1e7da83293c79f9c8c5"
-    },
-    {
-      "path": "capturas/The Sims 4/4.webp",
-      "size": 33816,
-      "sha256": "c908a3e1a403aa811e917f0e15278b0c8633da76c9d35a8ed097793dc79238b5"
-    },
-    {
-      "path": "capturas/The Sims 4/5.webp",
-      "size": 34824,
-      "sha256": "aab85d9b8e924d9dbe4a5e1ca6e8922edd3a7f4a6e7ce6f6d5445777acc1d7dc"
     },
     {
       "path": "capturas/The Sims Legacy Collection/1.webp",
@@ -29712,6 +29747,11 @@
       "sha256": "88e870a7d1d822c0b0b5c2e852952c1d26a54d529e12b2f6dcae66147b50397b"
     },
     {
+      "path": "sinopsis/Ranch Simulator Build, Farm, Hunt.txt",
+      "size": 2000,
+      "sha256": "c80ee78d9b9c4b5bfacb104882d5c5a3bceee92455c0ffe97a67376d2d692d7b"
+    },
+    {
       "path": "sinopsis/Ranger’s Path National Park Simulator.txt",
       "size": 1193,
       "sha256": "bf07655833300a73dc27181f5bcd119b8e4429adeb2e1edd974da68a1be67b95"
@@ -30595,11 +30635,6 @@
       "path": "sinopsis/The Sims 2 Legacy Collection.txt",
       "size": 1064,
       "sha256": "58bddef9ba5a8d895cbe6c13ac1ea4fb5d6e9d9120e6d74a26973cdc986f8276"
-    },
-    {
-      "path": "sinopsis/The Sims 4.txt",
-      "size": 1342,
-      "sha256": "94285944fbdbe967405918db12b9a5869275e7113b167df80532b2ab72b1988e"
     },
     {
       "path": "sinopsis/The Sims Legacy Collection.txt",
@@ -33607,6 +33642,11 @@
       "sha256": "c297b80d8cb943d6ad192b5e5bfcb3965e67dcc950fd5ad395db468b9b5110bd"
     },
     {
+      "path": "datos/Ranch Simulator Build, Farm, Hunt.txt",
+      "size": 179,
+      "sha256": "5b7142e71040e6bf165d1659d54db9779d0bcf4b295da782ca40349916d59cc6"
+    },
+    {
       "path": "datos/Ranger’s Path National Park Simulator.txt",
       "size": 218,
       "sha256": "960ba02db1082af38fbb43a53a64fd0cab99dcb2efa54039fec65e21e3c2f150"
@@ -34490,11 +34530,6 @@
       "path": "datos/The Sims 2 Legacy Collection.txt",
       "size": 205,
       "sha256": "f60feb2a12a761943f0d8cde6a744498c69ff99aa63098074820ff9d7ee86c61"
-    },
-    {
-      "path": "datos/The Sims 4.txt",
-      "size": 193,
-      "sha256": "6168efd4475503602125adf90b0d2112d67275fffcfd56517ac0c8453d98119a"
     },
     {
       "path": "datos/The Sims Legacy Collection.txt",

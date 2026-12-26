@@ -2562,6 +2562,11 @@
       "sha256": "3b17a89fe6e5349b2ee676a910e369edb7ae7e6637ad50af51508f1718a98e7c"
     },
     {
+      "path": "imagenes/Relooted.webp",
+      "size": 29778,
+      "sha256": "48bf12815aae09cca15c4851861e40430d7a5b7b2f8a07025d8225221a82da6c"
+    },
+    {
       "path": "imagenes/Remember Me.webp",
       "size": 63302,
       "sha256": "b87cc496ae9a32fd70573a581c9aa4335e2eecc97e75edef51f8b46b177410b1"
@@ -19192,6 +19197,36 @@
       "sha256": "b9a5a4e25d9837ff8ac56908f875ea6a7d76b65ac757007dbcf93a186a0177b6"
     },
     {
+      "path": "capturas/Relooted/1.webp",
+      "size": 19020,
+      "sha256": "961664ab748ab9ae97668b53fbd8b6580fc2fa7247ef68b1d35d58779b1fbcc1"
+    },
+    {
+      "path": "capturas/Relooted/2.webp",
+      "size": 31102,
+      "sha256": "4d6d0f33c9815c51b4baac0fa3667c833ae56ca1a77467dc53a49b519dbbd4ae"
+    },
+    {
+      "path": "capturas/Relooted/3.webp",
+      "size": 10290,
+      "sha256": "ae0b0ce68ffa4c177d941151dcec1c090548b8f2c28cd80d9d31169b5319a4f1"
+    },
+    {
+      "path": "capturas/Relooted/4.webp",
+      "size": 12870,
+      "sha256": "daf1da7708b4198ed322759f80d367961be56a996af89e1c69e596550dec04e7"
+    },
+    {
+      "path": "capturas/Relooted/5.webp",
+      "size": 18214,
+      "sha256": "37fef879cb93fa55fa8d6a92d25d1b7619f348e7af1f4f77f690f8a1368097de"
+    },
+    {
+      "path": "capturas/Relooted/6.webp",
+      "size": 19886,
+      "sha256": "b17ead36b47029f5da0f3da32b6cd97e1ffdf50df6725d38ecbeb00a7e0f63a9"
+    },
+    {
       "path": "capturas/Remember Me/1.webp",
       "size": 34482,
       "sha256": "6a2c5773bf4cbbfc6e9a9098afc1fd8d53e8091550e58f2da283043aa1ac0f76"
@@ -29727,6 +29762,11 @@
       "sha256": "a6d3346394b583530424a7271da32adddfad1eb4900cee06e40d33c7f21e5e8d"
     },
     {
+      "path": "sinopsis/Relooted.txt",
+      "size": 3209,
+      "sha256": "d91e1fe2d00ee98a1ad52088630756fb047505197f9fcc4e6b60414544b1925b"
+    },
+    {
       "path": "sinopsis/Remember Me.txt",
       "size": 1156,
       "sha256": "d48433bb609361536fcdf0d2286eaeac5f9c9daea9c0ffdfe53929757d8c87c0"
@@ -33615,6 +33655,11 @@
       "path": "datos/Red Dead Redemption.txt",
       "size": 159,
       "sha256": "968cccbae8f7fe2bc91a2a4c98afa30e7c7010e0430a425446217b15aa3b4a29"
+    },
+    {
+      "path": "datos/Relooted.txt",
+      "size": 175,
+      "sha256": "be96426fddeb8f5507472465a417d927e7f88dc9d20b54d2162b8bbb1b8ea8b5"
     },
     {
       "path": "datos/Remember Me.txt",

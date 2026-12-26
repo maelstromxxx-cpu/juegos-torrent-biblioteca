@@ -847,6 +847,11 @@
       "sha256": "e24efe1c505364374add915392a97f0095f98bd6265b76072a9d314ca08d8d05"
     },
     {
+      "path": "imagenes/Diablo II Resurrected.webp",
+      "size": 30046,
+      "sha256": "e6037a69ba5e053bea4b4c97fb387ce12f998cd9c36cc4ee64b3ec1349a9a2fc"
+    },
+    {
       "path": "imagenes/Digger Galactic Treasures.webp",
       "size": 16828,
       "sha256": "291e058f6e38a5a4ef62f445a9a796c400e1d2da429abc5ae2392013947393f9"
@@ -2137,6 +2142,11 @@
       "sha256": "9af7923f043df5e1b6491c521d24ee52cfa589c68cde63e18c218ea72672763e"
     },
     {
+      "path": "imagenes/My Cafe Manager Simulator.webp",
+      "size": 14456,
+      "sha256": "6376e0804adf87c1b82d961ec664825f9b568a5991e5cdcb9d0ee724257501e4"
+    },
+    {
       "path": "imagenes/My Little Puppy.webp",
       "size": 24204,
       "sha256": "950ed76604299605833bdd3b4039373543d51c5057948779b8a41f688e112622"
@@ -2705,6 +2715,11 @@
       "path": "imagenes/Seclusa.webp",
       "size": 12318,
       "sha256": "37f6327134eb4fa6791fd68eb8c4aeb895f0316b52b5b0ac3d2ac916ca6d1cce"
+    },
+    {
+      "path": "imagenes/Sector Unknown.webp",
+      "size": 34872,
+      "sha256": "655b672e6b2e3ef8331ca416234c8d2e0d9e5d8f1f370cf4fb55d2dbc90d3ac4"
     },
     {
       "path": "imagenes/Sekiro Shadows Die Twice.webp",
@@ -3352,6 +3367,11 @@
       "sha256": "4171639cc4a76f88b6840b67235d1a8e787603066d4b23a258f6eb2111cb2acc"
     },
     {
+      "path": "imagenes/The Sims 4.webp",
+      "size": 70056,
+      "sha256": "45b8cb931044092bbc9e9fbea31924754c89fab7616015c302c46c25f4025b18"
+    },
+    {
       "path": "imagenes/The Sims Legacy Collection.webp",
       "size": 42908,
       "sha256": "ffb9d747caf34ddb3ad714284854adda378fae262a91fc6ab3b17497cb69d1c9"
@@ -3685,6 +3705,11 @@
       "path": "imagenes/Warrior Cats Clans of the Forest.webp",
       "size": 35496,
       "sha256": "a6aab1e5567fa70421dc8fb324485d2ded37a402f339a85bf78419f3df92897e"
+    },
+    {
+      "path": "imagenes/Warriors Abyss.webp",
+      "size": 80974,
+      "sha256": "1a181114c177d9190f5a1c7fc47dbbac80c395d1c45a906c8b04f491a7bf9670"
     },
     {
       "path": "imagenes/Wartales.webp",
@@ -8880,6 +8905,36 @@
       "path": "capturas/Deus Ex Mankind Divided/6.webp",
       "size": 30486,
       "sha256": "6c7e18454cd64b55fe81ef067a9f06e8db4876ae48e1cc685fdec72f0ad4d732"
+    },
+    {
+      "path": "capturas/Diablo II Resurrected/1.webp",
+      "size": 7896,
+      "sha256": "726b47e15a400c35e07d79528d5855bd9050bf0ceaab09715c6f45fcd1011cda"
+    },
+    {
+      "path": "capturas/Diablo II Resurrected/2.webp",
+      "size": 12664,
+      "sha256": "cce830999dd9da4904530c1ca3de0fbe746e0a1e4d3031c16315695f4520d768"
+    },
+    {
+      "path": "capturas/Diablo II Resurrected/3.webp",
+      "size": 7518,
+      "sha256": "13ef8eeeffaf598932ac3e4a09f758456549150ae6965a43880471478b9a5883"
+    },
+    {
+      "path": "capturas/Diablo II Resurrected/4.webp",
+      "size": 8068,
+      "sha256": "2d9cd66de078cad089eed8a0b454d93f7a25f0a28537cfb4f82b5393c0b96714"
+    },
+    {
+      "path": "capturas/Diablo II Resurrected/5.webp",
+      "size": 28852,
+      "sha256": "c0aeee4f67fbe2b96fc9eb4045ec534851ee998876c66bb0b4d4dea44c2c9266"
+    },
+    {
+      "path": "capturas/Diablo II Resurrected/6.webp",
+      "size": 16698,
+      "sha256": "326d0623e76e5e6f5b350fa7f27b7c88bde4cccc10692f0a865af2edb45d036b"
     },
     {
       "path": "capturas/Digger Galactic Treasures/1.webp",
@@ -16622,6 +16677,36 @@
       "sha256": "23ef84a429e9ec0387805e9cdb092a2f78e67812e03062845e2cf8a7550c5812"
     },
     {
+      "path": "capturas/My Cafe Manager Simulator/1.webp",
+      "size": 20726,
+      "sha256": "567ee7acc8043dc69e473fb576999548fc54b01058ca27f7c490587fb1023381"
+    },
+    {
+      "path": "capturas/My Cafe Manager Simulator/2.webp",
+      "size": 19932,
+      "sha256": "f9a5c2fac71792012307c97f2bb2dd7e68ab62e1e594638adc80bede9ef45fdf"
+    },
+    {
+      "path": "capturas/My Cafe Manager Simulator/3.webp",
+      "size": 17106,
+      "sha256": "06cfd6bdf17f420dbc2d32ea6520ff19e29193fbbcb534b502e78b8aa6cde511"
+    },
+    {
+      "path": "capturas/My Cafe Manager Simulator/4.webp",
+      "size": 19210,
+      "sha256": "5a97e20357190a149d0a4168f563e92ef280fd00de3503675463f9a61a604490"
+    },
+    {
+      "path": "capturas/My Cafe Manager Simulator/5.webp",
+      "size": 21578,
+      "sha256": "5b8838800b9271424d6d32158e257dfd8e0b176d8fd85aaabf0bed7f7e9915c7"
+    },
+    {
+      "path": "capturas/My Cafe Manager Simulator/6.webp",
+      "size": 21722,
+      "sha256": "020342664be2806244d19d99237c88a82e3ac864102d0d2ad7296280a249d3a6"
+    },
+    {
       "path": "capturas/My Little Puppy/1.webp",
       "size": 17680,
       "sha256": "49fbe8908e01f4260048bb3730227d014beb8a0c73ed649f6a3b6c79dbd34d3b"
@@ -19985,6 +20070,36 @@
       "path": "capturas/Seclusa/6.webp",
       "size": 13410,
       "sha256": "4e8ef70f0cd1b27b286ab6ed51396f32ebbf074546d97317b64f7009b2739014"
+    },
+    {
+      "path": "capturas/Sector Unknown/1.webp",
+      "size": 17196,
+      "sha256": "aeb2f0f15fb7f30db785bb4f74b027661ea5b6987661b0bebf0ac8147e103985"
+    },
+    {
+      "path": "capturas/Sector Unknown/2.webp",
+      "size": 13322,
+      "sha256": "8d2b6de6f84c5ac8c298f4b6ade48dac428d58b6761b301c010176254d209f74"
+    },
+    {
+      "path": "capturas/Sector Unknown/3.webp",
+      "size": 35608,
+      "sha256": "f3e34e2194c1f88153c934dd50363e56effac6e86fa3b8b8d126f9ace7879fa2"
+    },
+    {
+      "path": "capturas/Sector Unknown/4.webp",
+      "size": 17108,
+      "sha256": "f63950aeee6adb25ac694fadf028d880c1a25b7dee7a215dcb961b0d29ecbf09"
+    },
+    {
+      "path": "capturas/Sector Unknown/5.webp",
+      "size": 14494,
+      "sha256": "881eb5f0d817095c20117d6b3f9658efb7e7f7ee69f2b175ab58af2638e3786d"
+    },
+    {
+      "path": "capturas/Sector Unknown/6.webp",
+      "size": 18510,
+      "sha256": "a09a9bc29524b9f02721303633430cb2f373a5722bd22a6ef23062f2012eb535"
     },
     {
       "path": "capturas/Sekiro Shadows Die Twice/1.webp",
@@ -23902,6 +24017,31 @@
       "sha256": "5f1b71749e8a630335b46564ff63d905847dbee22a1a5d39cc05952099d33ab0"
     },
     {
+      "path": "capturas/The Sims 4/1.webp",
+      "size": 26272,
+      "sha256": "b88ad429725998b21ac9266404ed51c008c6cb201343ef771e7e95bf11b200a8"
+    },
+    {
+      "path": "capturas/The Sims 4/2.webp",
+      "size": 37276,
+      "sha256": "69c1634f6258ca98ee69beeb9479cbfb630fcee462fd222c6c3885a3556dd659"
+    },
+    {
+      "path": "capturas/The Sims 4/3.webp",
+      "size": 18070,
+      "sha256": "90f6a1d27b8af92d58c85fc740310e6767d997dcab98b1e7da83293c79f9c8c5"
+    },
+    {
+      "path": "capturas/The Sims 4/4.webp",
+      "size": 33816,
+      "sha256": "c908a3e1a403aa811e917f0e15278b0c8633da76c9d35a8ed097793dc79238b5"
+    },
+    {
+      "path": "capturas/The Sims 4/5.webp",
+      "size": 34824,
+      "sha256": "aab85d9b8e924d9dbe4a5e1ca6e8922edd3a7f4a6e7ce6f6d5445777acc1d7dc"
+    },
+    {
       "path": "capturas/The Sims Legacy Collection/1.webp",
       "size": 24440,
       "sha256": "e2bdd6a2e68ac569940f0b72480bdbd4f6ba0f8532d3f312250db4c34a6f1886"
@@ -25897,6 +26037,31 @@
       "sha256": "ecdaabc0a8440088aaefbd188236393c711c09a1837cf90e92a67a25cb561fb4"
     },
     {
+      "path": "capturas/Warriors Abyss/1.webp",
+      "size": 55904,
+      "sha256": "39dab91d19141bd6223f38fe2895abc317a700b58303f695efce52dffa1441ef"
+    },
+    {
+      "path": "capturas/Warriors Abyss/2.webp",
+      "size": 33054,
+      "sha256": "b0bae28deefc860222a5d9642e42902862b92d5e78f5a5263fdb67d04dec2de7"
+    },
+    {
+      "path": "capturas/Warriors Abyss/3.webp",
+      "size": 37334,
+      "sha256": "826de0ac7b8c53c5dcdfcffa8714f4c701daddeafd3d1a43379815da0e152ebd"
+    },
+    {
+      "path": "capturas/Warriors Abyss/4.webp",
+      "size": 28616,
+      "sha256": "81a632362d9588ee160b67f2094b884e4d1a5e686b2d83f1abd37a32e673c56f"
+    },
+    {
+      "path": "capturas/Warriors Abyss/5.webp",
+      "size": 43688,
+      "sha256": "3dff391aab7f7ba253fb69952acd0d6c1dea0e3bf0f999b70889ffb77a84abaf"
+    },
+    {
       "path": "capturas/Wartales/1.webp",
       "size": 36812,
       "sha256": "f53a9851617e2ec4d19a652607922aa031a4d87cd10015a2112a7b2e6cb65946"
@@ -27567,6 +27732,11 @@
       "sha256": "6dae115cbe7340343961474f51c448bded75fbd6c7958a7486b25e0124ab517a"
     },
     {
+      "path": "sinopsis/Diablo II Resurrected.txt",
+      "size": 3264,
+      "sha256": "8e40f9321207602b2d42a3ecd0fc6e308a2d069a015a00d305c35f3c9862e430"
+    },
+    {
       "path": "sinopsis/Digger Galactic Treasures.txt",
       "size": 1374,
       "sha256": "dbed84d76649c1af98508dc288bd1eaaf660618b340278d6b711bfa57642e6f2"
@@ -28857,6 +29027,11 @@
       "sha256": "575b28c235a475cda5cd0586af1b757c531898f7e114b35728a6ab7719147df2"
     },
     {
+      "path": "sinopsis/My Cafe Manager Simulator.txt",
+      "size": 1937,
+      "sha256": "ff324ac4043dfa6ed92214bb26db288bb05fc2c5ac36d708b181a116736dcc32"
+    },
+    {
       "path": "sinopsis/My Little Puppy.txt",
       "size": 476,
       "sha256": "8608461ea41445b6c75dd742aea391e0e9f5143253f327a1753f1cc3ec09d49a"
@@ -29425,6 +29600,11 @@
       "path": "sinopsis/Seclusa.txt",
       "size": 2084,
       "sha256": "76cafd68c7d27cf3dad7005a60043790948ba41f451ea4f854a2d04026dbb6db"
+    },
+    {
+      "path": "sinopsis/Sector Unknown.txt",
+      "size": 2548,
+      "sha256": "caf781a993d3a0166c5cfbb295228f2b96d0a9183e3be2515a699cf326e5bfd4"
     },
     {
       "path": "sinopsis/Sekiro Shadows Die Twice.txt",
@@ -30072,6 +30252,11 @@
       "sha256": "58bddef9ba5a8d895cbe6c13ac1ea4fb5d6e9d9120e6d74a26973cdc986f8276"
     },
     {
+      "path": "sinopsis/The Sims 4.txt",
+      "size": 1342,
+      "sha256": "94285944fbdbe967405918db12b9a5869275e7113b167df80532b2ab72b1988e"
+    },
+    {
       "path": "sinopsis/The Sims Legacy Collection.txt",
       "size": 706,
       "sha256": "4cbfe159edbe93a8ec1da4970eb8a79ae18b6e7f2ba50c19cf836806965b5821"
@@ -30405,6 +30590,11 @@
       "path": "sinopsis/Warrior Cats Clans of the Forest.txt",
       "size": 683,
       "sha256": "b34a54dcd7443b3b593fafebab9f71b16690054a9d10910be34728c68c922e27"
+    },
+    {
+      "path": "sinopsis/Warriors Abyss.txt",
+      "size": 1493,
+      "sha256": "959e69b97288d47c1303ab63b92124756f6032bb6964e1d0a2b2498e8eb323c7"
     },
     {
       "path": "sinopsis/Wartales.txt",
@@ -31390,6 +31580,11 @@
       "path": "datos/Deus Ex Mankind Divided.txt",
       "size": 236,
       "sha256": "ad04643382d28c7110cf29eb820355b969f3b98a254af6ef4f919eef42965d92"
+    },
+    {
+      "path": "datos/Diablo II Resurrected.txt",
+      "size": 205,
+      "sha256": "6b1e9852a960f6d55192767bcf52fb037c88d00a0a70bc1dd978fc047dd56f91"
     },
     {
       "path": "datos/Digger Galactic Treasures.txt",
@@ -32682,6 +32877,11 @@
       "sha256": "53c368e6d1b00e2945ec7aea3df735cf87bf2b79947cac33d8e52fb02a82f196"
     },
     {
+      "path": "datos/My Cafe Manager Simulator.txt",
+      "size": 178,
+      "sha256": "5ce732c50cc061723bc4cd3d7e348bf754447a26da8e3004b52078f17d1b8429"
+    },
+    {
       "path": "datos/My Little Puppy.txt",
       "size": 193,
       "sha256": "88112f3db13c110de1fd14b703e7ceacead5684e6ba32565d31db8a0f0acef16"
@@ -33250,6 +33450,11 @@
       "path": "datos/Seclusa.txt",
       "size": 178,
       "sha256": "b5b4b99016e534e28edc0048f81ff1b7d80e2e234a508ae0d4ea39afa048d765"
+    },
+    {
+      "path": "datos/Sector Unknown.txt",
+      "size": 176,
+      "sha256": "af1adfa5fb070e1909bc9cf13b07b2339995ec63be757a07cb6fa2aee8965a21"
     },
     {
       "path": "datos/Sekiro Shadows Die Twice.txt",
@@ -33897,6 +34102,11 @@
       "sha256": "f60feb2a12a761943f0d8cde6a744498c69ff99aa63098074820ff9d7ee86c61"
     },
     {
+      "path": "datos/The Sims 4.txt",
+      "size": 193,
+      "sha256": "6168efd4475503602125adf90b0d2112d67275fffcfd56517ac0c8453d98119a"
+    },
+    {
       "path": "datos/The Sims Legacy Collection.txt",
       "size": 205,
       "sha256": "bd89037279079ae683b6780216fbbafd005f7446641f61ecfe99fa8350178436"
@@ -34230,6 +34440,11 @@
       "path": "datos/Warrior Cats Clans of the Forest.txt",
       "size": 184,
       "sha256": "48587ed78715c3149d530387102572c47d3083cdb0226ec07e3ab604c38a7785"
+    },
+    {
+      "path": "datos/Warriors Abyss.txt",
+      "size": 184,
+      "sha256": "7171ba182c2c72bc3d7e670f77134b2c24015bc8e73a970855a21649946e3a42"
     },
     {
       "path": "datos/Wartales.txt",

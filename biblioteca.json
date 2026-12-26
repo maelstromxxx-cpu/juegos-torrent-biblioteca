@@ -377,6 +377,11 @@
       "sha256": "ca31bf0adb9141cb0746246762b40268a3f1cff048bb0720a0f0bf6facbd424e"
     },
     {
+      "path": "imagenes/BlazBlue Entropy Effect.webp",
+      "size": 15174,
+      "sha256": "b746ff1f3f922751f0f64d88c4e543fe6c286a40f203552803c757e4e1d67538"
+    },
+    {
       "path": "imagenes/Blitzkrieg 3 Deluxe Edition.webp",
       "size": 28622,
       "sha256": "c6a4bdee1339828ca2b69ff2588e243960f71bbea2135f2db538e2a6bbeee22e"
@@ -520,6 +525,11 @@
       "path": "imagenes/CarX Street.webp",
       "size": 29950,
       "sha256": "f71a0b782b2d792ebf559cc0ba7e320a129928c82e785f4611777a638627f9bb"
+    },
+    {
+      "path": "imagenes/Cash Cleaner Simulator.webp",
+      "size": 80032,
+      "sha256": "deb3cd17be11fba857269cdc7100052e0bf0cd8f43b43e56d5f3178b2601cedb"
     },
     {
       "path": "imagenes/Castlevania Belmont’s Curse Midnight Edition.webp",
@@ -1582,6 +1592,11 @@
       "sha256": "522a2e178ee898d701d70c51c3e0d4847f5d9f637ea4df64226dc9ed1de3b1d4"
     },
     {
+      "path": "imagenes/Hordes of Hunger.webp",
+      "size": 52330,
+      "sha256": "d261ebfa4d5a814943a8d18c8e3cec2faf36fa1ae08e2955d8cce90a01f4f495"
+    },
+    {
       "path": "imagenes/Horizon Forbidden West Complete Edition.webp",
       "size": 58316,
       "sha256": "2d78a922b2dff7254ed21612114f91f8502137a12b6b76e4d671b4af1cd15d63"
@@ -2597,6 +2612,11 @@
       "sha256": "3d1ab81ab9074bd5e09e4e18da95ec3eebd69aa08f62a6b4597bc6503610da47"
     },
     {
+      "path": "imagenes/Ride 6.webp",
+      "size": 65512,
+      "sha256": "9a72a84085b9267d9074e67b22690ec6c21e30724312738c21cca55e6b1f209d"
+    },
+    {
       "path": "imagenes/Riders Republic.webp",
       "size": 85548,
       "sha256": "0d178e7f1469e8afb88eea11b31bb1832de6676c3ca5539f1d72658dd3224923"
@@ -2892,6 +2912,11 @@
       "sha256": "dc0247fddc9f0ebc1c35aaae134f75c06fd4d2aa4203f19824dc45cfc5cd8c0d"
     },
     {
+      "path": "imagenes/Spirit of the North 2.webp",
+      "size": 58640,
+      "sha256": "9ec558adb917319b227dde0f49ff135d21c0dcc9e34439519444f6814383d276"
+    },
+    {
       "path": "imagenes/Spiritfall.webp",
       "size": 54562,
       "sha256": "5649d1b1cb3cc07d09f4a0b39e8e0bbae168c69f4415f86987d92d9f7d63692c"
@@ -3170,6 +3195,11 @@
       "path": "imagenes/The Boss Gangster Criminal Empire.webp",
       "size": 23268,
       "sha256": "4b8dfc94a5dcffdba2667e86771bee0b1c839a75bd25b4f3f3069ec4c709f967"
+    },
+    {
+      "path": "imagenes/The Butcher’s Village.webp",
+      "size": 14710,
+      "sha256": "d3b7cb6e7d6d586d4ffada9ac73397a77280c15da89ddc3b933917814a84a608"
     },
     {
       "path": "imagenes/The Callisto Protocol.webp",
@@ -6007,6 +6037,36 @@
       "sha256": "e13597cf43f2285a50ac1a912664af5deb8748bfb2b97a6680232981585917c1"
     },
     {
+      "path": "capturas/BlazBlue Entropy Effect/1.webp",
+      "size": 30440,
+      "sha256": "0d41596cd83be80e5a119e481501beb4c5c3fc14691b4365b47bb576a506bb65"
+    },
+    {
+      "path": "capturas/BlazBlue Entropy Effect/2.webp",
+      "size": 20254,
+      "sha256": "4d2bd3ee8c552a7e23ad7a778a8718dabc4fd57c343227876ed9cf0588343792"
+    },
+    {
+      "path": "capturas/BlazBlue Entropy Effect/3.webp",
+      "size": 19202,
+      "sha256": "ba2c8cf415cdcfcaf9621b6e04ed36a219ad79b027be04478a05cec3ecdf54d4"
+    },
+    {
+      "path": "capturas/BlazBlue Entropy Effect/4.webp",
+      "size": 16900,
+      "sha256": "f2c5e2d679a1fcab11e2d96381489b174e07ab5144be8a1e79d18a62b3f310e1"
+    },
+    {
+      "path": "capturas/BlazBlue Entropy Effect/5.webp",
+      "size": 12384,
+      "sha256": "4ad502b635b814e51dceda57c709f9af932b0c7477488b2eae8b1b5dd3fb43ef"
+    },
+    {
+      "path": "capturas/BlazBlue Entropy Effect/6.webp",
+      "size": 24358,
+      "sha256": "375e303b3b7bd55b34549f262224062b96d20f7dd1f597ad2d137f5c15a43bb3"
+    },
+    {
       "path": "capturas/Blitzkrieg 3 Deluxe Edition/1.webp",
       "size": 54692,
       "sha256": "54d275e70e7a0a1af90a77f2922e27255fab9db7d902f42cdd5f3fca7f65a54e"
@@ -6880,6 +6940,36 @@
       "path": "capturas/CarX Street/5.webp",
       "size": 15010,
       "sha256": "5b4bfdf09338b4f5a472f70ce477af4caa89f64b87f74710a76a8a2ac27ea8a1"
+    },
+    {
+      "path": "capturas/Cash Cleaner Simulator/1.webp",
+      "size": 20682,
+      "sha256": "4eb250f1288f6521536f9d9d51b2538a7984b6bb8104a04380ed834c9865bdad"
+    },
+    {
+      "path": "capturas/Cash Cleaner Simulator/2.webp",
+      "size": 28680,
+      "sha256": "fd5444fdc6411d6d610cd4b1278e797cc2bbdac37300c0d47cbef8dd1d8a1855"
+    },
+    {
+      "path": "capturas/Cash Cleaner Simulator/3.webp",
+      "size": 26470,
+      "sha256": "3050cea6008aaf0faf591a2de3699349d65535f84db34bfc23ae3346d8ad9b74"
+    },
+    {
+      "path": "capturas/Cash Cleaner Simulator/4.webp",
+      "size": 32964,
+      "sha256": "61dd8d29997aaaea4f5e09d98331626139bf334730a2f96dc07a2113f38fc699"
+    },
+    {
+      "path": "capturas/Cash Cleaner Simulator/5.webp",
+      "size": 19288,
+      "sha256": "5acac67e5c8dbe23259a1bf79ec4c2500c7038998d1e7abc3e4a59ec0e4a9175"
+    },
+    {
+      "path": "capturas/Cash Cleaner Simulator/6.webp",
+      "size": 24324,
+      "sha256": "a2c28eb4ff36af44ba131ee755929b193d4396d6bad8e67bfa62e4c87e6f9b78"
     },
     {
       "path": "capturas/Castlevania Belmont’s Curse Midnight Edition/1.webp",
@@ -13292,6 +13382,36 @@
       "sha256": "56cbc33b42d986e24ef1cc29f31df65deed9004ec2e90110958e9243b707e26c"
     },
     {
+      "path": "capturas/Hordes of Hunger/1.webp",
+      "size": 20226,
+      "sha256": "7fce99f09959683d573a1d3226a5a31d6f7c41b6167b5659b9135082157446f7"
+    },
+    {
+      "path": "capturas/Hordes of Hunger/2.webp",
+      "size": 39924,
+      "sha256": "f4287fac371de8a89ea033031880564edede7c49729ed3d8dfafe3eb088e2fe1"
+    },
+    {
+      "path": "capturas/Hordes of Hunger/3.webp",
+      "size": 17118,
+      "sha256": "af9b4d573e72a638566edd4695f3f1123770ec656a5384d8abd802ade0138a91"
+    },
+    {
+      "path": "capturas/Hordes of Hunger/4.webp",
+      "size": 27914,
+      "sha256": "494b2ca658ec9f2a3629982a9bad998c9a771c89dc7af07eb68e8c4697935e55"
+    },
+    {
+      "path": "capturas/Hordes of Hunger/5.webp",
+      "size": 15966,
+      "sha256": "268d4b418a0eed7d2af77c0ad621018648d129febb25ce8eb3b547ea8656e355"
+    },
+    {
+      "path": "capturas/Hordes of Hunger/6.webp",
+      "size": 20022,
+      "sha256": "1fe20fa5e53d34dad663c552a403f808c02fa699554e0b1e2724f825f0cff33a"
+    },
+    {
       "path": "capturas/Horizon Forbidden West Complete Edition/1.webp",
       "size": 34794,
       "sha256": "9843b20ed3cea2917a2e29df261c5ca879baff30e6519b5b94cb7df63245d850"
@@ -19302,6 +19422,36 @@
       "sha256": "464e780fdd044caae79c621402e252225610deda5aa178e2064bb6acc0b705c4"
     },
     {
+      "path": "capturas/Ride 6/1.webp",
+      "size": 20254,
+      "sha256": "d2b54a73c52031a7ac9effbabf3740f3b5b73b2d77b07e4c1cfde297b676a6cc"
+    },
+    {
+      "path": "capturas/Ride 6/2.webp",
+      "size": 14368,
+      "sha256": "58a9d201820ba005d0136e56680044bf0fca7e7279fae334d0fdf067e7b497d8"
+    },
+    {
+      "path": "capturas/Ride 6/3.webp",
+      "size": 33874,
+      "sha256": "8adbc0d5888650dcb6a4ff9247872b047dbb2c39e3727c1bb41062db32fe1f43"
+    },
+    {
+      "path": "capturas/Ride 6/4.webp",
+      "size": 34532,
+      "sha256": "0278567ef3ca6e9b38886b1438f533cd472fca890f488c2d01d96a9f68bc583b"
+    },
+    {
+      "path": "capturas/Ride 6/5.webp",
+      "size": 12550,
+      "sha256": "f327f3c0b3e081fb9d1d35ca4ab11cac8e3ad2523e72a2ac81ab158ddb167d57"
+    },
+    {
+      "path": "capturas/Ride 6/6.webp",
+      "size": 14830,
+      "sha256": "b2fbcb49f5771d27d365269c4f8360aca0750f3d513eeac6cf7faeb5b2c3e379"
+    },
+    {
       "path": "capturas/Riders Republic/1.webp",
       "size": 15712,
       "sha256": "ceb29e740271beeff5c9423466b04a1ace7ddcb5a117afb6019a26a5bad478b5"
@@ -21087,6 +21237,36 @@
       "sha256": "548835347e305acd77a20c4e2b435eb6289c8fcce6d0a464805580d0d469e2ac"
     },
     {
+      "path": "capturas/Spirit of the North 2/1.webp",
+      "size": 15896,
+      "sha256": "a944b8a5e19d8814fdddcd7462dba07e35450d77f04a85ebb49ab721e37a97f9"
+    },
+    {
+      "path": "capturas/Spirit of the North 2/2.webp",
+      "size": 28294,
+      "sha256": "c16fccec3c88564fb362052a6da22f63c988c00fe2566f02a1e4275a9fea0ff4"
+    },
+    {
+      "path": "capturas/Spirit of the North 2/3.webp",
+      "size": 20938,
+      "sha256": "9667976060776635375e255dacc3c0f402949bbd835d365a52e8b8eeff5fe7bc"
+    },
+    {
+      "path": "capturas/Spirit of the North 2/4.webp",
+      "size": 32024,
+      "sha256": "b20e9880853f90b46c129be6939c09ffa8ae164ad54268776c97897f5519d79c"
+    },
+    {
+      "path": "capturas/Spirit of the North 2/5.webp",
+      "size": 16512,
+      "sha256": "fe405c40769bdc30e860ea1de48d5314536765a9b61c4cfa28b87137bc151052"
+    },
+    {
+      "path": "capturas/Spirit of the North 2/6.webp",
+      "size": 14196,
+      "sha256": "8ec15a926b1eaa6eec48b03c434b65aedf0c0a8a323287444286fb48c5b49463"
+    },
+    {
       "path": "capturas/Spiritfall/1.webp",
       "size": 25020,
       "sha256": "edcc5deabb6bad83ac0c543fbafaf34010438d1da652b24ca4018914fc4e9ad1"
@@ -22785,6 +22965,36 @@
       "path": "capturas/The Boss Gangster Criminal Empire/6.webp",
       "size": 21128,
       "sha256": "9ce67baf860ae98a5a13d3c176bc33180bde40fd8cb4d6fa67ae73130a554579"
+    },
+    {
+      "path": "capturas/The Butcher’s Village/1.webp",
+      "size": 10948,
+      "sha256": "c540169f6f7b5e29500560549113fd40ce388d93bf51d8e3410af9c8830fc962"
+    },
+    {
+      "path": "capturas/The Butcher’s Village/2.webp",
+      "size": 12162,
+      "sha256": "4d806fe94452d8014e9378ca095534ac631bbf00185702d818a9768350a001a4"
+    },
+    {
+      "path": "capturas/The Butcher’s Village/3.webp",
+      "size": 14854,
+      "sha256": "f9fdccaaa94e4e72ea8fa86e2ccf991b6577a8bf73a9e2049684f2b2165b4089"
+    },
+    {
+      "path": "capturas/The Butcher’s Village/4.webp",
+      "size": 4626,
+      "sha256": "d8bb4f9de235092cf90f8353624d8cc68c328f440a2c7e193b3b403e8d889fd2"
+    },
+    {
+      "path": "capturas/The Butcher’s Village/5.webp",
+      "size": 2668,
+      "sha256": "67345f0ff0855f9e20aa5884d6de2f96c7cb6697ce31e9f22c5e50cf680fe23a"
+    },
+    {
+      "path": "capturas/The Butcher’s Village/6.webp",
+      "size": 3386,
+      "sha256": "7e8380fda9a1b5de4d1754d665b410b288d389c1133537fe653e74cc16fd51d4"
     },
     {
       "path": "capturas/The Callisto Protocol/1.webp",
@@ -26887,6 +27097,11 @@
       "sha256": "44a58a4e63707d1e35e890ef4cdc556e7d9fe5a76fc04ac02bbd5da03da900de"
     },
     {
+      "path": "sinopsis/BlazBlue Entropy Effect.txt",
+      "size": 1621,
+      "sha256": "5954215cb261aa33c820053cbcf05621559b05d820c79586391eb190d1dddef5"
+    },
+    {
       "path": "sinopsis/Blitzkrieg 3 Deluxe Edition.txt",
       "size": 1310,
       "sha256": "26237a48b76138d7ef3c171a61a0bb253e418074c92d862950d60c32433cdfb8"
@@ -27030,6 +27245,11 @@
       "path": "sinopsis/CarX Street.txt",
       "size": 386,
       "sha256": "e669f2e3ee7fc5f96cacfaeed5f9d678af58e24c82739f12c278171b79df5388"
+    },
+    {
+      "path": "sinopsis/Cash Cleaner Simulator.txt",
+      "size": 3388,
+      "sha256": "d0879ff4d270976d5bd43b44b74d4ce0bf2e40d6c717e3c140a68652e36f1885"
     },
     {
       "path": "sinopsis/Castlevania Belmont’s Curse Midnight Edition.txt",
@@ -28092,6 +28312,11 @@
       "sha256": "12657a885ca52c2f3eb60c027e61fdf10285fec4b0c9ba11962a8d30d274afb2"
     },
     {
+      "path": "sinopsis/Hordes of Hunger.txt",
+      "size": 2119,
+      "sha256": "0d66d334f93c536f5c7db9de684349c2d84b8a60304e57a241d09d1adbd2df5c"
+    },
+    {
       "path": "sinopsis/Horizon Forbidden West Complete Edition.txt",
       "size": 870,
       "sha256": "9e198663cf6bfe08e7cc2b98c972175961a401763e5bfff76029cafc75173643"
@@ -29107,6 +29332,11 @@
       "sha256": "356a550c89eb3195ba976a35725077827901e09f1177c4b7a5b35faa26136f81"
     },
     {
+      "path": "sinopsis/Ride 6.txt",
+      "size": 1717,
+      "sha256": "515606ba76139a5c127692c7dbf8d50aa6449b6c5bdad224d8cad17993e175e2"
+    },
+    {
       "path": "sinopsis/Riders Republic.txt",
       "size": 826,
       "sha256": "9778aa6b9fa835d5aec646529fe01b8bf56faa856107a2fdc156d6f3e45c9052"
@@ -29402,6 +29632,11 @@
       "sha256": "2ed37c8c4f6970bb680ea48bf5e2c66c70884a9852b7f615fda94e48b4439dd4"
     },
     {
+      "path": "sinopsis/Spirit of the North 2.txt",
+      "size": 1410,
+      "sha256": "467550b3aeb4940148d0bffdbb6ca4642c9b8b06097f368b11261e2d0cb0bdab"
+    },
+    {
       "path": "sinopsis/Spiritfall.txt",
       "size": 1264,
       "sha256": "0c2edb464bd8c0abdc2fe055c9a19e6684e714653e74731a941b2bbd2bff0fdc"
@@ -29680,6 +29915,11 @@
       "path": "sinopsis/The Boss Gangster Criminal Empire.txt",
       "size": 592,
       "sha256": "83dad3ccea1c089c7175f31f29dc3fe8a7a7afb1efd60ec9bec33b5342e4879e"
+    },
+    {
+      "path": "sinopsis/The Butcher’s Village.txt",
+      "size": 1529,
+      "sha256": "a7f91bf0c2ef8beaccd0630817781bfe5ef2bf62580a8dfa908a32ba0bb57a3d"
     },
     {
       "path": "sinopsis/The Callisto Protocol.txt",
@@ -30682,6 +30922,11 @@
       "sha256": "ebba26b780aaf2a173260bf84c43fcddefe88af64e6f15b4625f9bad4594c2a5"
     },
     {
+      "path": "datos/BlazBlue Entropy Effect.txt",
+      "size": 238,
+      "sha256": "d34c65a6e9c0ee39ef064271e15bad04eaa6e7376a1488420d1a0021643c4abe"
+    },
+    {
       "path": "datos/Blitzkrieg 3 Deluxe Edition.txt",
       "size": 209,
       "sha256": "efbd67173e9dc00608fbc4c3720dd0d60d42c54d8114d62a0a53b070ac758154"
@@ -30825,6 +31070,11 @@
       "path": "datos/CarX Street.txt",
       "size": 261,
       "sha256": "530e797ace8436e8fd1509620e03f0671342e0257872cd63be120282f2047296"
+    },
+    {
+      "path": "datos/Cash Cleaner Simulator.txt",
+      "size": 189,
+      "sha256": "304e0d3a27efd40a40b0f15aab8de99ac0493fe0a743d39f5a65b2ebe5ef425b"
     },
     {
       "path": "datos/Castlevania Belmont’s Curse Midnight Edition.txt",
@@ -31887,6 +32137,11 @@
       "sha256": "e0ff72bd4286e5dccc54edd8cb35533b6a0ac80cbe699ba2c82a6e03eff1fc3d"
     },
     {
+      "path": "datos/Hordes of Hunger.txt",
+      "size": 173,
+      "sha256": "7db3630a852b12795901c99dcd3d61978aa01539eda7f1a46f21a6c7daabf8f0"
+    },
+    {
       "path": "datos/Horizon Forbidden West Complete Edition.txt",
       "size": 247,
       "sha256": "8d655f3334bca8c068e6b12c75f2f856fa28db840a71d09ba674098fa9d867db"
@@ -32902,6 +33157,11 @@
       "sha256": "57a4b17724720752281e1c6ec08a72ee4021a7d8d9330a50cc0aceb05ead993a"
     },
     {
+      "path": "datos/Ride 6.txt",
+      "size": 220,
+      "sha256": "da8484aabbf9d9f82d105d588471d2e621a243b38a555e3ee39f31673ae1fb0b"
+    },
+    {
       "path": "datos/Riders Republic.txt",
       "size": 278,
       "sha256": "127dd9cc805a7904500ba5ea1ea1d4f0f4a80218c5c89f751e8e241097abcb81"
@@ -33197,6 +33457,11 @@
       "sha256": "6649dd47e11d436f7889141bab572bab7d6813b918ff7b984578464016568e27"
     },
     {
+      "path": "datos/Spirit of the North 2.txt",
+      "size": 214,
+      "sha256": "a07f75706e41368663f9e04d90228d1aa0f72d771dc2d5dbc5334167958ed466"
+    },
+    {
       "path": "datos/Spiritfall.txt",
       "size": 187,
       "sha256": "084257bfbf62795cb7346b86e2307162302f851842ff5023fd3eb465d6d318e9"
@@ -33475,6 +33740,11 @@
       "path": "datos/The Boss Gangster Criminal Empire.txt",
       "size": 200,
       "sha256": "0906990b2434bc30cbc8cf26a8edf2871388d70423f780768693a68f3ef36ed0"
+    },
+    {
+      "path": "datos/The Butcher’s Village.txt",
+      "size": 191,
+      "sha256": "24efd83d9f374cc347cb762f6d7651f055993b5e9fd5428ec6d7ccecbd0e6dcb"
     },
     {
       "path": "datos/The Callisto Protocol.txt",

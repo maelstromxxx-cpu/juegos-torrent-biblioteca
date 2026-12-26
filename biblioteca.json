@@ -142,6 +142,11 @@
       "sha256": "e093f63ac36e2f7a4ba5aa8845e357fa22d5af3261248a39af3fa5faa7636f4c"
     },
     {
+      "path": "imagenes/Anthem#9.webp",
+      "size": 39134,
+      "sha256": "23ce8b0312624a4cae44f7bb96af0f370970d2009ff877b37056516d78fe0057"
+    },
+    {
       "path": "imagenes/Appulse.webp",
       "size": 20166,
       "sha256": "b10dcd0c0529ebebcdd0783f80209bfd3be589c00615ed95f474cfb2e93be29d"
@@ -382,6 +387,11 @@
       "sha256": "b746ff1f3f922751f0f64d88c4e543fe6c286a40f203552803c757e4e1d67538"
     },
     {
+      "path": "imagenes/Blind Touch.webp",
+      "size": 45426,
+      "sha256": "a7faee689c3668385262c2aaca041067b849da63a71cebc30444ff2fe294eff1"
+    },
+    {
       "path": "imagenes/Blitzkrieg 3 Deluxe Edition.webp",
       "size": 28622,
       "sha256": "c6a4bdee1339828ca2b69ff2588e243960f71bbea2135f2db538e2a6bbeee22e"
@@ -592,6 +602,11 @@
       "sha256": "47c33e04a45fb07e40b88d5579ae3e39b8885fa92f1a6c59dbc31ad25ea52ca2"
     },
     {
+      "path": "imagenes/Colonize.webp",
+      "size": 20954,
+      "sha256": "8d1e36d430fad570c207a82bcfdfd6c24ff9eb1413d752c59df2aae85ffc74c3"
+    },
+    {
       "path": "imagenes/Combat Mission Shock Force 2.webp",
       "size": 23230,
       "sha256": "d64ff3b0e95298ee0a0970b1ef9cbad93098b22534a41c066e9046a8415a5198"
@@ -750,6 +765,11 @@
       "path": "imagenes/Days Gone.webp",
       "size": 22240,
       "sha256": "6e69165670c2f1e8af03f06b0f16c6a96b4eb72818344da29a21bfeb10e7a787"
+    },
+    {
+      "path": "imagenes/Dead Grid.webp",
+      "size": 27924,
+      "sha256": "e26cced38da9871a2128fb543bfc17d9b9aa7e5c73b52b93a6de13dbccace6fd"
     },
     {
       "path": "imagenes/Dead in Antares.webp",
@@ -1397,6 +1417,11 @@
       "sha256": "aff44d50e848922dfa81949f21d9b86bf46f2c58ac5bec205280913cbe28472f"
     },
     {
+      "path": "imagenes/God Forsaken.webp",
+      "size": 40738,
+      "sha256": "9a63ea5ebf6517b751f15637a9596d96fe59ad6845386cbbc93ff9f62f3c57a3"
+    },
+    {
       "path": "imagenes/God of War III Remastered.webp",
       "size": 148420,
       "sha256": "6d3377e94e330e62a386c6bd2fc6511dc41845bbb5b1272c57aa03c8ea049e93"
@@ -1655,6 +1680,11 @@
       "path": "imagenes/House Party Total Indulgence Bundle.webp",
       "size": 36626,
       "sha256": "a33d544c0cb039d1e5174068cfbdf71ce396162b5c8d2646d0132546da42706a"
+    },
+    {
+      "path": "imagenes/Hoverflow.webp",
+      "size": 49800,
+      "sha256": "4786aa5ff1034472e28c50913a615fafeb92e5003c5ec1a3480095cece33e9e2"
     },
     {
       "path": "imagenes/HumanitZ.webp",
@@ -2157,6 +2187,11 @@
       "sha256": "e4a84bef9893c39cc15091dc3e52d2eb8a96baedf334c691ac71048e2092178f"
     },
     {
+      "path": "imagenes/Monster Train 2.webp",
+      "size": 89970,
+      "sha256": "2e73126238e9d3e108785e337dddcc87c8b819cfea7ec32b751596c855bc9087"
+    },
+    {
       "path": "imagenes/Monterey Jack.webp",
       "size": 14194,
       "sha256": "66e775967e854140414b4efc1827cf1b68b534bf0f9ad7b639a9ce37741b870b"
@@ -2205,6 +2240,11 @@
       "path": "imagenes/My Cafe Manager Simulator.webp",
       "size": 14456,
       "sha256": "6376e0804adf87c1b82d961ec664825f9b568a5991e5cdcb9d0ee724257501e4"
+    },
+    {
+      "path": "imagenes/My Hero Academia All’s Justice.webp",
+      "size": 95274,
+      "sha256": "4f8691aed00f7546dbc68261f6f0abe2c665a8ae627b14ef556cc70debb1c7cd"
     },
     {
       "path": "imagenes/My Little Puppy.webp",
@@ -2440,6 +2480,11 @@
       "path": "imagenes/Pokémon Pokopia.webp",
       "size": 41424,
       "sha256": "4ab80069e076f7e5aad8ce721a6f628a20ca041018c11439636eae3797bd8f1f"
+    },
+    {
+      "path": "imagenes/Poly Td.webp",
+      "size": 11528,
+      "sha256": "61531f041dead3c34191d905e88f1676a1f76eb4b8f5c68bf977a50f510fc62a"
     },
     {
       "path": "imagenes/Poppy Playtime.webp",
@@ -3092,6 +3137,11 @@
       "sha256": "7084ec0a77f72bde7ff636b5d140e3498b7c99484e3b30246822322e38407e67"
     },
     {
+      "path": "imagenes/Streamer Life Simulator 2.webp",
+      "size": 23954,
+      "sha256": "433793e96fd99a1628193a6b2eb3ba2b914b4e4b02594e2890a4d5baf87461a8"
+    },
+    {
       "path": "imagenes/Streetdog BMX.webp",
       "size": 59916,
       "sha256": "b9ae64d9a6c1292bb6396b2caf6c3c2c36321063061c071cafdf578df25e3180"
@@ -3375,6 +3425,11 @@
       "path": "imagenes/The Last of Us Part II.webp",
       "size": 53726,
       "sha256": "17fe57e7d8f04b1258e57a650d575e0ef5d32c06fe7684ce2db81b156d55dcb4"
+    },
+    {
+      "path": "imagenes/The Last Spell.webp",
+      "size": 86284,
+      "sha256": "dd1b4ce6fb5f11f2c12e2e236673f614d27a013f112018d87b0681e288aedf38"
     },
     {
       "path": "imagenes/The Legend of Heroes Trails beyond the Horizon.webp",
@@ -4775,6 +4830,36 @@
       "path": "capturas/Another Crab’s Treasure/6.webp",
       "size": 19404,
       "sha256": "3dcc28bc4248d8eac63a56c06460b6a20824a92bb8421a3e89b65de7defebf91"
+    },
+    {
+      "path": "capturas/Anthem#9/1.webp",
+      "size": 49032,
+      "sha256": "11d9deba919c64de57a774bc36d998cc241b740eb51f58586fb32bdadecf4222"
+    },
+    {
+      "path": "capturas/Anthem#9/2.webp",
+      "size": 26598,
+      "sha256": "75cbb2be9d902c6aa5f511f68d642263a5664eef1ddefc7bbfe9cfb3d2763d6f"
+    },
+    {
+      "path": "capturas/Anthem#9/3.webp",
+      "size": 51852,
+      "sha256": "b975207a337fa9438c3aa38237ef6d06cba842ae8bce724eb3b8d7abef3dde92"
+    },
+    {
+      "path": "capturas/Anthem#9/4.webp",
+      "size": 19956,
+      "sha256": "d07a5df8758624c0bc758b1123f14bc69c469ab6d797d41c4da6b56d8cd0a066"
+    },
+    {
+      "path": "capturas/Anthem#9/5.webp",
+      "size": 21222,
+      "sha256": "e3e3994ebf8d4e572405c1a6d40b3b932494217be2069b2b5fd2475b5165aca6"
+    },
+    {
+      "path": "capturas/Anthem#9/6.webp",
+      "size": 32180,
+      "sha256": "2f18a2a002a4c68c72e978f904a5cf7c0342815ac169f01ca1b2e7ecfb2c17ed"
     },
     {
       "path": "capturas/Appulse/1.webp",
@@ -6182,6 +6267,36 @@
       "sha256": "375e303b3b7bd55b34549f262224062b96d20f7dd1f597ad2d137f5c15a43bb3"
     },
     {
+      "path": "capturas/Blind Touch/1.webp",
+      "size": 9694,
+      "sha256": "8fb67ab0da73221b3790882efe2a0e90f60ff8b1a98a43d45914b18911edd045"
+    },
+    {
+      "path": "capturas/Blind Touch/2.webp",
+      "size": 8578,
+      "sha256": "3410696614c178161bb111ae2d7fcb6b5ea364ccba605056bf238110bf27e6ca"
+    },
+    {
+      "path": "capturas/Blind Touch/3.webp",
+      "size": 14382,
+      "sha256": "2ad39b3efd06cc77e22feeca4a7b8dee7fe10be39178caf286967d6ea7d24c9f"
+    },
+    {
+      "path": "capturas/Blind Touch/4.webp",
+      "size": 7102,
+      "sha256": "37ea3b0cee07cacdfb34d5a650599234c610451292e52a105bc6a82868dd9b0e"
+    },
+    {
+      "path": "capturas/Blind Touch/5.webp",
+      "size": 4710,
+      "sha256": "c3feca60fdecbb714c3c460ada074458e76edf1de33045aed2e824c5cf964806"
+    },
+    {
+      "path": "capturas/Blind Touch/6.webp",
+      "size": 9434,
+      "sha256": "38ed24dc0f7ef169f2380699a5bc06a10f40c530d58ab169c5804590d7511589"
+    },
+    {
       "path": "capturas/Blitzkrieg 3 Deluxe Edition/1.webp",
       "size": 54692,
       "sha256": "54d275e70e7a0a1af90a77f2922e27255fab9db7d902f42cdd5f3fca7f65a54e"
@@ -7447,6 +7562,36 @@
       "sha256": "b001ea6b13d43fabc3f7397a04bcda15a945b698dcbb020809902700f046dfae"
     },
     {
+      "path": "capturas/Colonize/1.webp",
+      "size": 48658,
+      "sha256": "097dab43eac035f80a59f498de940ba22bd72d15cf9c4f3b13aafc3c2c55c068"
+    },
+    {
+      "path": "capturas/Colonize/2.webp",
+      "size": 21656,
+      "sha256": "3ac7f10929883b72c7d3b052ba79929eb5381d95026384f1bdb68faa0a7ff8a9"
+    },
+    {
+      "path": "capturas/Colonize/3.webp",
+      "size": 42588,
+      "sha256": "9424fac569667e425827a8a19d9f21285ed0d184bbeb76a228365dc78cd543d6"
+    },
+    {
+      "path": "capturas/Colonize/4.webp",
+      "size": 25172,
+      "sha256": "b4f1d174483f5c2fc65acfe8e3537dced633d56bc10cc575fde2eacc52f930b1"
+    },
+    {
+      "path": "capturas/Colonize/5.webp",
+      "size": 45246,
+      "sha256": "2406f5789a9b5580ff6d6a5f9068eec5098745f51d49f293b425e1f5cc5d0731"
+    },
+    {
+      "path": "capturas/Colonize/6.webp",
+      "size": 14376,
+      "sha256": "198bc8ff9a1f53910dda0c96c5f11191031b9e861ee22b05719738bdddb1f10a"
+    },
+    {
       "path": "capturas/Combat Mission Shock Force 2/1.webp",
       "size": 27852,
       "sha256": "27b03b06da3f8b165e83c0ece472f53e6377b4dd672472dcc6b918b8fbda58f8"
@@ -8410,6 +8555,36 @@
       "path": "capturas/Days Gone/6.webp",
       "size": 15876,
       "sha256": "12018cc3eef754f91fa818e52f4157ffff62677dcd571d3f048283d803ea173a"
+    },
+    {
+      "path": "capturas/Dead Grid/1.webp",
+      "size": 21416,
+      "sha256": "080697a5dfc391effd72410dc16695a0e2fdab04f20a2e611c958d8ae7c86a94"
+    },
+    {
+      "path": "capturas/Dead Grid/2.webp",
+      "size": 20018,
+      "sha256": "079bbb3ff14dc2318091703e8a6dedcbe8c8aa516653656ebbabf8d2c5b5bf2b"
+    },
+    {
+      "path": "capturas/Dead Grid/3.webp",
+      "size": 18310,
+      "sha256": "d561fe58f6b60a0516249d9f24a785c7349db74fc916e9f9668d27890c5322df"
+    },
+    {
+      "path": "capturas/Dead Grid/4.webp",
+      "size": 25912,
+      "sha256": "0fde5c1a17088b2cf61b339ec03eea122b2f97b440f9d77d75c3785c50c6aeb7"
+    },
+    {
+      "path": "capturas/Dead Grid/5.webp",
+      "size": 28068,
+      "sha256": "e122a1f2389a2422613a547f186b10d50ba13584612d061b732ce4311334ef18"
+    },
+    {
+      "path": "capturas/Dead Grid/6.webp",
+      "size": 18722,
+      "sha256": "495db969f6cb7820283c0dc86549ce0c20341bc9f092521d8b2cd0f0a3de9ae4"
     },
     {
       "path": "capturas/Dead in Antares/1.webp",
@@ -12302,6 +12477,36 @@
       "sha256": "d732dc0d4a6a718011818fcb74288513f30770b651fe0e9ea0d3ff69587aaa93"
     },
     {
+      "path": "capturas/God Forsaken/1.webp",
+      "size": 13532,
+      "sha256": "fae985b50b9a28c4ba10bac04c586aeae51608dc8894e73ff26f876fa3fe7e2e"
+    },
+    {
+      "path": "capturas/God Forsaken/2.webp",
+      "size": 15322,
+      "sha256": "d75f0696f203a916abd5bb6d26e7d8d1bce1270fbc2fa39879b517ada34a7efe"
+    },
+    {
+      "path": "capturas/God Forsaken/3.webp",
+      "size": 15266,
+      "sha256": "bca221652539db882d6025074e264bedd0d5a48b620a276ce32e2f4b1e66f85b"
+    },
+    {
+      "path": "capturas/God Forsaken/4.webp",
+      "size": 16196,
+      "sha256": "e1682774d15af92a211d7ead58d0c23e65123fb4d3c438b0801011238fabe738"
+    },
+    {
+      "path": "capturas/God Forsaken/5.webp",
+      "size": 22880,
+      "sha256": "c362f0f3298235c3575fa48dde31991a5d9923e5a43e71b798839ca310c86072"
+    },
+    {
+      "path": "capturas/God Forsaken/6.webp",
+      "size": 26082,
+      "sha256": "cfbf449a3a8737b4b3ddb20f3943b98028a8206281227c491dc995c5eb24e9f6"
+    },
+    {
       "path": "capturas/God of War/1.webp",
       "size": 31386,
       "sha256": "e6724d9fd0c024c9810f4fe13bb749466497523074ce2cf6ee843a8be120e5c5"
@@ -13880,6 +14085,36 @@
       "path": "capturas/House Party Total Indulgence Bundle/6.webp",
       "size": 17548,
       "sha256": "f76c151e8937a30827246bd1bce03ca7fbbc809566845f4399e3d90d2bca8a6a"
+    },
+    {
+      "path": "capturas/Hoverflow/1.webp",
+      "size": 13542,
+      "sha256": "3221b1097d89de020b40eb8f1bdd0af752af8327ec12bacaf6818a48c3f55e5c"
+    },
+    {
+      "path": "capturas/Hoverflow/2.webp",
+      "size": 19560,
+      "sha256": "348b627e38cba58e47092ac00f0aa4312b3d2bf5cf60a15aad78cf2823e8b822"
+    },
+    {
+      "path": "capturas/Hoverflow/3.webp",
+      "size": 12518,
+      "sha256": "b0ad8a5f378abb4c995652f01aa7aaa6f9c3ce65cc40be8538e42b37ca9d85dc"
+    },
+    {
+      "path": "capturas/Hoverflow/4.webp",
+      "size": 16272,
+      "sha256": "96aa85e702a4c748943689e57473dec3960f463790ccb711757346dee6217e2c"
+    },
+    {
+      "path": "capturas/Hoverflow/5.webp",
+      "size": 12916,
+      "sha256": "85082f716548ece6fe2568d03c41d389e58d6592f081e9fce33abbdd5ac84c5a"
+    },
+    {
+      "path": "capturas/Hoverflow/6.webp",
+      "size": 13942,
+      "sha256": "63713c0b614a9a155e4b58e02c6fbb6a42250a4d3176b36b9b5f6fe3d05cea30"
     },
     {
       "path": "capturas/HumanitZ/1.webp",
@@ -16847,6 +17082,36 @@
       "sha256": "7fa35d242a7289576f87d52fa1e3daeba4a8365591fb1a5131d3de0fb654b780"
     },
     {
+      "path": "capturas/Monster Train 2/1.webp",
+      "size": 38806,
+      "sha256": "ab840ee4044e892194b376f973219f54747fcdb578d8e24ee5f3da724d28f54a"
+    },
+    {
+      "path": "capturas/Monster Train 2/2.webp",
+      "size": 23024,
+      "sha256": "3fe8e1fbf23016be9b0c41c290291ac7e11d965333c64c88e76aa5aec2245a65"
+    },
+    {
+      "path": "capturas/Monster Train 2/3.webp",
+      "size": 32534,
+      "sha256": "0eb872f3ac1744d785a98c484c217ba3a68df7681b8ff2116a1af36dcd131ba9"
+    },
+    {
+      "path": "capturas/Monster Train 2/4.webp",
+      "size": 36312,
+      "sha256": "be0b17be081c35172f380d347fda267a3a2782580897a1b95292c6a8346cf568"
+    },
+    {
+      "path": "capturas/Monster Train 2/5.webp",
+      "size": 33926,
+      "sha256": "b7b073dd5d0b3c5b3d2459cafa3262db69bdc89e0c2e1fb413d64a980d755b3b"
+    },
+    {
+      "path": "capturas/Monster Train 2/6.webp",
+      "size": 34320,
+      "sha256": "ce551126b8e74c3be08fcb47cde993cba933603b12239cfd5461f460517c9364"
+    },
+    {
       "path": "capturas/Monterey Jack/1.webp",
       "size": 9684,
       "sha256": "0619e1c60055364bf2e185ec02e4dc97b3d3cdb9701d4a15a4cd63fdf8bd1584"
@@ -17150,6 +17415,36 @@
       "path": "capturas/My Cafe Manager Simulator/6.webp",
       "size": 21722,
       "sha256": "020342664be2806244d19d99237c88a82e3ac864102d0d2ad7296280a249d3a6"
+    },
+    {
+      "path": "capturas/My Hero Academia All’s Justice/1.webp",
+      "size": 21150,
+      "sha256": "855e135ab6a7aef52dfd4a43ff980fd0b4915e576de63361819ae47d6b56ba63"
+    },
+    {
+      "path": "capturas/My Hero Academia All’s Justice/2.webp",
+      "size": 9572,
+      "sha256": "ee5aaf49d6948bce7715a95beff9322950693a7ecb35a4e82cca3605fd6190fb"
+    },
+    {
+      "path": "capturas/My Hero Academia All’s Justice/3.webp",
+      "size": 28894,
+      "sha256": "75f9540caea5123aef5080cb80b7c83f984a5baa48e1c8fc5560f01b5f2f8e09"
+    },
+    {
+      "path": "capturas/My Hero Academia All’s Justice/4.webp",
+      "size": 30678,
+      "sha256": "ab66e4e78631ab2c52e9de6b222f983ec5bfaf7d02540e43cb22f1d8f8d90192"
+    },
+    {
+      "path": "capturas/My Hero Academia All’s Justice/5.webp",
+      "size": 24658,
+      "sha256": "ad812a0e375d685ab9f6e114e392f6c0198e57c3e987378110c332199a5d6334"
+    },
+    {
+      "path": "capturas/My Hero Academia All’s Justice/6.webp",
+      "size": 21008,
+      "sha256": "86904237e34af17937506a105c301126af044c589de865653076ff3921d9d725"
     },
     {
       "path": "capturas/My Little Puppy/1.webp",
@@ -18530,6 +18825,36 @@
       "path": "capturas/Pokémon Pokopia/5.webp",
       "size": 19192,
       "sha256": "42264a3777d0177b62261211e98bae7c42575f38fc57f4f23c1d1fe3fe0b7afc"
+    },
+    {
+      "path": "capturas/Poly Td/1.webp",
+      "size": 19490,
+      "sha256": "ac5f98da0698114138e45fc62168caefa28f36f5663b99c18bd4df8ada7814d3"
+    },
+    {
+      "path": "capturas/Poly Td/2.webp",
+      "size": 19394,
+      "sha256": "4033f2654314a48c3014d74866b39e2ee388d13c9dd2cb70a38234652cc8d203"
+    },
+    {
+      "path": "capturas/Poly Td/3.webp",
+      "size": 24036,
+      "sha256": "894568c9686e07dde1c03136afb419a5faa747b3676c60dd511386be3afd2448"
+    },
+    {
+      "path": "capturas/Poly Td/4.webp",
+      "size": 19170,
+      "sha256": "4534f2ad6dd87be8c83617564cc5341b1224d67322ee0abe2173ba98360b329b"
+    },
+    {
+      "path": "capturas/Poly Td/5.webp",
+      "size": 18316,
+      "sha256": "3099877ce0371001b971b56348ff2235e8c98f36f47ccf9b846987a5963b8500"
+    },
+    {
+      "path": "capturas/Poly Td/6.webp",
+      "size": 22238,
+      "sha256": "0640631910da3c3919f55bc4f83c3dbd4b9c539bd876f368a8e4736bd7f53e34"
     },
     {
       "path": "capturas/Poppy Playtime/1.webp",
@@ -22452,6 +22777,36 @@
       "sha256": "65122016b559d830945630b5839252f00631468c3d6a1716a423a507eecbc61b"
     },
     {
+      "path": "capturas/Streamer Life Simulator 2/1.webp",
+      "size": 18592,
+      "sha256": "c2d98ecf32c28f10ef583ff6996f5dc0cbacb5b40c83173d2a69e97064784323"
+    },
+    {
+      "path": "capturas/Streamer Life Simulator 2/2.webp",
+      "size": 22482,
+      "sha256": "7b9731efa003e0c608a9681679cedc480ef5d76f5466adda9ab3f3d2393dc211"
+    },
+    {
+      "path": "capturas/Streamer Life Simulator 2/3.webp",
+      "size": 21194,
+      "sha256": "34f17c0747d9dd5b19370660ecaee5c7bd57f16595b05f2df709981430f0fc78"
+    },
+    {
+      "path": "capturas/Streamer Life Simulator 2/4.webp",
+      "size": 21000,
+      "sha256": "99ee262784c68dfd3ae5f41da33ba245e9d05bf403cc6b77265ae87c5cfaaab6"
+    },
+    {
+      "path": "capturas/Streamer Life Simulator 2/5.webp",
+      "size": 9370,
+      "sha256": "d18d8ecd5b69f2ee067f6dab3e29d7084b9a69bca41c6a469195fdc032e056fa"
+    },
+    {
+      "path": "capturas/Streamer Life Simulator 2/6.webp",
+      "size": 16062,
+      "sha256": "4a828067227d7e137e430aa6ad39b6e69ae5858423f6e7f26ac9518fae3413c2"
+    },
+    {
       "path": "capturas/Streetdog BMX/1.webp",
       "size": 26978,
       "sha256": "b325895e065d3048e16c382411a5b9aedf45618d7f5c523b5011df3d8ef189ba"
@@ -24205,6 +24560,36 @@
       "path": "capturas/The Last of Us Part II/8.webp",
       "size": 29902,
       "sha256": "9f6f504704b2eb9c2345d39ba14a6806e1a717b17dd7c6f1ebb5b14aa4641f80"
+    },
+    {
+      "path": "capturas/The Last Spell/1.webp",
+      "size": 28866,
+      "sha256": "374dc7c00f8e4ad3c469ad62d0bda2a2cbf789c606314f9884f044ea027972ca"
+    },
+    {
+      "path": "capturas/The Last Spell/2.webp",
+      "size": 22052,
+      "sha256": "1abd84e21b85551e4c85ceda8c2073f50d09656f2348bd270bb3aa5b8ed84479"
+    },
+    {
+      "path": "capturas/The Last Spell/3.webp",
+      "size": 27034,
+      "sha256": "02667ac3f4cd0c318f677f9b63c6c02b67561b847b5596738c8d84b07ffbbe7c"
+    },
+    {
+      "path": "capturas/The Last Spell/4.webp",
+      "size": 27718,
+      "sha256": "f95e846fa899c7b9185ac972cbb5cf76a6dde214b71fe4b277f08f160344d78b"
+    },
+    {
+      "path": "capturas/The Last Spell/5.webp",
+      "size": 25798,
+      "sha256": "2e4d261d6b8b24682f0e1c3ba4dd9f69fcdf182fc65fd7855e068fad1353de84"
+    },
+    {
+      "path": "capturas/The Last Spell/6.webp",
+      "size": 44390,
+      "sha256": "8f1e451b0add81e87b01fd9afdef7493c15e7b68067ec95c940c0a07a76b8cfc"
     },
     {
       "path": "capturas/The Legend of Heroes Trails beyond the Horizon/1.webp",
@@ -27687,6 +28072,11 @@
       "sha256": "1323d20049fde385697ee7ffbb97cd23f0032486818d31662a8832171f8944cf"
     },
     {
+      "path": "sinopsis/Anthem#9.txt",
+      "size": 3795,
+      "sha256": "d7e2e160c707877b10839f7d35ca5a86a3c362ec4b5efa4c2ac4a48c5ebb567d"
+    },
+    {
       "path": "sinopsis/Appulse.txt",
       "size": 1329,
       "sha256": "5fb1ec5e2e79c58ea636c5fe95114e13e8641d1ba3831d2d0119fa43f10a7c32"
@@ -27927,6 +28317,11 @@
       "sha256": "5954215cb261aa33c820053cbcf05621559b05d820c79586391eb190d1dddef5"
     },
     {
+      "path": "sinopsis/Blind Touch.txt",
+      "size": 949,
+      "sha256": "ac20939da92935f7a5bf4e6b92e5c3993a2103723d68f11dd8e269eb6b8944c0"
+    },
+    {
       "path": "sinopsis/Blitzkrieg 3 Deluxe Edition.txt",
       "size": 1310,
       "sha256": "26237a48b76138d7ef3c171a61a0bb253e418074c92d862950d60c32433cdfb8"
@@ -28137,6 +28532,11 @@
       "sha256": "9170a9a914321c064804f758692a39b2b4f6c8c521893a9c4736904305e44669"
     },
     {
+      "path": "sinopsis/Colonize.txt",
+      "size": 959,
+      "sha256": "e52ecbd2cfe5d419f7cfd29b037dcc633c5cba73db5effaa6931c1140af4496a"
+    },
+    {
       "path": "sinopsis/Combat Mission Shock Force 2.txt",
       "size": 9363,
       "sha256": "fb4cf858eee15c5cf6b2c4356cf4ef5c7e65e59e928ca632df4dc0bba089890f"
@@ -28295,6 +28695,11 @@
       "path": "sinopsis/Days Gone.txt",
       "size": 587,
       "sha256": "9f5422b905f328c892c2a8bd79db5c4ee9ecf6ca7550b9788aee8b22deb52dce"
+    },
+    {
+      "path": "sinopsis/Dead Grid.txt",
+      "size": 1437,
+      "sha256": "c280c3c454a68e5d24af97077bf6d27a7d5317abee3802ad7786f7ecffcadf5c"
     },
     {
       "path": "sinopsis/Dead in Antares.txt",
@@ -28942,6 +29347,11 @@
       "sha256": "41f881ddbc594e6ffa8f57e03113ae054e93c20aa019761b0169bf69a81f2e8f"
     },
     {
+      "path": "sinopsis/God Forsaken.txt",
+      "size": 3436,
+      "sha256": "74023b8b822791516ca708574745788124cb35946365c2e78911517987b34b2d"
+    },
+    {
       "path": "sinopsis/God of War III Remastered.txt",
       "size": 1093,
       "sha256": "6347acaebfc9d6f1b68574dd96423c79ccf66cf597b7a9bdc0526e57ea9ec865"
@@ -29200,6 +29610,11 @@
       "path": "sinopsis/House Party Total Indulgence Bundle.txt",
       "size": 691,
       "sha256": "c32410e921e8abd48e3277f7f48f0b7fb750b056cd67edb13ebe00289731c99e"
+    },
+    {
+      "path": "sinopsis/Hoverflow.txt",
+      "size": 1227,
+      "sha256": "51d0341f2845426e2b6608b3f7872dec552236db31e3a900b6057551560bae1c"
     },
     {
       "path": "sinopsis/HumanitZ.txt",
@@ -29702,6 +30117,11 @@
       "sha256": "175ac7649bc6c990f8f038fd99b73bf6976e7ce49e2e5e18c3bf21e73212e1e5"
     },
     {
+      "path": "sinopsis/Monster Train 2.txt",
+      "size": 3062,
+      "sha256": "55ca09aaa4eb68da7acb730ca206b8bcf2b4e4d5b974d63f7b68b28bf69b6269"
+    },
+    {
       "path": "sinopsis/Monterey Jack.txt",
       "size": 1488,
       "sha256": "7f9fdd621eafc82e25b5a0b66bfd9bb33fd671834506855fca8bb6cb8b4371fd"
@@ -29750,6 +30170,11 @@
       "path": "sinopsis/My Cafe Manager Simulator.txt",
       "size": 1937,
       "sha256": "ff324ac4043dfa6ed92214bb26db288bb05fc2c5ac36d708b181a116736dcc32"
+    },
+    {
+      "path": "sinopsis/My Hero Academia All’s Justice.txt",
+      "size": 2366,
+      "sha256": "bfd6e8773d73ddad8bfad3cf7c25bd093eba1ffe63b2a8d96a8725ac6377dd7d"
     },
     {
       "path": "sinopsis/My Little Puppy.txt",
@@ -29985,6 +30410,11 @@
       "path": "sinopsis/Pokémon Pokopia.txt",
       "size": 424,
       "sha256": "fa80865670b6052bc9ce7d30bfca5ec2aef00886e7956de1b30dc855da569884"
+    },
+    {
+      "path": "sinopsis/Poly Td.txt",
+      "size": 375,
+      "sha256": "9ef4aeea029d4abff55e383d619c91e414c47b11c49c277282e19587c49be880"
     },
     {
       "path": "sinopsis/Poppy Playtime.txt",
@@ -30637,6 +31067,11 @@
       "sha256": "7debdf818c26fdfba3deaea55cae02391de049e656f81e0f05ecdd18f04e7a3b"
     },
     {
+      "path": "sinopsis/Streamer Life Simulator 2.txt",
+      "size": 1951,
+      "sha256": "e5a09ea7e9ee614a3e50d81363ea9c81e011a595588e8198f0ebc085930493ba"
+    },
+    {
       "path": "sinopsis/Streetdog BMX.txt",
       "size": 1866,
       "sha256": "93e088b7e9c96f6a12520102f181f62113f6d86cf7ae15b8b4a49d358d2c8121"
@@ -30920,6 +31355,11 @@
       "path": "sinopsis/The Last of Us Part II.txt",
       "size": 695,
       "sha256": "f5b54182a96870b64ffffac55e171dd9374ace709a00b6e873c5864ff68da781"
+    },
+    {
+      "path": "sinopsis/The Last Spell.txt",
+      "size": 3916,
+      "sha256": "05208f8f8023cc97308ead40b2563bada64ea4b47861ddf0e18d6e9abd590d08"
     },
     {
       "path": "sinopsis/The Legend of Heroes Trails beyond the Horizon.txt",
@@ -31627,6 +32067,11 @@
       "sha256": "f407cddb400c5c25e29039caa0c0847ece2f0ba92710e1b16977de24b55bb009"
     },
     {
+      "path": "datos/Anthem#9.txt",
+      "size": 191,
+      "sha256": "c15e97c4086422c076f5470879fd638c351f5598d9692fc26424fa7f642b17fb"
+    },
+    {
       "path": "datos/Appulse.txt",
       "size": 203,
       "sha256": "372cab259818594aa5a451b03db7a1714047809e70b6ef778ac2b6e6359b6dae"
@@ -31867,6 +32312,11 @@
       "sha256": "d34c65a6e9c0ee39ef064271e15bad04eaa6e7376a1488420d1a0021643c4abe"
     },
     {
+      "path": "datos/Blind Touch.txt",
+      "size": 181,
+      "sha256": "9d26d9adeb70b073187972cf404cce9f223ad812c2fa5ffc282e9458e69b00dd"
+    },
+    {
       "path": "datos/Blitzkrieg 3 Deluxe Edition.txt",
       "size": 209,
       "sha256": "efbd67173e9dc00608fbc4c3720dd0d60d42c54d8114d62a0a53b070ac758154"
@@ -32077,6 +32527,11 @@
       "sha256": "aed1edef6029f09ab6863e26e3c4495c556942e8938ade457ffde09242b9bdbf"
     },
     {
+      "path": "datos/Colonize.txt",
+      "size": 175,
+      "sha256": "934d735df4de39405c62b34ca75934f96ad49f1dde1167d479faf59ada1db012"
+    },
+    {
       "path": "datos/Combat Mission Shock Force 2.txt",
       "size": 221,
       "sha256": "0ef49020ba8c0f66e0a0b0090bc411d35cf391fc0b38e60ea3038e73ee025f75"
@@ -32235,6 +32690,11 @@
       "path": "datos/Days Gone.txt",
       "size": 173,
       "sha256": "67448b1bd57c4e32c6e85d47813b15188b7febeecd5da77a77e191259eb6df89"
+    },
+    {
+      "path": "datos/Dead Grid.txt",
+      "size": 229,
+      "sha256": "e8bb1394773ec21cb2764caa2ba5420bddcc18d58d12c2a232a17858ab10e70a"
     },
     {
       "path": "datos/Dead in Antares.txt",
@@ -32882,6 +33342,11 @@
       "sha256": "0b25fb7350b5bb37c5d79cbfed0d662b1ab6af0b1a80a8bd6a6240d1cbe03edd"
     },
     {
+      "path": "datos/God Forsaken.txt",
+      "size": 167,
+      "sha256": "66494ed2de9d36ffff133614b8b06181e989e23e5d642f1d5f87de2e85b27e51"
+    },
+    {
       "path": "datos/God of War III Remastered.txt",
       "size": 188,
       "sha256": "6bfc5574f906ca8843b2fa27a9d5798320cb674b91df9fb505a724d0785b2013"
@@ -33140,6 +33605,11 @@
       "path": "datos/House Party Total Indulgence Bundle.txt",
       "size": 208,
       "sha256": "b19707e331bb905739f8916f64abc99d8ed3816a0d0c88da368cea71725e2c60"
+    },
+    {
+      "path": "datos/Hoverflow.txt",
+      "size": 190,
+      "sha256": "218acddd74e5d451ba51dfa295ce0f8b0249411e99cdf523823ca3a4e38517d0"
     },
     {
       "path": "datos/HumanitZ.txt",
@@ -33642,6 +34112,11 @@
       "sha256": "4428dada754adf2507a92b27c6e098f87693fda57c061e5b3ef45dea11674fa2"
     },
     {
+      "path": "datos/Monster Train 2.txt",
+      "size": 202,
+      "sha256": "a264dd4d96ecd9068b6b54de25d4adf9efba88e259db0cf608f57585d313df3d"
+    },
+    {
       "path": "datos/Monterey Jack.txt",
       "size": 185,
       "sha256": "db929c47e72c6cbf5b92cb1d7349bfa39c90d55047df69c9860f6bc6e739cefb"
@@ -33690,6 +34165,11 @@
       "path": "datos/My Cafe Manager Simulator.txt",
       "size": 178,
       "sha256": "5ce732c50cc061723bc4cd3d7e348bf754447a26da8e3004b52078f17d1b8429"
+    },
+    {
+      "path": "datos/My Hero Academia All’s Justice.txt",
+      "size": 183,
+      "sha256": "239c48f7b2b7c23fc70077ee3c9bca5971b99183044a3ca0ad776962b1053147"
     },
     {
       "path": "datos/My Little Puppy.txt",
@@ -33925,6 +34405,11 @@
       "path": "datos/Pokémon Pokopia.txt",
       "size": 223,
       "sha256": "8e95afe99977ced1337dc511bf76cc534be99cce9f437feda1b7461da08bb1ad"
+    },
+    {
+      "path": "datos/Poly Td.txt",
+      "size": 180,
+      "sha256": "84862a0241959e4668388c6d5c326bc4462fad057e6be40bb9972e2e14f5d98f"
     },
     {
       "path": "datos/Poppy Playtime.txt",
@@ -34577,6 +35062,11 @@
       "sha256": "30bd3bf8d1d594bef3b11b3f244715ba25cf9490367b2d6fd3b0c1dcea2a88fd"
     },
     {
+      "path": "datos/Streamer Life Simulator 2.txt",
+      "size": 178,
+      "sha256": "a0cc329f357fbad089f2fd275f880b9b629fbf371504af7620f9b9935424eaba"
+    },
+    {
       "path": "datos/Streetdog BMX.txt",
       "size": 230,
       "sha256": "534e943fbcf41456815d6ed1b6d3f4843fbb8caa9a51d4171c6129a6c51b8a0b"
@@ -34860,6 +35350,11 @@
       "path": "datos/The Last of Us Part II.txt",
       "size": 223,
       "sha256": "e7ebd937fefc9d5033d802c6f2cc57243e3ddaa3003c47d3b741f3f295badd42"
+    },
+    {
+      "path": "datos/The Last Spell.txt",
+      "size": 214,
+      "sha256": "d514100574347763eeea9ec5748ce61cc6345b04a45bcca1b6747d1d23d6def0"
     },
     {
       "path": "datos/The Legend of Heroes Trails beyond the Horizon.txt",

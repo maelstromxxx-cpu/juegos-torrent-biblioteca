@@ -637,6 +637,11 @@
       "sha256": "7467ff3f1da75a8469a8645066fb412cc98c2e40005a9bcb95c45c1884ba4c2e"
     },
     {
+      "path": "imagenes/Conductor Eternal Service.webp",
+      "size": 11588,
+      "sha256": "ece742f8bdca03f14272ef3bdaddd109b64a6556b3bc8170f32dc75db5527640"
+    },
+    {
       "path": "imagenes/Construction Simulator 4 Pocket Edition.webp",
       "size": 48514,
       "sha256": "59076792ec8c698b1dc7572a2bc721552a1485adf1a72b76ab16bbcdc2c0aef4"
@@ -745,6 +750,11 @@
       "path": "imagenes/Cyberpunk 2077 Ultimate Edition.webp",
       "size": 25706,
       "sha256": "e5df2e454d6eab6629bce5bb7fd7de30894bfe9fc124784714ff31315f1a972c"
+    },
+    {
+      "path": "imagenes/Damon and Baby.webp",
+      "size": 49622,
+      "sha256": "6de2a423fe4b62b8240d70ab560f05e3edb08f9b72cb2d8022c972dd06c17c06"
     },
     {
       "path": "imagenes/Dark Auction.webp",
@@ -1047,6 +1057,11 @@
       "sha256": "cc648cb5ba1a7982404b90f55ed004b87289036318277c0bbc49bab733804797"
     },
     {
+      "path": "imagenes/Drill and Delve.webp",
+      "size": 20706,
+      "sha256": "35d3439c9a7f4798a1a5300fb77ce6a8f1611f94d789b81ab3a0d900079993e9"
+    },
+    {
       "path": "imagenes/Driveclub.webp",
       "size": 20784,
       "sha256": "cdd30254cc456659ef8fe16eae248220f8363c1d0abadc78c6558ee9a77cf568"
@@ -1197,6 +1212,11 @@
       "sha256": "6e16f436371fe801cb62a7d0e64a202200a02bef741d128564288eadf0ef0f73"
     },
     {
+      "path": "imagenes/EverSiege Untold Ages.webp",
+      "size": 51976,
+      "sha256": "a11e2d82b332ab8e79b93fcbb26972008ac8d78c8972bd18f6315f35e7dd0468"
+    },
+    {
       "path": "imagenes/Every Day We Fight.webp",
       "size": 33676,
       "sha256": "4a37a7edbe5dcf1bf20a5c70a52e293540105f45f3ab25eda27b357246de7f8e"
@@ -1230,6 +1250,11 @@
       "path": "imagenes/Fantasy Life i The Girl Who Steals Time.webp",
       "size": 56096,
       "sha256": "6e03f0bba52f1d499642a45184f638cb8c8e82318b6fbc7dfd756e77e3e9f11a"
+    },
+    {
+      "path": "imagenes/Far Changing Tides.webp",
+      "size": 41806,
+      "sha256": "b2065ced3e05429cd4ab1330ccd8030282ad98dfcd6992e5d6843bd0643e129f"
     },
     {
       "path": "imagenes/Far Cry 3 Digital Deluxe Edition + Blood Dragon.webp",
@@ -1627,6 +1652,11 @@
       "sha256": "4e9d0ef077a6ed234311046015f0a0d1c9edf2d858fcaa00505bd52ba4afb470"
     },
     {
+      "path": "imagenes/Hatsune Miku Project Diva Mega Mix.webp",
+      "size": 109746,
+      "sha256": "1082b316964cb3b5212cc1f0af402c4e1f816edcd350815efdcee2c18352a78b"
+    },
+    {
       "path": "imagenes/Heaven Does Not Respond.webp",
       "size": 46086,
       "sha256": "0e48455d3f44a304eb47a712befaae9b86ebae815940eac257494a498a6cd5e5"
@@ -1962,6 +1992,11 @@
       "sha256": "e06d38d3f93d4e798e7f5c2fa05d6c1c23d90c6e5aa7492bac21a68982e8a0f6"
     },
     {
+      "path": "imagenes/Life is Strange Reunion.webp",
+      "size": 43780,
+      "sha256": "14e5362312c0cf9484e50a7d867085e29c8677b6dce451457bf35e472b1b495c"
+    },
+    {
       "path": "imagenes/Lightyear Frontier.webp",
       "size": 50048,
       "sha256": "c10b59ded731b535a8a32421a1b2ec5a7d2f870b611a3591473e78464aeffbfc"
@@ -2235,6 +2270,11 @@
       "path": "imagenes/Monster Hunter Wild.webp",
       "size": 55228,
       "sha256": "b58d7dcc929fd9639b86965ab15c4bbd82ec4af4fbfbde401347d47ea0ae65ef"
+    },
+    {
+      "path": "imagenes/Monster Hunter Wilds.webp",
+      "size": 88190,
+      "sha256": "fcd3fe6516da53af6678dcba4cd3e21603f52575f70603699d4deb69646adf4f"
     },
     {
       "path": "imagenes/Monster Prom 4 Monster Con.webp",
@@ -2567,6 +2607,11 @@
       "sha256": "1315ec5817e66eca8b35a5511c35dc7f53e8a3b382db77244d3bdcccbafb64e9"
     },
     {
+      "path": "imagenes/PowerWash Simulator 2.webp",
+      "size": 44118,
+      "sha256": "4c4c81cc405e52fbcc92656884304eb7fc2e8267aeea0aed10148d30c4c5d8bc"
+    },
+    {
       "path": "imagenes/Pragmata Deluxe Edition.webp",
       "size": 26900,
       "sha256": "030902fc18c9bb5888e4e08aed85a8ba372de38b7b41adecf1f651e47a681275"
@@ -2842,6 +2887,11 @@
       "sha256": "2beced21966759262dcce88a0e6bd206f176110e316ccb4c378c5f6dd75f91e6"
     },
     {
+      "path": "imagenes/Rogue Genesia.webp",
+      "size": 42748,
+      "sha256": "ac87551c35d37bc7603d15b4130d8a0eef402aab8ab35aefc48e673e7c76d053"
+    },
+    {
       "path": "imagenes/Rogue Samurai.webp",
       "size": 19810,
       "sha256": "3b3db7d5c9f108d854f0e5910bf6e3b0707d0c955d636113b90f665c8578d054"
@@ -2952,9 +3002,19 @@
       "sha256": "7a4f8f6ac64c17e0e0b8121e8d934ec253d235d776ce3640897ba6e0e5a1b32f"
     },
     {
+      "path": "imagenes/Shatterline.webp",
+      "size": 22708,
+      "sha256": "a16061763ff24cb49ffffa456710858dffd01b974d89de770d06e525cf1d3f0f"
+    },
+    {
       "path": "imagenes/Shin Megami Tensei III Nocturne HD Remaster.webp",
       "size": 48198,
       "sha256": "ccc5770d1a705448758ae4ad2098aecf0f625c9a3049d4fcf6aa00d5a4751fd6"
+    },
+    {
+      "path": "imagenes/Shin Megami Tensei V Vengeance.webp",
+      "size": 39980,
+      "sha256": "d6bcc2a5d29bec1cbd256311173c260479ee6cdad5908c2e741e972bc45a3b37"
     },
     {
       "path": "imagenes/Shujinkou.webp",
@@ -3422,6 +3482,11 @@
       "sha256": "fe1c3272b9cc8d378ee40d67a95c35c4b5745fcedaa830e131ec13bf95f73351"
     },
     {
+      "path": "imagenes/The Coin Game.webp",
+      "size": 11762,
+      "sha256": "ce396ff413673c00f96836513bd02896ab674642230e5efa52debe4a816c279d"
+    },
+    {
       "path": "imagenes/The DioField Chronicle.webp",
       "size": 97828,
       "sha256": "7f8bb113bb225ba41eaf619b45f65fb1fa4f23415acdc4d5825cef3d1f0c1400"
@@ -3550,6 +3615,11 @@
       "path": "imagenes/The Perfect Pencil.webp",
       "size": 22012,
       "sha256": "fc9e2f3c3d3cc3deaa084739a6afbbe1b4aa1d7b12c945b0acfa011779458362"
+    },
+    {
+      "path": "imagenes/The Ratline.webp",
+      "size": 35608,
+      "sha256": "032404ded09401404d579e88129d14db4f89e72399cf98992960959f63bee2bf"
     },
     {
       "path": "imagenes/The Relic First Guardian.webp",
@@ -3710,6 +3780,11 @@
       "path": "imagenes/Total War Rome II.webp",
       "size": 35084,
       "sha256": "43f1da96a4d7832d2273f3f079f5aca8baf271e6067b7fa74354351cc2d882e2"
+    },
+    {
+      "path": "imagenes/Total War Warhammer III.webp",
+      "size": 73166,
+      "sha256": "33aad6d5a92f1b9ca18c3fbd8812c42e9b5a56d3c51f9c2a662520a8bb8ef07e"
     },
     {
       "path": "imagenes/Toto’s Journey.webp",
@@ -4022,6 +4097,11 @@
       "sha256": "9e175cfeb7cb448c951e1c08154a6007d55188011b843b81abddc3074f8efff7"
     },
     {
+      "path": "imagenes/WolfQuest.webp",
+      "size": 38650,
+      "sha256": "b9ab224a63f1b69e99bfc07d8f8a429d11a834ad976a454800f88f1c96e87de5"
+    },
+    {
       "path": "imagenes/Wonderfall.webp",
       "size": 15484,
       "sha256": "96671dcc40f355fa210799ebdd0c07a5e7df85cae95e6c18eebc6095e24cbf1e"
@@ -4030,6 +4110,11 @@
       "path": "imagenes/Woodo Endless Summer Edition.webp",
       "size": 25404,
       "sha256": "6c506860f2c1a7b8414241a6dffcb012eb03b391036a73cdd8b2e775146da999"
+    },
+    {
+      "path": "imagenes/Workers & Resources Soviet Republic.webp",
+      "size": 62436,
+      "sha256": "7f82a08ef3e59a6e13b2b46601ebc21c8990bdd2f0e7ad1e62c4ed6469154f61"
     },
     {
       "path": "imagenes/World of Outlaws Dirt Racing 24.webp",
@@ -7862,6 +7947,36 @@
       "sha256": "77eff04149fcc6d1e9ec99a1269b93bf4eb7acf39ccb6a5c4647864ed4ca5fa3"
     },
     {
+      "path": "capturas/Conductor Eternal Service/1.webp",
+      "size": 5336,
+      "sha256": "a2d64649be812d56a9992976041eeaf64e06fcd7cc9876cc477ee78710be0c98"
+    },
+    {
+      "path": "capturas/Conductor Eternal Service/2.webp",
+      "size": 3334,
+      "sha256": "8ec527c88fe258983a7eacbec33744fdad6a41d6e7e8d556774bcc8bc43ef576"
+    },
+    {
+      "path": "capturas/Conductor Eternal Service/3.webp",
+      "size": 2314,
+      "sha256": "67652c67bba217f00073d1889410ed1cd1e27e40f37e4f695240a81738ae8894"
+    },
+    {
+      "path": "capturas/Conductor Eternal Service/4.webp",
+      "size": 6554,
+      "sha256": "bdf6d3eff471a61a316a259b26b6cf4bca635d80d025964ec0c895698a686220"
+    },
+    {
+      "path": "capturas/Conductor Eternal Service/5.webp",
+      "size": 6250,
+      "sha256": "2ab540212acb1f11c54bbde1b05b01dd1c8b2cb345e584655f83c130121082fd"
+    },
+    {
+      "path": "capturas/Conductor Eternal Service/6.webp",
+      "size": 2848,
+      "sha256": "4e43e003b4e854bc9e8bff5c66f4e01d6ca4c42141442a71dca271d549d789ef"
+    },
+    {
       "path": "capturas/Construction Simulator 4 Pocket Edition/1.webp",
       "size": 32014,
       "sha256": "10663c6229b50e719ccbe858511bfe43bd6e6718025d9cd869909903e633e41d"
@@ -8520,6 +8635,36 @@
       "path": "capturas/Cyberpunk 2077 Ultimate Edition/6.webp",
       "size": 21228,
       "sha256": "b3ae4c75963f77bd3086841c77318a3f685af848cd623b3dc13e71898bc418da"
+    },
+    {
+      "path": "capturas/Damon and Baby/1.webp",
+      "size": 31296,
+      "sha256": "fc06748d6b6f281f71248475f4e3d1e9abfd35dc8c8949dc0850549c65d3a9f3"
+    },
+    {
+      "path": "capturas/Damon and Baby/2.webp",
+      "size": 29928,
+      "sha256": "464345aa981d3bd961a869ff7aefb77006479e9ad7dfe93974ebea3bf6b60550"
+    },
+    {
+      "path": "capturas/Damon and Baby/3.webp",
+      "size": 25936,
+      "sha256": "fc4e6cc3a7960fa9d4bcf86cce3c3cea9aa7bef51d3800ff3bc4082aa692cb44"
+    },
+    {
+      "path": "capturas/Damon and Baby/4.webp",
+      "size": 11806,
+      "sha256": "904d411f5a080bea1b56f43f530b087ff0b26b6dcbeec1f4fbe6cc0f5a52c1a5"
+    },
+    {
+      "path": "capturas/Damon and Baby/5.webp",
+      "size": 34580,
+      "sha256": "e158179f64cece5f55b8c6f3a1bef78b787e4d289856f10b923a5c8600efac3e"
+    },
+    {
+      "path": "capturas/Damon and Baby/6.webp",
+      "size": 29168,
+      "sha256": "b16776b9b6d483332e89fd60207a4fe74358433fc5294700cf42d8fb0dda7080"
     },
     {
       "path": "capturas/Dark Auction/1.webp",
@@ -10322,6 +10467,36 @@
       "sha256": "d503212231637e0d2c8db38d7ab6971cf3d8654ac56aa2d50905a812d410fdf3"
     },
     {
+      "path": "capturas/Drill and Delve/1.webp",
+      "size": 13004,
+      "sha256": "6864b58f11868786db918075bf52897b820531e42529d396d19bcb3f0213629e"
+    },
+    {
+      "path": "capturas/Drill and Delve/2.webp",
+      "size": 18506,
+      "sha256": "cc8711b5036a8fe8bd54848e6260faa14b8159db1d00aa496b7d03b14d715f86"
+    },
+    {
+      "path": "capturas/Drill and Delve/3.webp",
+      "size": 11280,
+      "sha256": "17a743a41646e2afbf3efb28b649151dc1408f6d74e69d0ef6cfb717a8175e9c"
+    },
+    {
+      "path": "capturas/Drill and Delve/4.webp",
+      "size": 25162,
+      "sha256": "337324ab155f1ee9d8cfff6a92e9a8cc7cc415d95ee571ba94780b3a19931b54"
+    },
+    {
+      "path": "capturas/Drill and Delve/5.webp",
+      "size": 11280,
+      "sha256": "1ad4236208dfb006516e8ebbebcccfdab1027dd96cef63e922fc1fec3b485cbb"
+    },
+    {
+      "path": "capturas/Drill and Delve/6.webp",
+      "size": 16332,
+      "sha256": "54ad26bd1ecaf11f430f32a38605c7aa133806a5a4007ad4c248fdd979c530b7"
+    },
+    {
       "path": "capturas/Driveclub/1.webp",
       "size": 19232,
       "sha256": "de55ff5e2c1beafb7fadb604b8e4c970e10aa78cbbc94ad4dad29221ac37e9fd"
@@ -11242,6 +11417,36 @@
       "sha256": "176b1ba46e6440efb8360c29d2d18b95292ea0c17aa4b263f4f207a14c2ee722"
     },
     {
+      "path": "capturas/EverSiege Untold Ages/1.webp",
+      "size": 51040,
+      "sha256": "2104b7df8d056939f9202ee19aeddcbb98387ae229e885f069f217f09776bcde"
+    },
+    {
+      "path": "capturas/EverSiege Untold Ages/2.webp",
+      "size": 32160,
+      "sha256": "ce6deca199aa57afddf972e4af18bee41bfa90d7e1e5849c85653cb1da4fdc95"
+    },
+    {
+      "path": "capturas/EverSiege Untold Ages/3.webp",
+      "size": 33670,
+      "sha256": "4e648648e63ba17b7e91f35264f0bd6171d129c3123d4f541b269a0176b0a400"
+    },
+    {
+      "path": "capturas/EverSiege Untold Ages/4.webp",
+      "size": 38308,
+      "sha256": "0132c0de081ff86f326fe54fe9fa594011ff7437ba45889c1bdabd32a0c3d8cd"
+    },
+    {
+      "path": "capturas/EverSiege Untold Ages/5.webp",
+      "size": 36186,
+      "sha256": "035e028ffc667d9e076e8335d4dc278cc23e3271a0cd8a4bec0a4dcddcfefad5"
+    },
+    {
+      "path": "capturas/EverSiege Untold Ages/6.webp",
+      "size": 34324,
+      "sha256": "845fbe9bf976acfde3a5b3febd51e00a9a1a3d8b8e4e980bcd2423db1463b1e1"
+    },
+    {
       "path": "capturas/Every Day We Fight/1.webp",
       "size": 41996,
       "sha256": "aaa6c97e73621dc4e4b98607c832470e508f730f1f1e3ab335f890ea47bf69e4"
@@ -11450,6 +11655,36 @@
       "path": "capturas/Fantasy Life i The Girl Who Steals Time/6.webp",
       "size": 22198,
       "sha256": "0ad605ab7b0879166a719f6aab432fd82c19bff0183486eef006f10aa488eb5f"
+    },
+    {
+      "path": "capturas/Far Changing Tides/1.webp",
+      "size": 19096,
+      "sha256": "438bca08d408f1a57ccf923e5992f356d152c899c07ff018daaf38c91dacf56d"
+    },
+    {
+      "path": "capturas/Far Changing Tides/2.webp",
+      "size": 30780,
+      "sha256": "a54d0e19b9d277f44af6f824e51b8b45bfa07e35627f8a17a1433d55a78089d5"
+    },
+    {
+      "path": "capturas/Far Changing Tides/3.webp",
+      "size": 20272,
+      "sha256": "3e8d3128054b47100aa43f4cdb76fcfa8896e997f12e8bb82e868082ebcc75a3"
+    },
+    {
+      "path": "capturas/Far Changing Tides/4.webp",
+      "size": 6316,
+      "sha256": "d97dc66513379681c30fb3ad393e9d6e10f68929364753982c98cfc36ef2d884"
+    },
+    {
+      "path": "capturas/Far Changing Tides/5.webp",
+      "size": 7712,
+      "sha256": "49c3467901ed0c0c577972963314c964a484a3a801fffd55c9cdf09b1c6c7c1c"
+    },
+    {
+      "path": "capturas/Far Changing Tides/6.webp",
+      "size": 10378,
+      "sha256": "226860b9d1dfb8fafadd9ed05ae35cfe1bcba934cd936c6c7625727f8913e8c6"
     },
     {
       "path": "capturas/Far Cry 3 Digital Deluxe Edition + Blood Dragon/1.webp",
@@ -13837,6 +14072,36 @@
       "sha256": "4463472c30b595e9d5ec50755e268b48c639ba10e594cd820a532d8a35aca346"
     },
     {
+      "path": "capturas/Hatsune Miku Project Diva Mega Mix/1.webp",
+      "size": 33420,
+      "sha256": "ef41b3e88188b0b07b61ed742c8b715593b807f13c4750217488611833703c8a"
+    },
+    {
+      "path": "capturas/Hatsune Miku Project Diva Mega Mix/2.webp",
+      "size": 28998,
+      "sha256": "f5546a8def83e0947ef5dba04331ea78978de0946231a2227bc1c512c17f6cad"
+    },
+    {
+      "path": "capturas/Hatsune Miku Project Diva Mega Mix/3.webp",
+      "size": 50270,
+      "sha256": "ed0587d91b896098bf4ea3e2d77755d4b7996176ceaba5651d512e07ee0ad8d1"
+    },
+    {
+      "path": "capturas/Hatsune Miku Project Diva Mega Mix/4.webp",
+      "size": 29126,
+      "sha256": "a0779500f787419a33c94892da4ee0fe40a0af5d50ee23497498fd29ea5dd563"
+    },
+    {
+      "path": "capturas/Hatsune Miku Project Diva Mega Mix/5.webp",
+      "size": 19538,
+      "sha256": "9a39880105222e8207ef8724a533d9f0a8c45ea12092b03d197cb33eaa1e48de"
+    },
+    {
+      "path": "capturas/Hatsune Miku Project Diva Mega Mix/6.webp",
+      "size": 35850,
+      "sha256": "a44e6cc3664df6f5b243fde8c467b2a71752a1c42c9146cf12468d7bdc285e1c"
+    },
+    {
       "path": "capturas/Heaven Does Not Respond/1.webp",
       "size": 21654,
       "sha256": "0e06c9f2bce71284223e32c5c858ad632abdda71c91f7b7f6c9eae4778a46e07"
@@ -15842,6 +16107,36 @@
       "sha256": "b1b9c8eb16b0690d8102fa4184027036239f4cf5205823608de630da805788ab"
     },
     {
+      "path": "capturas/Life is Strange Reunion/1.webp",
+      "size": 6944,
+      "sha256": "1094aa09b254e3f188718d7c37b7198cd591173baae6259c20b0fd4d0826b3ef"
+    },
+    {
+      "path": "capturas/Life is Strange Reunion/2.webp",
+      "size": 9626,
+      "sha256": "42ac9b46ffd3fd9d2a828ea7b22b64ef1b8bd93d889d11ba6cbad51a258e05ce"
+    },
+    {
+      "path": "capturas/Life is Strange Reunion/3.webp",
+      "size": 7852,
+      "sha256": "cee2c5c939519b56fa4b83aae19599088e0be76f5c5dab916a5135c79614640c"
+    },
+    {
+      "path": "capturas/Life is Strange Reunion/4.webp",
+      "size": 12060,
+      "sha256": "f946a218f245170aeb09c75104e918b628d43f50453afb138cf14e3cac4092a2"
+    },
+    {
+      "path": "capturas/Life is Strange Reunion/5.webp",
+      "size": 14136,
+      "sha256": "cb4cff762d644d8e6d72def02e9f105410b34d3db3b6c3b2cce40e6ed049bb22"
+    },
+    {
+      "path": "capturas/Life is Strange Reunion/6.webp",
+      "size": 13344,
+      "sha256": "444ea3ded7ed4bf8a175c56ffa4dd8acf385fd8b19d7cb68629738527e597920"
+    },
+    {
       "path": "capturas/Lightyear Frontier/1.webp",
       "size": 49418,
       "sha256": "4c4096f2d39e0980fbb39cd1d7ca00fee020bc51960bb271c25e2d78da9dd9b8"
@@ -17460,6 +17755,36 @@
       "path": "capturas/Monster Hunter Wild/6.webp",
       "size": 10222,
       "sha256": "a2a1d286a686a8aba77e005e072099cd1ef642933f0f495890a8e8a176a15f3a"
+    },
+    {
+      "path": "capturas/Monster Hunter Wilds/1.webp",
+      "size": 43136,
+      "sha256": "6381d0eeaa33737e91945cdd68310f6d0a68a8b44a43280a10ac5813238e5a78"
+    },
+    {
+      "path": "capturas/Monster Hunter Wilds/2.webp",
+      "size": 43870,
+      "sha256": "dff95c10382f327795af04caef7f2e4f37742a6f68fb720b34fdc7361b4fd6c3"
+    },
+    {
+      "path": "capturas/Monster Hunter Wilds/3.webp",
+      "size": 23428,
+      "sha256": "aedd9db5fd16dcee036fcc7a1cc51ae79f7d498de196021a5df2a9e095485b6c"
+    },
+    {
+      "path": "capturas/Monster Hunter Wilds/4.webp",
+      "size": 9860,
+      "sha256": "cf43394a40dc0a05c3cad9e32a5c5e2318c9fc8ff5d1a8458895ac94ac0d0dd1"
+    },
+    {
+      "path": "capturas/Monster Hunter Wilds/5.webp",
+      "size": 10056,
+      "sha256": "b13d09b3ba61e4aad4d73ce579ef2f421ba4ba745cc9aa8746cc03ff43fe7c28"
+    },
+    {
+      "path": "capturas/Monster Hunter Wilds/6.webp",
+      "size": 32040,
+      "sha256": "1b8e36d06dd48f5305c9c935a4e66a41bec107d46a8c52a21d3a5cc7226117d5"
     },
     {
       "path": "capturas/Monster Prom 4 Monster Con/1.webp",
@@ -19412,6 +19737,36 @@
       "sha256": "e81bac392883be30c9beee5551d8415ae039552823d2afd921091439d64863cd"
     },
     {
+      "path": "capturas/PowerWash Simulator 2/1.webp",
+      "size": 27396,
+      "sha256": "017dcfff0b25bb77a8baf8588cd8df2919ef622447b63bd34edade51b2956b1f"
+    },
+    {
+      "path": "capturas/PowerWash Simulator 2/2.webp",
+      "size": 26320,
+      "sha256": "a56d11c7e1a872dbf0c6ed2c2606de1cb5951a93ebe833e33304b37f8676cd15"
+    },
+    {
+      "path": "capturas/PowerWash Simulator 2/3.webp",
+      "size": 31202,
+      "sha256": "aef3ceaddbd270f631b312e0bc8af80968c0167ce201634fa8245cd50d05e546"
+    },
+    {
+      "path": "capturas/PowerWash Simulator 2/4.webp",
+      "size": 18212,
+      "sha256": "b20b7a9b9e92d3fe47af589ffd26cc1584c99eb8c4539a368f6861e7a3af4f27"
+    },
+    {
+      "path": "capturas/PowerWash Simulator 2/5.webp",
+      "size": 25154,
+      "sha256": "3cb9524cf5053ac953f32ce584937c7bae18490c5bb4e30748ef59c4d5387a42"
+    },
+    {
+      "path": "capturas/PowerWash Simulator 2/6.webp",
+      "size": 13800,
+      "sha256": "be7f28dce562fee82a024de6c522d7c365ae804151d6e09155039c5e8b056b91"
+    },
+    {
       "path": "capturas/Pragmata Deluxe Edition/1.webp",
       "size": 22312,
       "sha256": "fadb39c0c640d9ebd93f35fa7cfb43afbf85b569181add44b1ec2c4e232df424"
@@ -21077,6 +21432,36 @@
       "sha256": "00fae03ac5d6290c9bf35117a59c9fd2915abe61c57226ae873c1e15f9c7d271"
     },
     {
+      "path": "capturas/Rogue Genesia/1.webp",
+      "size": 18198,
+      "sha256": "26e6e60064f9f2c3f6ed322eea6f7ded31ce99618084ebcf251ed98ee400f9e2"
+    },
+    {
+      "path": "capturas/Rogue Genesia/2.webp",
+      "size": 44066,
+      "sha256": "ff1605060d7052da2ac30f49624c01e162dd47c46dd7f91ed6468d9769aa3206"
+    },
+    {
+      "path": "capturas/Rogue Genesia/3.webp",
+      "size": 13308,
+      "sha256": "9f71253c3c4d6dc638cf2474ff0131d7998fd2bc4858d6a791f23dfbcc76bc97"
+    },
+    {
+      "path": "capturas/Rogue Genesia/4.webp",
+      "size": 33272,
+      "sha256": "c9f3ff05d5beb936d961d9c21da0acbc27b4205444da566b50c0c3db2b0ab102"
+    },
+    {
+      "path": "capturas/Rogue Genesia/5.webp",
+      "size": 15376,
+      "sha256": "02a11efdbf416c6a5f8a7fc7b8f1a3e535b4250d2aafe62decd17d0334d790e9"
+    },
+    {
+      "path": "capturas/Rogue Genesia/6.webp",
+      "size": 39180,
+      "sha256": "7bce10be8dea5e2606ed828ba93d61325ece4ec4a32f31d59d019b7670146264"
+    },
+    {
       "path": "capturas/Rogue Samurai/1.webp",
       "size": 44560,
       "sha256": "9acab3500aa195f400da1a456581a14e11915abf9fec1d321ebbb2541599b25d"
@@ -21727,6 +22112,36 @@
       "sha256": "94b6cbebbc52e63ec9e7ebc5d9795b5064fedefc5801c52dce110ad3b76c1fd5"
     },
     {
+      "path": "capturas/Shatterline/1.webp",
+      "size": 19910,
+      "sha256": "ab5871cd582ac9c5d323de20724efdc207f65e58964a6c4f99c44a3e65fb01b9"
+    },
+    {
+      "path": "capturas/Shatterline/2.webp",
+      "size": 26004,
+      "sha256": "c718f7eb3772752aba4952626244e6ac54bfb018eb189ecb42f395a200ad5a19"
+    },
+    {
+      "path": "capturas/Shatterline/3.webp",
+      "size": 17604,
+      "sha256": "8f9bffe87173aa8bad5160a58752a03cfb8023227369787b190abfecacf80954"
+    },
+    {
+      "path": "capturas/Shatterline/4.webp",
+      "size": 8772,
+      "sha256": "e317560672973db33b771b6ade5864dacfe9f5e7c05549f11faac74c7f6292f0"
+    },
+    {
+      "path": "capturas/Shatterline/5.webp",
+      "size": 23634,
+      "sha256": "d9586c56d8cd469fcea29f19e9ae7a2cdc8b0b6119b470c80f83737412d531ac"
+    },
+    {
+      "path": "capturas/Shatterline/6.webp",
+      "size": 11138,
+      "sha256": "d695c8da4258512cf6057df5b4d8ee338fca1baac9b781b175d2557896d3e697"
+    },
+    {
       "path": "capturas/Shin Megami Tensei III Nocturne HD Remaster/1.webp",
       "size": 10460,
       "sha256": "3aa98e50b309a674d041f9620a5ca5b42fc1a76b1abd609c06a7a3001cee7b7e"
@@ -21755,6 +22170,36 @@
       "path": "capturas/Shin Megami Tensei III Nocturne HD Remaster/6.webp",
       "size": 17354,
       "sha256": "b1fda4ee76dd5c2512ad5bb4b49364ffd7872a966f185c52086ccf848c0f4ceb"
+    },
+    {
+      "path": "capturas/Shin Megami Tensei V Vengeance/1.webp",
+      "size": 44520,
+      "sha256": "6cacd6f91655ddd782bcf0f20f834681d27c55f1e31750f56f91f33475b5ae3d"
+    },
+    {
+      "path": "capturas/Shin Megami Tensei V Vengeance/2.webp",
+      "size": 17986,
+      "sha256": "d8935f137e9bf5b8e2fd63c889eb03176e632c3772ee8068426017e82d402200"
+    },
+    {
+      "path": "capturas/Shin Megami Tensei V Vengeance/3.webp",
+      "size": 35918,
+      "sha256": "5262c08d09a5e587c7fcf57665094a9e408d2abd6d8266e73319b7950413013e"
+    },
+    {
+      "path": "capturas/Shin Megami Tensei V Vengeance/4.webp",
+      "size": 41002,
+      "sha256": "dc84641e166a109211d34cad5a35256df77cdae323a892345d596309bf7a9ad2"
+    },
+    {
+      "path": "capturas/Shin Megami Tensei V Vengeance/5.webp",
+      "size": 28258,
+      "sha256": "3835c2387415ecb4d92fc568caeff52c5f76cbaad93c3d2bdd023ace2fc616ce"
+    },
+    {
+      "path": "capturas/Shin Megami Tensei V Vengeance/6.webp",
+      "size": 24154,
+      "sha256": "e82d8148fde49b254e0cc303f97676ce2ab26b35c1bba95bdb3906a8ed6f4163"
     },
     {
       "path": "capturas/Shujinkou/1.webp",
@@ -24592,6 +25037,36 @@
       "sha256": "41d5f365f2c302b3fdd2f624e834dc02412c781aa160ee162a378228d222f29b"
     },
     {
+      "path": "capturas/The Coin Game/1.webp",
+      "size": 24598,
+      "sha256": "a1aec7a1232d9e8da0eda654d91792698bdc9f24c3a3c42b0924c7a402b7408d"
+    },
+    {
+      "path": "capturas/The Coin Game/2.webp",
+      "size": 22710,
+      "sha256": "f6b010974ef565eac953ceaed8ad0e1fd91262d35060cd3d52dfc3fa68fc2503"
+    },
+    {
+      "path": "capturas/The Coin Game/3.webp",
+      "size": 29074,
+      "sha256": "b3a43b1092f918faa884a5dbdc54675b62b2747b5fb54c5e6e44f5e38a697ec7"
+    },
+    {
+      "path": "capturas/The Coin Game/4.webp",
+      "size": 21930,
+      "sha256": "c26be3a5f8cbee6b04373e62bab300269a06c5853f260f29b5afeef8f7822fa4"
+    },
+    {
+      "path": "capturas/The Coin Game/5.webp",
+      "size": 24970,
+      "sha256": "baf0847af229751547282d41498fa9407ac8b9bc19883240f91ad88e9cbd5aef"
+    },
+    {
+      "path": "capturas/The Coin Game/6.webp",
+      "size": 19732,
+      "sha256": "48c8d90897f531c94372784e5d082214e8d0cfae73b2423554f0a57a10658551"
+    },
+    {
       "path": "capturas/The DioField Chronicle/1.webp",
       "size": 34942,
       "sha256": "cc43b6e8dd9ca5e45aa6dc4a97e946a987e7ea91d5f2fb2edddf7fd85d59efd1"
@@ -25380,6 +25855,36 @@
       "path": "capturas/The Perfect Pencil/6.webp",
       "size": 9668,
       "sha256": "78edf58d0feb481999e69d966815f901f97092e56e846b3d10fdf3dc645791cb"
+    },
+    {
+      "path": "capturas/The Ratline/1.webp",
+      "size": 12122,
+      "sha256": "4c5636289b46856cc6b02468ae6b6054541bc3a0b0a11c85b502deebd105b207"
+    },
+    {
+      "path": "capturas/The Ratline/2.webp",
+      "size": 25642,
+      "sha256": "45e09f014dff0df4dd314550a2e66121bae365eea3115094e0ed2ab2147ddf63"
+    },
+    {
+      "path": "capturas/The Ratline/3.webp",
+      "size": 14712,
+      "sha256": "7ae9320ee26b37c67942a160271d3a39f1e560750cac5da56ec4cd3145736a1c"
+    },
+    {
+      "path": "capturas/The Ratline/4.webp",
+      "size": 2408,
+      "sha256": "c48c08afcb308efc0e168792fedacad9c1212457d437d7d16bd3f6dd137146c7"
+    },
+    {
+      "path": "capturas/The Ratline/5.webp",
+      "size": 12346,
+      "sha256": "287431227ad96451c04e62edebdb19ea2f81e6520db483f9272f35de06f0002d"
+    },
+    {
+      "path": "capturas/The Ratline/6.webp",
+      "size": 21638,
+      "sha256": "cb1996f8005c341893d3de1e13168e9183aabbe7e5bec4ebfce731a08e6ecacf"
     },
     {
       "path": "capturas/The Relic First Guardian/1.webp",
@@ -26315,6 +26820,36 @@
       "path": "capturas/Total War Rome II/6.webp",
       "size": 33412,
       "sha256": "f18edec7a12af4982104915155c8eac52255a7243c3dcf6c8106b6d4dd02ec47"
+    },
+    {
+      "path": "capturas/Total War Warhammer III/1.webp",
+      "size": 35336,
+      "sha256": "da3247e9cfd84ce6b03506d5579b29461af8be3b69c38c2aac45133312bc5049"
+    },
+    {
+      "path": "capturas/Total War Warhammer III/2.webp",
+      "size": 30774,
+      "sha256": "ff6b4bbeea2ad0a91d5e51f157981e8918b0ce31953e27ad8d1f6991cf073843"
+    },
+    {
+      "path": "capturas/Total War Warhammer III/3.webp",
+      "size": 29666,
+      "sha256": "64263a448f635253ae4a7607f2a2ef13f17076741c461975e34d85e78be5d9f2"
+    },
+    {
+      "path": "capturas/Total War Warhammer III/4.webp",
+      "size": 27102,
+      "sha256": "6d71780fb615621178dd414267f45df32601cb70839c01e2bfaddf0f01d95012"
+    },
+    {
+      "path": "capturas/Total War Warhammer III/5.webp",
+      "size": 22242,
+      "sha256": "4bc67e5451e7d5ef7aa9f9bf82eb3b1dd1d6fa4821af101fb9b191d9d94fa5bc"
+    },
+    {
+      "path": "capturas/Total War Warhammer III/6.webp",
+      "size": 28112,
+      "sha256": "caf622567c05884a84b0d1a7bd0f2265031f9c9a9149c5daa94e8a5c8ef63e5b"
     },
     {
       "path": "capturas/Toto’s Journey/1.webp",
@@ -28167,6 +28702,36 @@
       "sha256": "7f5f850c1e897be0774a87afa3ca00b633150c3cfbe792ef7ca2edaf7a58ac8b"
     },
     {
+      "path": "capturas/WolfQuest/1.webp",
+      "size": 27562,
+      "sha256": "f83e98d26d4015d54a80a1b03da3428e5ac4a55393d88a2338f58c092675c7da"
+    },
+    {
+      "path": "capturas/WolfQuest/2.webp",
+      "size": 22630,
+      "sha256": "a473f5991d1db6be27b0b21819ce361f3bffa64ccb905a9822361d8b44ab86fa"
+    },
+    {
+      "path": "capturas/WolfQuest/3.webp",
+      "size": 29956,
+      "sha256": "70ff44e81d9161f04076806666635836fe30ff0bfcba251dbd6d6c4404d65e41"
+    },
+    {
+      "path": "capturas/WolfQuest/4.webp",
+      "size": 17910,
+      "sha256": "a8c0f31df6d64b92efaa8338dfcc9be54b305413aa0c84c8da67939b7723200a"
+    },
+    {
+      "path": "capturas/WolfQuest/5.webp",
+      "size": 17160,
+      "sha256": "517c4f2358ec768b2065d7b4abc5e48e7364507cd88dc85c8d7a5a25bfc87718"
+    },
+    {
+      "path": "capturas/WolfQuest/6.webp",
+      "size": 44454,
+      "sha256": "4038d6351ad99e2c80f4ee123e577b78c14a95e996eace0a7e28f059cec065e5"
+    },
+    {
       "path": "capturas/Wonderfall/1.webp",
       "size": 14450,
       "sha256": "6b7775896ac30908debdf3692a460a114906f4882aa7da844b80c9bea55eadfb"
@@ -28225,6 +28790,36 @@
       "path": "capturas/Woodo Endless Summer Edition/6.webp",
       "size": 11904,
       "sha256": "e59b25035ab4c2a803d867e9178946816d96c51afa1a27815842878096292311"
+    },
+    {
+      "path": "capturas/Workers & Resources Soviet Republic/1.webp",
+      "size": 52892,
+      "sha256": "5c147cd9552145bbc003d20e92c0dedb4577a9e5b3a6889f7c7de548b415f3cf"
+    },
+    {
+      "path": "capturas/Workers & Resources Soviet Republic/2.webp",
+      "size": 37406,
+      "sha256": "044f8e47f7141445b1546f624920c17f2abca45a10bb7f5ce70674bb58fa6d12"
+    },
+    {
+      "path": "capturas/Workers & Resources Soviet Republic/3.webp",
+      "size": 40770,
+      "sha256": "ac143b486d6cb231a0e38bf276c070070024ee61ce5adefe58c573a93ec98cf0"
+    },
+    {
+      "path": "capturas/Workers & Resources Soviet Republic/4.webp",
+      "size": 27134,
+      "sha256": "d75928881e389407c475ec30953ea7a547bf34c4ad51e44abca84cc8b7d7efa8"
+    },
+    {
+      "path": "capturas/Workers & Resources Soviet Republic/5.webp",
+      "size": 44832,
+      "sha256": "3a3f7c8d8e4b4694124af3c20a93f7218cfee0b4c0ca17958f27d949633405e9"
+    },
+    {
+      "path": "capturas/Workers & Resources Soviet Republic/6.webp",
+      "size": 37328,
+      "sha256": "95723a974321c6abbdaca0157f3fd7a293a78a2a75ff6a53b914e016935f9883"
     },
     {
       "path": "capturas/World of Outlaws Dirt Racing 24/1.webp",
@@ -29157,6 +29752,11 @@
       "sha256": "41ad77fb449ee1518324833d44947ba3b7ba2b9aaf38b74e88b7761631fe3cc3"
     },
     {
+      "path": "sinopsis/Conductor Eternal Service.txt",
+      "size": 1399,
+      "sha256": "52a1d97efe38ebcb19250865060296b049de3d416f45c5065c82373846b412ae"
+    },
+    {
       "path": "sinopsis/Construction Simulator 4 Pocket Edition.txt",
       "size": 1208,
       "sha256": "c16cc035685502c9fbb72faec8c9723ce2be7a64a388def964ceab29a43ba82b"
@@ -29265,6 +29865,11 @@
       "path": "sinopsis/Cyberpunk 2077 Ultimate Edition.txt",
       "size": 828,
       "sha256": "43e45c281a2d3c4c364f38acfc684d737f62a088c56228aff05a9c6e6759283d"
+    },
+    {
+      "path": "sinopsis/Damon and Baby.txt",
+      "size": 1694,
+      "sha256": "e546e5a436ec504c9754c38e6f24a5899fbccab892b0eadb6df1822138cb2e34"
     },
     {
       "path": "sinopsis/Dark Auction.txt",
@@ -29567,6 +30172,11 @@
       "sha256": "3a0794ae663e807d93c0870a0c9ef61cd5d9d900c2ce3cb939fa205eb5c3335e"
     },
     {
+      "path": "sinopsis/Drill and Delve.txt",
+      "size": 1256,
+      "sha256": "a01294a0c38a5488c77ffca3ea4a4d38611141442dddb302197b83ea415843fd"
+    },
+    {
       "path": "sinopsis/Driveclub.txt",
       "size": 385,
       "sha256": "920300b93d796427a074df7e506c1d7d87b08ce1e7b392faedd32bdea13b8c97"
@@ -29717,6 +30327,11 @@
       "sha256": "9ac0e95be449e14a1868a8cb7ec9f2c485ad77dfbce1be4335273fe465477a98"
     },
     {
+      "path": "sinopsis/EverSiege Untold Ages.txt",
+      "size": 3526,
+      "sha256": "813b154c70a79179b1be8415bc2e0fc5acac0e7e8ee51a8a4daab8ada140922e"
+    },
+    {
       "path": "sinopsis/Every Day We Fight.txt",
       "size": 665,
       "sha256": "154bf8b31dbed1da7e6a27e1c3461fe46c5f5b5d238b0c3ef5cd92a7749d115e"
@@ -29750,6 +30365,11 @@
       "path": "sinopsis/Fantasy Life i The Girl Who Steals Time.txt",
       "size": 2348,
       "sha256": "2d246f1e9241e22a936628f4743c0de0e2c4f27bfb95af35ea9067c27a7a6a1b"
+    },
+    {
+      "path": "sinopsis/Far Changing Tides.txt",
+      "size": 2279,
+      "sha256": "20e9a81a85580dedfdf755fd23ccc85af7c0112813f3520f7e596caf48ddd3bc"
     },
     {
       "path": "sinopsis/Far Cry 3 Digital Deluxe Edition + Blood Dragon.txt",
@@ -30147,6 +30767,11 @@
       "sha256": "37b8d9d6edb3961306731f6ed4ef2ab484e33c43d35337de32e2c5c5cbbf5254"
     },
     {
+      "path": "sinopsis/Hatsune Miku Project Diva Mega Mix.txt",
+      "size": 1809,
+      "sha256": "3a6d3f2eeba0bda45ad24076f78171c0f65278db95cb26f046f4194b367a60cd"
+    },
+    {
       "path": "sinopsis/Heaven Does Not Respond.txt",
       "size": 2668,
       "sha256": "f2461c53b146286782a6e3264c239eca8cdea8dfd4f45f056324239074244e35"
@@ -30482,6 +31107,11 @@
       "sha256": "75f74bcb3b42694eee2d268c152022eceb8f4186066fe9e60e2661c36c22189a"
     },
     {
+      "path": "sinopsis/Life is Strange Reunion.txt",
+      "size": 1493,
+      "sha256": "0b2c6d8fa8b70af495b6cd8ba19d97eed00ea26c42a9ddf167df615cadca0c04"
+    },
+    {
       "path": "sinopsis/Lightyear Frontier.txt",
       "size": 502,
       "sha256": "33ef1d2ada5c15c0514304998a024bfa99367660e330130ce040297692a7d0c6"
@@ -30755,6 +31385,11 @@
       "path": "sinopsis/Monster Hunter Wild.txt",
       "size": 1088,
       "sha256": "9a4e7b5e145cadeb16dba3de462cf3d441c912b93a904ddf826f5a656d15b4a6"
+    },
+    {
+      "path": "sinopsis/Monster Hunter Wilds.txt",
+      "size": 2533,
+      "sha256": "62c11bd090d2168a23e3167362f0e47e137a747c87d99fd5f025ad622d73d4df"
     },
     {
       "path": "sinopsis/Monster Prom 4 Monster Con.txt",
@@ -31087,6 +31722,11 @@
       "sha256": "cc8764bc852d94d4d339c5a3cf3af5f6b2553505fe1f9d96e18f631f586aede7"
     },
     {
+      "path": "sinopsis/PowerWash Simulator 2.txt",
+      "size": 2210,
+      "sha256": "f062c6f24403b4550709e4c7f8741597edea298c7ea41aeac38d44ed7d1d05f1"
+    },
+    {
       "path": "sinopsis/Pragmata Deluxe Edition.txt",
       "size": 530,
       "sha256": "b3c81ca02e0e238961bb892cd635bc87e8aeb70d7bd6386a0fe6fe201753aeef"
@@ -31362,6 +32002,11 @@
       "sha256": "f5c420c64878de49e9f3bf8b704c92bbdd892c9472b6940282b7e49cb9439d13"
     },
     {
+      "path": "sinopsis/Rogue Genesia.txt",
+      "size": 1174,
+      "sha256": "5277936e33cf61679f4d3eebc8e3ee0d61fbfb653529e7d594e90a7a2c2141f3"
+    },
+    {
       "path": "sinopsis/Rogue Samurai.txt",
       "size": 1318,
       "sha256": "09ec24092ee5554b0db90ac0ede16ffaabeb585113b686be5ee77b45f53f55e8"
@@ -31472,9 +32117,19 @@
       "sha256": "344546df88bdda2f4a29ac0337428f735da286129104c8ce32059788aa00fcd3"
     },
     {
+      "path": "sinopsis/Shatterline.txt",
+      "size": 392,
+      "sha256": "aca52bc213cd03b8ebce78646212fff02070d0da512ac493190bf840eec8f73c"
+    },
+    {
       "path": "sinopsis/Shin Megami Tensei III Nocturne HD Remaster.txt",
       "size": 833,
       "sha256": "aec298e970e76206fe0b6131cfb4b42d2fa701216271d8c9be0310df3c4af9e5"
+    },
+    {
+      "path": "sinopsis/Shin Megami Tensei V Vengeance.txt",
+      "size": 2818,
+      "sha256": "71bb240ecbb921b46fa019f69e67cbeea0a34dd8d033a1bf73e4069b434372db"
     },
     {
       "path": "sinopsis/Shujinkou.txt",
@@ -31942,6 +32597,11 @@
       "sha256": "e8b0f86ec3763717bc143bc375491d8873d68e0a6bf2b44263daa08efd5588de"
     },
     {
+      "path": "sinopsis/The Coin Game.txt",
+      "size": 2679,
+      "sha256": "760542d7997a650d7d19cea835612eb7e53a1a921cefd04fe409880f75ec9d3d"
+    },
+    {
       "path": "sinopsis/The DioField Chronicle.txt",
       "size": 1192,
       "sha256": "a4610c0132572030bdabe3f4a5f40090a663ce442c02181a7736a2b1c360977b"
@@ -32070,6 +32730,11 @@
       "path": "sinopsis/The Perfect Pencil.txt",
       "size": 1723,
       "sha256": "2cee54ad6b4e523a626e5692c7f03c5ba9202eb1f09e3c305cd87546c4022ece"
+    },
+    {
+      "path": "sinopsis/The Ratline.txt",
+      "size": 1886,
+      "sha256": "dd4f3616eb1b55a9ed132e3d05338186453bc8786622a39e371f667c5d5f7b2a"
     },
     {
       "path": "sinopsis/The Relic First Guardian.txt",
@@ -32230,6 +32895,11 @@
       "path": "sinopsis/Total War Rome II.txt",
       "size": 818,
       "sha256": "301891dccaf8713fc5a906ff55c50ee37adb3266648763c8369ba57d328c3777"
+    },
+    {
+      "path": "sinopsis/Total War Warhammer III.txt",
+      "size": 1902,
+      "sha256": "453df6f71e7cceaeaba3ac61748fd3f31a1c3f3efcecfe1d70c1410c34d3fa40"
     },
     {
       "path": "sinopsis/Toto’s Journey.txt",
@@ -32542,6 +33212,11 @@
       "sha256": "fb3f17ed2848bbd20b389caee4d8698a881cc70c53a595a70595973037193ef8"
     },
     {
+      "path": "sinopsis/WolfQuest.txt",
+      "size": 316,
+      "sha256": "2fdf68d564680b20a263297759b3643abe442b4b331b48250c02cc611a4e8c21"
+    },
+    {
       "path": "sinopsis/Wonderfall.txt",
       "size": 1947,
       "sha256": "428a52817cd8f895b1f9b339d5b98f4b527266f3f7f99fb8946f424a4134822b"
@@ -32550,6 +33225,11 @@
       "path": "sinopsis/Woodo Endless Summer Edition.txt",
       "size": 886,
       "sha256": "7140d33e4106acb4b81d52cf324e4745a673bd4e97f65521a1cf24cf2dcec3af"
+    },
+    {
+      "path": "sinopsis/Workers & Resources Soviet Republic.txt",
+      "size": 9507,
+      "sha256": "271ae290baf5edf299e47ba5d55173e6ededd8cea2dea285f2d561c4dd4fe41b"
     },
     {
       "path": "sinopsis/World of Outlaws Dirt Racing 24.txt",
@@ -33237,6 +33917,11 @@
       "sha256": "48680d9495208b8863ab3035eedbb71a07a8006ab4e0d999ffa249a6695d261c"
     },
     {
+      "path": "datos/Conductor Eternal Service.txt",
+      "size": 189,
+      "sha256": "83c4cb219203cdca293178a6e45a9071261730f7f4a8e6092dda254b6c740486"
+    },
+    {
       "path": "datos/Construction Simulator 4 Pocket Edition.txt",
       "size": 197,
       "sha256": "669ff3e5684f23beb9e757fae31b3aff1bfec35b790cc0300ff34aba7dc482d7"
@@ -33345,6 +34030,11 @@
       "path": "datos/Cyberpunk 2077 Ultimate Edition.txt",
       "size": 246,
       "sha256": "168862368270ce88ac7abae99577071f10d37c0c57700be376f3d39385fba5fe"
+    },
+    {
+      "path": "datos/Damon and Baby.txt",
+      "size": 194,
+      "sha256": "eea6586e4c1d6fc55bfc966692b691fa6701db1786aeacae4bcb6b38311872b5"
     },
     {
       "path": "datos/Dark Auction.txt",
@@ -33647,6 +34337,11 @@
       "sha256": "121b5e501eb695ef2d0f6a0e0e446899b3c81e6cf88c0ee546f06861672d3c0f"
     },
     {
+      "path": "datos/Drill and Delve.txt",
+      "size": 193,
+      "sha256": "b36140ca7f718cdf87ec28163a8c828dd7ae529a13b8a07b739482f1566f52fe"
+    },
+    {
       "path": "datos/Driveclub.txt",
       "size": 219,
       "sha256": "95e3b4f636481d3451af54696bf56aa8c7bb58f1a4b34a530710c452b092ddb0"
@@ -33797,6 +34492,11 @@
       "sha256": "10623d799d3ff9ecb805fb4918fb670f2debe9741b4bc62fd4ae3a9901600b5b"
     },
     {
+      "path": "datos/EverSiege Untold Ages.txt",
+      "size": 277,
+      "sha256": "26df5be860143903e82ad9bea2a86dab62e7f3868244257f43ea4e034c2b7b69"
+    },
+    {
       "path": "datos/Every Day We Fight.txt",
       "size": 180,
       "sha256": "878532fb4b3540261d5fc4255a660807ffda21d3dcc39b539aad51f4dde466b8"
@@ -33830,6 +34530,11 @@
       "path": "datos/Fantasy Life i The Girl Who Steals Time.txt",
       "size": 194,
       "sha256": "911d583b09ce7995d5aec3b2709a4ccc7420e631ec2a96b4b9fbb32616fadde9"
+    },
+    {
+      "path": "datos/Far Changing Tides.txt",
+      "size": 188,
+      "sha256": "bb605e09ea2882e617fccbf1313e9ad3ec1c9de4f8418288a27307cb0c2c2931"
     },
     {
       "path": "datos/Far Cry 3 Digital Deluxe Edition + Blood Dragon.txt",
@@ -34227,6 +34932,11 @@
       "sha256": "c6a2db04bb1b2d48412b213a2ae938d912c1cffe3626496d74f08d4b8dd66cfa"
     },
     {
+      "path": "datos/Hatsune Miku Project Diva Mega Mix.txt",
+      "size": 169,
+      "sha256": "e58bf7b60d83536cb743c3fc144db2b5200ec9f204c5767d66ede7f08be796d2"
+    },
+    {
       "path": "datos/Heaven Does Not Respond.txt",
       "size": 180,
       "sha256": "e943d27fdbad66bcc211ef94492e533f62a4ff968c1e77e3f71d8178eb5f8045"
@@ -34562,6 +35272,11 @@
       "sha256": "7384eb57a14cb5c49f1a149b73a235086dc4523defceb52bdefa3df3e3e2b345"
     },
     {
+      "path": "datos/Life is Strange Reunion.txt",
+      "size": 176,
+      "sha256": "7321a0421e9d37feca434cd24a7f37787ae694c0ec37b4fc555c77c55a334428"
+    },
+    {
       "path": "datos/Lightyear Frontier.txt",
       "size": 228,
       "sha256": "120c4ee15c13009b223027a22d3907ea7cfb204f9b9854098e776ba1b218a019"
@@ -34835,6 +35550,11 @@
       "path": "datos/Monster Hunter Wild.txt",
       "size": 272,
       "sha256": "f7f24717cf637b3fe3f5814c3ed5ccb2c6bbebcf07a58fe938031427f8d7f23c"
+    },
+    {
+      "path": "datos/Monster Hunter Wilds.txt",
+      "size": 204,
+      "sha256": "f52be83749e80794f7f008b0f2001a2706b802ca0cfa3a0b7c26efe5f5bd3e66"
     },
     {
       "path": "datos/Monster Prom 4 Monster Con.txt",
@@ -35167,6 +35887,11 @@
       "sha256": "8560e0edb235feadd7b80cb1e0ac3d3e4b94a878621389f4dbc86e4a3c35e2bb"
     },
     {
+      "path": "datos/PowerWash Simulator 2.txt",
+      "size": 192,
+      "sha256": "3b06f7b9402ddd244213805c3b922219564c2213bcde2dfb76cb61eddcec4094"
+    },
+    {
       "path": "datos/Pragmata Deluxe Edition.txt",
       "size": 228,
       "sha256": "132c7e10fd3be54636dc27a6ca557d7c019d1338c0720f865b899f2879e941bf"
@@ -35442,6 +36167,11 @@
       "sha256": "c0c931586934d43a5523b973850d4a9d9d911a4ce6574a3331e2e66d9a576690"
     },
     {
+      "path": "datos/Rogue Genesia.txt",
+      "size": 186,
+      "sha256": "65a267a4a53924b7ab1a9d122eba419c28bcb610c8a8a01f548664211fd55ed7"
+    },
+    {
       "path": "datos/Rogue Samurai.txt",
       "size": 183,
       "sha256": "05139d7767f20eaa2141fb5136c15eb194bee3f488e36681b3e22e84857df538"
@@ -35552,9 +36282,19 @@
       "sha256": "f4014053c87ae5b46c3555e40c78f39ea2de578b0fb08fce4aa5b4a6e70bfa82"
     },
     {
+      "path": "datos/Shatterline.txt",
+      "size": 218,
+      "sha256": "54d278f5d91707f15ca1ff72611331b305d35a857c16aa6ac151d912c9354d68"
+    },
+    {
       "path": "datos/Shin Megami Tensei III Nocturne HD Remaster.txt",
       "size": 221,
       "sha256": "e71dcabe114c40e5392595328b1e2f2597d109ba9660624702213400053f78b5"
+    },
+    {
+      "path": "datos/Shin Megami Tensei V Vengeance.txt",
+      "size": 204,
+      "sha256": "db413a0e3042e74afc6120a0c80ad13d93a5f08d975c4032e9dc290790a7807c"
     },
     {
       "path": "datos/Shujinkou.txt",
@@ -36022,6 +36762,11 @@
       "sha256": "233de1aa9b71b03676e204e7d0363d4c3d8d7418c21e1fc782c90b064360203a"
     },
     {
+      "path": "datos/The Coin Game.txt",
+      "size": 191,
+      "sha256": "e286346973a6dc15f9eedce9e9225f6c2596560ee605ca7dd624bb7bc659a449"
+    },
+    {
       "path": "datos/The DioField Chronicle.txt",
       "size": 210,
       "sha256": "0260fc78d7b61d59a01c80bced348bad41727d9cf71fc9349924c1af224bcc8b"
@@ -36150,6 +36895,11 @@
       "path": "datos/The Perfect Pencil.txt",
       "size": 200,
       "sha256": "695a0ff4a2091b2aee0f6ff3bdf8e341393f2ed2bee5bf543c279f975e696ddb"
+    },
+    {
+      "path": "datos/The Ratline.txt",
+      "size": 180,
+      "sha256": "c61e79c58fbae971fab6341964755b4ecdafbf779f105dea61cb85e8874ac02f"
     },
     {
       "path": "datos/The Relic First Guardian.txt",
@@ -36310,6 +37060,11 @@
       "path": "datos/Total War Rome II.txt",
       "size": 205,
       "sha256": "705fccbd520aa432f002a7b75d059342b66a726bf0b39e4e5d4fafa08dceb9b4"
+    },
+    {
+      "path": "datos/Total War Warhammer III.txt",
+      "size": 246,
+      "sha256": "5c4492006c0349de2c2a8eb40a5ef699d21388a3836181a3f6488c945928536f"
     },
     {
       "path": "datos/Toto’s Journey.txt",
@@ -36622,6 +37377,11 @@
       "sha256": "cb194d2b26911a9ce8633bbd110971a9171303bbeee721a4adba95a09768e722"
     },
     {
+      "path": "datos/WolfQuest.txt",
+      "size": 192,
+      "sha256": "20d55dfeaf33c754271f58a942d34c1e0303a673dbe22c363aa415e6579a57f6"
+    },
+    {
       "path": "datos/Wonderfall.txt",
       "size": 185,
       "sha256": "b0cb4e87537f41cea4b98c755faa442989f57681d1c2b3521d1eec5efe29bd54"
@@ -36630,6 +37390,11 @@
       "path": "datos/Woodo Endless Summer Edition.txt",
       "size": 186,
       "sha256": "e3866568a9506af80f51882e8781e1a8f0ba8771ec25d55522571d11e540f3a0"
+    },
+    {
+      "path": "datos/Workers & Resources Soviet Republic.txt",
+      "size": 214,
+      "sha256": "28faa3c0d8efe15d29ad61db279089215bac139b0c74eadc0ebb38b6e6e36806"
     },
     {
       "path": "datos/World of Outlaws Dirt Racing 24.txt",

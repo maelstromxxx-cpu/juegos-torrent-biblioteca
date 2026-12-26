@@ -1,0 +1,1 @@
+Es un simulador de vida silvestre donde los jugadores asumen el papel de un lobo gris en el Parque Nacional de Yellowstone. El objetivo es sobrevivir, cazar presas, encontrar una pareja y establecer un territorio para criar una manada. El juego combina elementos educativos con mecánicas de supervivencia realistas.

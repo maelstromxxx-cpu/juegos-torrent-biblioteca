@@ -1697,6 +1697,11 @@
       "sha256": "70e6f86d128049fa52ac5e7a63fc5c172f568eccc341419b5f7a02b0191840a5"
     },
     {
+      "path": "imagenes/Heretic’s Fork.webp",
+      "size": 45888,
+      "sha256": "46f25d31174bbbb8ce31598681ef8ee2c17e32676fe0375421b65511534304ba"
+    },
+    {
       "path": "imagenes/High On Life 2.webp",
       "size": 68560,
       "sha256": "274798a013a4fa044d9f3f4b39c08fc92873f86c96ef3a85bffefc7606035982"
@@ -14390,6 +14395,36 @@
       "path": "capturas/Hell is Us/6.webp",
       "size": 16698,
       "sha256": "5a64a1eaa688a7466931e344d2c6bd542a4f2f05de5e7dd2b3f531937076da27"
+    },
+    {
+      "path": "capturas/Heretic’s Fork/1.webp",
+      "size": 32332,
+      "sha256": "2574aa7ed66b1c8a624b9db42cb3ed4b328828ad76428cac042fe77e4ae14d92"
+    },
+    {
+      "path": "capturas/Heretic’s Fork/2.webp",
+      "size": 14440,
+      "sha256": "5af083f61c073d7e0d79be9344d0d04c0fdca9b82d9a7c0ad1c1ab828141dac5"
+    },
+    {
+      "path": "capturas/Heretic’s Fork/3.webp",
+      "size": 11064,
+      "sha256": "c08ac9a898a96153058d04e9871f7d2886f00d86e7eadd6bdf32987a5e574b30"
+    },
+    {
+      "path": "capturas/Heretic’s Fork/4.webp",
+      "size": 22472,
+      "sha256": "ebc2f93848a4605950887d1dccdac78e536ec15e0228edb4b2a70d87ef95b5b3"
+    },
+    {
+      "path": "capturas/Heretic’s Fork/5.webp",
+      "size": 10282,
+      "sha256": "7644926f78f0dc99b83ca87a5687ba0bf5bd45d29e5035c8d94f286b1054cbb5"
+    },
+    {
+      "path": "capturas/Heretic’s Fork/6.webp",
+      "size": 28158,
+      "sha256": "340d547dd5c25366ebf5a2479b138895f36d80b5648c9284df53b81a3c87d1cf"
     },
     {
       "path": "capturas/High On Life 2/1.webp",
@@ -31157,6 +31192,11 @@
       "sha256": "3d24478bf7fc4c2481bd7ae3ea23c3ddc550579e7eb4ecc38113ed624aab2b26"
     },
     {
+      "path": "sinopsis/Heretic’s Fork.txt",
+      "size": 1749,
+      "sha256": "dd56de8971a4aea87545fee2a133995bcd6605b364e2fd7d38723cf480bc911b"
+    },
+    {
       "path": "sinopsis/High On Life 2.txt",
       "size": 1435,
       "sha256": "c984194595b0199efc3e3c5dbb6ac50ae0eb04b4c44495d7cc9430f2d18f7be5"
@@ -35370,6 +35410,11 @@
       "path": "datos/Hell is Us.txt",
       "size": 204,
       "sha256": "b83f92eedccd8cd6cd1d11ba75ec1c9a8dda1d459e4efaeb46a88406fac6a4bd"
+    },
+    {
+      "path": "datos/Heretic’s Fork.txt",
+      "size": 192,
+      "sha256": "f2225d22836d579e5e48d7f29efb74ae2fd35661f60320cbfd699e6be160ae11"
     },
     {
       "path": "datos/High On Life 2.txt",

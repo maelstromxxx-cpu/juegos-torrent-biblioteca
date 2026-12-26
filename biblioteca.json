@@ -517,6 +517,11 @@
       "sha256": "367e5e7f74a912a9c55e9b62dc69666a5c6267af1b39a0d0287bc0db33001ae4"
     },
     {
+      "path": "imagenes/Carmageddon Rogue Shift.webp",
+      "size": 51006,
+      "sha256": "7a91dab478b09a5f7789dd90c0e6006cdeede2fffb14f2ce94293e5fc125f81f"
+    },
+    {
       "path": "imagenes/Carnaval Simulator.webp",
       "size": 14540,
       "sha256": "640eb846b44d01b8ab5cbf000bb2eaf9b3c622bf6ae1ed9ad7ca7f8b6f50c346"
@@ -557,6 +562,11 @@
       "sha256": "1839e28ff6fdb784d6a6d3d31bbf6ace0729a42f7ef6362c731e279d7142e1f8"
     },
     {
+      "path": "imagenes/Choppy Cuts.webp",
+      "size": 44714,
+      "sha256": "29a484d4e06980f6673d156c46cd942efd61b1298a3e40cf5de8aa8cd0708051"
+    },
+    {
       "path": "imagenes/ChromaGun 2 Dye Hard.webp",
       "size": 23486,
       "sha256": "d3de24ca768f36d114c7a398526a7f8578136e53f0016b8d245f59a9df1db361"
@@ -580,6 +590,11 @@
       "path": "imagenes/Clive Barkers Hellraiser Revival Deluxe Edition.webp",
       "size": 46782,
       "sha256": "47c33e04a45fb07e40b88d5579ae3e39b8885fa92f1a6c59dbc31ad25ea52ca2"
+    },
+    {
+      "path": "imagenes/Combat Mission Shock Force 2.webp",
+      "size": 23230,
+      "sha256": "d64ff3b0e95298ee0a0970b1ef9cbad93098b22534a41c066e9046a8415a5198"
     },
     {
       "path": "imagenes/Commando Hero 2 First Blood.webp",
@@ -1147,6 +1162,11 @@
       "sha256": "d1eb79c0bc200a1c5d099e74fb889ba1a28bb76243ab35cf7f7e3d99c0ebd2cd"
     },
     {
+      "path": "imagenes/Fabledom.webp",
+      "size": 60564,
+      "sha256": "01a45582daf6bfeeba9e232f30b5902f2ee907e2a011d8bd4d674909340ef980"
+    },
+    {
       "path": "imagenes/Factorio.webp",
       "size": 46906,
       "sha256": "4c3bd0b42e10b81c48ce3956e481987d21d6e3485bef3bc30319aa5c2f403cdf"
@@ -1537,6 +1557,11 @@
       "sha256": "4e9d0ef077a6ed234311046015f0a0d1c9edf2d858fcaa00505bd52ba4afb470"
     },
     {
+      "path": "imagenes/Heaven Does Not Respond.webp",
+      "size": 46086,
+      "sha256": "0e48455d3f44a304eb47a712befaae9b86ebae815940eac257494a498a6cd5e5"
+    },
+    {
       "path": "imagenes/Heavy Cargo The Truck Simulator.webp",
       "size": 37478,
       "sha256": "2a9d1474cd2dc5135ae440e246b1753aecadf4d82eed89b75a68ed9f77e079fa"
@@ -1632,6 +1657,11 @@
       "sha256": "a33d544c0cb039d1e5174068cfbdf71ce396162b5c8d2646d0132546da42706a"
     },
     {
+      "path": "imagenes/HumanitZ.webp",
+      "size": 37918,
+      "sha256": "4d80ee5f691a1e8037c0919741318e5157719c23ae9fd4e4452994dd65e8e33c"
+    },
+    {
       "path": "imagenes/Hunted The Demon's Forge.webp",
       "size": 94800,
       "sha256": "77f23ba83241bcbe0bf546a95ff929afeffc2147def50fc4d9787444e5586500"
@@ -1710,6 +1740,11 @@
       "path": "imagenes/It Takes Two.webp",
       "size": 57468,
       "sha256": "72aed4583616f8165997ffc92b41dd9d7104059d769bc6215806e247989ebe86"
+    },
+    {
+      "path": "imagenes/Jackal.webp",
+      "size": 7860,
+      "sha256": "57f22d74899b10d47b8413de4c73ba0f8ceaa59b27f257a0eb803966d709957f"
     },
     {
       "path": "imagenes/John Carpenter’s Toxic Commando.webp",
@@ -2375,6 +2410,11 @@
       "path": "imagenes/Phantom Blade Zero Deluxe Edition.webp",
       "size": 81076,
       "sha256": "70698bff88f944e125bcd3f23b5aa36819a546f6a7e0bfdc5c9390d8b6e23388"
+    },
+    {
+      "path": "imagenes/Pirate’s Gambit.webp",
+      "size": 26574,
+      "sha256": "f670a17b1ef54c5416bab2c289be2189f01468c4e5543495892e42cfecc10b3e"
     },
     {
       "path": "imagenes/Placid Plastic Deck A Quiet Quest.webp",
@@ -3430,6 +3470,11 @@
       "path": "imagenes/The Strange City.webp",
       "size": 14998,
       "sha256": "11b7057f6cc3ce3b5872981d677f7f999e49391b4cc108f5cb09cb9d7ecfd93c"
+    },
+    {
+      "path": "imagenes/The Strange Lights.webp",
+      "size": 93340,
+      "sha256": "ae64aaa1f02ae99d36f15168dc3812b9564923b92b3e2593f4cca8b8c86152f1"
     },
     {
       "path": "imagenes/The Tall Man Tapes.webp",
@@ -6957,6 +7002,36 @@
       "sha256": "0f4f631875901269a6f698a967b32f2ba8eebd0d381963a2f2ed7b4ec22bba5d"
     },
     {
+      "path": "capturas/Carmageddon Rogue Shift/1.webp",
+      "size": 14754,
+      "sha256": "dbfbaa5675e74d820abd31c6a0fcb3dda0d76f196fcf16f42f7e77e66468a8cb"
+    },
+    {
+      "path": "capturas/Carmageddon Rogue Shift/2.webp",
+      "size": 23864,
+      "sha256": "297f5eb20ca645abfac2d22db3098b3cddd85e701f69f9ac26df11ad92864a29"
+    },
+    {
+      "path": "capturas/Carmageddon Rogue Shift/3.webp",
+      "size": 20044,
+      "sha256": "d37bac5eb6c3130d64692550a8dff7b613ee43344215982085f10922bbd79984"
+    },
+    {
+      "path": "capturas/Carmageddon Rogue Shift/4.webp",
+      "size": 19780,
+      "sha256": "fdb0015d825b06f7d6ce945e6af33071f94f6ba8265f9b7118f4a93555557e1c"
+    },
+    {
+      "path": "capturas/Carmageddon Rogue Shift/5.webp",
+      "size": 15208,
+      "sha256": "02a954d395d4c7aac177966da35d52c11588cdcdf565e2f3b944eb7253e5a762"
+    },
+    {
+      "path": "capturas/Carmageddon Rogue Shift/6.webp",
+      "size": 24136,
+      "sha256": "3264ea4d2bb298bf8e26c224ac3e3ee206ab62c00410c3505cbdecb299f94674"
+    },
+    {
       "path": "capturas/Carnaval Simulator/1.webp",
       "size": 31378,
       "sha256": "e47479bb66b69842f56b962a6161dc36c00a5f259188f64fe9795608d983e897"
@@ -7192,6 +7267,36 @@
       "sha256": "40183ca5b06010cd963a3ced24c460415884c37e725197a3d5789fd3ec8ab5b9"
     },
     {
+      "path": "capturas/Choppy Cuts/1.webp",
+      "size": 22118,
+      "sha256": "adfd8bd7b4a8f71b5253d0aebef3b0929f5ff5f407ad82972926ca5ca4a603bd"
+    },
+    {
+      "path": "capturas/Choppy Cuts/2.webp",
+      "size": 25760,
+      "sha256": "b48549c42856ff9173020f29668ca5aeaf966404a019ac9f588a3ac80ef7e2d0"
+    },
+    {
+      "path": "capturas/Choppy Cuts/3.webp",
+      "size": 16232,
+      "sha256": "5bf9280809a67f4f23c105e112ae74ab6f7a576372ef11304f76251f575652e3"
+    },
+    {
+      "path": "capturas/Choppy Cuts/4.webp",
+      "size": 25016,
+      "sha256": "8aec6a0d6ee0a296a302ed0280fef179433a8bc012e16d779beb8859029c1813"
+    },
+    {
+      "path": "capturas/Choppy Cuts/5.webp",
+      "size": 25670,
+      "sha256": "b4ad977a97c4946c1d4d3a814cb6c3ed7c2a22212f457d22ecc8b301ed8b865c"
+    },
+    {
+      "path": "capturas/Choppy Cuts/6.webp",
+      "size": 28966,
+      "sha256": "6bc252f5a4b2a4059dfbf91dc4511a4fe58de1a21a65ad13f284d899c3cacfbd"
+    },
+    {
       "path": "capturas/ChromaGun 2 Dye Hard/1.webp",
       "size": 18192,
       "sha256": "e54e2c4e6bb97501d647b6405ab6a48d18b58197e464c18f272bd92b3fb089a3"
@@ -7340,6 +7445,31 @@
       "path": "capturas/Clive Barkers Hellraiser Revival Deluxe Edition/6.webp",
       "size": 50734,
       "sha256": "b001ea6b13d43fabc3f7397a04bcda15a945b698dcbb020809902700f046dfae"
+    },
+    {
+      "path": "capturas/Combat Mission Shock Force 2/1.webp",
+      "size": 27852,
+      "sha256": "27b03b06da3f8b165e83c0ece472f53e6377b4dd672472dcc6b918b8fbda58f8"
+    },
+    {
+      "path": "capturas/Combat Mission Shock Force 2/2.webp",
+      "size": 27180,
+      "sha256": "5fcf82c8e2bf23703d544b8061ccf866c8cda5809699d5b72b84c8857785d490"
+    },
+    {
+      "path": "capturas/Combat Mission Shock Force 2/3.webp",
+      "size": 13796,
+      "sha256": "0e6a1ab9f483fe7b15b1a061054e3a6545296428e83f3aca76e62b6fb1cc174d"
+    },
+    {
+      "path": "capturas/Combat Mission Shock Force 2/4.webp",
+      "size": 11424,
+      "sha256": "7720b5e74109456b50bc2594527e3e8277757820493b3d7c19147f06c18de7da"
+    },
+    {
+      "path": "capturas/Combat Mission Shock Force 2/5.webp",
+      "size": 22470,
+      "sha256": "9cf068c109860abac60e22f4572a6b081467a836029f82f2bb7d4134b7396c67"
     },
     {
       "path": "capturas/Commando Hero 2 First Blood/1.webp",
@@ -10767,6 +10897,36 @@
       "sha256": "0645ca950df4ff5a800623a8d44166cd33dc6f34f34e381cf2226d196cf14513"
     },
     {
+      "path": "capturas/Fabledom/1.webp",
+      "size": 33876,
+      "sha256": "8de0842c9a35fdf018818504157594250794db0b0b2374496bd2f8061ab6b120"
+    },
+    {
+      "path": "capturas/Fabledom/2.webp",
+      "size": 13080,
+      "sha256": "2b1f15e315b74a615c879aa05e7388ad6180179a837d704ff195f074337478be"
+    },
+    {
+      "path": "capturas/Fabledom/3.webp",
+      "size": 27638,
+      "sha256": "b04a5b5491041cd53bc26f7d830061ae813104e88e6fd573f93b10b59fdb6547"
+    },
+    {
+      "path": "capturas/Fabledom/4.webp",
+      "size": 40708,
+      "sha256": "4ef205aa334a5414430a325184386c991a0fb9a9f74069e6816e3f5dcbbec988"
+    },
+    {
+      "path": "capturas/Fabledom/5.webp",
+      "size": 38244,
+      "sha256": "2b58e241db315b175e37e6e8ac444b1ae96974882719b92d3d756a3e291c2494"
+    },
+    {
+      "path": "capturas/Fabledom/6.webp",
+      "size": 35884,
+      "sha256": "19281e4a4548eb442a2d5f9f56e0b24355111470114c26649af312d3ddd993db"
+    },
+    {
       "path": "capturas/Factorio/1.webp",
       "size": 39138,
       "sha256": "3d9dd671b517f418491e824cc5f52c50e550043ed35c1aee597db116b80b6a37"
@@ -13122,6 +13282,36 @@
       "sha256": "4463472c30b595e9d5ec50755e268b48c639ba10e594cd820a532d8a35aca346"
     },
     {
+      "path": "capturas/Heaven Does Not Respond/1.webp",
+      "size": 21654,
+      "sha256": "0e06c9f2bce71284223e32c5c858ad632abdda71c91f7b7f6c9eae4778a46e07"
+    },
+    {
+      "path": "capturas/Heaven Does Not Respond/2.webp",
+      "size": 19804,
+      "sha256": "1a66890c93f0c287dde3dfb417eeb003c788969fc97a94bfa4d82d286adb0ebe"
+    },
+    {
+      "path": "capturas/Heaven Does Not Respond/3.webp",
+      "size": 14844,
+      "sha256": "923a5a79ce7e1378034cd3a297f19ab6c3aab550032a31b271a3e0b1445e435b"
+    },
+    {
+      "path": "capturas/Heaven Does Not Respond/4.webp",
+      "size": 16750,
+      "sha256": "2947b11d9afcfd99a745c10ca5ef21bfacd6374b0f632a10814166b93e3f1717"
+    },
+    {
+      "path": "capturas/Heaven Does Not Respond/5.webp",
+      "size": 7078,
+      "sha256": "96982d01fbdaadb035d49ea4e951e20251574626ca189f393fcf7b94f8439eaa"
+    },
+    {
+      "path": "capturas/Heaven Does Not Respond/6.webp",
+      "size": 14268,
+      "sha256": "77974fab0fc27ab6482fa6a5e2c028612cb77e588ca5bfd14e1fe9ebb8bab9d8"
+    },
+    {
       "path": "capturas/Heavy Cargo The Truck Simulator/1.webp",
       "size": 27420,
       "sha256": "ac213c3e7924a3db673cbcb0274838d234d9fda4446b0f879898b2a3586e5e55"
@@ -13692,6 +13882,36 @@
       "sha256": "f76c151e8937a30827246bd1bce03ca7fbbc809566845f4399e3d90d2bca8a6a"
     },
     {
+      "path": "capturas/HumanitZ/1.webp",
+      "size": 22500,
+      "sha256": "a62abdd0d7cd6483e1c2b10e62b117e7e2176424cbe089549c54354fb36ea7ee"
+    },
+    {
+      "path": "capturas/HumanitZ/2.webp",
+      "size": 16688,
+      "sha256": "9a2cadae1927d82d339af1aa1651efaaf634f23b4ff6ff295b384fcb1e954356"
+    },
+    {
+      "path": "capturas/HumanitZ/3.webp",
+      "size": 11760,
+      "sha256": "125dae0069a5813203e25f40999178f645744fecda99b44b52210d8bd0b8e4eb"
+    },
+    {
+      "path": "capturas/HumanitZ/4.webp",
+      "size": 30988,
+      "sha256": "60ddef42216e6cf6a3a0e7eb8b71134f7fdcc13b259f300c3ddb783955f958a7"
+    },
+    {
+      "path": "capturas/HumanitZ/5.webp",
+      "size": 22778,
+      "sha256": "0e41acc8f7e7cc871477979ed9ad0cd453e00d5e4bf2861f66e7311dd1da9201"
+    },
+    {
+      "path": "capturas/HumanitZ/6.webp",
+      "size": 19418,
+      "sha256": "e01ddac88c9c0fad882d9b009d24d84734f0d9e9de31123d175bce974b33cb67"
+    },
+    {
       "path": "capturas/Hunted The Demon's Forge/1.webp",
       "size": 36108,
       "sha256": "d0c2313eaf3a9b8740621d00651de64095f1f3e022581fd90d4e324ad5b79c0c"
@@ -14170,6 +14390,36 @@
       "path": "capturas/It Takes Two/6.webp",
       "size": 26950,
       "sha256": "b07fc611c300741f324f0b21f3c85d82c309d2f21688ab008a32e23a1111c208"
+    },
+    {
+      "path": "capturas/Jackal/1.webp",
+      "size": 27104,
+      "sha256": "0b8e6fde4cf26dce86a5092ca2e21c3fe040bd31498d563add52ced31770ecff"
+    },
+    {
+      "path": "capturas/Jackal/2.webp",
+      "size": 28570,
+      "sha256": "0ff62defb04defae36e8f97f36cecc66b0b314cdd7d718e31b5e90609785c899"
+    },
+    {
+      "path": "capturas/Jackal/3.webp",
+      "size": 29618,
+      "sha256": "0f831c1f5bc29ef4df519f525c7c4411b552965b2c7f4bd1ecfe5c4382732ece"
+    },
+    {
+      "path": "capturas/Jackal/4.webp",
+      "size": 8202,
+      "sha256": "5f0959336b3144f9ee0329a894711765858be9456c3207afdfae6338aae5ce73"
+    },
+    {
+      "path": "capturas/Jackal/5.webp",
+      "size": 22286,
+      "sha256": "8bfbad7c2840b98ce034e264a887cf89a299c12433b936b2e176a8c0ae730008"
+    },
+    {
+      "path": "capturas/Jackal/6.webp",
+      "size": 32910,
+      "sha256": "6ff8bf409b092a74ff81d8800b6a5cb7c7c62606937cf966bc4b05dcc66a50bd"
     },
     {
       "path": "capturas/John Carpenter’s Toxic Commando/1.webp",
@@ -18110,6 +18360,36 @@
       "path": "capturas/Phantom Blade Zero Deluxe Edition/6.webp",
       "size": 21940,
       "sha256": "f71af92e6066d3832125c1e20ef0e8e1794e3a8ae9a0a9b492ddb1248b2c8e89"
+    },
+    {
+      "path": "capturas/Pirate’s Gambit/1.webp",
+      "size": 34230,
+      "sha256": "b086e98dd86c7be20e327f7ba5ce57aeb5ba1a57f5b21fd84eaed0c50adfb406"
+    },
+    {
+      "path": "capturas/Pirate’s Gambit/2.webp",
+      "size": 30326,
+      "sha256": "36f8fa46a4aad3eed6c66c8cb9a11439d80fbed88c4ab9a32d3094cd4eb829b2"
+    },
+    {
+      "path": "capturas/Pirate’s Gambit/3.webp",
+      "size": 34126,
+      "sha256": "08b923a17153305348677d7378f516e447de2f0f7fd2e6f2bb9d970ab0dc910a"
+    },
+    {
+      "path": "capturas/Pirate’s Gambit/4.webp",
+      "size": 23354,
+      "sha256": "e9cab42f43be023c377dce6776cbc3148173b729248287019e9271adb4e84141"
+    },
+    {
+      "path": "capturas/Pirate’s Gambit/5.webp",
+      "size": 30804,
+      "sha256": "01db08bc41364b0d197ad5b0587c6e5d4392571f127c3a60d213ae3d71f4e43c"
+    },
+    {
+      "path": "capturas/Pirate’s Gambit/6.webp",
+      "size": 35872,
+      "sha256": "bac22074ef225110900a67b4afc3f2e8f020e583be5cc5b77289826ae54e8d3b"
     },
     {
       "path": "capturas/Placid Plastic Deck A Quiet Quest/1.webp",
@@ -24472,6 +24752,36 @@
       "sha256": "181e885af828130f12446db251c474523d42ef3cd60750e1c008e984c48308a0"
     },
     {
+      "path": "capturas/The Strange Lights/1.webp",
+      "size": 15348,
+      "sha256": "4cde0f2f8bd04bcf15293c9b87a89d2824dd727acfa4954d369fcca4b221b577"
+    },
+    {
+      "path": "capturas/The Strange Lights/2.webp",
+      "size": 2732,
+      "sha256": "8bbf2907a1770319690a49fd2ace738b15c32fe8d2dc2f7d09f814a2e21a61cf"
+    },
+    {
+      "path": "capturas/The Strange Lights/3.webp",
+      "size": 6044,
+      "sha256": "34da92530aa42fe381141a0072c7def097b5ef13eacf88fca62de663f920cd94"
+    },
+    {
+      "path": "capturas/The Strange Lights/4.webp",
+      "size": 3394,
+      "sha256": "ff85799c535ac14235c4eb48fec778b6a1d58cd3aa60ddb8f97048b452223e17"
+    },
+    {
+      "path": "capturas/The Strange Lights/5.webp",
+      "size": 6568,
+      "sha256": "050d6ae7d99bf25223443ce9456bc6c7e623c029e79c07b8bff1f75c14bb14c8"
+    },
+    {
+      "path": "capturas/The Strange Lights/6.webp",
+      "size": 2790,
+      "sha256": "78865c596a77df2d0a0caaf4f6abb2b86ef954dbdbf6c9b2274558af60eec1f8"
+    },
+    {
       "path": "capturas/The Tall Man Tapes/1.webp",
       "size": 67014,
       "sha256": "58caea4fc51077e5f2f7f89508594b8d3f81916642a9c7f8c514cdbc7198b599"
@@ -27752,6 +28062,11 @@
       "sha256": "34a1ddbe8fa31d9ab389202d1e5b96ac93e0b155bd36390d359813ea09659264"
     },
     {
+      "path": "sinopsis/Carmageddon Rogue Shift.txt",
+      "size": 6285,
+      "sha256": "7d1c114bcaead762f261b97660ed8462dde82e896ffd51940cbc0de71c650e13"
+    },
+    {
       "path": "sinopsis/Carnaval Simulator.txt",
       "size": 378,
       "sha256": "7ae96ce88a82b0faf0cec70e800ef20f8804dcf0c888dc76e7b6eb4f41403ca9"
@@ -27792,6 +28107,11 @@
       "sha256": "8592764c6fd52a5f5254eb7e8dd5398ae0fab9a89365ec5532d42151c078239e"
     },
     {
+      "path": "sinopsis/Choppy Cuts.txt",
+      "size": 1033,
+      "sha256": "81d14227684119760f58621faefcdba0db43eb970430a459ff3bf53283b47a97"
+    },
+    {
       "path": "sinopsis/ChromaGun 2 Dye Hard.txt",
       "size": 3216,
       "sha256": "0b3faa3bd4fc3a070208a24bc4a24f8322d7de5addcf1bea84f1199e0263ee85"
@@ -27815,6 +28135,11 @@
       "path": "sinopsis/Clive Barkers Hellraiser Revival Deluxe Edition.txt",
       "size": 1272,
       "sha256": "9170a9a914321c064804f758692a39b2b4f6c8c521893a9c4736904305e44669"
+    },
+    {
+      "path": "sinopsis/Combat Mission Shock Force 2.txt",
+      "size": 9363,
+      "sha256": "fb4cf858eee15c5cf6b2c4356cf4ef5c7e65e59e928ca632df4dc0bba089890f"
     },
     {
       "path": "sinopsis/Commando Hero 2 First Blood.txt",
@@ -28382,6 +28707,11 @@
       "sha256": "747ca7c9f019cbed0cc13848fc90eeed33ab0e9cd740678358d1f40c431fea11"
     },
     {
+      "path": "sinopsis/Fabledom.txt",
+      "size": 2193,
+      "sha256": "1f2df6157fd85fa5580400f25832d005bae3c9d77ce272b01fcc0897303b60a2"
+    },
+    {
       "path": "sinopsis/Factorio.txt",
       "size": 943,
       "sha256": "2dc37d2f72264e71d56bec91e3dc3b124500721607400cd24d03036fdac40d0b"
@@ -28772,6 +29102,11 @@
       "sha256": "37b8d9d6edb3961306731f6ed4ef2ab484e33c43d35337de32e2c5c5cbbf5254"
     },
     {
+      "path": "sinopsis/Heaven Does Not Respond.txt",
+      "size": 2668,
+      "sha256": "f2461c53b146286782a6e3264c239eca8cdea8dfd4f45f056324239074244e35"
+    },
+    {
       "path": "sinopsis/Heavy Cargo The Truck Simulator.txt",
       "size": 589,
       "sha256": "8d133fa0ffdea632be9b650cdf731f8da4555e582400a6c7d82121edecc72062"
@@ -28867,6 +29202,11 @@
       "sha256": "c32410e921e8abd48e3277f7f48f0b7fb750b056cd67edb13ebe00289731c99e"
     },
     {
+      "path": "sinopsis/HumanitZ.txt",
+      "size": 3871,
+      "sha256": "012a6dc36fec89d7626b02072993e3d952c04537095583d133579d3a31d5cd15"
+    },
+    {
       "path": "sinopsis/Hunted The Demon's Forge.txt",
       "size": 843,
       "sha256": "b36e9b1d92664c8a756b392f0b581b6555e532727a302600234997eff9107b6f"
@@ -28945,6 +29285,11 @@
       "path": "sinopsis/It Takes Two.txt",
       "size": 1206,
       "sha256": "b2f4cf22e02ad726bb454141f206e0f30829ba6082816b133765a22545af1d8d"
+    },
+    {
+      "path": "sinopsis/Jackal.txt",
+      "size": 1823,
+      "sha256": "558a094b80d420352e41012355976e01cb9cdc15be0e1f87ed77f960dd40b3d8"
     },
     {
       "path": "sinopsis/John Carpenter’s Toxic Commando.txt",
@@ -29610,6 +29955,11 @@
       "path": "sinopsis/Phantom Blade Zero Deluxe Edition.txt",
       "size": 1444,
       "sha256": "afbf92b005ef9c723b7256f050a49936885f0edbdb7f1c448071cc96c62370da"
+    },
+    {
+      "path": "sinopsis/Pirate’s Gambit.txt",
+      "size": 639,
+      "sha256": "a6681d96e37463af9008c996b53a112fc32b0c1458ad3c98e3d731aaa034007c"
     },
     {
       "path": "sinopsis/Placid Plastic Deck A Quiet Quest.txt",
@@ -30667,6 +31017,11 @@
       "sha256": "eff04088efac4f3d05381db6a344c4a23ea47349a4cace2aef685c18a6027348"
     },
     {
+      "path": "sinopsis/The Strange Lights.txt",
+      "size": 1280,
+      "sha256": "0c9f768579c272e4f24e547fd94c273c7e7388d4bb72ddfca56b4df1a68acc08"
+    },
+    {
       "path": "sinopsis/The Tall Man Tapes.txt",
       "size": 771,
       "sha256": "ed46bdd6ba2e7236ca8c045a2f76a835fcf81e67bf30e178a3a3f24cc4fb2887"
@@ -31647,6 +32002,11 @@
       "sha256": "9c65db6da840143e39e4b10e28def86de89e6d5a85f48af065c632d61c87a8e7"
     },
     {
+      "path": "datos/Carmageddon Rogue Shift.txt",
+      "size": 296,
+      "sha256": "a71821e1f04ae84f1cfa91c5b8187492a459410f1b42f2af10d9e2aec7f107ed"
+    },
+    {
       "path": "datos/Carnaval Simulator.txt",
       "size": 203,
       "sha256": "cc6a17fa1f785bd96b4cf0f070f4018861ba39bcc82979fecb2a21a689e48331"
@@ -31687,6 +32047,11 @@
       "sha256": "1fafda7a3c7aa8c95b94a11a1d83a576d9ef9662e41852beae51c84167e93a01"
     },
     {
+      "path": "datos/Choppy Cuts.txt",
+      "size": 193,
+      "sha256": "d02f04fe7f02f35a3de9df5ea7ae9f65ec1b59e8eeb26f75b817b6974a783ce2"
+    },
+    {
       "path": "datos/ChromaGun 2 Dye Hard.txt",
       "size": 193,
       "sha256": "a438a75e7dcec7ce96049d443ecbe09561f392751ba89af3703797b684870a0f"
@@ -31710,6 +32075,11 @@
       "path": "datos/Clive Barkers Hellraiser Revival Deluxe Edition.txt",
       "size": 187,
       "sha256": "aed1edef6029f09ab6863e26e3c4495c556942e8938ade457ffde09242b9bdbf"
+    },
+    {
+      "path": "datos/Combat Mission Shock Force 2.txt",
+      "size": 221,
+      "sha256": "0ef49020ba8c0f66e0a0b0090bc411d35cf391fc0b38e60ea3038e73ee025f75"
     },
     {
       "path": "datos/Commando Hero 2 First Blood.txt",
@@ -32277,6 +32647,11 @@
       "sha256": "de93ab578ef2237cc44f23426d5f8481be7c169d45db74f03edd3f207014879e"
     },
     {
+      "path": "datos/Fabledom.txt",
+      "size": 180,
+      "sha256": "aeb4be2ad1ffbe698859d754e722f5b1008301c919ba358faacc3bdc5dde3bc8"
+    },
+    {
       "path": "datos/Factorio.txt",
       "size": 224,
       "sha256": "33a0d5826d62dd4badb0b2b3d21932dbb3a3967f4592b500fdc22fa82f4d8be1"
@@ -32667,6 +33042,11 @@
       "sha256": "c6a2db04bb1b2d48412b213a2ae938d912c1cffe3626496d74f08d4b8dd66cfa"
     },
     {
+      "path": "datos/Heaven Does Not Respond.txt",
+      "size": 180,
+      "sha256": "e943d27fdbad66bcc211ef94492e533f62a4ff968c1e77e3f71d8178eb5f8045"
+    },
+    {
       "path": "datos/Heavy Cargo The Truck Simulator.txt",
       "size": 214,
       "sha256": "8655c90b3a0ba5f334effd30cf15b6bdb2ff47006f8e8e0ed5a0557acd8115da"
@@ -32762,6 +33142,11 @@
       "sha256": "b19707e331bb905739f8916f64abc99d8ed3816a0d0c88da368cea71725e2c60"
     },
     {
+      "path": "datos/HumanitZ.txt",
+      "size": 236,
+      "sha256": "31477e8a3f6f681e3ef1e7620afe03f3657f012a709bf6f0f83616081acf51bb"
+    },
+    {
       "path": "datos/Hunted The Demon's Forge.txt",
       "size": 239,
       "sha256": "f5e184f84962ff807d9b5be0d35de5cfddaa5cc2693be2c4abce4c221e555994"
@@ -32840,6 +33225,11 @@
       "path": "datos/It Takes Two.txt",
       "size": 223,
       "sha256": "6184a5e7a3c2f69cf9c84ff5586f40448eb722c7db03d842ec40a2c3e2510d35"
+    },
+    {
+      "path": "datos/Jackal.txt",
+      "size": 166,
+      "sha256": "a2e87b8ba54fbd72f8dd8884f678cc107efc3cd2bbf1fe06392b91b2ca6c46fb"
     },
     {
       "path": "datos/John Carpenter’s Toxic Commando.txt",
@@ -33505,6 +33895,11 @@
       "path": "datos/Phantom Blade Zero Deluxe Edition.txt",
       "size": 209,
       "sha256": "8d22c2431ff70190b0cdecb4a036d073dc26c414085554fbb3799f6a5335c110"
+    },
+    {
+      "path": "datos/Pirate’s Gambit.txt",
+      "size": 172,
+      "sha256": "41fc32e6b1e7b33f3fc668fe1fc2b1c1a3378e0720acfcf989a551c2ba92f23d"
     },
     {
       "path": "datos/Placid Plastic Deck A Quiet Quest.txt",
@@ -34560,6 +34955,11 @@
       "path": "datos/The Strange City.txt",
       "size": 198,
       "sha256": "6a5d2ec39ff8b0a5bb03c527f17dda3fcfdffa022b35ae03940ee305cae2289d"
+    },
+    {
+      "path": "datos/The Strange Lights.txt",
+      "size": 191,
+      "sha256": "24e540d713edcedfd6a02045fbaa0078e030eab7fde4ecc7f956e9045774f76f"
     },
     {
       "path": "datos/The Tall Man Tapes.txt",

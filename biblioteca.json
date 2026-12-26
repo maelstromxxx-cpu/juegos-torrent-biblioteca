@@ -2752,11 +2752,6 @@
       "sha256": "458080b7add56dd75d93ceddb9010def373c17e2ca40a6c5ab61facd73e582bb"
     },
     {
-      "path": "imagenes/Resident Evil 4 Remake.webp",
-      "size": 16404,
-      "sha256": "bd93fcabe41389fdf3285b30f5b2e4c1b223cb86c973791a067ad995b07d1ffb"
-    },
-    {
       "path": "imagenes/Resident Evil 8 Village.webp",
       "size": 31968,
       "sha256": "887962f047b907e7d4b4e67b0cf62a36e06768f5853b6c8acee346b42c606bc7"
@@ -20502,36 +20497,6 @@
       "sha256": "b48ea5ade3900cd7aa014bea6d8d19115633f0a8d6d8e7b818a000f57efa2651"
     },
     {
-      "path": "capturas/Resident Evil 4 Remake/1.webp",
-      "size": 9258,
-      "sha256": "3649124237a8c3d5d05e7e924f31bda248de28ba5aff1df465b4fe3599490f02"
-    },
-    {
-      "path": "capturas/Resident Evil 4 Remake/2.webp",
-      "size": 19396,
-      "sha256": "201951667a93f551cbea0bc8c544c033aa0c3cc57a122aeab637fdb49e2b37f2"
-    },
-    {
-      "path": "capturas/Resident Evil 4 Remake/3.webp",
-      "size": 13522,
-      "sha256": "195a5f929273f5f90ae6ced7297a5fb97a080c11b4bce35701d30d57b4257c51"
-    },
-    {
-      "path": "capturas/Resident Evil 4 Remake/4.webp",
-      "size": 13196,
-      "sha256": "a60901acc9a1d52aab032d8299c344cb80a7a7adf065c59e576f069905762f32"
-    },
-    {
-      "path": "capturas/Resident Evil 4 Remake/5.webp",
-      "size": 23300,
-      "sha256": "29f640eed2bb36fa035df43482690b075c13cde2afe1e54ee7de8fd1eff9f999"
-    },
-    {
-      "path": "capturas/Resident Evil 4 Remake/6.webp",
-      "size": 12064,
-      "sha256": "687e03e73c2cae04d0a1f0177fde693d1bd2d3704a7f52de35f3ab1ccd6d2570"
-    },
-    {
       "path": "capturas/Resident Evil 8 Village/1.webp",
       "size": 12786,
       "sha256": "35bd5a5adab7140656b86007361360f75292721b9566f397d81abe9ac29e7e3b"
@@ -31027,11 +30992,6 @@
       "sha256": "31681d57424d891a192f626d0e2f0631efb65ce985b26ca8f465c2166da699ad"
     },
     {
-      "path": "sinopsis/Resident Evil 4 Remake.txt",
-      "size": 910,
-      "sha256": "51ab375a9045ab1b0dae07ab5b3141e7889608125b42e84837624b3013e0c9e6"
-    },
-    {
       "path": "sinopsis/Resident Evil 8 Village.txt",
       "size": 946,
       "sha256": "884c954721d3ec8c408c5170b61017cf59ec72cc58bad5c8271a84a1248ccc2c"
@@ -35070,11 +35030,6 @@
       "path": "datos/Resident Evil 4 Gold Edition.txt",
       "size": 214,
       "sha256": "e95cb3c69de4ed1e1b93f15b2d9b2e39215b4172537a5ff50f993b7fe2182cc4"
-    },
-    {
-      "path": "datos/Resident Evil 4 Remake.txt",
-      "size": 218,
-      "sha256": "55a8facc4c7fd915e69a2b70c47b519cc26bffa8ac783662741b728ca2785ab8"
     },
     {
       "path": "datos/Resident Evil 8 Village.txt",

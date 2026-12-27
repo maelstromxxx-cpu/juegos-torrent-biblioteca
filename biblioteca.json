@@ -897,6 +897,11 @@
       "sha256": "053ffa9259d9eca9ba079f997f72902d23a4b9ce07bfb58b67c54b1858ec350a"
     },
     {
+      "path": "imagenes/Deathloop.webp",
+      "size": 66722,
+      "sha256": "0941bcf67d33a19fb519d499673ed63c3ef202bb219109047749596d8a0132bf"
+    },
+    {
       "path": "imagenes/DeathOmen.webp",
       "size": 9944,
       "sha256": "f146dd13b607fb2f4c29d44a6d6226eec9d8f4aa9078422ed7c2ccb9ee317b55"
@@ -2060,11 +2065,6 @@
       "path": "imagenes/Le Mans Ultimate.webp",
       "size": 69354,
       "sha256": "39b03aa33c98c74613bd23b846c165e3e69c4cf30b30f3ec31b0f9546e178dee"
-    },
-    {
-      "path": "imagenes/Leaf Blower Co.webp",
-      "size": 25868,
-      "sha256": "4be4651e99d4afb108a375b2a0b862d1a3e3d23880bef267e1ed9677a393ce7f"
     },
     {
       "path": "imagenes/Ledgerbound.webp",
@@ -9782,6 +9782,36 @@
       "sha256": "c88db2187f76f6d8dda0c1844155bf6720c367f8d2e2594b85db69e907c1f8c2"
     },
     {
+      "path": "capturas/Deathloop/1.webp",
+      "size": 11968,
+      "sha256": "83b57a038998cc2c1cf837359b27eeb21231a4442d56b9c5535ac3cd09531c69"
+    },
+    {
+      "path": "capturas/Deathloop/2.webp",
+      "size": 16496,
+      "sha256": "c89cd4170ea49dfa0bdbeb42ca42ea5ab10151265dd46fcb4a02895885c59254"
+    },
+    {
+      "path": "capturas/Deathloop/3.webp",
+      "size": 24876,
+      "sha256": "84803e0fd1c46330d0cd5ffe3719d049ebfea2e5bb5b8c351a4e639963dda420"
+    },
+    {
+      "path": "capturas/Deathloop/4.webp",
+      "size": 23336,
+      "sha256": "49fb7b16fef4d02e7712bce06c8e09dcb58cac4269628df2004d46534c095b87"
+    },
+    {
+      "path": "capturas/Deathloop/5.webp",
+      "size": 20768,
+      "sha256": "73aa9196448b9545693f2553254b8d3fa1b09e2dfd05e1692f4598166c20f438"
+    },
+    {
+      "path": "capturas/Deathloop/6.webp",
+      "size": 22540,
+      "sha256": "307550fb4c39b57f2fda4a3082348db3b2676547314a5608d9cad558e3ce9a7f"
+    },
+    {
       "path": "capturas/DeathOmen/1.webp",
       "size": 7762,
       "sha256": "539e09f271b284306760d15f1ddc1fadfc3980c9754d6c060b4dcecbd8032d87"
@@ -16785,36 +16815,6 @@
       "path": "capturas/Le Mans Ultimate/6.webp",
       "size": 20740,
       "sha256": "ae678d51f04f2bf52832caf60e21336dd7ad11d2fb1ea697ebad3fd2925f529c"
-    },
-    {
-      "path": "capturas/Leaf Blower Co/1.webp",
-      "size": 51074,
-      "sha256": "1d674d1c97920d7c01815ae281a1533b3e21038061ae34a247051b6d7b65a266"
-    },
-    {
-      "path": "capturas/Leaf Blower Co/2.webp",
-      "size": 27912,
-      "sha256": "f0482071b1ef09e416c7607296824432955f0eb9edd4ba1f9bcc4b0bb9d8ec11"
-    },
-    {
-      "path": "capturas/Leaf Blower Co/3.webp",
-      "size": 36258,
-      "sha256": "0c82e30499caaad64fa90ce89cb10b1bff88a410c5c5a36ac7df84e01e19daa6"
-    },
-    {
-      "path": "capturas/Leaf Blower Co/4.webp",
-      "size": 33402,
-      "sha256": "187aa4bab3d003f64085152abcc86d9cd6eeeecbee53b3767302692cd135eb5e"
-    },
-    {
-      "path": "capturas/Leaf Blower Co/5.webp",
-      "size": 30888,
-      "sha256": "5c8783b1a399503bfd2c58a6ab5d62d5c5034a7af7b04657a5d620cac49ba16f"
-    },
-    {
-      "path": "capturas/Leaf Blower Co/6.webp",
-      "size": 28020,
-      "sha256": "727542da31d1a81e74a01549be4235b757c846fc3416a08a2b63553a215ba384"
     },
     {
       "path": "capturas/Ledgerbound/1.webp",
@@ -31842,6 +31842,11 @@
       "sha256": "991867c8db8210c30aa4412a25617d241b4cc352106fb378e133ebac8928147a"
     },
     {
+      "path": "sinopsis/Deathloop.txt",
+      "size": 2575,
+      "sha256": "0c31112d34a389c2de7d59702fe402ded9d2c58b0c93a380ef4e41211583f428"
+    },
+    {
       "path": "sinopsis/DeathOmen.txt",
       "size": 2710,
       "sha256": "7df8d984da060ba85abeea7c7bce57163ba55fe6a1a7467697245bdf7db83c6e"
@@ -33005,11 +33010,6 @@
       "path": "sinopsis/Le Mans Ultimate.txt",
       "size": 1974,
       "sha256": "1c300ee68b50b4e6f7ca17e87269fe10b2185d67522fdc1886a186fc340a3443"
-    },
-    {
-      "path": "sinopsis/Leaf Blower Co.txt",
-      "size": 1760,
-      "sha256": "b14bdbb05df2f3ae154cc10e64cc289db16e21e4f89d8f55ad487f14cfb2a164"
     },
     {
       "path": "sinopsis/Ledgerbound.txt",
@@ -36272,6 +36272,11 @@
       "sha256": "871711f7236698fa775e25bc41729b49e86f06761fbc5f2e6963432200b809a6"
     },
     {
+      "path": "datos/Deathloop.txt",
+      "size": 324,
+      "sha256": "a302ceede35aaaaa4a4fc01179d01189888c51e349cf231612755688e93cd7d9"
+    },
+    {
       "path": "datos/DeathOmen.txt",
       "size": 186,
       "sha256": "f2eff5e36720236c4a705e170b07a5f860d7c97ae40ae8fdde07e8d6a0b26243"
@@ -37435,11 +37440,6 @@
       "path": "datos/Le Mans Ultimate.txt",
       "size": 260,
       "sha256": "2de1cbdfd1a8e1d43d0dd93eb7c56615ad7cc28ca7f0dae4970ed89f91c40f5f"
-    },
-    {
-      "path": "datos/Leaf Blower Co.txt",
-      "size": 182,
-      "sha256": "ae67a0dd977bafc8e36630a5b44b4dfa8acbf76e7fd009b624e45556cb65bdc9"
     },
     {
       "path": "datos/Ledgerbound.txt",

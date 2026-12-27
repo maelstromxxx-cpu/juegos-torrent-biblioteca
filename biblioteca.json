@@ -7,6 +7,11 @@
       "sha256": "d65254eda6368e693ee831987a9e8859cc1c9c56f241c4b4d3180fc65f3d32bc"
     },
     {
+      "path": "imagenes/1348 Ex Voto.webp",
+      "size": 33908,
+      "sha256": "69e0e2f3fd242af8e53d4c81c770b0de7c7f7ebbabf9edd4bc3ccc3af27a0db8"
+    },
+    {
       "path": "imagenes/4 AM.webp",
       "size": 13136,
       "sha256": "ab627986b709ad687cecea0dd6439daaaf043979619ed58d6516c7a988e7f65f"
@@ -240,6 +245,11 @@
       "path": "imagenes/Astro Bot.webp",
       "size": 24894,
       "sha256": "77fd9c3db647169566c4179f1497c59bc6f64f78a71019f9e4c0a94ab1dfc928"
+    },
+    {
+      "path": "imagenes/Astro Fighters 2.webp",
+      "size": 23114,
+      "sha256": "7d8a6d5f3c4b3044519a6c29922278a2a22e3ab199b3ef07aa529bb947a06b19"
     },
     {
       "path": "imagenes/ASTRONEER.webp",
@@ -657,6 +667,11 @@
       "sha256": "4d506ed8adda0bc942c77fae119e7c4e70b7b405dc91b7dbd4b1e3699ec8fb24"
     },
     {
+      "path": "imagenes/Corner Shop NightShift.webp",
+      "size": 19792,
+      "sha256": "6897231959479378d7d7127495a500c04caedc9cddf134ada4eaf498eea4c049"
+    },
+    {
       "path": "imagenes/Cozy Caravan.webp",
       "size": 22022,
       "sha256": "3fd263b8db971fbaeb4969b70f4c50031a348edae6e4d3cfb8352fb582fcfea5"
@@ -1022,6 +1037,11 @@
       "sha256": "393887878114d43f8c694608b30e2c47ba88aca3eaf3dff0957276e1f88d21c5"
     },
     {
+      "path": "imagenes/Dragon Quest I & II HD 2D Remake.webp",
+      "size": 28616,
+      "sha256": "2d4f05187c15be5e74076d8caca197022a885d84d12d599fe98e43480b501450"
+    },
+    {
       "path": "imagenes/Dragon Quest Monsters The Withered World.webp",
       "size": 51684,
       "sha256": "c7494fc2854ff2048187d04308e4d6cb372024d95421a93bf78da64191000a3f"
@@ -1292,6 +1312,11 @@
       "sha256": "f1e2ecaedbe99f6302f5f4f1b6eaf2a549aac0a004343a8fa09b2be48f7c185e"
     },
     {
+      "path": "imagenes/Fatal Frame II Crimson Butterfly Remake.webp",
+      "size": 47860,
+      "sha256": "403638d1e0727af979e2b15c337281425394f3ad50eaf511d213f869cc574289"
+    },
+    {
       "path": "imagenes/Fear The Timeloop.webp",
       "size": 16194,
       "sha256": "97021e744196e05f5ec2c0c503c0c09bf6e4142fd1e86da44783a1ea5e57626f"
@@ -1447,6 +1472,11 @@
       "sha256": "89338078292822a6e84f72c801f407b5e1a6afa1a8b91fef877237c78f106d62"
     },
     {
+      "path": "imagenes/Galactic Vault.webp",
+      "size": 19820,
+      "sha256": "b4ae6515cf5664ef5c947aebdc81eacf011cf602fb3e950173fc9cf8a86f9f51"
+    },
+    {
       "path": "imagenes/Gatekeeper.webp",
       "size": 29936,
       "sha256": "b2100253fb8f14a81cbccb314e47f19dd4b553402d1641c4bac77276d97338b0"
@@ -1570,6 +1600,11 @@
       "path": "imagenes/Graveyard Keeper.webp",
       "size": 52962,
       "sha256": "3798ed1828b09ee998d5c146444d447b452894ec1f5db4f6ada432630f6fac6b"
+    },
+    {
+      "path": "imagenes/GreedFall The Dying World.webp",
+      "size": 59930,
+      "sha256": "c3b8999bee31961b92db127a006c2ae581a3dc10c8842a451a5ea64da0ae1fbd"
     },
     {
       "path": "imagenes/Grime II.webp",
@@ -1902,6 +1937,11 @@
       "sha256": "f77a5d7eca95e5a6cce5760ef582630f369647a787b6c59cab8279350e73c012"
     },
     {
+      "path": "imagenes/Kaiju Cracking Corporation.webp",
+      "size": 32766,
+      "sha256": "4d097e6e91ab0091681e0b8e0f6f9e5f9f51ac0a3000126a9fc91a8a0380a4ca"
+    },
+    {
       "path": "imagenes/Kamibako Mythology of Cube.webp",
       "size": 35530,
       "sha256": "56605a56e1709bd0b7f374795ab04046591d54eaa44a56ea6617f21ad035e585"
@@ -2055,6 +2095,11 @@
       "path": "imagenes/Log in.webp",
       "size": 20006,
       "sha256": "fc56b19afbb4a9d60890d1028152047fcc3a878049d4d68326b30e7bd1477c6a"
+    },
+    {
+      "path": "imagenes/Lost and Found Co.webp",
+      "size": 59560,
+      "sha256": "0cdb3b84940f917f785652df710350e9059ff1e79c8c403a9166c225e6ed15c8"
     },
     {
       "path": "imagenes/Lost in Random The Eternal Die.webp",
@@ -2357,6 +2402,11 @@
       "sha256": "5ba82796e635fea3c3d62d337c9ba1dac53c45a8172628abe1cc366f6232e0ce"
     },
     {
+      "path": "imagenes/Mr. Sleepy Man.webp",
+      "size": 78028,
+      "sha256": "6312fad4ca787b3f3caa1c49c1d202521dd4da8bbf98540fb75fd741c1e79404"
+    },
+    {
       "path": "imagenes/Mutant Football League 2.webp",
       "size": 41120,
       "sha256": "9af7923f043df5e1b6491c521d24ee52cfa589c68cde63e18c218ea72672763e"
@@ -2495,6 +2545,11 @@
       "path": "imagenes/Onimusha Way of the Sword Premium Deluxe Edition.webp",
       "size": 65376,
       "sha256": "a12a34ef68188b038db67a8becc1a372688c35fa6c9c4c4bb9ed742ea36afb9d"
+    },
+    {
+      "path": "imagenes/Out of Sight.webp",
+      "size": 21720,
+      "sha256": "b1645979f3ede3e6c381e05d74cc253bc82db793f1c14e0c3b77adcfd541efbf"
     },
     {
       "path": "imagenes/Outside the Blocks.webp",
@@ -2955,6 +3010,11 @@
       "path": "imagenes/Runa & The Chaikurú Legacy.webp",
       "size": 27274,
       "sha256": "e78f4bdb42d3d8a111112e1f2d988b031bbef47521236f9a4a7a86e9e33b2038"
+    },
+    {
+      "path": "imagenes/Runeborn.webp",
+      "size": 6720,
+      "sha256": "e202b181386557a6e4ce9b38284f3a5c517e49531a90e4211ee4df1fe1656c95"
     },
     {
       "path": "imagenes/S.E.M.I. Side Effects May Include….webp",
@@ -3572,6 +3632,11 @@
       "sha256": "39798ef7f2508d7245aa7ea8b0797d725a88d6a588095679e2445c6eda077a5e"
     },
     {
+      "path": "imagenes/The Green Light.webp",
+      "size": 32044,
+      "sha256": "f3002d940e04ad9247a50093c4c64ed27285afa013196f7a0099242309dd5ee8"
+    },
+    {
       "path": "imagenes/The House of Tesla.webp",
       "size": 42882,
       "sha256": "57602c6ff7c25c34aca82bc037e28e8032577fe2899ec81f132a0e4492775658"
@@ -3640,6 +3705,11 @@
       "path": "imagenes/The Legend of Zelda Tears of the Kingdom.webp",
       "size": 34750,
       "sha256": "db3cdcc79402d289a7909b429acb41e3dd6ce077d697f80886b36357fc52c7fe"
+    },
+    {
+      "path": "imagenes/The Liar Princess and the Blind Prince.webp",
+      "size": 60930,
+      "sha256": "ed0cd208b856b11a9ecb54b2d40ffee7f16ffcc9dd8faa87809cbdee1dce46d3"
     },
     {
       "path": "imagenes/The Little Brave.webp",
@@ -3775,6 +3845,11 @@
       "path": "imagenes/Three Kingdoms Mushouden.webp",
       "size": 37302,
       "sha256": "62c11bde7bb34403b6c13ee20dc88059afabcbc5138f0da564fd8aaac235c982"
+    },
+    {
+      "path": "imagenes/Timberborn.webp",
+      "size": 103000,
+      "sha256": "fbf45c8f2e1a007a5de0dd320e2d071f54eb9f101180759ac61d42339f776aeb"
     },
     {
       "path": "imagenes/Tiny Robots Portal Escape.webp",
@@ -4260,6 +4335,36 @@
       "path": "capturas/007 First Light/6.webp",
       "size": 15970,
       "sha256": "24efe879767cc47c185cc475375ed5f12cbe38a8d8bb5ed9a837a54226597d5e"
+    },
+    {
+      "path": "capturas/1348 Ex Voto/1.webp",
+      "size": 16210,
+      "sha256": "f254cf02884b9c06e1f817f88560da883edc21b38a83b89559df4ca5f73f1614"
+    },
+    {
+      "path": "capturas/1348 Ex Voto/2.webp",
+      "size": 8926,
+      "sha256": "716d07b9b334d40933ccbd7c981f2eb735609ec51034f71e3db5fc3963462be0"
+    },
+    {
+      "path": "capturas/1348 Ex Voto/3.webp",
+      "size": 16766,
+      "sha256": "129dcd8f36826832ce1b01cbd2e85deca20c5a9725e7769ff006b1345d82e726"
+    },
+    {
+      "path": "capturas/1348 Ex Voto/4.webp",
+      "size": 13610,
+      "sha256": "b4bc5f2fb0f23d86f9abac409f39c9cda7faae9c80a8e15e7d20f31867e5b064"
+    },
+    {
+      "path": "capturas/1348 Ex Voto/5.webp",
+      "size": 17378,
+      "sha256": "6b10f61262cb6bf08f3ceb3429c2b4e6d1db2dfa611bec9623911da20366a15c"
+    },
+    {
+      "path": "capturas/1348 Ex Voto/6.webp",
+      "size": 22408,
+      "sha256": "55b1a51083654498fca99b83f26e626e1204eea2f34b7fda680b829c2bb8038d"
     },
     {
       "path": "capturas/4 AM/1.webp",
@@ -5660,6 +5765,36 @@
       "path": "capturas/Astro Bot/6.webp",
       "size": 9084,
       "sha256": "03d6de83916b24df9aff797be17db4a4ba1e7956e40435f7b38470ca055e7cc9"
+    },
+    {
+      "path": "capturas/Astro Fighters 2/1.webp",
+      "size": 20440,
+      "sha256": "e576953373b449ff4d0f038e18eaa92c389eec17b3e424e3780eef28153f0dae"
+    },
+    {
+      "path": "capturas/Astro Fighters 2/2.webp",
+      "size": 43036,
+      "sha256": "32c514a1143391347daab5919a04c9f29241a01cc59fc8a5b47485a336d89f77"
+    },
+    {
+      "path": "capturas/Astro Fighters 2/3.webp",
+      "size": 18596,
+      "sha256": "dc50bef6a400db1429cd96fd75a77560a726dff295fd7ef5574aa5b97b116950"
+    },
+    {
+      "path": "capturas/Astro Fighters 2/4.webp",
+      "size": 16838,
+      "sha256": "7125260dbb1b8c1b3577f5fb58bb2a0ded61480ce5ba3c0ab93ef8f1893d0a34"
+    },
+    {
+      "path": "capturas/Astro Fighters 2/5.webp",
+      "size": 16730,
+      "sha256": "3497a944bc1361f40e401bcd8965511914f098f5b998d9cbc8db0a9961a657ef"
+    },
+    {
+      "path": "capturas/Astro Fighters 2/6.webp",
+      "size": 39018,
+      "sha256": "e4019ba162733a944ce63787285145f716a2cc481b785139208c3eeaa23eb632"
     },
     {
       "path": "capturas/ASTRONEER/1.webp",
@@ -8132,6 +8267,36 @@
       "sha256": "11bb0f7167ad67358aa1540d003a97611147e9fd0a4e066ca4de80df03130bb5"
     },
     {
+      "path": "capturas/Corner Shop NightShift/1.webp",
+      "size": 19840,
+      "sha256": "480e97e5eb6a709b7dc2f9c2af408bbd74ad2f10f7c8be9307d8e56bf482672b"
+    },
+    {
+      "path": "capturas/Corner Shop NightShift/2.webp",
+      "size": 27514,
+      "sha256": "bf10d5fa675c32b07e58db69dad053e539ae70d13f479fddcf59d96408b88f74"
+    },
+    {
+      "path": "capturas/Corner Shop NightShift/3.webp",
+      "size": 3564,
+      "sha256": "adc95e91357bd761b1f717cbcc6adf3589fbd5e62dc953853d7edb6b7eab1440"
+    },
+    {
+      "path": "capturas/Corner Shop NightShift/4.webp",
+      "size": 14220,
+      "sha256": "cd8e5dadfc90c93c2c8f08cedcff87f106ce04718e2a3f4a88506968924dd61b"
+    },
+    {
+      "path": "capturas/Corner Shop NightShift/5.webp",
+      "size": 25782,
+      "sha256": "537560dab08c83d48ac56c4636e51b75ac1e49dd6e3929361a7a56eb043bc644"
+    },
+    {
+      "path": "capturas/Corner Shop NightShift/6.webp",
+      "size": 4190,
+      "sha256": "6617f066b0c5ba96d1e1206193b7efa1cc2dc6bdacf0762afc25da7e05b0ea6c"
+    },
+    {
       "path": "capturas/Cozy Caravan/1.webp",
       "size": 13566,
       "sha256": "3293faf2ef029eaf254ebdc0cfb94a5799a8248360fa0b7c784099ebbe674e21"
@@ -10327,6 +10492,31 @@
       "sha256": "b394fc79b3a80e8f2343ae49a80ad32e6055c43f79043cbb2a2be4a51a53e919"
     },
     {
+      "path": "capturas/Dragon Quest I & II HD 2D Remake/1.webp",
+      "size": 33000,
+      "sha256": "6bd07fafef9aa5ffa98c278ce11e70761f2d4d4d7e6943099bc9344c7355e1b4"
+    },
+    {
+      "path": "capturas/Dragon Quest I & II HD 2D Remake/2.webp",
+      "size": 6216,
+      "sha256": "065b17f2290862d46707cd9acbcf5ab7437750cac7322f07ec195b7182a59b19"
+    },
+    {
+      "path": "capturas/Dragon Quest I & II HD 2D Remake/3.webp",
+      "size": 19362,
+      "sha256": "0e611171fdc70ade3eddf6ef26e1188ef8a602cecc51638d84b14a5869a248eb"
+    },
+    {
+      "path": "capturas/Dragon Quest I & II HD 2D Remake/4.webp",
+      "size": 25068,
+      "sha256": "95bc195240e3daa7d8f2242a122536eabef38c7a73d1c0b9a07b8abc283dc975"
+    },
+    {
+      "path": "capturas/Dragon Quest I & II HD 2D Remake/5.webp",
+      "size": 24854,
+      "sha256": "cd678956b566e7f93c806bfdc73dce94cf582e5fbb46667f005a7007ba5659fc"
+    },
+    {
       "path": "capturas/Dragon Quest Monsters The Withered World/1.webp",
       "size": 15192,
       "sha256": "498c59c84b3dc77229f3f642dd18a4a856d427f02f7c76d0819d3bf4ec430e8b"
@@ -11952,6 +12142,31 @@
       "sha256": "60402172ac5930cf91b1b63b5ad05ec3872122a11c46b9ced03f0702de26570f"
     },
     {
+      "path": "capturas/Fatal Frame II Crimson Butterfly Remake/1.webp",
+      "size": 6736,
+      "sha256": "f6caba5cda1fd16fe87ec1817e2e13d5db6d9cb6e2f49131ae1de2139baf5255"
+    },
+    {
+      "path": "capturas/Fatal Frame II Crimson Butterfly Remake/2.webp",
+      "size": 6096,
+      "sha256": "36515c5edbf23d1fc789c4c218f9b27a89892b051fc84dec12164b10cf3822e1"
+    },
+    {
+      "path": "capturas/Fatal Frame II Crimson Butterfly Remake/3.webp",
+      "size": 7690,
+      "sha256": "2e9987b761888bbba495b45fdc91c9a9acf56544f4e494d6c040456818d90592"
+    },
+    {
+      "path": "capturas/Fatal Frame II Crimson Butterfly Remake/4.webp",
+      "size": 4476,
+      "sha256": "f061b8cb83cbac070bc7a2dce372ad5f8dadc141f4e01bc61a64064d6b674a80"
+    },
+    {
+      "path": "capturas/Fatal Frame II Crimson Butterfly Remake/5.webp",
+      "size": 10940,
+      "sha256": "af9876b1592b35428081b8b1a0059cc860700c21c9391fa4c87149f952afc1ab"
+    },
+    {
       "path": "capturas/Fear The Timeloop/1.webp",
       "size": 9492,
       "sha256": "6887d4715d13bb162c79b5aa26261a42eee6c45f735501bb651796968857f026"
@@ -12887,6 +13102,36 @@
       "sha256": "ee1a42d3eb82c3e00581e926b2ab33c054521d12042642959c81aec9581a1e32"
     },
     {
+      "path": "capturas/Galactic Vault/1.webp",
+      "size": 18574,
+      "sha256": "7150618f7e7bf0acac37881b296e42c99aa7f1dd0d6add390733fa6bf1103d47"
+    },
+    {
+      "path": "capturas/Galactic Vault/2.webp",
+      "size": 23974,
+      "sha256": "a2bee72d0503eaef9a015e68b2b0806dbada79b1c6b916ad04a17199874852d8"
+    },
+    {
+      "path": "capturas/Galactic Vault/3.webp",
+      "size": 17884,
+      "sha256": "41445d5ff1aa7b1a36e4eac41b73f3cedb916b802ddda11828b1bba7d208ca86"
+    },
+    {
+      "path": "capturas/Galactic Vault/4.webp",
+      "size": 23030,
+      "sha256": "7b59012c62cb0ea50b934cd052f897bc01bff9fe4319aa47f1593c0bc58df849"
+    },
+    {
+      "path": "capturas/Galactic Vault/5.webp",
+      "size": 18714,
+      "sha256": "fa04552924fe9341d95f6cefb9edc401d3e62aa05e05730fde2e09876bd7e471"
+    },
+    {
+      "path": "capturas/Galactic Vault/6.webp",
+      "size": 15948,
+      "sha256": "8b03d214be689c627e159aacc6ccf8f66764313457be8450666a5ac7b2e85494"
+    },
+    {
       "path": "capturas/Gatekeeper/1.webp",
       "size": 13742,
       "sha256": "453b312d8736ea5c69548fc627c1d11b343ea7efcc443abbc92987548296d7a8"
@@ -13645,6 +13890,36 @@
       "path": "capturas/Graveyard Keeper 2/6.webp",
       "size": 28280,
       "sha256": "654270be6d3ac190dcd463abd5908334c1390511d1ad9ba2043832292591bb3e"
+    },
+    {
+      "path": "capturas/GreedFall The Dying World/1.webp",
+      "size": 31208,
+      "sha256": "26566d7e86019ab63bdd90905004423da15f8862896c7d197a4476ea42168f84"
+    },
+    {
+      "path": "capturas/GreedFall The Dying World/2.webp",
+      "size": 26256,
+      "sha256": "831b0148c1253161b409b022987467875fef4045f529433dd91493f548d76c8d"
+    },
+    {
+      "path": "capturas/GreedFall The Dying World/3.webp",
+      "size": 18324,
+      "sha256": "644bd35bfb38e83f0c03037a238341a10efe1845d77e940f191443b2a29e4361"
+    },
+    {
+      "path": "capturas/GreedFall The Dying World/4.webp",
+      "size": 24618,
+      "sha256": "1d57c4f70d5e57d892cf687237354984a59b9f9d9a6c232c46076be9e98c91a5"
+    },
+    {
+      "path": "capturas/GreedFall The Dying World/5.webp",
+      "size": 20940,
+      "sha256": "f099082175ed4e6bb851091c3f4745f70c37887f7389ce35b5fc9f4d6fcbe751"
+    },
+    {
+      "path": "capturas/GreedFall The Dying World/6.webp",
+      "size": 53978,
+      "sha256": "585783aa4981ae3d8a600a0e7492234f8a40156ad60e39c7f69c694346c84d8d"
     },
     {
       "path": "capturas/Grime II/1.webp",
@@ -15637,6 +15912,36 @@
       "sha256": "14ee68719153f7933991509a2db30cc0ae142d6448953fd128e4baf6b84a8646"
     },
     {
+      "path": "capturas/Kaiju Cracking Corporation/1.webp",
+      "size": 9326,
+      "sha256": "d95fadc5e1c1c8fedbbb9eddf9eacef45697bb43e50ae5da1a2524605c5125b0"
+    },
+    {
+      "path": "capturas/Kaiju Cracking Corporation/2.webp",
+      "size": 24854,
+      "sha256": "6d9edbb2efcf3da14e7ca2aac881c75663e8905400fb6cea74d761f07f2e8258"
+    },
+    {
+      "path": "capturas/Kaiju Cracking Corporation/3.webp",
+      "size": 20904,
+      "sha256": "facb8e44a3bfde9bd4792e1f271cf7adcfbb32977f9f9b945ed40a005c72b691"
+    },
+    {
+      "path": "capturas/Kaiju Cracking Corporation/4.webp",
+      "size": 29302,
+      "sha256": "acf10d4709ca49f1c700a7b0589375e70dbc0128c12fd414fa61e2fd74b55f7c"
+    },
+    {
+      "path": "capturas/Kaiju Cracking Corporation/5.webp",
+      "size": 31822,
+      "sha256": "99bdad7f036c695ed753e55ee76d52d8e1b44f87980c00fb7c1d2d547072f05f"
+    },
+    {
+      "path": "capturas/Kaiju Cracking Corporation/6.webp",
+      "size": 15176,
+      "sha256": "af411f8dae06e8aa0e744d3d15fc8ac9a7d4279cde8934b6b696bc9274b6ac2f"
+    },
+    {
       "path": "capturas/Kamibako Mythology of Cube/1.webp",
       "size": 20910,
       "sha256": "1eb1a0b56f0e7149a193846ef59afbd4dbad6265224820bc583ff72997fe8de8"
@@ -16545,6 +16850,36 @@
       "path": "capturas/Log in/1.webp",
       "size": 6560,
       "sha256": "3eba5ea295f41ac3349684023dbcffe081b1f59f807235201899609c08de5860"
+    },
+    {
+      "path": "capturas/Lost and Found Co/1.webp",
+      "size": 47374,
+      "sha256": "6a0b9fa26b4b7c832140953bae11483ae82295c776412d9990bdf3441f9439ca"
+    },
+    {
+      "path": "capturas/Lost and Found Co/2.webp",
+      "size": 21066,
+      "sha256": "95063e4838da0ccd52c84fea32a3f29383d4f25989f3577303daa2f71bf4a459"
+    },
+    {
+      "path": "capturas/Lost and Found Co/3.webp",
+      "size": 61046,
+      "sha256": "69f263e1a214ec539003264ca82e1e9fd8f61fd11c045dbb6b67d52437e1591e"
+    },
+    {
+      "path": "capturas/Lost and Found Co/4.webp",
+      "size": 37884,
+      "sha256": "1108878a66a0f5d270b5ac037eaf8ca34d48e2cfa11345ba52cd0bbeffbe7652"
+    },
+    {
+      "path": "capturas/Lost and Found Co/5.webp",
+      "size": 64690,
+      "sha256": "b1f67441494585fff4d8bfc878fb165c1eb800cf75d9a793948736707517de86"
+    },
+    {
+      "path": "capturas/Lost and Found Co/6.webp",
+      "size": 32704,
+      "sha256": "8d99ee270b1f41360ef8d9d8de7d2faf76009658b9296dcf86e5366a49ff798c"
     },
     {
       "path": "capturas/Lost in Random/1.webp",
@@ -18337,6 +18672,36 @@
       "sha256": "4926ed3ae088c5dc8011a5039c17fcdc1feec2accf58b414598d18e81856f2d2"
     },
     {
+      "path": "capturas/Mr. Sleepy Man/1.webp",
+      "size": 16448,
+      "sha256": "27ce2a3919f9b3ae3570b1d22b90b023a9fdaf914cbd5b87216621b4781b8750"
+    },
+    {
+      "path": "capturas/Mr. Sleepy Man/2.webp",
+      "size": 21582,
+      "sha256": "0a6317fb21126f83349855d804f30ef9e408ce96cd8d21c84b019196ed273cc8"
+    },
+    {
+      "path": "capturas/Mr. Sleepy Man/3.webp",
+      "size": 19020,
+      "sha256": "e3dff6a6166625cbefa2af2a520580b53a7fc3c4f178efa41fa0b66166c76992"
+    },
+    {
+      "path": "capturas/Mr. Sleepy Man/4.webp",
+      "size": 16660,
+      "sha256": "8cec4e68ba4cdc91e2c480db86054dc7f288e7a365846e97e8babe218a953550"
+    },
+    {
+      "path": "capturas/Mr. Sleepy Man/5.webp",
+      "size": 14460,
+      "sha256": "59bfdab3b406c1a53929197f62c66c59dd47ffadcc1724776c20700e15f2fb35"
+    },
+    {
+      "path": "capturas/Mr. Sleepy Man/6.webp",
+      "size": 11740,
+      "sha256": "4dfe46d78b01100fb7047c9936140afab489a0eba5ef4197b7970703fb255926"
+    },
+    {
       "path": "capturas/Mutant Football League 2/1.webp",
       "size": 40722,
       "sha256": "d519caf5087a907433fe9d90b39b6df5a0de778125853be16e527194cc35dd5e"
@@ -19160,6 +19525,36 @@
       "path": "capturas/Onimusha Way of the Sword Premium Deluxe Edition/6.webp",
       "size": 26092,
       "sha256": "8a187a3897298f65354104cbc247cae19be0346d791e73436c4f086fcc9b960e"
+    },
+    {
+      "path": "capturas/Out of Sight/1.webp",
+      "size": 30512,
+      "sha256": "7d22b3a7f2f60f62a1409d4acb7b48fa0a960d36c13e793b79c7dbd2e0c35ad1"
+    },
+    {
+      "path": "capturas/Out of Sight/2.webp",
+      "size": 5550,
+      "sha256": "acce50c1625d46aa953c9ecec5501f3e485ce33a09ac2c47d9cb8ecfa3cb5729"
+    },
+    {
+      "path": "capturas/Out of Sight/3.webp",
+      "size": 15632,
+      "sha256": "9eab0efec64f57de61f38c5c460b1e2a864756d39e416f970fc684d11d35af1a"
+    },
+    {
+      "path": "capturas/Out of Sight/4.webp",
+      "size": 17256,
+      "sha256": "b1a982dbaf1e697b17e2f77755da703320c09ded9efbcfb0566a61d0046b2137"
+    },
+    {
+      "path": "capturas/Out of Sight/5.webp",
+      "size": 23220,
+      "sha256": "5f85937a36d2dac095dfdcd5c0d80ebb234c240884092679e039ae04f1b9ffbb"
+    },
+    {
+      "path": "capturas/Out of Sight/6.webp",
+      "size": 25672,
+      "sha256": "8059aac2b7dc74b527333faf2616acccd3168e3b74ccce0b9a8a43f6f0bd9bf0"
     },
     {
       "path": "capturas/Outside the Blocks/1.webp",
@@ -21910,6 +22305,36 @@
       "path": "capturas/Runa & The Chaikurú Legacy/5.webp",
       "size": 16948,
       "sha256": "43d56fd1932c8bd365b96f3564dbf7cb2e63db9b0657c8df018c22be8844f40e"
+    },
+    {
+      "path": "capturas/Runeborn/1.webp",
+      "size": 33802,
+      "sha256": "240df8dcc855ddbba7ad995012116f4ec7cfca2d67f061e5e194773e776b8b77"
+    },
+    {
+      "path": "capturas/Runeborn/2.webp",
+      "size": 30646,
+      "sha256": "cef9d136f8d647fee7303b32e025dbed0f893afcef7d595127ffedbb4c9d5f95"
+    },
+    {
+      "path": "capturas/Runeborn/3.webp",
+      "size": 18664,
+      "sha256": "882068fed766ee3cc5c57848cf1d83dd146b9164f9de5617df6e5121f7b1a9e9"
+    },
+    {
+      "path": "capturas/Runeborn/4.webp",
+      "size": 29262,
+      "sha256": "0b01ddd1a8e855f6d4df7ade9d074cf4b09e6d4e677ae1a170d7950defe6e52a"
+    },
+    {
+      "path": "capturas/Runeborn/5.webp",
+      "size": 12690,
+      "sha256": "d8fdeb19c3da46d348f1a65401d0a0272ce752ba9e34f29619024d59d2eab95f"
+    },
+    {
+      "path": "capturas/Runeborn/6.webp",
+      "size": 16920,
+      "sha256": "dc81a01eb0b3c581c449d2efebbc8ef71b90e472808dc780cba6d330ff94b69a"
     },
     {
       "path": "capturas/S.E.M.I. Side Effects May Include…/1.webp",
@@ -25642,6 +26067,36 @@
       "sha256": "d31195c26ba68a48daa91eaad6f53f26c61a5d2237d965262105370265b7ecaf"
     },
     {
+      "path": "capturas/The Green Light/1.webp",
+      "size": 8282,
+      "sha256": "d3bd879db1c899ab4e7b6baf0a85435bb97658eb43111fa1a905d27d85c43cc2"
+    },
+    {
+      "path": "capturas/The Green Light/2.webp",
+      "size": 7956,
+      "sha256": "568da9a5b9ab98618c7a219ee4b3b4753acf906b09120531f3feee551da3481e"
+    },
+    {
+      "path": "capturas/The Green Light/3.webp",
+      "size": 22688,
+      "sha256": "96be09fd2ce22e7d9b5a2859f23b8287ef7d0ef6470113220897b46f0b8ea8b5"
+    },
+    {
+      "path": "capturas/The Green Light/4.webp",
+      "size": 13036,
+      "sha256": "dbd7671ab3b6dc8c8439ab7c2de376b6bac30468846a5495f22f226f6e969c8c"
+    },
+    {
+      "path": "capturas/The Green Light/5.webp",
+      "size": 17840,
+      "sha256": "16504a26297b89da19f7130d3bd80458f3018421a01d9da5fe1eb671a188c55d"
+    },
+    {
+      "path": "capturas/The Green Light/6.webp",
+      "size": 15678,
+      "sha256": "f64bc5082e7b1bbb6ca8f2f03a684e7be1191be3c64a9afaa92a2b76940d43e8"
+    },
+    {
       "path": "capturas/The House of Tesla/1.webp",
       "size": 21794,
       "sha256": "943781ba847e1ffc6234d92b8a8d0dfcc52c6fec3a9ed87bf920db0cd449eac1"
@@ -26080,6 +26535,36 @@
       "path": "capturas/The Legend of Zelda Tears of the Kingdom/6.webp",
       "size": 22914,
       "sha256": "ea7a7def0ab74abadee22a5197a6a83dabcf7508af76913c896ead34a050950f"
+    },
+    {
+      "path": "capturas/The Liar Princess and the Blind Prince/1.webp",
+      "size": 22900,
+      "sha256": "13096eaed8417f0f7400349a1eefecba1d613b2afe9c2e0ba49772844685b3d5"
+    },
+    {
+      "path": "capturas/The Liar Princess and the Blind Prince/2.webp",
+      "size": 21128,
+      "sha256": "e0744aa25dd5a08f14b9a6a030ae2e4744d81e1f263a588045f059147e063156"
+    },
+    {
+      "path": "capturas/The Liar Princess and the Blind Prince/3.webp",
+      "size": 23372,
+      "sha256": "6759e96ed19509c312f84c82b359f0a1aa1b6e4289b17a47804dc71f9dd96c37"
+    },
+    {
+      "path": "capturas/The Liar Princess and the Blind Prince/4.webp",
+      "size": 21354,
+      "sha256": "48dac17e314b8c0fc5dcba325cfdb71b62b1e0df23c34c9ef7637226b09d6c62"
+    },
+    {
+      "path": "capturas/The Liar Princess and the Blind Prince/5.webp",
+      "size": 19114,
+      "sha256": "8978547c31ba76805050ad2de99eef39892f3ce5d85c177b773380d406925350"
+    },
+    {
+      "path": "capturas/The Liar Princess and the Blind Prince/6.webp",
+      "size": 18950,
+      "sha256": "ec284f130a824cf8fdebdacc595ff42996e0991ae687f385f0dde41a199d7dff"
     },
     {
       "path": "capturas/The Little Brave/1.webp",
@@ -26860,6 +27345,36 @@
       "path": "capturas/Three Kingdoms Mushouden/6.webp",
       "size": 17284,
       "sha256": "cd616d128a47283235bff1457c7d6786571b511bba5fe858136b5fff7345dc25"
+    },
+    {
+      "path": "capturas/Timberborn/1.webp",
+      "size": 39002,
+      "sha256": "cab56d22ad67e68f07fc0e95d236d7a1bb724c0ccb37f0998bc6ed8ea07640bd"
+    },
+    {
+      "path": "capturas/Timberborn/2.webp",
+      "size": 36526,
+      "sha256": "b3a6e87175ce9c46d89fc57286b3b3fa22cb2c7b37b6f1b8ff7e1ef6dc9a578e"
+    },
+    {
+      "path": "capturas/Timberborn/3.webp",
+      "size": 32468,
+      "sha256": "278f10bc5ab3bc50d455f9d23f3df6632155b24d826ea2af5c9e0e3e90c5af9a"
+    },
+    {
+      "path": "capturas/Timberborn/4.webp",
+      "size": 47906,
+      "sha256": "dd3756275e0b5b996bbe4e7fa90305a9da770acb8af87c0871c362a9451552ef"
+    },
+    {
+      "path": "capturas/Timberborn/5.webp",
+      "size": 45704,
+      "sha256": "ce006ffb180bc93c1c879972ef4df951d04302922b0cfbe6fac21d05e38a70bf"
+    },
+    {
+      "path": "capturas/Timberborn/6.webp",
+      "size": 47306,
+      "sha256": "f0e6231bf78abe38c3276a7720e185a3e7fad3051e9311b8fceef89505578c35"
     },
     {
       "path": "capturas/Tiny Robots Portal Escape/1.webp",
@@ -29572,6 +30087,11 @@
       "sha256": "6c31a2ca7d3c0efa94e4af16fafcb4f6d5d8009fe12800b0602825f152609a0a"
     },
     {
+      "path": "sinopsis/1348 Ex Voto.txt",
+      "size": 1605,
+      "sha256": "79ae16538b3441c61067e1c6e54bf48bdf26094943ee38fca7759c1326cf3dc4"
+    },
+    {
       "path": "sinopsis/4 AM.txt",
       "size": 1071,
       "sha256": "b6d588fad3e07fcdf7929d36c85727533e2fc73a89c86db9d6103ebcdaf88e46"
@@ -29805,6 +30325,11 @@
       "path": "sinopsis/Astro Bot.txt",
       "size": 495,
       "sha256": "254099f720914b5b23a7c523619575ab55da9a7cd3a019380f79e74b817019e6"
+    },
+    {
+      "path": "sinopsis/Astro Fighters 2.txt",
+      "size": 3712,
+      "sha256": "cc1d27ea2992d38017fe5ef6b5c4528c8578262f0cee2d316bbafa39139403b4"
     },
     {
       "path": "sinopsis/ASTRONEER.txt",
@@ -30222,6 +30747,11 @@
       "sha256": "666562f2a35bcfaa1d119d4beb862504e1a44f9bbd4ee81f77a1e9de58cbcc6c"
     },
     {
+      "path": "sinopsis/Corner Shop NightShift.txt",
+      "size": 1430,
+      "sha256": "7e195272704e55e8bd41d9ba79d34e17a7c5827ef2af6e6b519e9fd9b7bed642"
+    },
+    {
       "path": "sinopsis/Cozy Caravan.txt",
       "size": 2549,
       "sha256": "c6eff60ffbe32823fd579361a262c97c5f911d7bd5a882289f752824c90d88e2"
@@ -30587,6 +31117,11 @@
       "sha256": "e1eb4fffd6c6e4a59224ea215c4755443e2ed56bd650dea43afde3299a574b89"
     },
     {
+      "path": "sinopsis/Dragon Quest I & II HD 2D Remake.txt",
+      "size": 2673,
+      "sha256": "8fe9a829390001c2d703e45b44b796dc99eb2db50d69611c3103d4556e4b3f9c"
+    },
+    {
       "path": "sinopsis/Dragon Quest Monsters The Withered World.txt",
       "size": 891,
       "sha256": "5458c11dceab4050747fe878715282224901afc8e477cb0d559f108f86926a9f"
@@ -30857,6 +31392,11 @@
       "sha256": "94d46bdfe03c00d0da05cff7ffe18bce131af18a03661cea92055e83e5e02a4e"
     },
     {
+      "path": "sinopsis/Fatal Frame II Crimson Butterfly Remake.txt",
+      "size": 2431,
+      "sha256": "39fceb699975b033d152c1bb96dcce858b228725227b35a2b08072ed603b45d9"
+    },
+    {
       "path": "sinopsis/Fear The Timeloop.txt",
       "size": 1350,
       "sha256": "ff59f4ff89635da07c06c3c51719b63a57581b40fc32c84e4ab0489b4271f516"
@@ -31012,6 +31552,11 @@
       "sha256": "d117e47309443d086f3c9210caa7b0c6fc92394a55d7f419ee8f4f2c15a1a9bd"
     },
     {
+      "path": "sinopsis/Galactic Vault.txt",
+      "size": 1606,
+      "sha256": "595335ee9a347a5f174e6bc632985762e445a8786b507a1c658820234f6f14cd"
+    },
+    {
       "path": "sinopsis/Gatekeeper.txt",
       "size": 1236,
       "sha256": "cdce900aaca29d335b2a10c1b3d705f090cb561d1fd1a19a9afbccf53de990c5"
@@ -31135,6 +31680,11 @@
       "path": "sinopsis/Graveyard Keeper.txt",
       "size": 1258,
       "sha256": "cf111c611792d3ff4096df87652550357d0e3fc7e2b1b7559ea5f5e7a1f6e98d"
+    },
+    {
+      "path": "sinopsis/GreedFall The Dying World.txt",
+      "size": 4123,
+      "sha256": "484596494b2704e9f9442277c494fae84654983e82a567fcefab836cfcfd5c77"
     },
     {
       "path": "sinopsis/Grime II.txt",
@@ -31467,6 +32017,11 @@
       "sha256": "4ba8754679155ac6d18df625b6abec563acbf82ed0f4cd54cdd31f22a25915cf"
     },
     {
+      "path": "sinopsis/Kaiju Cracking Corporation.txt",
+      "size": 2800,
+      "sha256": "1b77b4397c170219cf2739469372b6cf665985dd7e6e457cec64ad4c0f152a1c"
+    },
+    {
       "path": "sinopsis/Kamibako Mythology of Cube.txt",
       "size": 542,
       "sha256": "83cf1831de0f20bc442231acd976c2a7be9e89f6cd19af353e54d7750499b024"
@@ -31620,6 +32175,11 @@
       "path": "sinopsis/Log in.txt",
       "size": 254,
       "sha256": "f6e1fb7ffa4b637ab185a6301e65553ee8d500632ddb8c71ec497c181030e6bc"
+    },
+    {
+      "path": "sinopsis/Lost and Found Co.txt",
+      "size": 1740,
+      "sha256": "a8fbb6d228628269693777ddbad1e8a3c25a16984fc2323ef9be6eac5bd11e08"
     },
     {
       "path": "sinopsis/Lost in Random The Eternal Die.txt",
@@ -31922,6 +32482,11 @@
       "sha256": "fa3b0a3402d1196070d5b17c7fcac6db738f9588fe5704f6cdcff2937762466d"
     },
     {
+      "path": "sinopsis/Mr. Sleepy Man.txt",
+      "size": 2272,
+      "sha256": "079a6c62e0f1ab290f650999853b3ee7c7b1f4218b432c2a82988e2289abcad5"
+    },
+    {
       "path": "sinopsis/Mutant Football League 2.txt",
       "size": 1803,
       "sha256": "575b28c235a475cda5cd0586af1b757c531898f7e114b35728a6ab7719147df2"
@@ -32060,6 +32625,11 @@
       "path": "sinopsis/Onimusha Way of the Sword Premium Deluxe Edition.txt",
       "size": 959,
       "sha256": "68c6423c84eedac29a797e9b12b627f1813c925215cdc7bb9036db6cdccd6fb5"
+    },
+    {
+      "path": "sinopsis/Out of Sight.txt",
+      "size": 1298,
+      "sha256": "ff212e14827d3dba670fc7598d3a9aa098fb18b8622f93f395179da1523b53dc"
     },
     {
       "path": "sinopsis/Outside the Blocks.txt",
@@ -32520,6 +33090,11 @@
       "path": "sinopsis/Runa & The Chaikurú Legacy.txt",
       "size": 2087,
       "sha256": "7a47e009ef544927ddde5978cddbe6cde24eaccd2d55d240ec94c86e044a1582"
+    },
+    {
+      "path": "sinopsis/Runeborn.txt",
+      "size": 1691,
+      "sha256": "86db8f0d666aa25418d927f7a3a471316c45561f704abffe2ae6e790ce7dd274"
     },
     {
       "path": "sinopsis/S.E.M.I. Side Effects May Include….txt",
@@ -33137,6 +33712,11 @@
       "sha256": "d52d43af8648135f14b2325c25da6918d2171f0af1fb8ed238ac1cdd972c2c36"
     },
     {
+      "path": "sinopsis/The Green Light.txt",
+      "size": 714,
+      "sha256": "a6a8c87528caf7a2bd4d1b0ffa457b5868bad2460f1fb85ca8e638902b1c133a"
+    },
+    {
       "path": "sinopsis/The House of Tesla.txt",
       "size": 408,
       "sha256": "1f022a7759ea65fe6cd924b0f3a4a65609ab5567c0a7824598c673fe125e0dfb"
@@ -33205,6 +33785,11 @@
       "path": "sinopsis/The Legend of Zelda Tears of the Kingdom.txt",
       "size": 502,
       "sha256": "b6a04f2c5af7b28e402ef5cfec4fb491c8413fc4d6f80ff098695b4f8350d9b9"
+    },
+    {
+      "path": "sinopsis/The Liar Princess and the Blind Prince.txt",
+      "size": 2206,
+      "sha256": "9128cd80f019cfdf4c60ad8a962090424dcb8dcacc37e4e27414581ba489dd5d"
     },
     {
       "path": "sinopsis/The Little Brave.txt",
@@ -33340,6 +33925,11 @@
       "path": "sinopsis/Three Kingdoms Mushouden.txt",
       "size": 4368,
       "sha256": "12d19741417ca48163b00d0daa50c31af56ac195112134e35df0244a1358aa33"
+    },
+    {
+      "path": "sinopsis/Timberborn.txt",
+      "size": 2949,
+      "sha256": "0adef0b52b70fbbc3612fa2710e06b8e0db5efb6b8d7ef0b67cc1da8a9f070e7"
     },
     {
       "path": "sinopsis/Tiny Robots Portal Escape.txt",
@@ -33802,6 +34392,11 @@
       "sha256": "8d5a63c3cb8d121b05329973f3f3b4f450ed1ac4d2fc608ae7a5af07a00a024b"
     },
     {
+      "path": "datos/1348 Ex Voto.txt",
+      "size": 177,
+      "sha256": "33fe192deb820fb5e83a51a72d8ff4acf015bce50538b5eecb7eb0c781681ac9"
+    },
+    {
       "path": "datos/4 AM.txt",
       "size": 212,
       "sha256": "05f3639f6d02e68eeff34dde779f82d251d5ade8b7159cadfe966dd088097028"
@@ -34035,6 +34630,11 @@
       "path": "datos/Astro Bot.txt",
       "size": 316,
       "sha256": "e16186f8613228b71c9a28fcbb4248acedbfcb2dd37a20f2f6b6d261a2aa118d"
+    },
+    {
+      "path": "datos/Astro Fighters 2.txt",
+      "size": 220,
+      "sha256": "c025eb764b592fe4e317a7dd70b9cacad6a9be4e23cadf97bcb4a1098a9be3e1"
     },
     {
       "path": "datos/ASTRONEER.txt",
@@ -34452,6 +35052,11 @@
       "sha256": "79f7b42cc404daf55fad2d9df7b4845744fc8d9ad8dda902a13e72e39a17e979"
     },
     {
+      "path": "datos/Corner Shop NightShift.txt",
+      "size": 208,
+      "sha256": "2dd64e6a16664905ddf4b3758cc9d033e585dd869ce4fdadf02aac42953afc5b"
+    },
+    {
       "path": "datos/Cozy Caravan.txt",
       "size": 195,
       "sha256": "bddc0dd318a8d83813e862257d959d7a53328a4d20ef1a0fde7bfe6af86ae68f"
@@ -34817,6 +35422,11 @@
       "sha256": "9d4c940d15a1f6daea2b9e9b3a296b3183875246e00764340a7fce9f0a30afd5"
     },
     {
+      "path": "datos/Dragon Quest I & II HD 2D Remake.txt",
+      "size": 193,
+      "sha256": "f009a6f8947b172abe65f8c8ffb32f37943f788b5305a3b68844850fa8fb82f6"
+    },
+    {
       "path": "datos/Dragon Quest Monsters The Withered World.txt",
       "size": 227,
       "sha256": "94f51e8c2500880337acd3c9edae8a4e0c466cedadfd204371865ed24b9f807a"
@@ -35087,6 +35697,11 @@
       "sha256": "9066577474a45914d1f9630f80694fbb56d7089ab075494397e8de1ec2b0cc89"
     },
     {
+      "path": "datos/Fatal Frame II Crimson Butterfly Remake.txt",
+      "size": 229,
+      "sha256": "4511011027b2d1732803ea76343ea859c9d7cf5ee98210b33bdb30d9ddec72c5"
+    },
+    {
       "path": "datos/Fear The Timeloop.txt",
       "size": 204,
       "sha256": "10580c5a1a3d1bf17f8e178f972a5106430721ebb37fffbffcd1e4060a5db9d6"
@@ -35242,6 +35857,11 @@
       "sha256": "34f0374af02be2d5f4714eb9de6e7e22e648a1098f2a94d78fc2ec3f1e7d943e"
     },
     {
+      "path": "datos/Galactic Vault.txt",
+      "size": 187,
+      "sha256": "635ae9647f53a160aa98006b5a834be7589a90d0d1dd58939faf06a42928c3db"
+    },
+    {
       "path": "datos/Gatekeeper.txt",
       "size": 231,
       "sha256": "ce6d7b7ae6e661c6c388cde72720803e58c1178c6794fb6d3e878789e0bff104"
@@ -35365,6 +35985,11 @@
       "path": "datos/Graveyard Keeper.txt",
       "size": 192,
       "sha256": "de437ed436d8344582b0cba41723dedf0d746904e7d32ac6ceb85b1c2794375e"
+    },
+    {
+      "path": "datos/GreedFall The Dying World.txt",
+      "size": 210,
+      "sha256": "cb9cb664900275d7629dff0400d440fed2c3041d0f05ce6ea26865ac6629687a"
     },
     {
       "path": "datos/Grime II.txt",
@@ -35697,6 +36322,11 @@
       "sha256": "6c83d47cd3d73d8cc0ceede6b6b60ed1765335ecee23d06a7674f9e78c431f1f"
     },
     {
+      "path": "datos/Kaiju Cracking Corporation.txt",
+      "size": 168,
+      "sha256": "7c7a035726e72694f0bf930ec7699ebe44728e072b9e88017b3956cf8c7d1021"
+    },
+    {
       "path": "datos/Kamibako Mythology of Cube.txt",
       "size": 186,
       "sha256": "e9c672376fb5cabb37241d2835b5dde4232b0c208f0046e0bb301421e60efb25"
@@ -35850,6 +36480,11 @@
       "path": "datos/Log in.txt",
       "size": 204,
       "sha256": "ce5a998b870274862c22b390ba20e4b92e945afa368371b866dea112cd2234ab"
+    },
+    {
+      "path": "datos/Lost and Found Co.txt",
+      "size": 196,
+      "sha256": "19b6d51abbad3450ff3a3026c37011d6a453112f90b86726f1124d19a3f5f6bc"
     },
     {
       "path": "datos/Lost in Random The Eternal Die.txt",
@@ -36152,6 +36787,11 @@
       "sha256": "75db42c0a8a0a0de10e5d284dd6f978c5f68309fe1d989995b93822633e64250"
     },
     {
+      "path": "datos/Mr. Sleepy Man.txt",
+      "size": 190,
+      "sha256": "54229db307a96cae8803d9dc5fbc13435748a0abb0d883af79507155aabaf1c7"
+    },
+    {
       "path": "datos/Mutant Football League 2.txt",
       "size": 233,
       "sha256": "53c368e6d1b00e2945ec7aea3df735cf87bf2b79947cac33d8e52fb02a82f196"
@@ -36290,6 +36930,11 @@
       "path": "datos/Onimusha Way of the Sword Premium Deluxe Edition.txt",
       "size": 187,
       "sha256": "885b4061557eb9ecabf48b6d035f9d1d4a8ec2eae48ccb7ffa5899d7b356d279"
+    },
+    {
+      "path": "datos/Out of Sight.txt",
+      "size": 172,
+      "sha256": "3a7f38fca79506f709838bc6dbe5869d934af3c4185e057ae2ef7af80c8c6741"
     },
     {
       "path": "datos/Outside the Blocks.txt",
@@ -36750,6 +37395,11 @@
       "path": "datos/Runa & The Chaikurú Legacy.txt",
       "size": 193,
       "sha256": "e92be2b4625296cbafa6497a262d54322f825bb1a66a504c8d5f492d314c0ebe"
+    },
+    {
+      "path": "datos/Runeborn.txt",
+      "size": 189,
+      "sha256": "5cd4a8808634601d9894a9bd6f8a596bb8823eeb379e7616f65f5adbce3090d7"
     },
     {
       "path": "datos/S.E.M.I. Side Effects May Include….txt",
@@ -37367,6 +38017,11 @@
       "sha256": "f74ae42df5c4fc44a04166828db9da631323c66539373a1c4e056fbc3f56c3bb"
     },
     {
+      "path": "datos/The Green Light.txt",
+      "size": 190,
+      "sha256": "92e85516851122679ca151cb9f790bfa1536570db81f617bf75769bb42073c31"
+    },
+    {
       "path": "datos/The House of Tesla.txt",
       "size": 180,
       "sha256": "b093e576f5ffac104fa59846c3b65b1cd4b91c1511c4aa82dfdaa587e1baf328"
@@ -37435,6 +38090,11 @@
       "path": "datos/The Legend of Zelda Tears of the Kingdom.txt",
       "size": 225,
       "sha256": "884b395c89297dd3ffa5da295f685c8034673121829554baa348ec0ff7ff2cc9"
+    },
+    {
+      "path": "datos/The Liar Princess and the Blind Prince.txt",
+      "size": 204,
+      "sha256": "a253271cddc12d0c362e0bf89d16666a25827a591df17921430c359840dd71f9"
     },
     {
       "path": "datos/The Little Brave.txt",
@@ -37570,6 +38230,11 @@
       "path": "datos/Three Kingdoms Mushouden.txt",
       "size": 175,
       "sha256": "b8606d29f1effb0ba3fb135c94fa95c649b7add67f7a25360dfed6c866ab03d2"
+    },
+    {
+      "path": "datos/Timberborn.txt",
+      "size": 206,
+      "sha256": "62207cad90f1a93a82f397c1020cbcdf74704be0609890d1e4296be492f9adde"
     },
     {
       "path": "datos/Tiny Robots Portal Escape.txt",

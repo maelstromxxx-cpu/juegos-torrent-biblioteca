@@ -1,0 +1,19 @@
+﻿Half-Life: Alyx es el regreso de Valve en realidad virtual a la serie Half-Life. Es la historia de una lucha imposible contra una cruel raza alienígena conocida como la Alianza que se desarrolla entre los acontecimientos de Half-Life y Half-Life 2.
+
+Jugando como Alyx Vance, eres la única oportunidad de supervivencia de la humanidad. El control de la Alianza sobre el planeta desde el incidente de Black Mesa solo se ha fortalecido a medida que acorralan a los habitantes que quedan en las ciudades. Entre ellos se encuentran algunos de los mejores científicos de la Tierra: tú y tu padre, el Dr. Eli Vance.
+
+Como fundadores de una resistencia incipiente, habéis continuado vuestra actividad científica clandestina, realizando investigaciones críticas y construyendo herramientas invaluables para los pocos humanos lo suficientemente valientes como para desafiar a la Alianza.
+
+Todos los días, aprendes más sobre tu enemigo, y cada día trabajas para encontrar su punto débil.
+
+SOBRE LA FORMA DE JUGAR EN RV:
+
+El regreso de Valve al universo de Half-Life, la serie que lo empezó todo, se hizo desde cero para la realidad virtual. La realidad virtual se creó para permitir una jugabilidad que se encuentra en el corazón de Half-Life.
+
+Sumérgete en profundas interacciones ambientales, resolución de rompecabezas, exploración del mundo y combate visceral.
+
+Apóyate sobre una pared rota y debajo de una lapa para realizar un disparo imposible. Rebusca entre los estantes para encontrar una jeringa curativa y algunos cartuchos de escopeta. Manipula herramientas para hackear las interfaces alienígenas. Lanza una botella por una ventana para distraer a un enemigo. Quítate un cangrejo de la cabeza y tíralo por la ventana.
+
+Entornos creados por la comunidad
+
+Un conjunto de herramientas de Source 2 para construir nuevos niveles, lo que permite a cualquier jugador construir y contribuir con nuevos entornos para que la comunidad disfrute a través del Workshop de Steam para Half-Life: Alyx. Hammer, la herramienta de creación de niveles de Valve, se ha actualizado con todas las herramientas y componentes de jugabilidad de realidad virtual en el juego.

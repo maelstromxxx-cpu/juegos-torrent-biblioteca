@@ -672,6 +672,11 @@
       "sha256": "7b24c72ef2312317849cdd1494ca1c3e58a0c883d11ae962aca66cc987c66ee3"
     },
     {
+      "path": "imagenes/Commandos Origins.webp",
+      "size": 53126,
+      "sha256": "87fa751d2721f4df8103a04b9958f09ceeec524c9da51372f592217f4fb7fd66"
+    },
+    {
       "path": "imagenes/Company of Heroes 3.webp",
       "size": 85322,
       "sha256": "50cc78fb42e955c7f182114c0ebe66b6e434370201ca490a5bed04d9897e1191"
@@ -1967,6 +1972,11 @@
       "sha256": "021900d89b6ee922c542622074d0266f9899d131aee1b930f8760daefee25375"
     },
     {
+      "path": "imagenes/Industria 2.webp",
+      "size": 49600,
+      "sha256": "9261836a64ccc6d42fd72c54dc102c96deaf7ea024ce66ef734e01cdbace534b"
+    },
+    {
       "path": "imagenes/InFAMOUS Second Son.webp",
       "size": 99666,
       "sha256": "6b29cfd812dc26dc36706d993424312c1ee8fc221ede7b6f9622793809cd47b0"
@@ -2695,6 +2705,11 @@
       "path": "imagenes/Onimusha Way of the Sword Premium Deluxe Edition.webp",
       "size": 65376,
       "sha256": "a12a34ef68188b038db67a8becc1a372688c35fa6c9c4c4bb9ed742ea36afb9d"
+    },
+    {
+      "path": "imagenes/Opus Prism Peak.webp",
+      "size": 63092,
+      "sha256": "b8a470e5d9b603dbd1bfbe11d3632d1e2141d30b89340c2fd9e9440a44eab640"
     },
     {
       "path": "imagenes/Out of Sight.webp",
@@ -4027,6 +4042,11 @@
       "sha256": "e6e672252dd34d1ba97245751050c7f3e304fa3300b33bb2640f80b35023beaa"
     },
     {
+      "path": "imagenes/The Spotter Dig or Die.webp",
+      "size": 17866,
+      "sha256": "3619882d3172648c61664446b552aee8eca7f18ce89e7028f6c3a19eeeaa4382"
+    },
+    {
       "path": "imagenes/The Stone of Madness.webp",
       "size": 45482,
       "sha256": "a9a089505a8e3b2638c89d774227cde4b0d561865b1ad375ec6c5c059d4cf2ff"
@@ -4215,6 +4235,11 @@
       "path": "imagenes/Two Point Campus.webp",
       "size": 41798,
       "sha256": "4fc09ee402080bea56cc0e8f5011ecfda60ede55f8bab0cc2becc6d7ed52cc67"
+    },
+    {
+      "path": "imagenes/Uboat.webp",
+      "size": 69988,
+      "sha256": "04bc7c699edee46456ec53827769449ad676e836b015ddb6bed091ddca76a2ec"
     },
     {
       "path": "imagenes/Umigari.webp",
@@ -8550,6 +8575,36 @@
       "path": "capturas/Commando Hero 2 First Blood/6.webp",
       "size": 36356,
       "sha256": "572b24ba2bfe55fab836883556981656d43e005beaeceeaf15716a591ab38639"
+    },
+    {
+      "path": "capturas/Commandos Origins/1.webp",
+      "size": 23716,
+      "sha256": "35008ede018bb937061ca86e49f91b881a9e11fa919523350e4d9892b6d11d84"
+    },
+    {
+      "path": "capturas/Commandos Origins/2.webp",
+      "size": 33380,
+      "sha256": "9e4776a42c41a556739b4031279be9fc740abebc4015069aefb49bee251c3543"
+    },
+    {
+      "path": "capturas/Commandos Origins/3.webp",
+      "size": 27044,
+      "sha256": "98527737d4fa4dc716478c46d0059a969ae727c5c89883899bb2546c8645f72b"
+    },
+    {
+      "path": "capturas/Commandos Origins/4.webp",
+      "size": 9292,
+      "sha256": "57365899af33d2e99d93595dd3c6859ca73ffc3489ea0a89e77c7ca7b89e7eb5"
+    },
+    {
+      "path": "capturas/Commandos Origins/5.webp",
+      "size": 21856,
+      "sha256": "27ffceb800aea4e37664d81896ff428485631700eb3877fa1820a7c6b37f7b4b"
+    },
+    {
+      "path": "capturas/Commandos Origins/6.webp",
+      "size": 17796,
+      "sha256": "009f9932f531dc7a90c11cfb1e3c96de8045399a7b2efa4514dfff4e72146cf4"
     },
     {
       "path": "capturas/Company of Heroes 3/1.webp",
@@ -16357,6 +16412,36 @@
       "sha256": "c946da04994b60c25c88c04652dd5e8f78a3ac9e0abd6fc5ca1381d80594b5eb"
     },
     {
+      "path": "capturas/Industria 2/1.webp",
+      "size": 8760,
+      "sha256": "5b4d4791969d16f5f2d3d0d1adfc44a5b720367f9a6ad0ab3d91fe5c0fb3a513"
+    },
+    {
+      "path": "capturas/Industria 2/2.webp",
+      "size": 19250,
+      "sha256": "c4d207992a225ed2d173a7ec575e559a2ea310e9b23cdfddea5626dba7790de1"
+    },
+    {
+      "path": "capturas/Industria 2/3.webp",
+      "size": 18834,
+      "sha256": "81b30ed6750ce8ba42e32c5dfc0e33a09dd3ccf0f51417fe9a5bf4340a140679"
+    },
+    {
+      "path": "capturas/Industria 2/4.webp",
+      "size": 15084,
+      "sha256": "62690c1d04ae1dba0862e4889fef6d5fc061fc50ad27b85f9f121de127df5715"
+    },
+    {
+      "path": "capturas/Industria 2/5.webp",
+      "size": 21464,
+      "sha256": "3a3b20a6bccefc66ebda1d6f45d5975bc4e456a31a053064071cfc6d1af90b1c"
+    },
+    {
+      "path": "capturas/Industria 2/6.webp",
+      "size": 13526,
+      "sha256": "8df02d5660ce6d754c6c3049dc7bcabf577c3617f5e6f1e1ff23ce84e066faec"
+    },
+    {
       "path": "capturas/InFAMOUS Second Son/1.webp",
       "size": 24294,
       "sha256": "373d1417b2262e9951f3b6e6924dffef188cb5fe8911c08f0eeb754b804fa431"
@@ -20680,6 +20765,36 @@
       "path": "capturas/Onimusha Way of the Sword Premium Deluxe Edition/6.webp",
       "size": 26092,
       "sha256": "8a187a3897298f65354104cbc247cae19be0346d791e73436c4f086fcc9b960e"
+    },
+    {
+      "path": "capturas/Opus Prism Peak/1.webp",
+      "size": 14732,
+      "sha256": "3abbad698dfeb9842bd2264e0e2e83bcb4593475af0f141ab5c566cf00e75abb"
+    },
+    {
+      "path": "capturas/Opus Prism Peak/2.webp",
+      "size": 21118,
+      "sha256": "3a1636955b8e62e4f7c8588f46a9d9a00f429ae7e463d68ee9048bf723f4ce1e"
+    },
+    {
+      "path": "capturas/Opus Prism Peak/3.webp",
+      "size": 14266,
+      "sha256": "b42b67b84e7f2ceb9d1a10ef02a121ccb2135a9a03be5dda5625ba730d24e1b7"
+    },
+    {
+      "path": "capturas/Opus Prism Peak/4.webp",
+      "size": 12092,
+      "sha256": "ce9d041ea3be1e3a536c8e4993052ba3ef319b727d67be746bcd6c9af2e36102"
+    },
+    {
+      "path": "capturas/Opus Prism Peak/5.webp",
+      "size": 26380,
+      "sha256": "c42b9f12da435912f0ec828415ed71dc6b6c6b1bf368927379d0f60e81af441a"
+    },
+    {
+      "path": "capturas/Opus Prism Peak/6.webp",
+      "size": 17164,
+      "sha256": "2568984ce9421beaf511227fcc3ef95534ac1e1cc83fa4163d2693316305068e"
     },
     {
       "path": "capturas/Out of Sight/1.webp",
@@ -28687,6 +28802,36 @@
       "sha256": "222177f75d4c6c3c9a599f58dcaa48be981db5801eec1fd80e5b0e011af7be93"
     },
     {
+      "path": "capturas/The Spotter Dig or Die/1.webp",
+      "size": 22120,
+      "sha256": "5663d24e5726a3b6608bd3b6d705bd863c6728bdc05e09d7583ea8da8f975e3d"
+    },
+    {
+      "path": "capturas/The Spotter Dig or Die/2.webp",
+      "size": 16498,
+      "sha256": "994dd08a48c83670ea0561b58bfbaf1780da6ecc4262e2572bbfc5c54b7c827b"
+    },
+    {
+      "path": "capturas/The Spotter Dig or Die/3.webp",
+      "size": 18594,
+      "sha256": "8752f4a432728976fa4ea778c944370c09c3af57f38bae7b13aa8a24141d3eec"
+    },
+    {
+      "path": "capturas/The Spotter Dig or Die/4.webp",
+      "size": 11884,
+      "sha256": "b6fb50a1aabad5f47cf032c7b9234e05b0df5ef91ddab4866d41fd3481174a8b"
+    },
+    {
+      "path": "capturas/The Spotter Dig or Die/5.webp",
+      "size": 16148,
+      "sha256": "027b76405cdf4a373177f2436ad5f00042604f42b4bb09f8d4083c62f12c50b2"
+    },
+    {
+      "path": "capturas/The Spotter Dig or Die/6.webp",
+      "size": 14852,
+      "sha256": "0b5b78ad78c9f83b92560e7c2a1c907e36ec1c22855a32563591eb97963b49e8"
+    },
+    {
       "path": "capturas/The Stone of Madness/1.webp",
       "size": 25770,
       "sha256": "3ad98cfac3596c1546bfe68ff372475b32d375823ac238e4cdb05923a700e094"
@@ -29810,6 +29955,36 @@
       "path": "capturas/Two Point Campus/5.webp",
       "size": 28822,
       "sha256": "adcc128bf395e526ef6a4cc05a0f488c88cb915051fe9a341fa30b12eccf6a61"
+    },
+    {
+      "path": "capturas/Uboat/1.webp",
+      "size": 12760,
+      "sha256": "6db380222dae5c7df18ed5271e5fe21cb12620ef8ed6e5953afcafb7b92449c9"
+    },
+    {
+      "path": "capturas/Uboat/2.webp",
+      "size": 17992,
+      "sha256": "f6767bfcf2515a71e9a9cfbee2dfa1a480154aa30768692298614beb28ef43a8"
+    },
+    {
+      "path": "capturas/Uboat/3.webp",
+      "size": 8696,
+      "sha256": "a878c7e2715da85618420e8c02af4010fb8afcdfe1f89e5e04fa84236fd26790"
+    },
+    {
+      "path": "capturas/Uboat/4.webp",
+      "size": 13718,
+      "sha256": "a139d18c13154f881d2e6a0f82005ac65ced20f0a5dba55ba46a485edb5f6473"
+    },
+    {
+      "path": "capturas/Uboat/5.webp",
+      "size": 10416,
+      "sha256": "003a0fc5a5d61cef71e37a015f8e260d0b2163b883905d74cfc703c169a79a12"
+    },
+    {
+      "path": "capturas/Uboat/6.webp",
+      "size": 20452,
+      "sha256": "e345c1b00e667b6e23f90cea7b4b0a1325822adb88d002048e7272eccf7b7963"
     },
     {
       "path": "capturas/Umigari/1.webp",
@@ -32597,6 +32772,11 @@
       "sha256": "ddf30f774fb0738be453582baee39b54f0df9b342d09130614003fa773c0b27c"
     },
     {
+      "path": "sinopsis/Commandos Origins.txt",
+      "size": 2793,
+      "sha256": "94661700a67ec194f1a8669fab941c3b56580b1beee11aa6f7701b866ef58550"
+    },
+    {
       "path": "sinopsis/Company of Heroes 3.txt",
       "size": 1244,
       "sha256": "53e48febb13bb065020b89306fa3311fcad57e784f7ea3497581bf7b054efc45"
@@ -33892,6 +34072,11 @@
       "sha256": "989f5b6086dcc3cb99d42e302ee49525ddf658a852365badc1136078a81e4eed"
     },
     {
+      "path": "sinopsis/Industria 2.txt",
+      "size": 1969,
+      "sha256": "b44bf14b581f2ce61f9fd73863b1764763f8d3401e1277825436c6ca787dd30b"
+    },
+    {
       "path": "sinopsis/InFAMOUS Second Son.txt",
       "size": 566,
       "sha256": "f6d83775e38d3b193d2c17ab0c4916d2c6a04dd2a885f4ed249c3a58adddeb51"
@@ -34620,6 +34805,11 @@
       "path": "sinopsis/Onimusha Way of the Sword Premium Deluxe Edition.txt",
       "size": 959,
       "sha256": "68c6423c84eedac29a797e9b12b627f1813c925215cdc7bb9036db6cdccd6fb5"
+    },
+    {
+      "path": "sinopsis/Opus Prism Peak.txt",
+      "size": 1812,
+      "sha256": "68ac76a8dd7b920df69639c5f2969561cc3a79259543939257a340293f4b6543"
     },
     {
       "path": "sinopsis/Out of Sight.txt",
@@ -35952,6 +36142,11 @@
       "sha256": "30408ab2dfbdb4eb948100dda3ae588dc18a916b6c7db07e60ffb4aa366d5c49"
     },
     {
+      "path": "sinopsis/The Spotter Dig or Die.txt",
+      "size": 3346,
+      "sha256": "92ffdb12762bd48ad901312114f490b31ea8478b71e21dcf4e8d0b7b619d2a1a"
+    },
+    {
       "path": "sinopsis/The Stone of Madness.txt",
       "size": 2783,
       "sha256": "97002f291558f595d38f736343c9e0d64f0acfbd1c8952688e1f1156dcfa0cf3"
@@ -36140,6 +36335,11 @@
       "path": "sinopsis/Two Point Campus.txt",
       "size": 2236,
       "sha256": "a34c38b4b7932d4e33976618dba84eab6dfde0d97f4c748345228fef53708e11"
+    },
+    {
+      "path": "sinopsis/Uboat.txt",
+      "size": 2974,
+      "sha256": "aed07e26edc2ef42f5596600e7435c83fd017bf41c0910f9b7dc63b2807d03ca"
     },
     {
       "path": "sinopsis/Umigari.txt",
@@ -37165,6 +37365,11 @@
       "path": "datos/Commando Hero 2 First Blood.txt",
       "size": 187,
       "sha256": "ba84ccf87552866c3205d9919ec3566fa65292e4205b5b97f009531a2831882b"
+    },
+    {
+      "path": "datos/Commandos Origins.txt",
+      "size": 241,
+      "sha256": "f50f8c7c4b3a2e1f17ee9ffefdfb8be8ad13da573b26fdf0abcf7af5acccac74"
     },
     {
       "path": "datos/Company of Heroes 3.txt",
@@ -38462,6 +38667,11 @@
       "sha256": "d64c67f3e378b624d7f38331ae625a36b5a1b16b47891e6fd6a57a6f012ed0d6"
     },
     {
+      "path": "datos/Industria 2.txt",
+      "size": 188,
+      "sha256": "655d032461fc0e309edc4c8db9984bda15a2289889e2987e8f88d3dcde925627"
+    },
+    {
       "path": "datos/InFAMOUS Second Son.txt",
       "size": 202,
       "sha256": "b15cafd70465d222cc3091a581007d0347fe29e80425671f6b7db8af389a5685"
@@ -39190,6 +39400,11 @@
       "path": "datos/Onimusha Way of the Sword Premium Deluxe Edition.txt",
       "size": 187,
       "sha256": "885b4061557eb9ecabf48b6d035f9d1d4a8ec2eae48ccb7ffa5899d7b356d279"
+    },
+    {
+      "path": "datos/Opus Prism Peak.txt",
+      "size": 179,
+      "sha256": "74a96692f87d66141ae5ed86c6801f96d73b042b2216242ff83998ad89491530"
     },
     {
       "path": "datos/Out of Sight.txt",
@@ -40522,6 +40737,11 @@
       "sha256": "3f6960b3d8a45508eb33c372a3daa4185a246954cd91cf513c625a67696b2e37"
     },
     {
+      "path": "datos/The Spotter Dig or Die.txt",
+      "size": 252,
+      "sha256": "42c2fdbe933fbaa385acfa7408cb9b84f5ee1b90ce38a882106964c68f267741"
+    },
+    {
       "path": "datos/The Stone of Madness.txt",
       "size": 227,
       "sha256": "956d31dfe4c347223871c82c8661688a802cf8986cebc4c2095852631b006778"
@@ -40710,6 +40930,11 @@
       "path": "datos/Two Point Campus.txt",
       "size": 203,
       "sha256": "bcbd41ae38c5b8ce24db2b10918272903065b6c21c87401aa350da988d25faec"
+    },
+    {
+      "path": "datos/Uboat.txt",
+      "size": 232,
+      "sha256": "39248395ac2211a8efc3de8a4f627b56b0e482ee863d205bc9c4778d2bd23700"
     },
     {
       "path": "datos/Umigari.txt",

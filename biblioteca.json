@@ -1297,6 +1297,16 @@
       "sha256": "d1eb79c0bc200a1c5d099e74fb889ba1a28bb76243ab35cf7f7e3d99c0ebd2cd"
     },
     {
+      "path": "imagenes/F.E.A.R. 2 Project Origin.webp",
+      "size": 58844,
+      "sha256": "c967ddb7ff3a6262559be18142b414a31e94497e1d317697c23731a2fc6ae42b"
+    },
+    {
+      "path": "imagenes/F.E.A.R. 3.webp",
+      "size": 50554,
+      "sha256": "8d41e2684e43eddceefea893e1ed142a28c06525552ae3353034d5206126dba2"
+    },
+    {
       "path": "imagenes/Fabledom.webp",
       "size": 60564,
       "sha256": "01a45582daf6bfeeba9e232f30b5902f2ee907e2a011d8bd4d674909340ef980"
@@ -2065,6 +2075,11 @@
       "path": "imagenes/Le Mans Ultimate.webp",
       "size": 69354,
       "sha256": "39b03aa33c98c74613bd23b846c165e3e69c4cf30b30f3ec31b0f9546e178dee"
+    },
+    {
+      "path": "imagenes/Leaf Blower Co.webp",
+      "size": 26756,
+      "sha256": "8c9f1c2ef971933a9b62ebe74f61cb8f840eb54be0eae519442aa4733d2a0b44"
     },
     {
       "path": "imagenes/Ledgerbound.webp",
@@ -4090,6 +4105,11 @@
       "path": "imagenes/Two Point Campus.webp",
       "size": 41798,
       "sha256": "4fc09ee402080bea56cc0e8f5011ecfda60ede55f8bab0cc2becc6d7ed52cc67"
+    },
+    {
+      "path": "imagenes/Umigari.webp",
+      "size": 22152,
+      "sha256": "fc72fccfff41066c4e84788e99d67f2de417944537c576684a91aac83844888a"
     },
     {
       "path": "imagenes/Unbound.webp",
@@ -12187,6 +12207,66 @@
       "sha256": "0645ca950df4ff5a800623a8d44166cd33dc6f34f34e381cf2226d196cf14513"
     },
     {
+      "path": "capturas/F.E.A.R. 2 Project Origin/1.webp",
+      "size": 16452,
+      "sha256": "80a38aa28a1a1d2feabf4ce39bc8fbe92497b5eca58a7664ab25f9cc4714e9da"
+    },
+    {
+      "path": "capturas/F.E.A.R. 2 Project Origin/2.webp",
+      "size": 30710,
+      "sha256": "1d76565dad240845391423e5a45668480c00d828e5a16e4605065a9ac7ed7120"
+    },
+    {
+      "path": "capturas/F.E.A.R. 2 Project Origin/3.webp",
+      "size": 13132,
+      "sha256": "ffb5120a50f3c2c2956ffc5a44a06d84cfe282f2e5b3a53b596dfb5516e90060"
+    },
+    {
+      "path": "capturas/F.E.A.R. 2 Project Origin/4.webp",
+      "size": 14322,
+      "sha256": "00b8bbbae0c8eb06f52ad67d0daba64447574f80acdd0cbe1b83697487ddd0c3"
+    },
+    {
+      "path": "capturas/F.E.A.R. 2 Project Origin/5.webp",
+      "size": 13306,
+      "sha256": "ca8c2e97698850497f00d65cae03ceab80e2ac2d81a89c3e744d5a4066851934"
+    },
+    {
+      "path": "capturas/F.E.A.R. 2 Project Origin/6.webp",
+      "size": 15322,
+      "sha256": "3a8ebbad03960becfd0eb3263b36f47c3ea647df1aee87ed972a3f48b7dbf637"
+    },
+    {
+      "path": "capturas/F.E.A.R. 3/1.webp",
+      "size": 6136,
+      "sha256": "e6f1e46e0d5ada1279051753163c2daa2abba9ad789d4878c1270b4e901cab5c"
+    },
+    {
+      "path": "capturas/F.E.A.R. 3/2.webp",
+      "size": 11978,
+      "sha256": "e909c43f00eede71a4b3d880066017cf645e3b3aad050c37c1fd7506d346740f"
+    },
+    {
+      "path": "capturas/F.E.A.R. 3/3.webp",
+      "size": 11402,
+      "sha256": "b22b720f6585374615a1f2aa83a7ade76b044832357982cf84b3d6c215e585ca"
+    },
+    {
+      "path": "capturas/F.E.A.R. 3/4.webp",
+      "size": 8898,
+      "sha256": "3597b43da650ed337a8300408e7a3b95c6c757f93593bccb01d51c419e4046a1"
+    },
+    {
+      "path": "capturas/F.E.A.R. 3/5.webp",
+      "size": 16316,
+      "sha256": "afc31fd39a9e030bd10264e6af0b65cbb3a93fd2b6313455f9470f87f86712fe"
+    },
+    {
+      "path": "capturas/F.E.A.R. 3/6.webp",
+      "size": 7730,
+      "sha256": "76705ff32d5c8f612378dd7f4b21c075d110d5e45e5b0bbad2484f743af457eb"
+    },
+    {
       "path": "capturas/Fabledom/1.webp",
       "size": 33876,
       "sha256": "8de0842c9a35fdf018818504157594250794db0b0b2374496bd2f8061ab6b120"
@@ -16815,6 +16895,36 @@
       "path": "capturas/Le Mans Ultimate/6.webp",
       "size": 20740,
       "sha256": "ae678d51f04f2bf52832caf60e21336dd7ad11d2fb1ea697ebad3fd2925f529c"
+    },
+    {
+      "path": "capturas/Leaf Blower Co/1.webp",
+      "size": 50600,
+      "sha256": "05b723984610b1767798d28a9edc31eabb48643626b537ca058495ea4cbf4add"
+    },
+    {
+      "path": "capturas/Leaf Blower Co/2.webp",
+      "size": 28058,
+      "sha256": "fbb20e7b16bf3df174cd6bf6ce0cc6adb96d0ed07f5b5b3eddee88279579dfb9"
+    },
+    {
+      "path": "capturas/Leaf Blower Co/3.webp",
+      "size": 35924,
+      "sha256": "1fe706ad0ae732e52814b3b8dca1610df338967dfff39f394596ef500d20072f"
+    },
+    {
+      "path": "capturas/Leaf Blower Co/4.webp",
+      "size": 33276,
+      "sha256": "00803e1e458c6a848b9323919eac84be552656b912df084e07086901a4512020"
+    },
+    {
+      "path": "capturas/Leaf Blower Co/5.webp",
+      "size": 30782,
+      "sha256": "2981a4e1bda407588ad68ce058d0e0d485a45e8b22adebd513d73ac0642169a5"
+    },
+    {
+      "path": "capturas/Leaf Blower Co/6.webp",
+      "size": 27984,
+      "sha256": "633d132fff20461263cc122631e5caddee6b6c39d832b30f5e6d58a9b02a0f1e"
     },
     {
       "path": "capturas/Ledgerbound/1.webp",
@@ -28922,6 +29032,36 @@
       "sha256": "adcc128bf395e526ef6a4cc05a0f488c88cb915051fe9a341fa30b12eccf6a61"
     },
     {
+      "path": "capturas/Umigari/1.webp",
+      "size": 7860,
+      "sha256": "0d5437b3284a2bbeff4e5ab8cd72d876dc7d00c13f4666f87656249896db46a0"
+    },
+    {
+      "path": "capturas/Umigari/2.webp",
+      "size": 15884,
+      "sha256": "1b67da84f8a495fc72000f26602c1a7682663c2a80a14357caa6eb3200ceaa04"
+    },
+    {
+      "path": "capturas/Umigari/3.webp",
+      "size": 15920,
+      "sha256": "e38e65989ec67effa5b7ce158faca6b991202aefbf97c5953a8efdc009fbb23a"
+    },
+    {
+      "path": "capturas/Umigari/4.webp",
+      "size": 12148,
+      "sha256": "68cbdc4584c603a5467113fabc20f0c661c05c0709a5a65bba7456744d064c3f"
+    },
+    {
+      "path": "capturas/Umigari/5.webp",
+      "size": 9704,
+      "sha256": "30ff58f49ffcb11a283548a8280787ad395948bcd275fd5f50200b430f0923df"
+    },
+    {
+      "path": "capturas/Umigari/6.webp",
+      "size": 13496,
+      "sha256": "d8b637a81e2d8624b0d317c8bb14ec117bdc709fc0c5dc8a68a7fb76fec67210"
+    },
+    {
       "path": "capturas/Unbound/1.webp",
       "size": 4598,
       "sha256": "e09b5d816d31b22acdb7e2e144e93f4458242cdf9fd92c035b76da8e0133818b"
@@ -32242,6 +32382,16 @@
       "sha256": "747ca7c9f019cbed0cc13848fc90eeed33ab0e9cd740678358d1f40c431fea11"
     },
     {
+      "path": "sinopsis/F.E.A.R. 2 Project Origin.txt",
+      "size": 2396,
+      "sha256": "87fc2531fbcbce07478e7756c187c0c2c4e6bcb3ec57b57c86dbcfeba8308867"
+    },
+    {
+      "path": "sinopsis/F.E.A.R. 3.txt",
+      "size": 2277,
+      "sha256": "33d192f6c8b1240b363f971c963bc4035b9bcbc6ca546b55ec7cf49c32c64f3c"
+    },
+    {
       "path": "sinopsis/Fabledom.txt",
       "size": 2193,
       "sha256": "1f2df6157fd85fa5580400f25832d005bae3c9d77ce272b01fcc0897303b60a2"
@@ -33010,6 +33160,11 @@
       "path": "sinopsis/Le Mans Ultimate.txt",
       "size": 1974,
       "sha256": "1c300ee68b50b4e6f7ca17e87269fe10b2185d67522fdc1886a186fc340a3443"
+    },
+    {
+      "path": "sinopsis/Leaf Blower Co.txt",
+      "size": 1760,
+      "sha256": "b14bdbb05df2f3ae154cc10e64cc289db16e21e4f89d8f55ad487f14cfb2a164"
     },
     {
       "path": "sinopsis/Ledgerbound.txt",
@@ -35037,6 +35192,11 @@
       "sha256": "a34c38b4b7932d4e33976618dba84eab6dfde0d97f4c748345228fef53708e11"
     },
     {
+      "path": "sinopsis/Umigari.txt",
+      "size": 356,
+      "sha256": "713488b91709771d21277e327a93b56b4ff324d2f265b62a157e202d796a24ce"
+    },
+    {
       "path": "sinopsis/Unbound.txt",
       "size": 372,
       "sha256": "84e531405a947dff4f7725a0bc355734397d80bc6173bfac00334a0d984b2a16"
@@ -36672,6 +36832,16 @@
       "sha256": "de93ab578ef2237cc44f23426d5f8481be7c169d45db74f03edd3f207014879e"
     },
     {
+      "path": "datos/F.E.A.R. 2 Project Origin.txt",
+      "size": 203,
+      "sha256": "8be9e4dead098bce3d3812dc3cce62ffe2c3ab4b4c46abacb82f0d18905855a3"
+    },
+    {
+      "path": "datos/F.E.A.R. 3.txt",
+      "size": 212,
+      "sha256": "f2df21b1946de934bfcd81db357376f80fc05ba0eb8f9252c387f09b4fac43d6"
+    },
+    {
       "path": "datos/Fabledom.txt",
       "size": 180,
       "sha256": "aeb4be2ad1ffbe698859d754e722f5b1008301c919ba358faacc3bdc5dde3bc8"
@@ -37440,6 +37610,11 @@
       "path": "datos/Le Mans Ultimate.txt",
       "size": 260,
       "sha256": "2de1cbdfd1a8e1d43d0dd93eb7c56615ad7cc28ca7f0dae4970ed89f91c40f5f"
+    },
+    {
+      "path": "datos/Leaf Blower Co.txt",
+      "size": 211,
+      "sha256": "c65c9ca785d0e5d156a903b91813d70fd7560de2df4a112dad44115dac922f44"
     },
     {
       "path": "datos/Ledgerbound.txt",
@@ -39465,6 +39640,11 @@
       "path": "datos/Two Point Campus.txt",
       "size": 203,
       "sha256": "bcbd41ae38c5b8ce24db2b10918272903065b6c21c87401aa350da988d25faec"
+    },
+    {
+      "path": "datos/Umigari.txt",
+      "size": 188,
+      "sha256": "dd5eae681b92d31ac0fb2a83c5fcf5372fed8ea5c46625e52c49c9b16f688efb"
     },
     {
       "path": "datos/Unbound.txt",

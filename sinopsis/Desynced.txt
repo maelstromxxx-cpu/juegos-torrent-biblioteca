@@ -1,0 +1,15 @@
+Cuando tu nave se avería, debes mandar robots a la superficie de un planeta desconocido para construir las instalaciones necesarias para repararla. ELAINE, tu IA de a bordo, te guiará para que puedas construir, automatizar, sobrevivir y prosperar. ¿Pero queda algo más que aprender de este mundo misterioso?
+
+Desynced es un juego de automatización sin cintas transportadoras. Los robots conectados a tu red logística cumplirán automáticamente las órdenes de mover material por tu base. Establece explotaciones mineras, instala fábricas, amplía tu red logística para cubrir más terreno, gestiona la generación y el almacenamiento de energía, y más. Cuando necesites una solución más personalizada, configura el funcionamiento de tus instalaciones y tus robots mediante ajustes personalizables o adéntrate en la programación de comandos (que tendrás que arrastrar y soltar) para obtener el máximo control.
+
+Gestión de recursos compleja: domina el arte de la gestión de recursos, las cadenas de producción y la automatización, para garantizar la supervivencia y prosperidad de tu base. Toda decisión cuenta mientras te esfuerzas por mantener un delicado equilibrio en este mundo hostil.
+
+Fully Customizable Units: Desynced uses drones instead of belts. Equip them with tools fit for their purpose, or program advanced behaviors using a drag and drop editor. Tailor units to your playstyle and adapt to the challenges that await.
+
+Árbol tecnológico exhaustivo: sumérgete en un profundo sistema de investigación que te ayudará a ampliar tu destreza tecnológica. Descubre nuevas posibilidades, desarrolla unidades y estructuras avanzadas, y gana terreno a tus enemigos a medida que desvelas los secretos de este mundo fascinante.
+
+•
+🔧 Personalízalo con el soporte para modding y la integración con Steam Workshop.
+
+•
+👥 Alíate con tus amigos o desafíalos en multijugador.

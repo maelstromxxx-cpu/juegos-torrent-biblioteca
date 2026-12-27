@@ -1,0 +1,67 @@
+Relato
+
+Las deidades han rechazado a los vollings, que han recurrido al paganismo para sobrevivir. Pero los vollings son resistentes y siempre trabajadores. Un señor ha emprendido la tarea de asentarse en una isla abandonada desde hace mucho tiempo por su civilización extinta, desafiando una tierra maldita con la esperanza de cultivar una lucrativa especia que solo crece en sus laderas.
+
+Su empresa es un éxito, pero los problemas no tardan en acosarle por muchos frentes. Cuando está a punto de zarpar para defender sus campos de un vecino envidioso, recibe la noticia de que todos los habitantes de una de sus fincas han desaparecido sin dejar rastro. Con pocas opciones a su alcance, pide a sus guardias que busquen a cuatro voluntarios para que se aventuren por la isla e investiguen este misterio.
+
+Aventura en grupo
+
+Explora la isla de Invimona en esta aventura de mundo abierto con cuatro compañeros generados. En función de las estadísticas que se les asignen, cada uno tendrá opciones únicas en los diálogos con los PNJ y entre ellos a medida que vayan creando vínculos a lo largo del viaje. Se te asigna un pack-boro para tu misión, que puede transportar una barca, así como objetos adicionales que vayas recogiendo por el camino, y juntos podréis caminar y transportar cosas por los ríos y el mar de Invimona.
+
+Visita las ciudades para encontrar pistas y equipar a tu grupo con objetos únicos. Como guardia, te pedirán ayuda cuando te encuentres con diversos agricultores, escribas, artesanos e incluso gadaars en los territorios. En los cinco años transcurridos desde que se pobló la isla, los saqueadores de tumbas han acudido a Invimona como buitres, y conseguir que acaben en la Isla del Exilio es una batalla constante.
+
+En Banquet for Fools no hay brújula automática ni registros de misiones, aunque se te presentan muchas misiones y encargos en pergaminos. Desplazarse por la isla de forma eficaz forma parte del desafío de las misiones.
+
+Combate
+
+Banquet for Fools ofrece combates de tipo «beat 'em up» al estilo de una pelea. Cuando tu barra de acción se llene, puedes pausar el juego abriendo tu cúpula de combate y elegir una acción o un objetivo dentro de la cúpula. Juega como un guardia cada vez, mientras que los demás seguirán atacando, defendiendo, dando patadas, cargando e inmovilizando a su antojo. Puedes cambiar de líder en cualquier momento o hacer entrar a un guardia de apoyo para realizar ataques combinados: trabajar en equipo es la clave del éxito.
+
+Si los combatientes enemigos están demasiado bien defendidos, usa un ataque crítico para debilitar a ese enemigo y que tus compañeros puedan lanzar ataques de seguimiento, o suma tus ataques cuando desbloquees los ataques de concentración durante el combate para golpear simultáneamente.
+
+Destrezas evaluadas
+
+Equipa a tus cuatro compañeros que has creado con una variedad de habilidades para superar los desafíos que te planteará tu aventura. Elige tus armas y armaduras preferidas, hechizos paganos, vínculos con animales, música y habilidades de pícaro, y súbelos de nivel con la experiencia o comprando entrenamiento a personas que vayas conociendo por la isla. Las habilidades que más se usan reciben bonificaciones para volverse más poderosas a medida que suben de nivel.
+
+Progreso de los personajes a tu gusto
+
+Cuando un personaje acumula suficientes puntos de experiencia, puede optar por subir de nivel sus habilidades y un punto de atributo. Tienes 3 puntos para distribuir en cualquiera de las habilidades que quieras desarrollar, y las habilidades que hayas usado con frecuencia desde la última subida de nivel reciben puntos de bonificación si las mejoras.
+
+Intercesiones
+
+Aunque los volling han entrado en una era pagana, sus antiguas deidades siguen escuchando a través de sus representaciones de piedra, y tal vez, si consideran dignos a quienes hablan, les responden...
+
+Pedir la intercesión de estos seres le concede a Vollings la capacidad de crear objetos sagrados personalizados, diseñados exclusivamente para aquellos a los que favorece, pero estos beneficios conllevan la obligación de hacer una donación y completar una misión para demostrar que uno es digno. Estos seres son dioses menores y son competitivos, así que elige tus estatuas con prudencia. Encuentra estatuas antiguas y recién erigidas por toda la isla con diversos poderes que otorgar, y bendice nuevas intercesiones con poderes aún más grandes. versiones a medida que avanzas.
+
+Canciones
+
+Configura tu repertorio musical durante el combate comprando canciones con activación automática según la situación y distintos niveles de potencia. Las canciones pueden activarse al comienzo de una batalla, después de que un enemigo caiga, cuando los compañeros tengan poca salud, ¡y en un sinfín de situaciones intermedias! Puedes memorizar una cantidad limitada de canciones a la vez con diferentes niveles de potencia, así que elige qué canciones son las más potentes y cuándo se activarán para complementar tu estilo de juego y la composición de tu grupo.
+
+Hechizos paganos
+
+Aprende efectos de hechizos únicos de diferentes árboles Vol y, a continuación, crea un hechizo personalizado de tu elección tomando su abedul y grabando tu runa con sangre para comunicar este vínculo con el mundo. Crea variantes más poderosas a medida que aumentes tu poder durante tus viajes. Hay tres habilidades paganas: Fauna, Enredaderas y Esporas, cada una con diferentes especialidades y aplicaciones en el mundo.
+
+Pícaro
+
+Un grupo astuto sabe cuándo cumplir la ley que se le ha encargado hacer cumplir, cuándo saltársela y cuándo incumplirla es la mejor opción. Se pueden robar objetos de las tiendas, pero a costa de no poder volver a comprarlos, y siempre existe el riesgo de que te pillen. Los guardias y los comerciantes siguen patrullas y horarios de sueño, por lo que estar atento a lo que te rodea y esperar al cambio de guardia es una buena oportunidad.
+
+Cometer delitos hará que se ponga precio a tu cabeza, y los Vollings de los pueblos te tratarán en consecuencia. Siempre puedes pagar una recompensa local gritando «soborno».
+
+Kit de campo
+
+¿Te estás quedando sin flechas a mitad de una mazmorra? ¿Estás atrapado en una isla con niños padurii escondidos en todos los árboles y te quedan pocos elixires explosivos? Tener un kit de campaña en el inventario permite a un grupo reabastecerse cuando está lejos de las tiendas durante las caminatas por la isla. El kit de campaña te permite preparar munición para tres tipos de categorías: flechas, rivi-wraps y globos.
+
+Las flechas se obtienen al encontrar trozos de madera y distintos tipos de puntas de flecha de animales salvajes. Los rivi-wraps se elaboran a partir de follaje nocivo y volátil que se encuentra en las grietas, y puedes convertir ánforas de alcohol de objetos curativos en globos de elixires explosivos con diversos efectos añadidos.
+
+Funciones de guardia
+
+El Pavura solicita que, en lugar de ser ejecutados, los delincuentes sean enviados a un pedazo de roca situado justo al norte de su guarnición, que los lugareños llaman la Isla del Exilio. La población local de fantasmas ya es bastante inquietante, y los etéreos guardianes de las tumbas del dios de la carroña no querrían otra cosa que aumentar este número.
+
+Puedes decidir sobre la marcha si tu grupo ataca para matar o para aturdir, y las consecuencias de ello dependen de ti. Matar a los combatientes hostiles es menos arriesgado, pero podrían resucitar como fantasmas si hay un guardián cerca. Aturdir a tu enemigo lo dejará inconsciente durante 24 horas, y si ese enemigo es un bandido o un saqueador de tumbas, puedes denunciarlo para conseguir monedas para tu bolsa, aunque la Isla del Exilio se irá poblando cada vez más con cada entrega. Los criminales aturdidos solo te quedarás aturdido durante un tiempo, y tendrás que llegar a un fuerte o pueblo cercano para pedirle a otro guardia que envíe un carro a recoger tu bolsa.
+
+Conviene tener en cuenta la lista de actos delictivos antes de hacer justicia, y tus personajes deben ser testigos, ya que, de lo contrario, si no tienen pruebas del delito, serán ellos los que lo cometan al atacar.
+
+Granjas y propiedades de varias otras casas de Minorev se han establecido en la isla bajo el gobierno de los Pavura, y tendrán diversos problemas para los que desearán que alguien les ayude. Como guardia, encontrarás misiones y tareas que deberás llevar a cabo. Tu relación con cada pueblo es única, y si el alguacil te elogia, podrías obtener buenas recompensas.
+
+Acerca de
+
+Este juego lo están creando dos personas. Hemos publicado Isle of Bxnes, Serpent in the Staglands (que está ambientado en el mismo mundo que Banquet for Fools) y, con una editorial, Mechajammer.

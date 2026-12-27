@@ -1,0 +1,50 @@
+Acción 2D auténtica
+
+Never Grave es un juego de acción en 2D en el que te embarcas en un viaje con la ayuda de un sombrero maldito. ¡Identifica los ataques enemigos, lucha con magia y, a veces, usa el terreno para ganar! Las mazmorras, como las ruinas y los jardines botánicos, se generan automáticamente y cambian cada vez que juegas. Además, hay obstáculos y rompecabezas que esperan para bloquear el camino del jugador en las mazmorras.
+
+Sistema de posesión
+
+Posee a los enemigos usando un sombrero maldito. ¡Usa las habilidades únicas de tus enemigos poseídos para abrirte nuevas vías de acción y obtener ventaja en la batalla!
+
+Reconstruye un pueblo en ruinas
+
+Usa los materiales recogidos en las mazmorras para despejar los escombros de los pueblos en ruinas, construir nuevas instalaciones y cultivar cosechas en los campos. ¡Prepárate para tus próximas batallas en tu aldea! ¡Cocina comida y aprovecha los árboles de habilidades para hacerte más poderoso!
+
+Multijugador
+
+Compatibilidad con multijugador para hasta cuatro jugadores. ¡Llama a tus amigos de otros mundos y conquistad mazmorras juntos!
+
+Características del juego:
+
+•
+Metroidvania x Roguelite con énfasis en la exploración.
+
+•
+Controles del personaje jugador sofisticados y diseñados para ser táctiles.
+
+•
+Sistema de posesión en el que los sombreros pueden poseer a los enemigos y usar sus habilidades únicas.
+
+•
+Para la animación 2D de los personajes se utiliza la animación limitada tradicional japonesa dibujada a mano.
+
+•
+Fondos pintados con capas gruesas de pintura y con profundidad, como si estuvieras viajando por un mundo de libros ilustrados e imágenes recortadas.
+
+•
+Aprende acciones como el doble salto desde los artefactos para explorar nuevas zonas.
+
+•
+Estilo de juego en constante cambio en función de la sinergia de los «rasgos» asociados a la magia y los objetos.
+
+•
+Batallas intensas contra jefes difíciles. Hará falta algo más que memorizar los patrones de los jefes para derrotarlos sin sufrir daños...
+
+•
+Reconstruye tu aldea. Fortalécete mediante la construcción y la producción para prepararte para la próxima aventura.
+
+•
+Explora terrenos diferentes cada vez que juegues gracias a las mazmorras generadas de forma procedimental.
+
+•
+Compatibilidad con el modo multijugador. ¡Hasta cuatro jugadores pueden adentrarse juntos en la mazmorra!

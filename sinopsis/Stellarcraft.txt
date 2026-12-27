@@ -1,0 +1,41 @@
+Stellarcraft – Aventura de defensa de torres de ciencia ficción
+
+Stellarcraft es un juego de defensa de torres de ciencia ficción en el que exploras diferentes planetas, recoges recursos y completas misiones. Construye y mejora estructuras defensivas para repeler oleadas de enemigos mientras desarrollas tu personaje. La planificación estratégica y las mejoras tecnológicas son la clave para sobrevivir.
+
+¡Juega en solitario o en modo cooperativo con hasta 4 jugadores y enfrentaos juntos a los desafíos del universo!
+
+🛰 Defiende tu base
+
+Protege tu base de enemigos cada vez más poderosos. Coloca tus torres estratégicamente, mejora sus habilidades y adapta tus defensas a cada nueva oleada.
+
+🌌 Explora planetas únicos
+
+Cada planeta cuenta con biomas, recursos y enemigos distintos. Explora para encontrar las mejores ubicaciones estratégicas para tus defensas.
+
+⛏ Recolecta recursos
+
+Recoge minerales, energía y metales raros. Los recursos son esenciales para construir y mejorar tus torres.
+Algunos planetas albergan recursos especiales necesarios para fabricar tecnología avanzada.
+
+🛡 Construye y mejora torres
+
+Construye una gran variedad de torres y defensas, cada una con habilidades únicas. Colócalas estratégicamente para maximizar la eficiencia y ahorrar recursos.
+
+Mejora tus torres con escudos, munición adicional o nuevas habilidades para adaptar tus defensas a cada oleada de enemigos.
+
+Automatización
+
+Utiliza mineros, drones y sistemas automatizados de producción de mineral para recolectar recursos de manera eficiente. Así ahorrarás tiempo y podrás centrarte en expandir tus bases y defensas.
+
+Modos de juego
+
+Stellarcraft ofrece todos los emocionantes modos de juego con cooperativo:
+
+•
+Campaña: vive la historia y completa misiones en diferentes planetas.
+
+•
+Roguelite e infinito: Sobrevive a oleadas cada vez más difíciles y mejora tu personaje entre partidas.
+
+•
+Modo JcJ: envía a tus enemigos contra otros jugadores y pon a prueba tu estrategia en batallas competitivas.

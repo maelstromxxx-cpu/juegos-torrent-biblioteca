@@ -1777,6 +1777,11 @@
       "sha256": "46f25d31174bbbb8ce31598681ef8ee2c17e32676fe0375421b65511534304ba"
     },
     {
+      "path": "imagenes/HexBreaker II.webp",
+      "size": 17602,
+      "sha256": "c07749e5cd687e0c76599735b3375285aa0f3d944a067039761727495e15698f"
+    },
+    {
       "path": "imagenes/High On Life 2.webp",
       "size": 68560,
       "sha256": "274798a013a4fa044d9f3f4b39c08fc92873f86c96ef3a85bffefc7606035982"
@@ -2485,6 +2490,11 @@
       "path": "imagenes/Naruto x Boruto Ultimate Ninja Storm Connections.webp",
       "size": 114548,
       "sha256": "ade299ffa48c008560862b493345eb78f1e847f24da12a0b347daf67533b65e8"
+    },
+    {
+      "path": "imagenes/NBA 2K26.webp",
+      "size": 67640,
+      "sha256": "ee8cec57d7b6f21e5f97edb20c4d5c6c65360e43d18856964be705aacf26ce40"
     },
     {
       "path": "imagenes/NBA 2K27.webp",
@@ -15067,6 +15077,36 @@
       "sha256": "340d547dd5c25366ebf5a2479b138895f36d80b5648c9284df53b81a3c87d1cf"
     },
     {
+      "path": "capturas/HexBreaker II/1.webp",
+      "size": 8428,
+      "sha256": "582dfa74174371c7e7f414e9c61dad780d75456fcb2ec25ca08e99c32f3cba74"
+    },
+    {
+      "path": "capturas/HexBreaker II/2.webp",
+      "size": 14176,
+      "sha256": "c1660e0c3d94953007ee22bf206f73af18d0c6a98fa0e8d3f5e757b694bb87dc"
+    },
+    {
+      "path": "capturas/HexBreaker II/3.webp",
+      "size": 3244,
+      "sha256": "671d75947b95cfa1770365e878f5b8ec77e2dbe4a3e83e6009d4f589a37463f9"
+    },
+    {
+      "path": "capturas/HexBreaker II/4.webp",
+      "size": 5302,
+      "sha256": "12b8f5332ff747b35e9568858bc326325fe4e9be0e1472d2cd8fbcc047e2f46b"
+    },
+    {
+      "path": "capturas/HexBreaker II/5.webp",
+      "size": 7074,
+      "sha256": "48be3aab54b78b873eab3a43a2821b1e061984b8a55bbf3a29a2e08acc117310"
+    },
+    {
+      "path": "capturas/HexBreaker II/6.webp",
+      "size": 4504,
+      "sha256": "5d96793f81662049efb751b8d2e3b5170430ee2ae568cfc2e83262926c28b798"
+    },
+    {
       "path": "capturas/High On Life 2/1.webp",
       "size": 53278,
       "sha256": "0aa1389a53d736e33b743f0c61f2aff8fd08311914cba39daa0fba9117b4b139"
@@ -19290,6 +19330,31 @@
       "path": "capturas/Naruto x Boruto Ultimate Ninja Storm Connections/6.webp",
       "size": 19908,
       "sha256": "782e253d75d26d5a51ed000683086f1b13dc9c4d0d8c6897c0df7835a2ee1348"
+    },
+    {
+      "path": "capturas/NBA 2K26/1.webp",
+      "size": 13514,
+      "sha256": "43a430492d5ad6e8499d618c4c34cde14bfd0c013f98dbf2dc0d8574033630c3"
+    },
+    {
+      "path": "capturas/NBA 2K26/2.webp",
+      "size": 16266,
+      "sha256": "1d9a5d3c19a320dc5c365cf332efdf2ffd7cf5d58209b443fbb0ee54c1eb231c"
+    },
+    {
+      "path": "capturas/NBA 2K26/3.webp",
+      "size": 18230,
+      "sha256": "d677c30dc4f923076bb7e81bf441b8638570c4ce9153f05cd04691da8440e545"
+    },
+    {
+      "path": "capturas/NBA 2K26/4.webp",
+      "size": 13646,
+      "sha256": "2579b82062c02966ddf67c56bc5e7846bb8823e1f6f6c3a965b66296d41a7e25"
+    },
+    {
+      "path": "capturas/NBA 2K26/5.webp",
+      "size": 18576,
+      "sha256": "1d7acdeab60077e4c7e0e6c98359166bc5222dbbb1b7e45ee898758858fe2c41"
     },
     {
       "path": "capturas/NBA 2K27/1.webp",
@@ -32657,6 +32722,11 @@
       "sha256": "dd56de8971a4aea87545fee2a133995bcd6605b364e2fd7d38723cf480bc911b"
     },
     {
+      "path": "sinopsis/HexBreaker II.txt",
+      "size": 343,
+      "sha256": "bba06ec6e88843154677f80ad7b94dafe08460fc8df08bcc8e81905586db73d6"
+    },
+    {
       "path": "sinopsis/High On Life 2.txt",
       "size": 1435,
       "sha256": "c984194595b0199efc3e3c5dbb6ac50ae0eb04b4c44495d7cc9430f2d18f7be5"
@@ -33365,6 +33435,11 @@
       "path": "sinopsis/Naruto x Boruto Ultimate Ninja Storm Connections.txt",
       "size": 895,
       "sha256": "e11705be64408430fa45f82da7ea9f42fdad2caf6e9d2e8bbadd53364dc692d4"
+    },
+    {
+      "path": "sinopsis/NBA 2K26.txt",
+      "size": 1961,
+      "sha256": "fb3096c6c06d1c8dcf10fe36d0e83286588efdee4695c190eb11ed5ffe053ef7"
     },
     {
       "path": "sinopsis/NBA 2K27.txt",
@@ -37077,6 +37152,11 @@
       "sha256": "f2225d22836d579e5e48d7f29efb74ae2fd35661f60320cbfd699e6be160ae11"
     },
     {
+      "path": "datos/HexBreaker II.txt",
+      "size": 233,
+      "sha256": "e759feee650975fd279dbf0ee9cf42d1626f247c377a425f349323a70ef2e87f"
+    },
+    {
       "path": "datos/High On Life 2.txt",
       "size": 215,
       "sha256": "60b1b17286adff6eaa8944f9a8573ae0666a1b876ba9145949a1c39cb2bd317f"
@@ -37785,6 +37865,11 @@
       "path": "datos/Naruto x Boruto Ultimate Ninja Storm Connections.txt",
       "size": 185,
       "sha256": "cc5a1d3e9841f6c96b3aab7879b1902ed1e2617f8067d10debe7b1b23b00bdf4"
+    },
+    {
+      "path": "datos/NBA 2K26.txt",
+      "size": 206,
+      "sha256": "303064487ea4e396330f796fdf4b868f8a13a93c056649a98d38a8cffdb0e644"
     },
     {
       "path": "datos/NBA 2K27.txt",

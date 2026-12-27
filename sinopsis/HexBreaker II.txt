@@ -1,0 +1,1 @@
+Es un simulador de máquinas tragamonedas basado en el popular juego de casino físico desarrollado por IGT. El título recrea la experiencia de las apuestas con sus mecánicas de bonificación y el sistema MultiWay para obtener combinaciones ganadoras. Los jugadores pueden experimentar la interfaz original de la cabina desde su computadora.

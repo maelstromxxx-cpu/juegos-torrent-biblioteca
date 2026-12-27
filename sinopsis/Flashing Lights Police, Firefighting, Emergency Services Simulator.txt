@@ -1,0 +1,1 @@
+Es un simulador de servicios de emergencia en un mundo abierto donde los jugadores pueden asumir roles de policía, bomberos o servicios médicos. Permite realizar misiones variadas, desde persecuciones policiales hasta la extinción de incendios y rescates médicos. El juego destaca por su enfoque cooperativo y la gestión detallada de cada departamento.

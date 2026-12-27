@@ -1337,6 +1337,11 @@
       "sha256": "4d3d03994520494754324dd364f081e3f4939c6f2b36554871a615f3c37355c8"
     },
     {
+      "path": "imagenes/Flashing Lights Police, Firefighting, Emergency Services Simulator.webp",
+      "size": 30392,
+      "sha256": "b42556cf5220e600a5a0e55ff43a37875eb5ead3792bdff15ff8477effc3d146"
+    },
+    {
       "path": "imagenes/Flick.webp",
       "size": 19426,
       "sha256": "afde0d50bf65d9375a68c3249c8dd02551a36bb81812eac651de4bb1d7a78e23"
@@ -3565,6 +3570,11 @@
       "path": "imagenes/The Great War Western Front.webp",
       "size": 21214,
       "sha256": "39798ef7f2508d7245aa7ea8b0797d725a88d6a588095679e2445c6eda077a5e"
+    },
+    {
+      "path": "imagenes/The House of Tesla.webp",
+      "size": 42882,
+      "sha256": "57602c6ff7c25c34aca82bc037e28e8032577fe2899ec81f132a0e4492775658"
     },
     {
       "path": "imagenes/The House of the Dead Remake.webp",
@@ -12210,6 +12220,36 @@
       "path": "capturas/Flash Doll/6.webp",
       "size": 15908,
       "sha256": "4343bd87f8bee65d02bf4cb37bd6431007b9b6745d5a0cfab9c7b8e7bc5ab36b"
+    },
+    {
+      "path": "capturas/Flashing Lights Police, Firefighting, Emergency Services Simulator/1.webp",
+      "size": 28474,
+      "sha256": "1ed16f3768a8067e61518a7831ecde2d4481734c35203a698e3054063933078f"
+    },
+    {
+      "path": "capturas/Flashing Lights Police, Firefighting, Emergency Services Simulator/2.webp",
+      "size": 28118,
+      "sha256": "36a456bab5e56b37a7e4cfd23c0c665f9fe2e64ebf7484fe78349d76a5ecf360"
+    },
+    {
+      "path": "capturas/Flashing Lights Police, Firefighting, Emergency Services Simulator/3.webp",
+      "size": 20198,
+      "sha256": "21f596affd7c04668925b2b8324059ca2f8d8c69fc3d809102f138ed6caa3bdf"
+    },
+    {
+      "path": "capturas/Flashing Lights Police, Firefighting, Emergency Services Simulator/4.webp",
+      "size": 20188,
+      "sha256": "702ea9d2df08747075caaab469dd47c3abe43e99b4ad5462c1f91487a994b036"
+    },
+    {
+      "path": "capturas/Flashing Lights Police, Firefighting, Emergency Services Simulator/5.webp",
+      "size": 20626,
+      "sha256": "dce27371648c0595bbdd27a00369aca01ad7a936d05ca5f903f144340f5cbc39"
+    },
+    {
+      "path": "capturas/Flashing Lights Police, Firefighting, Emergency Services Simulator/6.webp",
+      "size": 26142,
+      "sha256": "299d2282768cd907cf404873a6c17e6f2c2e507a1efe563df4ce0db6de7b5156"
     },
     {
       "path": "capturas/Flick/1.webp",
@@ -25602,6 +25642,36 @@
       "sha256": "d31195c26ba68a48daa91eaad6f53f26c61a5d2237d965262105370265b7ecaf"
     },
     {
+      "path": "capturas/The House of Tesla/1.webp",
+      "size": 21794,
+      "sha256": "943781ba847e1ffc6234d92b8a8d0dfcc52c6fec3a9ed87bf920db0cd449eac1"
+    },
+    {
+      "path": "capturas/The House of Tesla/2.webp",
+      "size": 25750,
+      "sha256": "bf90ce49a8bece86d667133e4388686e77f3b1c790aaace889cc4b4e71947819"
+    },
+    {
+      "path": "capturas/The House of Tesla/3.webp",
+      "size": 23214,
+      "sha256": "8b5ee4030a857dac1651b2c967875cb7f8885778b4710474cc2dc171307d8849"
+    },
+    {
+      "path": "capturas/The House of Tesla/4.webp",
+      "size": 22804,
+      "sha256": "e85d1d66ba6d8adb27dfef6091cc82335e0295bb68c5a8178cc2813f8910212d"
+    },
+    {
+      "path": "capturas/The House of Tesla/5.webp",
+      "size": 21102,
+      "sha256": "21002b3529b281ae6e766ebd17d118cc4a412ada9471d167188df66698559a15"
+    },
+    {
+      "path": "capturas/The House of Tesla/6.webp",
+      "size": 26676,
+      "sha256": "fae3f7d8538696b1a984e99d22a94eb62dd7a040fa992d4bac65357f92f3c9ef"
+    },
+    {
       "path": "capturas/The House of the Dead Remake/1.webp",
       "size": 20030,
       "sha256": "3ab3db2b05276e22caec2cc0a023b1a93f039cfdcd389c40fc6fb82c30a08cd1"
@@ -30832,6 +30902,11 @@
       "sha256": "1aabc7a90fcb5df5284714ea5702695e4c11040059e5dbd764ab1e8de32f2465"
     },
     {
+      "path": "sinopsis/Flashing Lights Police, Firefighting, Emergency Services Simulator.txt",
+      "size": 357,
+      "sha256": "a0f3550467ab7d21057dabcd3eb68db8ae72df759000a97356538ac4f4af5919"
+    },
+    {
       "path": "sinopsis/Flick.txt",
       "size": 475,
       "sha256": "f30734d44171e137a4ab565b2d9049aca4adad6e7b9f6a479d78e1e6cb9eab0e"
@@ -33062,6 +33137,11 @@
       "sha256": "d52d43af8648135f14b2325c25da6918d2171f0af1fb8ed238ac1cdd972c2c36"
     },
     {
+      "path": "sinopsis/The House of Tesla.txt",
+      "size": 408,
+      "sha256": "1f022a7759ea65fe6cd924b0f3a4a65609ab5567c0a7824598c673fe125e0dfb"
+    },
+    {
       "path": "sinopsis/The House of the Dead Remake.txt",
       "size": 1390,
       "sha256": "d165746366328759047aa0776b495e81ebef8f24266cfea416c3024601d0cff2"
@@ -35050,6 +35130,11 @@
       "path": "datos/Flash Doll.txt",
       "size": 201,
       "sha256": "f52bbb1884ae50065b33b489fb12d0b30c9859a48f6018ff777a8258f6334027"
+    },
+    {
+      "path": "datos/Flashing Lights Police, Firefighting, Emergency Services Simulator.txt",
+      "size": 235,
+      "sha256": "b1692717422631a2963540f017cdb5d72499985301ea1ad4a887b6fd9a496e1e"
     },
     {
       "path": "datos/Flick.txt",
@@ -37280,6 +37365,11 @@
       "path": "datos/The Great War Western Front.txt",
       "size": 243,
       "sha256": "f74ae42df5c4fc44a04166828db9da631323c66539373a1c4e056fbc3f56c3bb"
+    },
+    {
+      "path": "datos/The House of Tesla.txt",
+      "size": 180,
+      "sha256": "b093e576f5ffac104fa59846c3b65b1cd4b91c1511c4aa82dfdaa587e1baf328"
     },
     {
       "path": "datos/The House of the Dead Remake.txt",

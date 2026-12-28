@@ -1,0 +1,55 @@
+All Will Fall es un simulador de colonias, supervivencia y construcción de ciudades por sistemas ambientado en un mundo postapocalíptico en el que todas las estructuras corren el riesgo de derrumbarse.
+
+En un mundo agonizante y arrasado por un océano infinito, tu objetivo es transformar un pequeño asentamiento en una próspera ciudad vertical. Aprovecha al máximo el complejo e innovador sistema de construcción en 3D con simulación de físicas reales y haz que tu ciudad prospere. Gestiona recursos y logística, eventos y sucesos inesperados, cadenas de producción y diversas necesidades sociales mientras exploras el mundo. El juego ofrece 8 entornos distintos diseñados a mano y repletos de desafíos, pero también puedes crear tu propia aventura usando el editor de niveles y compartir tu obra con el resto del mundo.
+
+Diseña y construye grandes ciudades verticales con un alto nivel de detalle gracias al sistema de construcción en 3D. Sus físicas realistas te obligan a tener en cuenta factores de la arquitectura y construcción del mundo real y permiten que tu ciudad crezca en las tres dimensiones.
+
+● Las mecánicas de construcción de ciudades de All Will Fall se basan en un modelo de simulación de físicas reales. Eso significa que todas las estructuras son susceptibles de derrumbarse y provocar daños catastróficos en caso de que factores como la distribución del peso, la tensión y la robustez de los materiales no se calculen con precisión.
+
+● Favelas, bases militares distópicas, torres de cemento, complejos vacacionales tropicales... La potente herramienta de decoración y pintura del juego te permite crear megaestructuras y personalizarlas a tu gusto.
+
+● Haz progresar el árbol de investigación para desbloquear decenas de edificios esenciales en la supervivencia: depósitos de lluvia, fundiciones, torres de comunicaciones, faros... e incluso otros inventos más peculiares, como dinamos en forma de rueda de hámster y cabañas de caníbales para casos de hambruna.
+
+A medida que la colonia crezca, tus responsabilidades como líder irán aumentando. Debes garantizar un flujo constante de recursos mediante la agricultura y las cadenas de producción y logística, además de administrar la economía y gestionar las necesidades sociales. Mientras tu ciudad salga adelante, tú decides si quieres pasar a la historia como una figura tiránica o un buen pastor.
+
+● Hay tres facciones (trabajadores, marineros e ingenieros), y cada una tiene sus propias habilidades, como el acceso a grúas o barcos. Para que la ciudad funcione como una máquina bien engrasada, debes aprovechar sus puntos fuertes y atender las necesidades de alojamiento, agua, comida y entretenimiento de todos los habitantes, que no siempre son compatibles.
+
+● Envía a los supervivientes al antiguo mundo arrasado por el océano en busca de recursos y espacios construibles. Las mareas dejan al descubierto zonas nuevas y acumulaciones de recursos que son accesibles mediante maquinaria, escaleras, explosivos y otros medios.
+
+● Los sucesos inesperados pueden obligarte a tomar decisiones tan difíciles como necesarias. ¿Acogerás a quienes llegan de fuera suplicando refugio mientras tu propia población muere de hambre o resolverás la hambruna repartiendo toneladas de carne de origen dudoso?
+
+Si completas los 8 escenarios de la campaña, con sus más de 100 horas de contenido (según el estilo de juego), te convertirás en una eminencia de la supervivencia. Cada escenario tiene su propia narrativa, ambientación, objetivos, mapa y condiciones de juego.
+
+● Convierte una plataforma petrolera abandonada en una base fortificada, construye encima de un camión cisterna y navega por el océano hasta encontrar tierra firme, o trabaja contrarreloj para preparar la ciudad ante una amenaza de tornado.
+
+● Adáptate a las dificultades específicas de cada escenario. Si quieres que tu ciudad prospere, debes prepararte para modificar el diseño de la ciudad, reubicar recursos o replantearte tu estrategia en cualquier momento.
+
+● ¿Quieres añadir un sistema de progresión tipo «Roguelike» a tu isla tropical de adoradores de la Luna? Combina distintas mecánicas de juego de las formas más inesperadas usando el modo Escenario a medida, que aumenta enormemente la rejugabilidad de la campaña.
+
+All Will Fall incluye una serie de herramientas pensadas para el juego libre con las que puedes crear tus propios niveles y compartirlos con la comunidad a través de Steam Workshop. Este modo es ideal para quienes prefieren centrarse en construir ciudades sin tener que preocuparse por sobrevivir.
+
+● Puedes crear escenarios personalizados usando el editor de niveles, que permite modificar el diseño del mapa, las condiciones meteorológicas, los recursos disponibles, los cimientos de la ciudad y muchos aspectos más. Esta opción puede ofrecerte varias horas de diversión extra al terminar la campaña.
+
+● Puedes modificar muchas de las condiciones del juego, como la dificultad de la progresión, el ritmo de crecimiento de la sociedad y el tipo de sucesos inesperados que ocurren. Te atrapará sin remedio tanto si creas una experiencia de supervivencia extrema como si diseñas un nivel basado en creatividad, relajación y la mínima presión posible.
+
+● Si te apetece, puedes compartir tus creaciones con el mundo a través de Steam Workshop. Únete al servidor de Discord de All Will Fall, una comunidad unida y en constante crecimiento donde compartir las aventuras de tu colonia y tu simulación de supervivencia con miles de jugadores de distintas partes del mundo.
+
+-----
+
+Características
+
+— Construcción de ciudades en 3D con físicas realistas
+
+— Simulación de colonias con varias facciones
+
+— Mecánicas de supervivencia y gestión de recursos
+
+— Mareas que revelan nuevas zonas explorables
+
+— Eventos aleatorios que desencadenan decisiones difíciles
+
+— Personalización estética para distinguir ciudades
+
+— 8 escenarios con mecánicas y desafíos distintos
+
+— Modo «sandbox» e integración con Steam Workshop

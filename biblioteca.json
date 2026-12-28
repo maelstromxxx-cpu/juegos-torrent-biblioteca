@@ -1247,6 +1247,11 @@
       "sha256": "347943b013368754f971f75ffd7a13723692c3661a736cd08a51a91e53f7a6f4"
     },
     {
+      "path": "imagenes/Dynasty Warriors 3.webp",
+      "size": 101494,
+      "sha256": "c62795706af16e536dcc5edac5aad6f622d8e218d3b5b08bc75c9fd8d062650d"
+    },
+    {
       "path": "imagenes/Dynasty Warriors Origins.webp",
       "size": 54992,
       "sha256": "a24f36af82727d69fb4bd69b83dd2d67855d7cfe34ee376a5f9a9823d4db7451"
@@ -12240,6 +12245,26 @@
       "path": "capturas/Dying Light The Beast Restored Land/6.webp",
       "size": 18792,
       "sha256": "bf657d4668e44d76d6372478d7167c1e49873b20cd61baf04a13da0df08392a4"
+    },
+    {
+      "path": "capturas/Dynasty Warriors 3/1.webp",
+      "size": 35476,
+      "sha256": "ed583a3431549369ef920fc4434a0a1eeb2318b4e6b67e3d91ddfd06278cf1cd"
+    },
+    {
+      "path": "capturas/Dynasty Warriors 3/2.webp",
+      "size": 24484,
+      "sha256": "f1db0b33c34614a815186cab0d6a31caf80aa3d799b4fcdc358d59e7f37a8ff2"
+    },
+    {
+      "path": "capturas/Dynasty Warriors 3/3.webp",
+      "size": 34126,
+      "sha256": "450263067774207d0fa7657f6319cf7177445786af7f6fcb69e6ccaa66f3187b"
+    },
+    {
+      "path": "capturas/Dynasty Warriors 3/4.webp",
+      "size": 29680,
+      "sha256": "7223efb667daef76a9b5d6a96396af137c4fc09abb9b308157794f66a9aca9ec"
     },
     {
       "path": "capturas/Dynasty Warriors Origins/1.webp",
@@ -34857,6 +34882,11 @@
       "sha256": "401c0c26f2f4e2c0993c21762b7bea8cb8b97cdfd6175b0fabd4ee62cb16ab4f"
     },
     {
+      "path": "sinopsis/Dynasty Warriors 3.txt",
+      "size": 2437,
+      "sha256": "ee1f064cf4a8a749a915a269e67bf38c09fdc9e75376cb8b4d68e9f0289b216a"
+    },
+    {
       "path": "sinopsis/Dynasty Warriors Origins.txt",
       "size": 1403,
       "sha256": "4f34718d8a88eea56e2240588466b2fb871027709d51f455c2906613b7107cb0"
@@ -39670,6 +39700,11 @@
       "path": "datos/Dying Light The Beast Restored Land.txt",
       "size": 261,
       "sha256": "f2b37045bfff742e40cc91389d16046657c13ae6ea6827b80cc48d2159189a72"
+    },
+    {
+      "path": "datos/Dynasty Warriors 3.txt",
+      "size": 215,
+      "sha256": "5e5ec7e215092f05f197946fa33c4502da2bb5cbb33b9d75f41fb9dca7916a30"
     },
     {
       "path": "datos/Dynasty Warriors Origins.txt",

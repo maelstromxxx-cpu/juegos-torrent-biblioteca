@@ -1202,6 +1202,11 @@
       "sha256": "a46321383ce5e3b35da82418387ceea0849d529eaaeb64ae6e81857cd88b4bb4"
     },
     {
+      "path": "imagenes/Ea Sports Wrc.webp",
+      "size": 85400,
+      "sha256": "8e63999286d6713a641de098d6c2a5be21ebac40becdf244e32a762629d5e2dc"
+    },
+    {
       "path": "imagenes/EASports FIFA 21.webp",
       "size": 51992,
       "sha256": "b22e942c9235b10910ca52b075c49f9d1f4b6938fc41244fbe331d16cf49c68e"
@@ -3480,6 +3485,11 @@
       "path": "imagenes/Sonic Frontiers Digital Deluxe Edition.webp",
       "size": 46012,
       "sha256": "7480ee59930b7016a494552330024274793f16ce4bc48e30fd29549c6e630795"
+    },
+    {
+      "path": "imagenes/Soul Hackers 2.webp",
+      "size": 88288,
+      "sha256": "3f1c8d4e70c0d3ef40caafc3c285cac9ecc2bd7fbfe6e97bbad287316b3d2592"
     },
     {
       "path": "imagenes/Soulbind Tales of the Underworld.webp",
@@ -11755,6 +11765,36 @@
       "path": "capturas/EA SPORTS FIFA 23/6.webp",
       "size": 21184,
       "sha256": "32523a1eef6581babf8a59fe05eae73bdb352483192555614c5dbec7dc04d9cf"
+    },
+    {
+      "path": "capturas/Ea Sports Wrc/1.webp",
+      "size": 26208,
+      "sha256": "9a31b7f2eeb2d85dbf4f4659f441e6b9d6e77c71639cff689d59aa2d7f1423ea"
+    },
+    {
+      "path": "capturas/Ea Sports Wrc/2.webp",
+      "size": 21472,
+      "sha256": "10c1da2442d052af8662774de778dac5454107684ac914242c09379bf9bf141a"
+    },
+    {
+      "path": "capturas/Ea Sports Wrc/3.webp",
+      "size": 12680,
+      "sha256": "4fad21e6a7866d01f356a3784b82445585d4a87876b6d0f03bb35db5ac7b69e2"
+    },
+    {
+      "path": "capturas/Ea Sports Wrc/4.webp",
+      "size": 23468,
+      "sha256": "25099c2f09e024267e6f81b67c29c13cd10495c08a9b4e37840dfdf6ea384ac1"
+    },
+    {
+      "path": "capturas/Ea Sports Wrc/5.webp",
+      "size": 31456,
+      "sha256": "c46e27a4212dddb5bb5cdb2d9f886845cf3bff59d745af34a9b25079eb471454"
+    },
+    {
+      "path": "capturas/Ea Sports Wrc/6.webp",
+      "size": 20674,
+      "sha256": "55333302d84525bf07fc0d835537ba1b3f1167ef8aef9bd0b047fc11205ae891"
     },
     {
       "path": "capturas/EASports FIFA 21/1.webp",
@@ -25427,6 +25467,36 @@
       "sha256": "ac7fab77e21bbd0157b21737938252b0015ad6d2747db6a08d08a3da08991df6"
     },
     {
+      "path": "capturas/Soul Hackers 2/1.webp",
+      "size": 17010,
+      "sha256": "7ebd91ab555ca0441077593bc1e0c4b9ffde8b79f846da741361c1ae789adb00"
+    },
+    {
+      "path": "capturas/Soul Hackers 2/2.webp",
+      "size": 41924,
+      "sha256": "ad128f404b9066154b7f6b7216e979c3e2c15e963cc81b51f9229f011fd34610"
+    },
+    {
+      "path": "capturas/Soul Hackers 2/3.webp",
+      "size": 46180,
+      "sha256": "22a9a4c0897a38ed3bdbea923c0be78677049b73dba7855a622d03412ec791fb"
+    },
+    {
+      "path": "capturas/Soul Hackers 2/4.webp",
+      "size": 28898,
+      "sha256": "fd4bd34b56f044aa1f2151d4c5e78fae96d7fd272d78d5f12bd07de8b8ea9bd8"
+    },
+    {
+      "path": "capturas/Soul Hackers 2/5.webp",
+      "size": 38340,
+      "sha256": "cc884f9f0eeff410a8ef46f7e1e4dfea0b10790fa0736cc4dd57ef59308dc33d"
+    },
+    {
+      "path": "capturas/Soul Hackers 2/6.webp",
+      "size": 9914,
+      "sha256": "7b594722babe03b8cf07c3884aa06ff293cc458ecc9bb6cb5948f13aa356c61e"
+    },
+    {
       "path": "capturas/Soulbind Tales of the Underworld/1.webp",
       "size": 17278,
       "sha256": "942a62937b76c55938b343e03387f344760fad8d3bf736c160bed66cd68cb19c"
@@ -33302,6 +33372,11 @@
       "sha256": "80baf801b53693691f8977f282fcf326e99d3dff2ce4415ecf97d5e25b1a08f5"
     },
     {
+      "path": "sinopsis/Ea Sports Wrc.txt",
+      "size": 253,
+      "sha256": "d7089f4e6648c785ae06efa0515e530fd878daf59da8606bcdd39d983f08f4fc"
+    },
+    {
       "path": "sinopsis/EASports FIFA 21.txt",
       "size": 438,
       "sha256": "c4bca92dd8d2fe00d38929f996e6183c160b612ae87ec88b582b2b2598ff12e7"
@@ -35580,6 +35655,11 @@
       "path": "sinopsis/Sonic Frontiers Digital Deluxe Edition.txt",
       "size": 395,
       "sha256": "b1628fdaa707369420674adc86d24c5c8db55972eea3ba7cd4b5fa1c098c8c14"
+    },
+    {
+      "path": "sinopsis/Soul Hackers 2.txt",
+      "size": 1877,
+      "sha256": "372f795249ccaf64a5a78a1b7222c7711c97d41b781892a5cc212e6a9a05dc15"
     },
     {
       "path": "sinopsis/Soulbind Tales of the Underworld.txt",
@@ -37897,6 +37977,11 @@
       "sha256": "f80d067cc158aa13a83f15381839be78d00965eee364b786f4bf0434a96ba5a6"
     },
     {
+      "path": "datos/Ea Sports Wrc.txt",
+      "size": 224,
+      "sha256": "ada4ac9a0ab0c9c97d9708c0e334ec86d591c5ee6346648b339d8166b0223867"
+    },
+    {
       "path": "datos/EASports FIFA 21.txt",
       "size": 210,
       "sha256": "5ea8c163807660ce433655be71856ed6db7842d9b60a52a4894b7b7ea10e9f28"
@@ -40175,6 +40260,11 @@
       "path": "datos/Sonic Frontiers Digital Deluxe Edition.txt",
       "size": 171,
       "sha256": "706686d0f2a13b477d8c67fcbd7cc85051da05d86324cc7b34e529adf3ef1a01"
+    },
+    {
+      "path": "datos/Soul Hackers 2.txt",
+      "size": 195,
+      "sha256": "5a019e8b8d125bfd251a5bcd734a0f94e788263c402d50fb7394a130b5c5d43a"
     },
     {
       "path": "datos/Soulbind Tales of the Underworld.txt",

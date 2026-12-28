@@ -27,6 +27,11 @@
       "sha256": "805a1e003566825c96821fd1337dcf5af6439dec3c24116d6b3be3d51dd8542e"
     },
     {
+      "path": "imagenes/A Rat’s Quest The Way Back Home Season 1.webp",
+      "size": 38932,
+      "sha256": "d49fc124107f9754c1936773953aef049ef9be8b6aa8469b182bd39c318e04d9"
+    },
+    {
       "path": "imagenes/A Total War Saga Troy.webp",
       "size": 52468,
       "sha256": "8bdb2950f877037bfba9bff42f1586f7416ea11f940ebe77ef4028a7db39c4b2"
@@ -262,6 +267,11 @@
       "sha256": "d0bdb17591601680a3e427a802b20b54ebab3436c6d2f49686d7ee4ae4cf7911"
     },
     {
+      "path": "imagenes/Assassin’s Creed Valhalla.webp",
+      "size": 35138,
+      "sha256": "658cb66e572ca0856d3e8b0d73e79210de5cf1323fd7c8ac83715b791ab14c42"
+    },
+    {
       "path": "imagenes/Astra Exodus.webp",
       "size": 36482,
       "sha256": "9686c6eb8e01462d2260de38ec24b44084ebc09c991c3c576fd980ef5ea5a63f"
@@ -387,6 +397,11 @@
       "sha256": "d81263b38da242dbb08d8f67fa1a6bc8036b23e88acf3a31238a731bcffbae68"
     },
     {
+      "path": "imagenes/Beyond Good & Evil.webp",
+      "size": 34170,
+      "sha256": "b7db101ee61e82367c6c343d7a97e16276e55113fb761cab22873e992eba9aeb"
+    },
+    {
       "path": "imagenes/Big Helmet Heroes.webp",
       "size": 42728,
       "sha256": "5694f467de8f60fd117de5b143cc736e0b12d1d833cdc50a5dd696002de038bc"
@@ -428,8 +443,8 @@
     },
     {
       "path": "imagenes/Black Myth Wukong.webp",
-      "size": 20164,
-      "sha256": "fd49ad02170176587bde8ba20d53989ed8b72fc848dc6f73a9f06c0b7b1432cd"
+      "size": 59338,
+      "sha256": "308656158386e3c0bf57b4e4b0401741fc646ea4599b6e595220d1b04a468e69"
     },
     {
       "path": "imagenes/Blackwood Supporter Edition Act I.webp",
@@ -577,6 +592,11 @@
       "sha256": "59c1316cc9b20501d2a35c2da38923c0f1ea26a28d3f30a8d52f7e164f3dcfb6"
     },
     {
+      "path": "imagenes/Captured 2.webp",
+      "size": 17822,
+      "sha256": "5b06329f95795ba77dd79e77249c75a6483009944e8d848f1db0e0a30275e123"
+    },
+    {
       "path": "imagenes/Cardfight Vanguard Dear Days 2.webp",
       "size": 96460,
       "sha256": "367e5e7f74a912a9c55e9b62dc69666a5c6267af1b39a0d0287bc0db33001ae4"
@@ -625,6 +645,11 @@
       "path": "imagenes/Children of Morta.webp",
       "size": 120928,
       "sha256": "1839e28ff6fdb784d6a6d3d31bbf6ace0729a42f7ef6362c731e279d7142e1f8"
+    },
+    {
+      "path": "imagenes/Chip ‘n Clawz vs The Brainioids.webp",
+      "size": 56834,
+      "sha256": "fe75bad2665a2b6269d23610889ef872aba420e610fab828de927c3da202dbde"
     },
     {
       "path": "imagenes/Choppy Cuts.webp",
@@ -2477,6 +2502,11 @@
       "sha256": "3cc534ab2b14e0e5e229eb1eb2305e35b1ad4d92686d7920ed7b2a18e33aae4e"
     },
     {
+      "path": "imagenes/Modulus Factory Automation.webp",
+      "size": 12986,
+      "sha256": "ce20d7274d3b22305bf86a22b64420b3981fea9a61e135c394463e6a9627c4ed"
+    },
+    {
       "path": "imagenes/Monster High Skulltimate Secrets.webp",
       "size": 42370,
       "sha256": "15a6e412289eb46298b462465cc15ffe633ace3364dbc96829c1b2bee0179837"
@@ -2892,6 +2922,11 @@
       "sha256": "61531f041dead3c34191d905e88f1676a1f76eb4b8f5c68bf977a50f510fc62a"
     },
     {
+      "path": "imagenes/Pompeii The Legacy.webp",
+      "size": 38456,
+      "sha256": "d6fe8b4f9c29ce31b2b7ec8995339106d91a26704bb622fee3cf8d2dbec7a8f2"
+    },
+    {
       "path": "imagenes/Poppy Playtime.webp",
       "size": 21878,
       "sha256": "3ed289a675efc891ad64ad7ae54882d0a5444e66b3188ee08eefbb8dbaf17ea7"
@@ -2987,6 +3022,11 @@
       "sha256": "9b69a5007a2599a75ed865c282718eba8d277b9ad16e93d1d85e88b5a3fd8e62"
     },
     {
+      "path": "imagenes/Rabbids Party of Legends.webp",
+      "size": 55654,
+      "sha256": "bee2ca4ee64f212b84304b0e8abef2d2b60c4d3c3df11cc0cc50e3c1f09b056e"
+    },
+    {
       "path": "imagenes/Rage 2 Deluxe Edition.webp",
       "size": 87418,
       "sha256": "d367ed92bf55f15d7f05fce840e98f92352d88e2e743c8fb0066d209de7f362b"
@@ -3000,6 +3040,11 @@
       "path": "imagenes/Rage of Towers.webp",
       "size": 26070,
       "sha256": "7c22d259dd21fcdc4422fcf792307d5c6310683622f3ccff61623a27134e1adc"
+    },
+    {
+      "path": "imagenes/Raidou Remastered The Mystery of the Soulless Army.webp",
+      "size": 58576,
+      "sha256": "6095ebfcb05f26679e0a332aaa3bbfe025f95b623d41f0edd1df6c05f9e0387d"
     },
     {
       "path": "imagenes/Railroad Corporation 2.webp",
@@ -3362,6 +3407,11 @@
       "sha256": "d6bcc2a5d29bec1cbd256311173c260479ee6cdad5908c2e741e972bc45a3b37"
     },
     {
+      "path": "imagenes/Shinobi Art of Vengeance.webp",
+      "size": 85212,
+      "sha256": "f08dac009f9b523e25b6525faaea05ccb59a1e5dba91e3b6e78985d466f50a24"
+    },
+    {
       "path": "imagenes/Shujinkou.webp",
       "size": 55200,
       "sha256": "c973c84fe349865d153f3df8acf1f6eb157a6e53e28191d6936caba65691ea9c"
@@ -3652,6 +3702,11 @@
       "sha256": "b9ae64d9a6c1292bb6396b2caf6c3c2c36321063061c071cafdf578df25e3180"
     },
     {
+      "path": "imagenes/Strings of Fate XI Magic Dream.webp",
+      "size": 27322,
+      "sha256": "7b0471adc5144fa80a50457edcc01849f41578cec0fe0a677874c31b9ceec0fa"
+    },
+    {
       "path": "imagenes/Stygian Outer Gods.webp",
       "size": 17074,
       "sha256": "1d03a0480c8925ba4881d9ae2ad5ef3d2e666d3b84342452b0d7442f9dcab34c"
@@ -3790,6 +3845,11 @@
       "path": "imagenes/Tekken 8 Ultimate Edition.webp",
       "size": 59854,
       "sha256": "489bbc38b983af7c0959b598dedd9d5a151e6c040dcae8853537ccb7047b5601"
+    },
+    {
+      "path": "imagenes/Temtem Swarm.webp",
+      "size": 38126,
+      "sha256": "1a82e4539221a4fdaf449f98d4152802c467d9a457cd674533e3aea56792ad41"
     },
     {
       "path": "imagenes/Tennis Elbow 4.webp",
@@ -4060,6 +4120,11 @@
       "path": "imagenes/The Saboteur.webp",
       "size": 73862,
       "sha256": "c819d469054cbf90444f4ca0920ebd63551a34ea6e77661f90a6ab4129a471f0"
+    },
+    {
+      "path": "imagenes/The Settlers New Allies.webp",
+      "size": 80910,
+      "sha256": "22a048bfac8fa093cacd1a98646afd76ea408852a35b411bf16aafd69c95c7e6"
     },
     {
       "path": "imagenes/The Sims 2 Legacy Collection.webp",
@@ -4800,6 +4865,36 @@
       "path": "capturas/A Quiet Place The Road Ahead/6.webp",
       "size": 7736,
       "sha256": "b9c0b9d25483ebb30b941d118da3d2afb482922bab175b12b31b259f718bc120"
+    },
+    {
+      "path": "capturas/A Rat’s Quest The Way Back Home Season 1/1.webp",
+      "size": 12842,
+      "sha256": "fbd0578c78ee1065768d1a61ccc2ccb199aa7dff2e16acd6178247dc4cc4cd0c"
+    },
+    {
+      "path": "capturas/A Rat’s Quest The Way Back Home Season 1/2.webp",
+      "size": 18840,
+      "sha256": "87097dbceb0296a1bb6957ad0024c0d842862ce436d0901caadbf539ce9bbf59"
+    },
+    {
+      "path": "capturas/A Rat’s Quest The Way Back Home Season 1/3.webp",
+      "size": 10886,
+      "sha256": "aae3bf1de6e298befbf342a48252323f840a0aad97df9e4eab5f0bb81f77e9be"
+    },
+    {
+      "path": "capturas/A Rat’s Quest The Way Back Home Season 1/4.webp",
+      "size": 13320,
+      "sha256": "40236417e876dfc26e1e075175e584edd44786dd45d1f83f3686e3e0984c54ee"
+    },
+    {
+      "path": "capturas/A Rat’s Quest The Way Back Home Season 1/5.webp",
+      "size": 11822,
+      "sha256": "2f116342f189c76f02c8fa68d393e5a8e91f32995fe466f928ca01a524008230"
+    },
+    {
+      "path": "capturas/A Rat’s Quest The Way Back Home Season 1/6.webp",
+      "size": 10166,
+      "sha256": "fbd48be42930c6db5267bbb3784c3a36da92dc5e11633d742315e4fdcd4c0fe3"
     },
     {
       "path": "capturas/A Total War Saga Troy/1.webp",
@@ -6197,6 +6292,31 @@
       "sha256": "a8ee5a98cf104182f4c1438521d3961d8e99668f1bf177032065dc429eb55731"
     },
     {
+      "path": "capturas/Assassin’s Creed Valhalla/1.webp",
+      "size": 36144,
+      "sha256": "c3db7c96be206e93d50978c3fef0e98fcc58b76d59e210d306dcc623678c6db1"
+    },
+    {
+      "path": "capturas/Assassin’s Creed Valhalla/2.webp",
+      "size": 29590,
+      "sha256": "ade10051f876af3fa3fc52ac652572ce4f5b111210fad6ccebcb77c689fe75f3"
+    },
+    {
+      "path": "capturas/Assassin’s Creed Valhalla/3.webp",
+      "size": 22832,
+      "sha256": "120f3c0bcefa89a465a8ce363fac4c7a9ed6df8a613e49e6544fe2feb3aa45e4"
+    },
+    {
+      "path": "capturas/Assassin’s Creed Valhalla/4.webp",
+      "size": 18284,
+      "sha256": "0dcd48727700675d796bc907e308cc9c1ff07b2d54b8e37637af498ff79cc50b"
+    },
+    {
+      "path": "capturas/Assassin’s Creed Valhalla/5.webp",
+      "size": 37300,
+      "sha256": "69e9f22ceb90f10e12cfef21220dada203c51b2dd47faf96164f725c13932877"
+    },
+    {
       "path": "capturas/Astra Exodus/1.webp",
       "size": 40958,
       "sha256": "166f8d7f721ee2f766dcdf0d9d8b7f3cceb5db7772986e4b391329fe619d551c"
@@ -6922,6 +7042,36 @@
       "sha256": "a9c1535169dba32ebe8d3801339175aadbe225a92652d6ea5d38064efbb6e105"
     },
     {
+      "path": "capturas/Beyond Good & Evil/1.webp",
+      "size": 13986,
+      "sha256": "4fb089b4e66e2feb70e4036b99ccb0cdb422b65eb1447397a2dee70ced6b80c9"
+    },
+    {
+      "path": "capturas/Beyond Good & Evil/2.webp",
+      "size": 14442,
+      "sha256": "b2d6184f4f13209b5a84b6eecedb919d565b5f2e19d594bb24df014d07f9159d"
+    },
+    {
+      "path": "capturas/Beyond Good & Evil/3.webp",
+      "size": 12674,
+      "sha256": "409ce8ecafbae031c265a4595c0d2e053f78350043758d59565163485d657a20"
+    },
+    {
+      "path": "capturas/Beyond Good & Evil/4.webp",
+      "size": 11914,
+      "sha256": "b6f1d59a13187c4fe9d4d5f8727f16874ff0f8df4ad1b8e56585db4ec8ac6782"
+    },
+    {
+      "path": "capturas/Beyond Good & Evil/5.webp",
+      "size": 15642,
+      "sha256": "7de1b3722507dff0a8c247dbf87b91b94ee904cd576d4c39028c5eb9e5a5af54"
+    },
+    {
+      "path": "capturas/Beyond Good & Evil/6.webp",
+      "size": 11944,
+      "sha256": "6d7763b59a0563933a3d07c2bcc7caf9301480fea0c951a9e5242302cdf6b040"
+    },
+    {
       "path": "capturas/Big Helmet Heroes/1.webp",
       "size": 11842,
       "sha256": "b4887cf31a6ee001638a4e7b72d7c5c8e11f8e70815ded4fe33ab96eabc3c4d8"
@@ -7158,33 +7308,33 @@
     },
     {
       "path": "capturas/Black Myth Wukong/1.webp",
-      "size": 22580,
-      "sha256": "4ea554c858a05ed370f13e903c7841708d3782d3a5e83c917f295f58359b7d0a"
+      "size": 22094,
+      "sha256": "fe6a872e387d698b8e6e1e68926fd46cbd9e95213cc55d86d5c10db335054b3d"
     },
     {
       "path": "capturas/Black Myth Wukong/2.webp",
-      "size": 9742,
-      "sha256": "584439a378891b935d2fdc95712eee5ab95260893d6646f52bcd7af1d811d7d9"
+      "size": 20312,
+      "sha256": "0f9283e4debea9c54165490a97b1dabc25efd9ad04e480908c52c69084c27caa"
     },
     {
       "path": "capturas/Black Myth Wukong/3.webp",
-      "size": 29290,
-      "sha256": "68d1469737cbda871aeb38b2187c4faefe36f572350dc6b9132d7d6d44b04ea7"
+      "size": 41954,
+      "sha256": "5f400e11069f5f9fc859fc98acce0102cdb2647358d229d83e2e2bb9f2a5d6d7"
     },
     {
       "path": "capturas/Black Myth Wukong/4.webp",
-      "size": 14436,
-      "sha256": "f03f2f3323e3c3008830264b3b7aaee299a99f14c96da810f9f761d27010119e"
+      "size": 19532,
+      "sha256": "953ae2096cbb021e7c0bc993f7f670b0c2b590cd2b66311f67810be9f5af1c7e"
     },
     {
       "path": "capturas/Black Myth Wukong/5.webp",
-      "size": 11652,
-      "sha256": "1a3f67a3c28aeedd1def6ccdfc0580518c47fb444059ac9595128ad95325a1b6"
+      "size": 13060,
+      "sha256": "6f78a34b2a37fb85b8b3fc194bc2501d1dcea9bcd6ac746e58d038f8968c5ad2"
     },
     {
       "path": "capturas/Black Myth Wukong/6.webp",
-      "size": 21636,
-      "sha256": "a8baecce1e09bad983b26b0d479c09bfe25b9f3f1eea0d1992e126baa1b66a94"
+      "size": 22152,
+      "sha256": "fe44168ce7c090dcfa775523f6b330088d270a27645f37e9b75e1053b44b8435"
     },
     {
       "path": "capturas/Blackwood Supporter Edition Act I/1.webp",
@@ -8067,6 +8217,36 @@
       "sha256": "0676e0fc9a03db1f14b8eafc4b2f898fc69340bfc0013bd0e3e07e4f5f3388dc"
     },
     {
+      "path": "capturas/Captured 2/1.webp",
+      "size": 10098,
+      "sha256": "9fa74be1a46c4d2b2012bd7165321eb09da6dfcf5f3fe42308334b6d4d6d61b9"
+    },
+    {
+      "path": "capturas/Captured 2/2.webp",
+      "size": 41410,
+      "sha256": "6996e6f8886eb2ed5e5c8397257ff3f464c14a3c2c7e1ab7f3c71de6bac8deca"
+    },
+    {
+      "path": "capturas/Captured 2/3.webp",
+      "size": 28164,
+      "sha256": "40655b5f9055fae028422bc95addbebf474a97d5ac8ded6bd94461fbc1afd5ce"
+    },
+    {
+      "path": "capturas/Captured 2/4.webp",
+      "size": 16250,
+      "sha256": "5e73b34161ff25d65c2abce3dbf6078caa7459ba8cbfc77e563ae88f65b44730"
+    },
+    {
+      "path": "capturas/Captured 2/5.webp",
+      "size": 4976,
+      "sha256": "98d875cde10018db1b0d5d352fdeb777c55319942d2d4da0144ff7ed55e15e29"
+    },
+    {
+      "path": "capturas/Captured 2/6.webp",
+      "size": 9614,
+      "sha256": "a8fa4cd8e7f11e1fb702bb3e69fb3a64c169cfdcf7a3987c4fc4b0446ca088a9"
+    },
+    {
       "path": "capturas/Cardfight Vanguard Dear Days 2/1.webp",
       "size": 54916,
       "sha256": "35735385143945195a13f0fcdd802d0f40f0478148f805362f9f7c474f52809a"
@@ -8360,6 +8540,36 @@
       "path": "capturas/Children of Morta/6.webp",
       "size": 20224,
       "sha256": "40183ca5b06010cd963a3ced24c460415884c37e725197a3d5789fd3ec8ab5b9"
+    },
+    {
+      "path": "capturas/Chip ‘n Clawz vs The Brainioids/1.webp",
+      "size": 26110,
+      "sha256": "6caa0195de0a1ea5698bdbfe3e0e0cc0d804ecb78c82ba13b2316f46376a6f0b"
+    },
+    {
+      "path": "capturas/Chip ‘n Clawz vs The Brainioids/2.webp",
+      "size": 35406,
+      "sha256": "3b370f120793e1ec976fdd496bcc76fdbba2322892ad68e349315f1921b5c1c4"
+    },
+    {
+      "path": "capturas/Chip ‘n Clawz vs The Brainioids/3.webp",
+      "size": 35774,
+      "sha256": "0e4589426223b7ce990233f6633586a037bb1a7804f28ca8895fb1eee7d0971a"
+    },
+    {
+      "path": "capturas/Chip ‘n Clawz vs The Brainioids/4.webp",
+      "size": 29890,
+      "sha256": "03ac41c1a308f7b4462fac89995d4fdcb81e5e9786711932efdaeb82bf7fada1"
+    },
+    {
+      "path": "capturas/Chip ‘n Clawz vs The Brainioids/5.webp",
+      "size": 28914,
+      "sha256": "71e66449dcb70b9d82528aea87e4ad301339c8ad4c354712306ca0f61edf00f3"
+    },
+    {
+      "path": "capturas/Chip ‘n Clawz vs The Brainioids/6.webp",
+      "size": 23838,
+      "sha256": "6bfcea947f873156289a23b645768b64fa1bbb3662906e3515640be8d04e4e58"
     },
     {
       "path": "capturas/Choppy Cuts/1.webp",
@@ -19452,6 +19662,36 @@
       "sha256": "fa4263479834b5d57cdfcbd49f032dd2dc81fd7bc4f82735a71fed9fc68bbb0a"
     },
     {
+      "path": "capturas/Modulus Factory Automation/1.webp",
+      "size": 45100,
+      "sha256": "0bc333edb3caf718ef55f2f8fb973c7b10d8bc372bf641068197b4d3eab1408a"
+    },
+    {
+      "path": "capturas/Modulus Factory Automation/2.webp",
+      "size": 21658,
+      "sha256": "6ff381a4d2288424d082d6a37773070223f226276a4bfad7d6ed0974d463b640"
+    },
+    {
+      "path": "capturas/Modulus Factory Automation/3.webp",
+      "size": 53386,
+      "sha256": "ab23cad3582a0aae441689fa8414afb787bdeae6839eb252a09f491044f2e7a7"
+    },
+    {
+      "path": "capturas/Modulus Factory Automation/4.webp",
+      "size": 11448,
+      "sha256": "be16b60ab032cafc60bd5c6370b856e4e0a97cc542d10c636af617a7e8265d00"
+    },
+    {
+      "path": "capturas/Modulus Factory Automation/5.webp",
+      "size": 54660,
+      "sha256": "b4f00318d3f08305f8af78f8f5277f03eb6b1f6006168e3470010344bab9564f"
+    },
+    {
+      "path": "capturas/Modulus Factory Automation/6.webp",
+      "size": 39564,
+      "sha256": "89f4c1c3d318fda61062ecd437f150c4682544de889a80996d63a2386e9d7a2c"
+    },
+    {
       "path": "capturas/Monster High Skulltimate Secrets/1.webp",
       "size": 18128,
       "sha256": "17e2817fd58444b5637acd3ff8507bc79f211fbaee75d544570b532280ee4f36"
@@ -21907,6 +22147,36 @@
       "sha256": "0640631910da3c3919f55bc4f83c3dbd4b9c539bd876f368a8e4736bd7f53e34"
     },
     {
+      "path": "capturas/Pompeii The Legacy/1.webp",
+      "size": 56798,
+      "sha256": "5679162c1a1529c5d1dead89f416e7d2a99c156116ebf0461d0ea14f050b29ac"
+    },
+    {
+      "path": "capturas/Pompeii The Legacy/2.webp",
+      "size": 47322,
+      "sha256": "f93ea1135fea1dc0d4769337c4d105a9bfcae309dcee18b12570aff1ac3de28d"
+    },
+    {
+      "path": "capturas/Pompeii The Legacy/3.webp",
+      "size": 19894,
+      "sha256": "0d6820582bd3c83e2a3090bfe9c9855bb9f066c8dbef01f38bed320964dcf8f4"
+    },
+    {
+      "path": "capturas/Pompeii The Legacy/4.webp",
+      "size": 58238,
+      "sha256": "7adcb2ca7eef3a834524a86f2e50f6e0645bd89c55a4458744187fd03e92c6c8"
+    },
+    {
+      "path": "capturas/Pompeii The Legacy/5.webp",
+      "size": 24602,
+      "sha256": "1ef2ce5a870979f120efa736ff5e230d064e2b02e4ab5b93412baffde1fd664c"
+    },
+    {
+      "path": "capturas/Pompeii The Legacy/6.webp",
+      "size": 53118,
+      "sha256": "7aed32b4373b43ece4157c17274bca1fee40806e856a91716521e55b9cf26849"
+    },
+    {
       "path": "capturas/Poppy Playtime/1.webp",
       "size": 5510,
       "sha256": "0dcc23cfdb4680007fda9a1932ed6089bcf64a95918c0447afafdee10636b468"
@@ -22462,6 +22732,31 @@
       "sha256": "4ed75f52101025222df743f6ff97029b9763bd5e4dae8fe09f1946b6d6dec670"
     },
     {
+      "path": "capturas/Rabbids Party of Legends/1.webp",
+      "size": 19480,
+      "sha256": "1378f959d7599de40e792240dbad8153fcd1a136b329e502f76d8db4f514e8ce"
+    },
+    {
+      "path": "capturas/Rabbids Party of Legends/2.webp",
+      "size": 23910,
+      "sha256": "1b057706a7c2b1805dd5d2bd9e391e19fefa26c244a8c2946abc4e5ac00a37ec"
+    },
+    {
+      "path": "capturas/Rabbids Party of Legends/3.webp",
+      "size": 26286,
+      "sha256": "3a0c583b0c2c231ef7fe59329f0bbd8552d37cd477ef9d9b01e8c8af336115e1"
+    },
+    {
+      "path": "capturas/Rabbids Party of Legends/4.webp",
+      "size": 30722,
+      "sha256": "af64d0beb62d12e0529f7f17107fff77406cd31f409649ef2ea729412eb438b9"
+    },
+    {
+      "path": "capturas/Rabbids Party of Legends/5.webp",
+      "size": 39870,
+      "sha256": "7a1694652294323a5cefbcd93ae86ce4324a19ca749ab781add9bc9e38e279bd"
+    },
+    {
       "path": "capturas/Rage 2 Deluxe Edition/1.webp",
       "size": 19172,
       "sha256": "ef18eedd06354f266283f3b9ad3282aef7ef4502584dfe77789f74cd629fc67c"
@@ -22550,6 +22845,36 @@
       "path": "capturas/Rage of Towers/6.webp",
       "size": 19146,
       "sha256": "fe3d01a1a2a35978d5fea88f016bae83aa260994b3b601405c2a516d3c6c26f6"
+    },
+    {
+      "path": "capturas/Raidou Remastered The Mystery of the Soulless Army/1.webp",
+      "size": 27074,
+      "sha256": "b06c27cf18c25cead2e33ba8622cf4f1b440832adbc9efa46855bc5b2579b753"
+    },
+    {
+      "path": "capturas/Raidou Remastered The Mystery of the Soulless Army/2.webp",
+      "size": 10668,
+      "sha256": "d3f03109a80875c82c63871f37d5f603345ab0a569aa12d1d6e603cdde47d03f"
+    },
+    {
+      "path": "capturas/Raidou Remastered The Mystery of the Soulless Army/3.webp",
+      "size": 18690,
+      "sha256": "56932db812acfdb71cb120afcdc684eaf73e1cf2514cbe1fe366ed791e4584ee"
+    },
+    {
+      "path": "capturas/Raidou Remastered The Mystery of the Soulless Army/4.webp",
+      "size": 15688,
+      "sha256": "eb75cc97ea9534531157c83e8a6af0315258a00a945774733873ce3214e6776f"
+    },
+    {
+      "path": "capturas/Raidou Remastered The Mystery of the Soulless Army/5.webp",
+      "size": 27856,
+      "sha256": "ebfe15679feb1a214ebaba74cccd7c6f123b895e456a67e657bb8e524fcd3a9f"
+    },
+    {
+      "path": "capturas/Raidou Remastered The Mystery of the Soulless Army/6.webp",
+      "size": 18238,
+      "sha256": "0b3463f5bced2849f15c1f7dddf6e7a6947976aeedb2fde6b765d883c0dc80e3"
     },
     {
       "path": "capturas/Railroad Corporation 2/1.webp",
@@ -24727,6 +25052,36 @@
       "sha256": "e82d8148fde49b254e0cc303f97676ce2ab26b35c1bba95bdb3906a8ed6f4163"
     },
     {
+      "path": "capturas/Shinobi Art of Vengeance/1.webp",
+      "size": 15432,
+      "sha256": "bb95a14a6f27f30d047b1ad851923b88d09234c0b65dc444a1256b70c7215474"
+    },
+    {
+      "path": "capturas/Shinobi Art of Vengeance/2.webp",
+      "size": 24334,
+      "sha256": "9bc919b07e6c1c8821ee69fb1ffe446802ecf6489433e6bc9637079ada321202"
+    },
+    {
+      "path": "capturas/Shinobi Art of Vengeance/3.webp",
+      "size": 26132,
+      "sha256": "b2dacc1b7f88eddfd392df12cd13c44a18148ea0c5b20a2c0d0b74b7def1e2ce"
+    },
+    {
+      "path": "capturas/Shinobi Art of Vengeance/4.webp",
+      "size": 17712,
+      "sha256": "bf76b22ddf91472b0af5811550b301f3dc2808e9cc468e43fc357a1f43bcae71"
+    },
+    {
+      "path": "capturas/Shinobi Art of Vengeance/5.webp",
+      "size": 19082,
+      "sha256": "aa3247a7f83db902dcaa14a01bf5941eb1b44060b6601cea1dae9734a1df0bb8"
+    },
+    {
+      "path": "capturas/Shinobi Art of Vengeance/6.webp",
+      "size": 23060,
+      "sha256": "9f9a676d23fc359562d77da2e2ede33f9d4ec24b6656a0eb0050ddc1469cf029"
+    },
+    {
       "path": "capturas/Shujinkou/1.webp",
       "size": 32156,
       "sha256": "cf1e68e2116687b000644cfa4167220b64416883ff6da1b137eb9a282e0c0a3b"
@@ -26482,6 +26837,36 @@
       "sha256": "da6c6b1802e3f3b6cf54e220d4cdf45e6145592ebc4264b3ef9409ca07893292"
     },
     {
+      "path": "capturas/Strings of Fate XI Magic Dream/1.webp",
+      "size": 42418,
+      "sha256": "5c17a8427e40acfbafc19441951cefa17f136f08d5bf4140c738f92216a50c17"
+    },
+    {
+      "path": "capturas/Strings of Fate XI Magic Dream/2.webp",
+      "size": 30938,
+      "sha256": "955b3eae36dd7b578ca74b59fe289feee11419ae266db096959a63c18c6bf479"
+    },
+    {
+      "path": "capturas/Strings of Fate XI Magic Dream/3.webp",
+      "size": 39044,
+      "sha256": "6ddf99c343ffe85b1d21d024e35e902665f22d92878db8d30ed6b2f3b7f3996b"
+    },
+    {
+      "path": "capturas/Strings of Fate XI Magic Dream/4.webp",
+      "size": 62740,
+      "sha256": "8ba7baec439760242c4886798672492e57225c251a52c6c75fbf1168cde284af"
+    },
+    {
+      "path": "capturas/Strings of Fate XI Magic Dream/5.webp",
+      "size": 43184,
+      "sha256": "3c932b5d78b119c53ec9497c3fa5743c06a6330b44a60f5f6cdee06a76c83bfe"
+    },
+    {
+      "path": "capturas/Strings of Fate XI Magic Dream/6.webp",
+      "size": 40556,
+      "sha256": "5ead1d6318f99daa3315765af0239a54212471c55878aed9a8bad56ce98924be"
+    },
+    {
       "path": "capturas/Stygian Outer Gods/1.webp",
       "size": 11304,
       "sha256": "a3923a056d4696631b6134de0bc01688c0f5eaf05b5d5ed3cf14560203a0adbb"
@@ -27315,6 +27700,36 @@
       "path": "capturas/Tekken 8 Ultimate Edition/6.webp",
       "size": 28528,
       "sha256": "1163b1095e94fd0926160d232559f25c8f3c751a0caf0a5a505cd3d5a6f82059"
+    },
+    {
+      "path": "capturas/Temtem Swarm/1.webp",
+      "size": 32298,
+      "sha256": "a7aa9522ecb71f69c2c300c1e09dd3897d6dffe823922765c81dd10eb4d8ac2c"
+    },
+    {
+      "path": "capturas/Temtem Swarm/2.webp",
+      "size": 22942,
+      "sha256": "530c5a3b6e184bf9297c9628bf43568ed59885a51e53d2ed5f7980cc602ce2e4"
+    },
+    {
+      "path": "capturas/Temtem Swarm/3.webp",
+      "size": 20440,
+      "sha256": "d20f9872da958746f93fba977f5a02a7742b7d09104a4957f68ae86651d4ae5b"
+    },
+    {
+      "path": "capturas/Temtem Swarm/4.webp",
+      "size": 39834,
+      "sha256": "2087e7a7e8d2fcf504ebc9b80080a24416eaf4c6ae967e35187d9ebd44b0335c"
+    },
+    {
+      "path": "capturas/Temtem Swarm/5.webp",
+      "size": 36666,
+      "sha256": "7c6be262f60043bb9f940264268df6b08a234745e90a9bc96e6e2159986d2d7c"
+    },
+    {
+      "path": "capturas/Temtem Swarm/6.webp",
+      "size": 13192,
+      "sha256": "3d18e2fa8d98d8699b3a0e2f7d74edd9b505df4fa26b49395a289f1ef8240108"
     },
     {
       "path": "capturas/Tennis Elbow 4/1.webp",
@@ -28975,6 +29390,36 @@
       "path": "capturas/The Saboteur/6.webp",
       "size": 25028,
       "sha256": "9f9764b65af9f9ca82f930cb25a424f6035bcd41bb47d7ab70464a8bca48fe51"
+    },
+    {
+      "path": "capturas/The Settlers New Allies/1.webp",
+      "size": 41516,
+      "sha256": "e29618ad155d43c58087f377cb7e9487196f757f20e3c8269c10c474aa8493fd"
+    },
+    {
+      "path": "capturas/The Settlers New Allies/2.webp",
+      "size": 32008,
+      "sha256": "98b406fc5d2935959086b8b513dc041003b67441e3c415ec66ad6a803d37fe6a"
+    },
+    {
+      "path": "capturas/The Settlers New Allies/3.webp",
+      "size": 55210,
+      "sha256": "3827ead67bda57110f867407653159baf04f6e2c2722de34f0394925c48e50b6"
+    },
+    {
+      "path": "capturas/The Settlers New Allies/4.webp",
+      "size": 37498,
+      "sha256": "0a37bff422ff8eb4c280592c1568580489ec4f4ad76e418c83b1bebad7904ad6"
+    },
+    {
+      "path": "capturas/The Settlers New Allies/5.webp",
+      "size": 39890,
+      "sha256": "58c1005325d7d71c2080b2ecf08bb027d15713ca39c8d6ec8528d770c8abcaa7"
+    },
+    {
+      "path": "capturas/The Settlers New Allies/6.webp",
+      "size": 41554,
+      "sha256": "fb18fd8127770fab69a3fedcd607a73b29777b52538b1cc80857099429a9da9f"
     },
     {
       "path": "capturas/The Sims 2 Legacy Collection/1.webp",
@@ -32492,6 +32937,11 @@
       "sha256": "3511a326959d77f5ba6300a843ab131335193509a5e22dfb3ecf4190a9849729"
     },
     {
+      "path": "sinopsis/A Rat’s Quest The Way Back Home Season 1.txt",
+      "size": 1360,
+      "sha256": "08283a3f6494e898c88155c6c5804e1763a1044d6e5df60f39d19ec523ff119e"
+    },
+    {
       "path": "sinopsis/A Total War Saga Troy.txt",
       "size": 890,
       "sha256": "7377419a5742e33d164972c7d9da9b88042ad8d513c57766bb2a6aa64b1a9e6b"
@@ -32727,6 +33177,11 @@
       "sha256": "6e2c9ff9c68c02ea1de9cad6f1bb63610f915dddba7e9f67519f30cc370e78db"
     },
     {
+      "path": "sinopsis/Assassin’s Creed Valhalla.txt",
+      "size": 1199,
+      "sha256": "83893ad9b486b568171fd3564c741f4f0982b0f9f9bcbebb7f968614d7415a27"
+    },
+    {
       "path": "sinopsis/Astra Exodus.txt",
       "size": 722,
       "sha256": "aa90971ed0a5362b42e18ea55a1cc2c8c25f405a7f1bbf85c39911d04d457797"
@@ -32852,6 +33307,11 @@
       "sha256": "b38f2b1f1a436f20071009f83372f35dd63395a3e49d6bdadb056aec941005d7"
     },
     {
+      "path": "sinopsis/Beyond Good & Evil.txt",
+      "size": 1489,
+      "sha256": "435943d363a48327d4e121f7fc9a2bcdf9d4984ada97cba3b843b30706ff5419"
+    },
+    {
       "path": "sinopsis/Big Helmet Heroes.txt",
       "size": 3057,
       "sha256": "40ebb3601e2e4ba2fc2f2d50191897105d7880cc9b1d3bad38eb032d97cfc5c4"
@@ -32893,8 +33353,8 @@
     },
     {
       "path": "sinopsis/Black Myth Wukong.txt",
-      "size": 833,
-      "sha256": "728b262924be972a5bfcaed652f208577465727bafe467f0d9a7a8ffad1e2830"
+      "size": 2549,
+      "sha256": "5e98031d877050bf362302332607c1a7eef5fbda0213e77e13c3a95590517e55"
     },
     {
       "path": "sinopsis/Blackwood Supporter Edition Act I.txt",
@@ -33042,6 +33502,11 @@
       "sha256": "c16128485b478675a4990a28d7ed14168d9f2cb999bf7fa6fb05b28072896228"
     },
     {
+      "path": "sinopsis/Captured 2.txt",
+      "size": 1739,
+      "sha256": "cd19434209f2a0aa9b27b1ff3b8d934e7dfc8af3d5ff7e762d9168984d51a170"
+    },
+    {
       "path": "sinopsis/Cardfight Vanguard Dear Days 2.txt",
       "size": 376,
       "sha256": "34a1ddbe8fa31d9ab389202d1e5b96ac93e0b155bd36390d359813ea09659264"
@@ -33090,6 +33555,11 @@
       "path": "sinopsis/Children of Morta.txt",
       "size": 3489,
       "sha256": "8592764c6fd52a5f5254eb7e8dd5398ae0fab9a89365ec5532d42151c078239e"
+    },
+    {
+      "path": "sinopsis/Chip ‘n Clawz vs The Brainioids.txt",
+      "size": 2459,
+      "sha256": "370cc6aa80fc77be66e52248994776f34b90b7d1d592980e5857e9411e826c00"
     },
     {
       "path": "sinopsis/Choppy Cuts.txt",
@@ -34942,6 +35412,11 @@
       "sha256": "5377d59877a75c2622aa1cb7b32154fa232db1bd5a90d4c4a8e52d0ba5c354e1"
     },
     {
+      "path": "sinopsis/Modulus Factory Automation.txt",
+      "size": 1284,
+      "sha256": "c0b5bef7ead3380031d1c95ee4ee33810b4f411ecdaa5347228bceae05509c8c"
+    },
+    {
       "path": "sinopsis/Monster High Skulltimate Secrets.txt",
       "size": 372,
       "sha256": "0dc64ba58cc291cf0eebd9aaff3179db1d7de7a10b694437573031f490d90140"
@@ -35357,6 +35832,11 @@
       "sha256": "9ef4aeea029d4abff55e383d619c91e414c47b11c49c277282e19587c49be880"
     },
     {
+      "path": "sinopsis/Pompeii The Legacy.txt",
+      "size": 2433,
+      "sha256": "19826c467cc71562d8485d0a8e056b1b7ace14e8db50fcd2e43052f7d099246e"
+    },
+    {
       "path": "sinopsis/Poppy Playtime.txt",
       "size": 1792,
       "sha256": "de7743bd9ffada36527ef76cdbc4106b49d043ce3208b54e3c6da39e39c0e725"
@@ -35452,6 +35932,11 @@
       "sha256": "30e0fbd279ac4a9d260b89a785372b94e9a7d30656ab952efeecf23124c2c8c4"
     },
     {
+      "path": "sinopsis/Rabbids Party of Legends.txt",
+      "size": 887,
+      "sha256": "3a4819204ce9dab4adc986c8c1ec90d7c9a93bdcb956e354ef32819d663e334b"
+    },
+    {
       "path": "sinopsis/Rage 2 Deluxe Edition.txt",
       "size": 476,
       "sha256": "6a783ccd3f3eaad7ae2ae70695d2a165d0679f2f1ecea67ed856c927747e597b"
@@ -35465,6 +35950,11 @@
       "path": "sinopsis/Rage of Towers.txt",
       "size": 729,
       "sha256": "6df51d149c2bc7852e0e36d8ed985efb73a571b869d6282e4b15524ea25e5c34"
+    },
+    {
+      "path": "sinopsis/Raidou Remastered The Mystery of the Soulless Army.txt",
+      "size": 2202,
+      "sha256": "4d2b7e250b03e9aceee0fa0e881b495c373d9ec02c90b51c55637134d28cea63"
     },
     {
       "path": "sinopsis/Railroad Corporation 2.txt",
@@ -35827,6 +36317,11 @@
       "sha256": "71bb240ecbb921b46fa019f69e67cbeea0a34dd8d033a1bf73e4069b434372db"
     },
     {
+      "path": "sinopsis/Shinobi Art of Vengeance.txt",
+      "size": 1061,
+      "sha256": "d4cba5999ccccc7cb6082f185e92f3b8d45320ec1daeb9bc2f5fe5cdaef7db17"
+    },
+    {
       "path": "sinopsis/Shujinkou.txt",
       "size": 4936,
       "sha256": "6fb1d9c0744c2dc117e3e5e4b37f85bd8fcb84f050a58190ed7e7976a355a70d"
@@ -36117,6 +36612,11 @@
       "sha256": "93e088b7e9c96f6a12520102f181f62113f6d86cf7ae15b8b4a49d358d2c8121"
     },
     {
+      "path": "sinopsis/Strings of Fate XI Magic Dream.txt",
+      "size": 1764,
+      "sha256": "3bb78ffb4effdb04813848420c24e6aa87e23ba23f17a4b55986968a14f95f68"
+    },
+    {
       "path": "sinopsis/Stygian Outer Gods.txt",
       "size": 642,
       "sha256": "da5de943906c0f0bdfa7a25d2e9fc27a86dade48eded7cde0b36308fae990179"
@@ -36255,6 +36755,11 @@
       "path": "sinopsis/Tekken 8 Ultimate Edition.txt",
       "size": 665,
       "sha256": "1373c4fcd8ae62590b5d2dcb114c493ac255c49582a84e7cc1641c2cf8aa4b20"
+    },
+    {
+      "path": "sinopsis/Temtem Swarm.txt",
+      "size": 2457,
+      "sha256": "9aedf87a123f51fdc43fefb8dab805e406fce9bdd3a2280f2b6f774467baef8d"
     },
     {
       "path": "sinopsis/Tennis Elbow 4.txt",
@@ -36525,6 +37030,11 @@
       "path": "sinopsis/The Saboteur.txt",
       "size": 1411,
       "sha256": "a93d21ca89d5d0a99faed77059347433ab48b50b30142852d2a8b047cfa35a6f"
+    },
+    {
+      "path": "sinopsis/The Settlers New Allies.txt",
+      "size": 837,
+      "sha256": "e385e94e1fa6154abec02c36a3e47ff8b299d7518743c5f2f279ffcdcde4ff13"
     },
     {
       "path": "sinopsis/The Sims 2 Legacy Collection.txt",
@@ -37142,6 +37652,11 @@
       "sha256": "3c4c51410bd560e81542944ad266b97808937b85d2ad2fe5c96bf1f2e313b554"
     },
     {
+      "path": "datos/A Rat’s Quest The Way Back Home Season 1.txt",
+      "size": 208,
+      "sha256": "e240165ff67dead0508a366dfa61476f5907f393562b6b665e3f71e1dbfe6328"
+    },
+    {
       "path": "datos/A Total War Saga Troy.txt",
       "size": 220,
       "sha256": "18bbdfa69950d04a5ea82ccd667cd718799663e6da5c11bf2ec927268ab4764c"
@@ -37377,6 +37892,11 @@
       "sha256": "380e8275fe40a6cdbdd1671e99d63db7d04ff543697e950aa5ce7b4437c87040"
     },
     {
+      "path": "datos/Assassin’s Creed Valhalla.txt",
+      "size": 215,
+      "sha256": "30763ef737c77ce6b219f8d9c1ec967ac0b1b0eb4ee220018692a27bc5859b80"
+    },
+    {
       "path": "datos/Astra Exodus.txt",
       "size": 199,
       "sha256": "de39336b80b4a2067629d7fc7db92dda62d54727b96b16511db98f26abe90ef7"
@@ -37502,6 +38022,11 @@
       "sha256": "746fccd8e4ed46bbab35817ff5ef52445cbb36271405d844e91947e2bfbcc7ba"
     },
     {
+      "path": "datos/Beyond Good & Evil.txt",
+      "size": 222,
+      "sha256": "0309525228d839e72f36e8c7268711771c5292eccb8e28a492fe475702af2936"
+    },
+    {
       "path": "datos/Big Helmet Heroes.txt",
       "size": 205,
       "sha256": "10afd62d6283cb94ab811d6940cb5ee8276b6d94214728bc74ab5097fa6b6415"
@@ -37543,8 +38068,8 @@
     },
     {
       "path": "datos/Black Myth Wukong.txt",
-      "size": 195,
-      "sha256": "95316cb90056ba8a381ba78f5183ed71c2872e273d9005b81bd16cb72dcc1b5c"
+      "size": 188,
+      "sha256": "11f417f71c463ff9440dc2050426d5ca4dc9391ed3deb75caf8a7686c98418ac"
     },
     {
       "path": "datos/Blackwood Supporter Edition Act I.txt",
@@ -37692,6 +38217,11 @@
       "sha256": "5a596d5ff78760d836ead7ac1087ef53534b0fc8d5725617b85cea93b65d8cb0"
     },
     {
+      "path": "datos/Captured 2.txt",
+      "size": 192,
+      "sha256": "fa8bd1d6d4fbc427b4619abdd43e462eca0414689b8d63b3d9120900c5e20392"
+    },
+    {
       "path": "datos/Cardfight Vanguard Dear Days 2.txt",
       "size": 225,
       "sha256": "9c65db6da840143e39e4b10e28def86de89e6d5a85f48af065c632d61c87a8e7"
@@ -37740,6 +38270,11 @@
       "path": "datos/Children of Morta.txt",
       "size": 208,
       "sha256": "1fafda7a3c7aa8c95b94a11a1d83a576d9ef9662e41852beae51c84167e93a01"
+    },
+    {
+      "path": "datos/Chip ‘n Clawz vs The Brainioids.txt",
+      "size": 243,
+      "sha256": "cc9d89842d860ee1e75c675f7180012879ac408b6a6cb8e31a07b1301611ef27"
     },
     {
       "path": "datos/Choppy Cuts.txt",
@@ -39592,6 +40127,11 @@
       "sha256": "9071f81bad16fa835049c5ed96e8feffd83ccff29e744292e0e7fea3cca8d534"
     },
     {
+      "path": "datos/Modulus Factory Automation.txt",
+      "size": 184,
+      "sha256": "ef53641ecc3e79e140171b14ffa0baccc228ff40258b35644eb3f842089a509b"
+    },
+    {
       "path": "datos/Monster High Skulltimate Secrets.txt",
       "size": 195,
       "sha256": "c5c05aa0bfc933e441b253d8dbbb84347353c6984fdb9a97a57f7fd4e03c5548"
@@ -40007,6 +40547,11 @@
       "sha256": "84862a0241959e4668388c6d5c326bc4462fad057e6be40bb9972e2e14f5d98f"
     },
     {
+      "path": "datos/Pompeii The Legacy.txt",
+      "size": 181,
+      "sha256": "e8a792e06f1a7298c6cbd5f90fb57d6fafed713e05a337c850135d309c5b49f0"
+    },
+    {
       "path": "datos/Poppy Playtime.txt",
       "size": 196,
       "sha256": "1577eb26cbcc1477f8fa3566caf1afcd0ac800c8cc3062eb1c71ed0e7d0639e6"
@@ -40102,6 +40647,11 @@
       "sha256": "d13370a8b22c2b676bc5c3a53b0ab7d9b8741d360a0c72aa31d9b630d6a254bc"
     },
     {
+      "path": "datos/Rabbids Party of Legends.txt",
+      "size": 188,
+      "sha256": "43cdc307db82273ecc8cb9b42479bd828a725901944687918b4028f6f939327f"
+    },
+    {
       "path": "datos/Rage 2 Deluxe Edition.txt",
       "size": 189,
       "sha256": "06dc12607a9d3c0250edd177bbf20eaf6459a2b9785d33b131f208c8aa8117ac"
@@ -40115,6 +40665,11 @@
       "path": "datos/Rage of Towers.txt",
       "size": 209,
       "sha256": "94bf244463761e57f011a056218aca7b8ab7f13c997036b2c42ee096cbad64e3"
+    },
+    {
+      "path": "datos/Raidou Remastered The Mystery of the Soulless Army.txt",
+      "size": 201,
+      "sha256": "2ba11651b60239d684b18c9cfe29ef1199e2d7b55d9dbd0ef609f9a23474672a"
     },
     {
       "path": "datos/Railroad Corporation 2.txt",
@@ -40477,6 +41032,11 @@
       "sha256": "db413a0e3042e74afc6120a0c80ad13d93a5f08d975c4032e9dc290790a7807c"
     },
     {
+      "path": "datos/Shinobi Art of Vengeance.txt",
+      "size": 212,
+      "sha256": "669e17b1ee385fc27f2a3c3116e61206b789f0581d67226fb6ff3222cdd246cc"
+    },
+    {
       "path": "datos/Shujinkou.txt",
       "size": 175,
       "sha256": "aa65f6454ce85f9c231f7e71a261b01656008a9db0c5916f5d8347287d61e15f"
@@ -40767,6 +41327,11 @@
       "sha256": "534e943fbcf41456815d6ed1b6d3f4843fbb8caa9a51d4171c6129a6c51b8a0b"
     },
     {
+      "path": "datos/Strings of Fate XI Magic Dream.txt",
+      "size": 188,
+      "sha256": "e3b33f9caf6e2199f3036d1197f4adfb82399b678a3012acd67df902bcab5bf7"
+    },
+    {
       "path": "datos/Stygian Outer Gods.txt",
       "size": 205,
       "sha256": "b7451f1a1885f55825ad0ab789c5bdf2145ae6f04e139a8bd534207b4f2f8333"
@@ -40905,6 +41470,11 @@
       "path": "datos/Tekken 8 Ultimate Edition.txt",
       "size": 187,
       "sha256": "5858d11521acaef55f09500aa2f246202d15dc2e288297eeea1e6c9ac149a48f"
+    },
+    {
+      "path": "datos/Temtem Swarm.txt",
+      "size": 209,
+      "sha256": "f15ebc5d86f6c7b19d951e043c1e306bdcdc1c7c67ba24367d7dc31c8c6ec81c"
     },
     {
       "path": "datos/Tennis Elbow 4.txt",
@@ -41175,6 +41745,11 @@
       "path": "datos/The Saboteur.txt",
       "size": 172,
       "sha256": "b54172398d702caf899f4383232dcf944a5a8f7911aa33dc5cba788d3592ea42"
+    },
+    {
+      "path": "datos/The Settlers New Allies.txt",
+      "size": 215,
+      "sha256": "2a0571a90917c4997d3b3d677bec1a88689b71a52f9a19ff9ca366b92389ebd6"
     },
     {
       "path": "datos/The Sims 2 Legacy Collection.txt",

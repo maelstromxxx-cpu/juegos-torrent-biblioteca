@@ -1382,6 +1382,11 @@
       "sha256": "c98908045fdbc5a90a58aef35a643acb48c8e9fb1a8f699321cfae2282d0b2d9"
     },
     {
+      "path": "imagenes/Far Cry 6.webp",
+      "size": 13496,
+      "sha256": "45debfe5e98665c2c40d6a0d6c9925bb12e6a7e3b71ec4e7fd36adcd67e2212a"
+    },
+    {
       "path": "imagenes/Far Cry Primal Apex Edition.webp",
       "size": 76334,
       "sha256": "be3df444779306856b031f118cecd396fb78d0796ffd488df1ed4e2f03bf1d07"
@@ -2822,6 +2827,11 @@
       "sha256": "944bc0e8aa2d35a8ea5e3d2b49e945955f3b0456356d2080a06c9b841f0ad075"
     },
     {
+      "path": "imagenes/Pga Tour 2K25.webp",
+      "size": 100700,
+      "sha256": "92f1e9cebaba78cc24430bbdb7dc7f0bcf5a473d7a61b5aab34e1cc874384a97"
+    },
+    {
       "path": "imagenes/Phantom Blade Zero Deluxe Edition.webp",
       "size": 81076,
       "sha256": "70698bff88f944e125bcd3f23b5aa36819a546f6a7e0bfdc5c9390d8b6e23388"
@@ -3345,6 +3355,11 @@
       "path": "imagenes/Shujinkou.webp",
       "size": 55200,
       "sha256": "c973c84fe349865d153f3df8acf1f6eb157a6e53e28191d6936caba65691ea9c"
+    },
+    {
+      "path": "imagenes/Sid Meier’s Civilization VII.webp",
+      "size": 120258,
+      "sha256": "4d82e4a35850deb4f20337645622dd9e32f5595ed2688bc8cc641214a824a6e8"
     },
     {
       "path": "imagenes/Silent Hill 2 Digital Deluxe Edition.webp",
@@ -12872,6 +12887,31 @@
       "sha256": "85e5310d115685634f335f3a35050280e569e32dd2bbedf575f4826363391b6a"
     },
     {
+      "path": "capturas/Far Cry 6/1.webp",
+      "size": 23796,
+      "sha256": "6c2eebe86fa9fd0d4d17a2b899aa3bea9dd69ac80acd261455dc10ca09efd29d"
+    },
+    {
+      "path": "capturas/Far Cry 6/2.webp",
+      "size": 24136,
+      "sha256": "1540450bedb2d79390240de2f1dda2306275842604d15715e3a7783ac05ea406"
+    },
+    {
+      "path": "capturas/Far Cry 6/3.webp",
+      "size": 21430,
+      "sha256": "db2202fbbd7ffec3b52ba1dce1462302042c7739ce17b38160a555cd1e7b229a"
+    },
+    {
+      "path": "capturas/Far Cry 6/4.webp",
+      "size": 34490,
+      "sha256": "725e23e43bbf1b8582fa8102063f1588b30c2f614a06e666585b9c46e7165e06"
+    },
+    {
+      "path": "capturas/Far Cry 6/5.webp",
+      "size": 18586,
+      "sha256": "302bf87bf594203cabf59defc3e3291a1c2440d694aed3ba85b5ad8678b0343d"
+    },
+    {
       "path": "capturas/Far Cry Primal Apex Edition/1.webp",
       "size": 16034,
       "sha256": "2cb7b42c6e5dc7455e571b40839100c5f81f0f5c1d705176f0a5029670f62318"
@@ -21462,6 +21502,36 @@
       "sha256": "1474c013e7f739cc220f66dca080459204a82aed34b29fdaf84fa3f92b84f8bc"
     },
     {
+      "path": "capturas/Pga Tour 2K25/1.webp",
+      "size": 36360,
+      "sha256": "e2dfbf86f08e40c9a005bbabe02e7de450cff2fb13692e1f7da3a804a729cc69"
+    },
+    {
+      "path": "capturas/Pga Tour 2K25/2.webp",
+      "size": 14242,
+      "sha256": "83a71c39c1ff0efa01296fbeeffed0db28323405c81fe120271c0a016494b7ab"
+    },
+    {
+      "path": "capturas/Pga Tour 2K25/3.webp",
+      "size": 20914,
+      "sha256": "669ee356d2ece4f35fda9b527c08225f90b873ff298663c4af11cae41d8aa538"
+    },
+    {
+      "path": "capturas/Pga Tour 2K25/4.webp",
+      "size": 24390,
+      "sha256": "d0b933ad028acd8b2d226014739a52ec5c4ab39230eb90b00149852525e4368d"
+    },
+    {
+      "path": "capturas/Pga Tour 2K25/5.webp",
+      "size": 26568,
+      "sha256": "8e48f56094340512f0d17738c1c924c399371116bfc314b91867b8f136591697"
+    },
+    {
+      "path": "capturas/Pga Tour 2K25/6.webp",
+      "size": 30676,
+      "sha256": "329837ccbd4eb69a863b962407e221d3fa473e175c65960771162371ca0bec05"
+    },
+    {
       "path": "capturas/Phantom Blade Zero Deluxe Edition/1.webp",
       "size": 23098,
       "sha256": "526f333af19df9e77596005eeaf8b701c33a464d8e4e708cb173f46835212590"
@@ -24600,6 +24670,36 @@
       "path": "capturas/Shujinkou/6.webp",
       "size": 14858,
       "sha256": "5ac11d7a77a1611e84b561b8b6783a9483e07e6377bd707d56757f030d25199f"
+    },
+    {
+      "path": "capturas/Sid Meier’s Civilization VII/1.webp",
+      "size": 37728,
+      "sha256": "931a7965ffd040d5961653608a9846173a210691652004a7500deb470b1af096"
+    },
+    {
+      "path": "capturas/Sid Meier’s Civilization VII/2.webp",
+      "size": 15278,
+      "sha256": "264f47b9a0dbd1ca38879169c6405b24bcac66f90affb30ba074a3f67aa7e919"
+    },
+    {
+      "path": "capturas/Sid Meier’s Civilization VII/3.webp",
+      "size": 17048,
+      "sha256": "6f458517758fca753662e38ce99977cc363175f7d75689f75a9cfa0c880e0a0e"
+    },
+    {
+      "path": "capturas/Sid Meier’s Civilization VII/4.webp",
+      "size": 45008,
+      "sha256": "e450736f5969cadec613e82cc51002daa263b5c067ea630597360ba2648d5d35"
+    },
+    {
+      "path": "capturas/Sid Meier’s Civilization VII/5.webp",
+      "size": 55178,
+      "sha256": "78ae196b54bb1a100210f62f7c7cde9729700603705e06702d4333e65b994780"
+    },
+    {
+      "path": "capturas/Sid Meier’s Civilization VII/6.webp",
+      "size": 51310,
+      "sha256": "53abb40f5473d57b94d0fc33b0a65815f099bd6fd7ae81a89aede62a7154a4b4"
     },
     {
       "path": "capturas/Silent Hill 2 Digital Deluxe Edition/1.webp",
@@ -33552,6 +33652,11 @@
       "sha256": "63c5ce8bfa8e31c6e4ccefa371a10fc6e2c750969f2a730c87e3e9137dedcbe6"
     },
     {
+      "path": "sinopsis/Far Cry 6.txt",
+      "size": 1450,
+      "sha256": "b2b1c21293466d3b1c5cb521c12f6ed71d5e860570380231ecd18251105ca6c7"
+    },
+    {
       "path": "sinopsis/Far Cry Primal Apex Edition.txt",
       "size": 1961,
       "sha256": "c92715470f4ca8b96800789036ba85cbb0607462b7e217bab1c37d7da3103007"
@@ -34992,6 +35097,11 @@
       "sha256": "fccac60ed6b767c194b6d0ca05c7b1c8eaa04ee727e750861e19e8fe4caddb41"
     },
     {
+      "path": "sinopsis/Pga Tour 2K25.txt",
+      "size": 1658,
+      "sha256": "c87ff85d6f5d8f61a7547501a14ec76b7e653a3a97b62eb51dfee47353a97a72"
+    },
+    {
       "path": "sinopsis/Phantom Blade Zero Deluxe Edition.txt",
       "size": 1444,
       "sha256": "afbf92b005ef9c723b7256f050a49936885f0edbdb7f1c448071cc96c62370da"
@@ -35515,6 +35625,11 @@
       "path": "sinopsis/Shujinkou.txt",
       "size": 4936,
       "sha256": "6fb1d9c0744c2dc117e3e5e4b37f85bd8fcb84f050a58190ed7e7976a355a70d"
+    },
+    {
+      "path": "sinopsis/Sid Meier’s Civilization VII.txt",
+      "size": 4215,
+      "sha256": "15e21505f93676bca4764a30d99cfaf78ec024cf2d04319bf57b2c984b233457"
     },
     {
       "path": "sinopsis/Silent Hill 2 Digital Deluxe Edition.txt",
@@ -38157,6 +38272,11 @@
       "sha256": "af5065ba85aa9ff33fa084b64d322d833a9917c6247c52f16f494fdfdb3cc06d"
     },
     {
+      "path": "datos/Far Cry 6.txt",
+      "size": 253,
+      "sha256": "1a05b3499efbb9ddca55d7e92628331a89344cfa79b11439da1dd94a76c7f01c"
+    },
+    {
       "path": "datos/Far Cry Primal Apex Edition.txt",
       "size": 217,
       "sha256": "8e58f6d46d940b2b995b594caf7740f7d6d9274843cf752aba1c997468b42e27"
@@ -39597,6 +39717,11 @@
       "sha256": "98574881ee56361902976a4bb31b7cd916b73900b30e6e2e1c719d9b96abce30"
     },
     {
+      "path": "datos/Pga Tour 2K25.txt",
+      "size": 192,
+      "sha256": "7957a9cb6b491dcd876e896971d0bd4e9e5ca424e7396f00f7fb0fcedf16162a"
+    },
+    {
       "path": "datos/Phantom Blade Zero Deluxe Edition.txt",
       "size": 209,
       "sha256": "8d22c2431ff70190b0cdecb4a036d073dc26c414085554fbb3799f6a5335c110"
@@ -40120,6 +40245,11 @@
       "path": "datos/Shujinkou.txt",
       "size": 175,
       "sha256": "aa65f6454ce85f9c231f7e71a261b01656008a9db0c5916f5d8347287d61e15f"
+    },
+    {
+      "path": "datos/Sid Meier’s Civilization VII.txt",
+      "size": 220,
+      "sha256": "796ee0500f18d8f8c7e81a7bfc427a707cb1a238bccbc260152aac9ed531c02b"
     },
     {
       "path": "datos/Silent Hill 2 Digital Deluxe Edition.txt",

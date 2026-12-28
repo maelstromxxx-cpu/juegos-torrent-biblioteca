@@ -27,6 +27,11 @@
       "sha256": "805a1e003566825c96821fd1337dcf5af6439dec3c24116d6b3be3d51dd8542e"
     },
     {
+      "path": "imagenes/A Total War Saga Troy.webp",
+      "size": 52468,
+      "sha256": "8bdb2950f877037bfba9bff42f1586f7416ea11f940ebe77ef4028a7db39c4b2"
+    },
+    {
       "path": "imagenes/Absolutely Nothing Good.webp",
       "size": 70326,
       "sha256": "71fcf988d955eae2a320d4751984303028f87fbed1479ece4fa08e70e2045551"
@@ -1695,6 +1700,11 @@
       "path": "imagenes/GreedFall The Dying World.webp",
       "size": 59930,
       "sha256": "c3b8999bee31961b92db127a006c2ae581a3dc10c8842a451a5ea64da0ae1fbd"
+    },
+    {
+      "path": "imagenes/Grid Legends.webp",
+      "size": 39966,
+      "sha256": "6a76b49a837b0cf923fe8c73401331535a096bca1608cb8f54cf1c66a6921bcc"
     },
     {
       "path": "imagenes/Grime II.webp",
@@ -3502,6 +3512,11 @@
       "sha256": "7480ee59930b7016a494552330024274793f16ce4bc48e30fd29549c6e630795"
     },
     {
+      "path": "imagenes/Sonic Superstars.webp",
+      "size": 77362,
+      "sha256": "a4588526ca8e8972658889ba841152f85fc65c20f361bdfa9e428d51bd9aa461"
+    },
+    {
       "path": "imagenes/Soul Hackers 2.webp",
       "size": 88288,
       "sha256": "3f1c8d4e70c0d3ef40caafc3c285cac9ecc2bd7fbfe6e97bbad287316b3d2592"
@@ -3992,6 +4007,11 @@
       "sha256": "2cbe515824b1905fe233d45a9f176e90d47613d9decf2de8244f2c6509e3726b"
     },
     {
+      "path": "imagenes/The Long Dark.webp",
+      "size": 30312,
+      "sha256": "03ff63fb4b1044b8faf75d90fe0a4b82c8df504070299e8b46c664217918a45a"
+    },
+    {
       "path": "imagenes/The Lord of the Rings War in the North Legacy Edition.webp",
       "size": 36430,
       "sha256": "d28760c70637d54baab3ffd7c0d4075dd9a171935bcc3e76b29672b6ebfcc170"
@@ -4322,6 +4342,11 @@
       "sha256": "5aa74a252deeaf76b46117757d701162375fe7a6c3b9f3c891f2329cf594bbe3"
     },
     {
+      "path": "imagenes/Valiant Hearts Coming Home.webp",
+      "size": 31716,
+      "sha256": "be6a4b8c2c5d9f32a24ac4529bb377d215e0ae4cbb3b908cf813768de83fcc62"
+    },
+    {
       "path": "imagenes/Vampire Survivors.webp",
       "size": 42712,
       "sha256": "8754042289bce6a92bc579ecceeace5c51a80492e489ba634887188df427d2b9"
@@ -4592,6 +4617,11 @@
       "sha256": "fbf05f8fe76bcda7149b70474cb11bf47218e7caee87cfe8900bbccaf2f1dcda"
     },
     {
+      "path": "imagenes/Yakuza Kiwami 3 & Dark Ties.webp",
+      "size": 37996,
+      "sha256": "8e2bf2067c3255d346ef19c6ab39be3577fb57a9e6916ced239d39aa23bf9651"
+    },
+    {
       "path": "imagenes/Yasuke Simulator Digital Deluxe Edition.webp",
       "size": 57912,
       "sha256": "aa21b8dc771c23ed9f35eb359883028958447d6afa4e9f26acb06b96a134a729"
@@ -4770,6 +4800,31 @@
       "path": "capturas/A Quiet Place The Road Ahead/6.webp",
       "size": 7736,
       "sha256": "b9c0b9d25483ebb30b941d118da3d2afb482922bab175b12b31b259f718bc120"
+    },
+    {
+      "path": "capturas/A Total War Saga Troy/1.webp",
+      "size": 40704,
+      "sha256": "2cdeabe31be173ea03dab9837387fbb22375c724bc92a443740e777775932e17"
+    },
+    {
+      "path": "capturas/A Total War Saga Troy/2.webp",
+      "size": 35832,
+      "sha256": "8c1aaa70600d169fd013374c495304a77a61910ced90b5822de15bbcb5a9446d"
+    },
+    {
+      "path": "capturas/A Total War Saga Troy/3.webp",
+      "size": 20478,
+      "sha256": "09f0e6d42d3df39aabcabf6ce58a3cbcb8eada9a9d07922c9e55af1e2d8bf776"
+    },
+    {
+      "path": "capturas/A Total War Saga Troy/4.webp",
+      "size": 35598,
+      "sha256": "6c7c1bdf8005242a5e113a3316fd01bb0a5856b20416c7a49682267aaaa2d4e3"
+    },
+    {
+      "path": "capturas/A Total War Saga Troy/5.webp",
+      "size": 33640,
+      "sha256": "556315fe21b6fd593b54bfe9095de1a96190591e0ec5207ebf5ac3116e7377b7"
     },
     {
       "path": "capturas/Absolutely Nothing Good/1.webp",
@@ -14770,6 +14825,36 @@
       "path": "capturas/GreedFall The Dying World/6.webp",
       "size": 53978,
       "sha256": "585783aa4981ae3d8a600a0e7492234f8a40156ad60e39c7f69c694346c84d8d"
+    },
+    {
+      "path": "capturas/Grid Legends/1.webp",
+      "size": 25586,
+      "sha256": "93389ddd815a8c9d4beb22ba24c9e0d842cac532878439c834e4b0d5894d31f4"
+    },
+    {
+      "path": "capturas/Grid Legends/2.webp",
+      "size": 26436,
+      "sha256": "e00f9d1baaf3af44b5e93f4463dc82ae3205817cfb3532f754ea23b90f529bee"
+    },
+    {
+      "path": "capturas/Grid Legends/3.webp",
+      "size": 19410,
+      "sha256": "7dbc4876087ea7fe7fe9f5538f8fd7667efa007dc47fac5cb1bac7c91adb016e"
+    },
+    {
+      "path": "capturas/Grid Legends/4.webp",
+      "size": 29832,
+      "sha256": "a6dff82c532159df305d5fdf4b26c75b6e521609c18b8d30f9ae7eedd65ca812"
+    },
+    {
+      "path": "capturas/Grid Legends/5.webp",
+      "size": 25408,
+      "sha256": "c40d8931219e2f671cef324203905018fa4537f373dfb1509386d2067f34fa28"
+    },
+    {
+      "path": "capturas/Grid Legends/6.webp",
+      "size": 18672,
+      "sha256": "4c557cb4a13b1c995f63da6b30633986851e31a485f667bc6cc52d5c86f5a66a"
     },
     {
       "path": "capturas/Grime II/1.webp",
@@ -25567,6 +25652,31 @@
       "sha256": "ac7fab77e21bbd0157b21737938252b0015ad6d2747db6a08d08a3da08991df6"
     },
     {
+      "path": "capturas/Sonic Superstars/1.webp",
+      "size": 28266,
+      "sha256": "4bb67dfc74dd9462ff608a13b883651a79545b45bc012339c4f95f32dde10641"
+    },
+    {
+      "path": "capturas/Sonic Superstars/2.webp",
+      "size": 34772,
+      "sha256": "d2fd2a15ecc80bcd0762e4472bd8350f6f9a422f8c40a1a87e73d9723677efaa"
+    },
+    {
+      "path": "capturas/Sonic Superstars/3.webp",
+      "size": 11700,
+      "sha256": "f932a9962019a4ab2cc077adef991b6d4f1dc2ac62e39de91760aabbd87bb2a1"
+    },
+    {
+      "path": "capturas/Sonic Superstars/4.webp",
+      "size": 13816,
+      "sha256": "f49b9b6f4ea98e73112ebebd431959e07c995f0ffbe45dca1603dd95350204a0"
+    },
+    {
+      "path": "capturas/Sonic Superstars/5.webp",
+      "size": 28932,
+      "sha256": "9b1daaa3ef84ce1bb40344e3b95f42f1b2fed56d3ef658c3d3db5763a9ba49a1"
+    },
+    {
       "path": "capturas/Soul Hackers 2/1.webp",
       "size": 17010,
       "sha256": "7ebd91ab555ca0441077593bc1e0c4b9ffde8b79f846da741361c1ae789adb00"
@@ -28547,6 +28657,36 @@
       "sha256": "2b62fe63a3e68989aff7010e71c54839cf54f61bb0ace053ae28379bb63007a2"
     },
     {
+      "path": "capturas/The Long Dark/1.webp",
+      "size": 6406,
+      "sha256": "6f05194a13a89c3feba337c760e3b26cfef4a909bd2c0a395e6754d030617dce"
+    },
+    {
+      "path": "capturas/The Long Dark/2.webp",
+      "size": 13140,
+      "sha256": "2817c7a3799d63293655a1c34cc567b3732c015089fa19947e8ad8d6fee7bd46"
+    },
+    {
+      "path": "capturas/The Long Dark/3.webp",
+      "size": 6604,
+      "sha256": "707c7de90d8dfc2d707697a70fa6c0e5790e3e98e13e6f118c97e1b8ca03e193"
+    },
+    {
+      "path": "capturas/The Long Dark/4.webp",
+      "size": 14626,
+      "sha256": "80b44f9b629e98c1086c83b200fb8ca3dbf5c952967a6e7176b2a4fa66086428"
+    },
+    {
+      "path": "capturas/The Long Dark/5.webp",
+      "size": 25484,
+      "sha256": "00c7a79e3e7e96849e0afc63704e12c1d5894443b89d818550faa8722dbe2edb"
+    },
+    {
+      "path": "capturas/The Long Dark/6.webp",
+      "size": 11442,
+      "sha256": "3650db9ebb8d82b2d9ca1445ede5a2673261e24568c727c3db8f70d4eee8c108"
+    },
+    {
       "path": "capturas/The Lord of the Rings War in the North Legacy Edition/1.webp",
       "size": 22954,
       "sha256": "6f254d5fd35a02fc1c89ac422173f07794b607caf5538e3c1eba9a1ce11371e4"
@@ -30487,6 +30627,31 @@
       "sha256": "cf4bfbea63815e59289f4ab78ed868d93dbcf04547f8e9da629a7b598c5162b4"
     },
     {
+      "path": "capturas/Valiant Hearts Coming Home/1.webp",
+      "size": 37742,
+      "sha256": "5275d7f973a823f649bacb82cbccf4b209ddf3e392b8d49f2d83ce68a4523d0c"
+    },
+    {
+      "path": "capturas/Valiant Hearts Coming Home/2.webp",
+      "size": 41068,
+      "sha256": "f57274988f524ec1ae67cdaba7042ca2a4b98870348e9c260b0046f4867c766f"
+    },
+    {
+      "path": "capturas/Valiant Hearts Coming Home/3.webp",
+      "size": 24798,
+      "sha256": "ebdd7c99de5a971c67c189af5cddac27a829bd05e52764b6d386970647ec0aea"
+    },
+    {
+      "path": "capturas/Valiant Hearts Coming Home/4.webp",
+      "size": 42440,
+      "sha256": "6224b1eee729ef5dbcc1ddb61a8e7cef5bd621a80674ed5f8efc7ffab54d3df2"
+    },
+    {
+      "path": "capturas/Valiant Hearts Coming Home/5.webp",
+      "size": 21824,
+      "sha256": "54c91811e8e9de64ae91d9bf22ebcb1ce7df97eec1b84fb60b56c8df842ffce8"
+    },
+    {
       "path": "capturas/Vampire Survivors/1.webp",
       "size": 61148,
       "sha256": "57032863a50fe427c03cb6628bd07703907960c22b6fca2341d010003267abca"
@@ -32097,6 +32262,36 @@
       "sha256": "b68160907bee1b035015f29ab025ddb9062c712d3081e338c32d2eb93ddbbea9"
     },
     {
+      "path": "capturas/Yakuza Kiwami 3 & Dark Ties/1.webp",
+      "size": 19820,
+      "sha256": "ce346f23ac94d494380b675d186deb67ed29429f5cef6acdeb8a1f9c129e9157"
+    },
+    {
+      "path": "capturas/Yakuza Kiwami 3 & Dark Ties/2.webp",
+      "size": 10228,
+      "sha256": "3e28fdacdb46286246803e5781f7e53d54bcb36a7f7fdb9df37cfbae4d683819"
+    },
+    {
+      "path": "capturas/Yakuza Kiwami 3 & Dark Ties/3.webp",
+      "size": 50942,
+      "sha256": "698687587ade097ae6bf22dbfed3cf5decf195b92f601d86e1e2cdcb7ca72bef"
+    },
+    {
+      "path": "capturas/Yakuza Kiwami 3 & Dark Ties/4.webp",
+      "size": 32630,
+      "sha256": "2e81baa1599cc995d236402f65ab4eba91c0ac484865fe981581cf38a2324c6c"
+    },
+    {
+      "path": "capturas/Yakuza Kiwami 3 & Dark Ties/5.webp",
+      "size": 35748,
+      "sha256": "ebab2451165ec0c36c4d7b41d1f6a0b1b25d7fdb00a584cb753676b72efba24f"
+    },
+    {
+      "path": "capturas/Yakuza Kiwami 3 & Dark Ties/6.webp",
+      "size": 11548,
+      "sha256": "910c32f2658d10d5df94076b0c28bdddd5e61817c4900b72c298692124621c73"
+    },
+    {
       "path": "capturas/Yasuke Simulator Digital Deluxe Edition/1.webp",
       "size": 18416,
       "sha256": "7ff29c0e0aa323cae524c169de970831b42673fce08068ee006a03b38668dbbf"
@@ -32295,6 +32490,11 @@
       "path": "sinopsis/A Quiet Place The Road Ahead.txt",
       "size": 1217,
       "sha256": "3511a326959d77f5ba6300a843ab131335193509a5e22dfb3ecf4190a9849729"
+    },
+    {
+      "path": "sinopsis/A Total War Saga Troy.txt",
+      "size": 890,
+      "sha256": "7377419a5742e33d164972c7d9da9b88042ad8d513c57766bb2a6aa64b1a9e6b"
     },
     {
       "path": "sinopsis/Absolutely Nothing Good.txt",
@@ -33965,6 +34165,11 @@
       "path": "sinopsis/GreedFall The Dying World.txt",
       "size": 4123,
       "sha256": "484596494b2704e9f9442277c494fae84654983e82a567fcefab836cfcfd5c77"
+    },
+    {
+      "path": "sinopsis/Grid Legends.txt",
+      "size": 1444,
+      "sha256": "19d7a1714a98bc652a77e7efacade2c4c1966750ee19edd4bde38995c56d508e"
     },
     {
       "path": "sinopsis/Grime II.txt",
@@ -35772,6 +35977,11 @@
       "sha256": "b1628fdaa707369420674adc86d24c5c8db55972eea3ba7cd4b5fa1c098c8c14"
     },
     {
+      "path": "sinopsis/Sonic Superstars.txt",
+      "size": 1551,
+      "sha256": "5656bb5c3e49374a4809c09163ef8893b7243e8fe929a43616979ac1ce56a463"
+    },
+    {
       "path": "sinopsis/Soul Hackers 2.txt",
       "size": 1877,
       "sha256": "372f795249ccaf64a5a78a1b7222c7711c97d41b781892a5cc212e6a9a05dc15"
@@ -36262,6 +36472,11 @@
       "sha256": "f928c2a5dc4ba6c39db7441430f7f13877f777a668dfa4e3be1d1f389acf2653"
     },
     {
+      "path": "sinopsis/The Long Dark.txt",
+      "size": 5721,
+      "sha256": "c2b734363107c9b24cf290a92043aed7dfb6cf26c1747425e46a908bda40974f"
+    },
+    {
       "path": "sinopsis/The Lord of the Rings War in the North Legacy Edition.txt",
       "size": 707,
       "sha256": "7d70615f2167272a92d7c8ce4b343cf9de1ff976523d3dc83ff78bca4c8e1673"
@@ -36592,6 +36807,11 @@
       "sha256": "8b1eb837459083082e211e69ec4ddf310f869ccb9f5cbb73e0c274b8e68b6e5c"
     },
     {
+      "path": "sinopsis/Valiant Hearts Coming Home.txt",
+      "size": 1754,
+      "sha256": "4ea368be56623848b98b636b0c91fc8980c5090fd70ed2ea088a9952ef02af61"
+    },
+    {
       "path": "sinopsis/Vampire Survivors.txt",
       "size": 1160,
       "sha256": "ce61ae2ba291b7e57e3595a3bf08bba11d1a1ff1234ab7ec83c6e4c9c295bf4f"
@@ -36862,6 +37082,11 @@
       "sha256": "376358b9d983794e02f2cc08841edc37aa6c9234d8ebdbe9fa46bd10745eb7f2"
     },
     {
+      "path": "sinopsis/Yakuza Kiwami 3 & Dark Ties.txt",
+      "size": 1097,
+      "sha256": "c47e0e86b8c5706fb301ba96d7a59b2ce90a2348dceeb08446b3c5c0c557c0cd"
+    },
+    {
       "path": "sinopsis/Yasuke Simulator Digital Deluxe Edition.txt",
       "size": 364,
       "sha256": "cf2c48d7f2d2c57c124f41ae14bd0f408d90dc16f7680c1e455620ac33d92168"
@@ -36915,6 +37140,11 @@
       "path": "datos/A Quiet Place The Road Ahead.txt",
       "size": 218,
       "sha256": "3c4c51410bd560e81542944ad266b97808937b85d2ad2fe5c96bf1f2e313b554"
+    },
+    {
+      "path": "datos/A Total War Saga Troy.txt",
+      "size": 220,
+      "sha256": "18bbdfa69950d04a5ea82ccd667cd718799663e6da5c11bf2ec927268ab4764c"
     },
     {
       "path": "datos/Absolutely Nothing Good.txt",
@@ -38585,6 +38815,11 @@
       "path": "datos/GreedFall The Dying World.txt",
       "size": 210,
       "sha256": "cb9cb664900275d7629dff0400d440fed2c3041d0f05ce6ea26865ac6629687a"
+    },
+    {
+      "path": "datos/Grid Legends.txt",
+      "size": 263,
+      "sha256": "512b6537776564f76fcd8415cab02a30b804f7d53926f57494a73fa8e1713f40"
     },
     {
       "path": "datos/Grime II.txt",
@@ -40392,6 +40627,11 @@
       "sha256": "706686d0f2a13b477d8c67fcbd7cc85051da05d86324cc7b34e529adf3ef1a01"
     },
     {
+      "path": "datos/Sonic Superstars.txt",
+      "size": 195,
+      "sha256": "8c6e3a823be34fcabf5140339990afe1d194c0525eda29b434608d1668e70262"
+    },
+    {
       "path": "datos/Soul Hackers 2.txt",
       "size": 195,
       "sha256": "5a019e8b8d125bfd251a5bcd734a0f94e788263c402d50fb7394a130b5c5d43a"
@@ -40882,6 +41122,11 @@
       "sha256": "dd1388f2c4481a9d3ffe21a747031630b300823237b510f31d5341ee253b04be"
     },
     {
+      "path": "datos/The Long Dark.txt",
+      "size": 208,
+      "sha256": "a8da6ea7d1eba3442227c2e49581a11a7be85a34e392491b21b3ea33534c2e72"
+    },
+    {
       "path": "datos/The Lord of the Rings War in the North Legacy Edition.txt",
       "size": 181,
       "sha256": "5851e6ff9114583cc43434f440ff87baca52deb0d95114161a7eeaaf38da2b22"
@@ -41212,6 +41457,11 @@
       "sha256": "24982845de3be87a4fc88dc0c5c9abf0cf6d62b0b4b5fe7e88ba25a603ff0d31"
     },
     {
+      "path": "datos/Valiant Hearts Coming Home.txt",
+      "size": 182,
+      "sha256": "fb5537d350c188adb879b33bfdbdf58e848f11dea91750328867402c73957821"
+    },
+    {
       "path": "datos/Vampire Survivors.txt",
       "size": 234,
       "sha256": "d01c73229d46f8b4c89e222dccc5a1ab31d6f5d5299be7adb831b18c2e564d61"
@@ -41480,6 +41730,11 @@
       "path": "datos/Wéko The Mask Gatherer.txt",
       "size": 190,
       "sha256": "e6efc6f1e55e337f127f9e9a724d0c6d3fd7320cf20d12060a64ff22ca6ee5b4"
+    },
+    {
+      "path": "datos/Yakuza Kiwami 3 & Dark Ties.txt",
+      "size": 253,
+      "sha256": "f963c907880c74412faafa75f8502ab0c0b2eca71822e7d51f3844cf21d81dbb"
     },
     {
       "path": "datos/Yasuke Simulator Digital Deluxe Edition.txt",

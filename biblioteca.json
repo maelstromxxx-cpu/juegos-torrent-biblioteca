@@ -1272,6 +1272,11 @@
       "sha256": "a46321383ce5e3b35da82418387ceea0849d529eaaeb64ae6e81857cd88b4bb4"
     },
     {
+      "path": "imagenes/Ea Sports Madden NFL 26.webp",
+      "size": 13040,
+      "sha256": "4abffd6f71755e091a969bfd72111a6d8c8403fb9df3ed979fd8e2a5f492be52"
+    },
+    {
       "path": "imagenes/Ea Sports Wrc.webp",
       "size": 85400,
       "sha256": "8e63999286d6713a641de098d6c2a5be21ebac40becdf244e32a762629d5e2dc"
@@ -2792,6 +2797,11 @@
       "sha256": "abd11edbe75968918ee64e8b3a631c89f6cfa6784fc9ced6a5421e797126f6c8"
     },
     {
+      "path": "imagenes/Old World.webp",
+      "size": 24886,
+      "sha256": "21b4433aede8ebe6a6da2e58b2d3f79775652d5c0759093081fc508321da7b97"
+    },
+    {
       "path": "imagenes/Once Upon A Katamari.webp",
       "size": 44714,
       "sha256": "64799ca0b7e8aadd91736a19f5f299e985ed9f6bfafd5bfbe84c4a27b9ce3ca0"
@@ -2905,6 +2915,11 @@
       "path": "imagenes/PBA Pro Bowling 2027.webp",
       "size": 29774,
       "sha256": "fb54d596b02aba9908e48da0a5cc546bfe5d61e71afcc9132fba867b6da79358"
+    },
+    {
+      "path": "imagenes/People of Note.webp",
+      "size": 56852,
+      "sha256": "c2b3d204adb9e4fe641c2a75d6468e83a9a94861072fd92f30984b7803d93a44"
     },
     {
       "path": "imagenes/Peregrino.webp",
@@ -3180,6 +3195,11 @@
       "path": "imagenes/Red Dead Redemption.webp",
       "size": 64474,
       "sha256": "3b17a89fe6e5349b2ee676a910e369edb7ae7e6637ad50af51508f1718a98e7c"
+    },
+    {
+      "path": "imagenes/Redfall.webp",
+      "size": 50190,
+      "sha256": "1184d22b0a56768d8141d815e4441988bdc68a3e6304e332aec0497f6961971e"
     },
     {
       "path": "imagenes/Relooted.webp",
@@ -4022,6 +4042,11 @@
       "sha256": "4b8dfc94a5dcffdba2667e86771bee0b1c839a75bd25b4f3f3069ec4c709f967"
     },
     {
+      "path": "imagenes/The Bus.webp",
+      "size": 37454,
+      "sha256": "50f157da0394a20f6cf867eaa2959ddfb220900d3f9e2c3f2eb6fe3f6dadb388"
+    },
+    {
       "path": "imagenes/The Butcher’s Village.webp",
       "size": 14710,
       "sha256": "d3b7cb6e7d6d586d4ffada9ac73397a77280c15da89ddc3b933917814a84a608"
@@ -4620,6 +4645,11 @@
       "path": "imagenes/Warhammer 40000 Dawn of War Definitive Edition.webp",
       "size": 74468,
       "sha256": "0c5c6010bcfcda41d0cacb10e050bd35b615c955afba49f219878a9425535f54"
+    },
+    {
+      "path": "imagenes/Warhammer Age of Sigmar Realms of Ruin.webp",
+      "size": 48226,
+      "sha256": "f1eeaf8eadcf3bc47cd02d4a2430df6ec4b153644d6a1d88dcb6befd344f3cb9"
     },
     {
       "path": "imagenes/WARNO Gold Edition.webp",
@@ -12380,6 +12410,31 @@
       "path": "capturas/EA SPORTS FIFA 23/6.webp",
       "size": 21184,
       "sha256": "32523a1eef6581babf8a59fe05eae73bdb352483192555614c5dbec7dc04d9cf"
+    },
+    {
+      "path": "capturas/Ea Sports Madden NFL 26/1.webp",
+      "size": 13914,
+      "sha256": "20a1255f06ac38845a751e682d1d60a888aa57ea324dfea5ba1ac9060f8e5227"
+    },
+    {
+      "path": "capturas/Ea Sports Madden NFL 26/2.webp",
+      "size": 18996,
+      "sha256": "3d955f5d8fcc3d102a84a69f70e581183f693963168b21ae379d9fe396b2b584"
+    },
+    {
+      "path": "capturas/Ea Sports Madden NFL 26/3.webp",
+      "size": 13852,
+      "sha256": "12220259e12afaaabd6277f107ca6e895bc9cd8dc2062c9b0f862b351867e52f"
+    },
+    {
+      "path": "capturas/Ea Sports Madden NFL 26/4.webp",
+      "size": 18976,
+      "sha256": "35b33c27aefdf3414abd7cd4133f385a11d2e17d9ab825f16b93be6846ada0f1"
+    },
+    {
+      "path": "capturas/Ea Sports Madden NFL 26/5.webp",
+      "size": 23386,
+      "sha256": "c1eec44cc08b38b6726b4789c3520b2cfe8845642100173f38575f151e698815"
     },
     {
       "path": "capturas/Ea Sports Wrc/1.webp",
@@ -21477,6 +21532,36 @@
       "sha256": "78ea2b3597d24914f5daf2c103e262c252a4bd7b61be9cedb828f34567cf42c4"
     },
     {
+      "path": "capturas/Old World/1.webp",
+      "size": 12792,
+      "sha256": "9c2f889a782f14add76e9df8cb08ec8a3c4e5657a6d6860f944c70a699f87431"
+    },
+    {
+      "path": "capturas/Old World/2.webp",
+      "size": 21970,
+      "sha256": "743dbfe85827ced2506837404f1c6222ae8080518127d133f80b3af66869ee9f"
+    },
+    {
+      "path": "capturas/Old World/3.webp",
+      "size": 34472,
+      "sha256": "fccddacebf1e0b2c41519d8ca16285f3849b57d83a82b433d786d46579270f72"
+    },
+    {
+      "path": "capturas/Old World/4.webp",
+      "size": 32700,
+      "sha256": "662cda5f6e495e63b8f5026d886b640679392e0f04047ea5e058f99e67099f1c"
+    },
+    {
+      "path": "capturas/Old World/5.webp",
+      "size": 16282,
+      "sha256": "900f831bec8f5acc4e091fa670a7bae32f98cba89336e075972e815805cb6019"
+    },
+    {
+      "path": "capturas/Old World/6.webp",
+      "size": 23610,
+      "sha256": "c7a1d6834b3da48d3395afa464262b1b580aa529df1f437497976d47f8ec51f7"
+    },
+    {
       "path": "capturas/Once Upon A Katamari/1.webp",
       "size": 32674,
       "sha256": "b10cd6daa05c5375b511bea31fce04f9dc062c0464792ff0b0fe6958b6870c53"
@@ -22165,6 +22250,36 @@
       "path": "capturas/PBA Pro Bowling 2027/6.webp",
       "size": 8586,
       "sha256": "41894b217094328728ce9fe60dc250c743a1cb760daf7d1c85dbcb12a6ede9bc"
+    },
+    {
+      "path": "capturas/People of Note/1.webp",
+      "size": 13818,
+      "sha256": "d8e49a116296a8ba14578afe67ca4e29e51d7bd117c8696f7dfc7d80c65cc46d"
+    },
+    {
+      "path": "capturas/People of Note/2.webp",
+      "size": 29038,
+      "sha256": "9dd77d8542441e412d9d0a5f2d0bf0fab44988886580e245010e235693206c1d"
+    },
+    {
+      "path": "capturas/People of Note/3.webp",
+      "size": 39110,
+      "sha256": "03551c5cc930b9afc12c5767b71b3d7277fab2aed865622fb7493b75215fee5f"
+    },
+    {
+      "path": "capturas/People of Note/4.webp",
+      "size": 33856,
+      "sha256": "5a7efce072a6f7935e88edb92f348fecfd60f05bb8f65d34184b53969e1dc90e"
+    },
+    {
+      "path": "capturas/People of Note/5.webp",
+      "size": 13350,
+      "sha256": "20f2fb51c2041dccdad5f7c6050eb2ba65189c09038befeaf2e04efdd7d56aa6"
+    },
+    {
+      "path": "capturas/People of Note/6.webp",
+      "size": 24738,
+      "sha256": "5b6afbd6a75b7dcbca2bd8704bbd9393adc5397bd6ce657234d0afd0e887aaa2"
     },
     {
       "path": "capturas/Peregrino/1.webp",
@@ -23810,6 +23925,36 @@
       "path": "capturas/Red Dead Redemption 2 Ultimate Edition/6.webp",
       "size": 14604,
       "sha256": "b9a5a4e25d9837ff8ac56908f875ea6a7d76b65ac757007dbcf93a186a0177b6"
+    },
+    {
+      "path": "capturas/Redfall/1.webp",
+      "size": 23702,
+      "sha256": "53bbb2e7b37cce53925ac3e8f2cd4c0a167a13efe63847c2eaf1426a8b1271c2"
+    },
+    {
+      "path": "capturas/Redfall/2.webp",
+      "size": 21882,
+      "sha256": "abfbd698c9c4e0dede3d8bdab3505fb72a33b81c89c09c25dea35ad6aefec486"
+    },
+    {
+      "path": "capturas/Redfall/3.webp",
+      "size": 27362,
+      "sha256": "652506f2497ee24bb48f135b196e912fbaf1c98e3fb359baba34117cdeb45b13"
+    },
+    {
+      "path": "capturas/Redfall/4.webp",
+      "size": 11576,
+      "sha256": "dc193ca1c0e895beda6151d7c3b6aef74bfab3c4da28f9c570a6a8efdf4b4a93"
+    },
+    {
+      "path": "capturas/Redfall/5.webp",
+      "size": 16558,
+      "sha256": "5403b269adf45c65488ce3a76717e42bc39aa564b6ebda57dc241e15c0340440"
+    },
+    {
+      "path": "capturas/Redfall/6.webp",
+      "size": 19438,
+      "sha256": "b4cf8da4d769101f93dc713175d8c419f4a7737d13ea77d3402255d3d2d4a477"
     },
     {
       "path": "capturas/Relooted/1.webp",
@@ -28877,6 +29022,36 @@
       "sha256": "9ce67baf860ae98a5a13d3c176bc33180bde40fd8cb4d6fa67ae73130a554579"
     },
     {
+      "path": "capturas/The Bus/1.webp",
+      "size": 22066,
+      "sha256": "6b5bdb9ea49166a70adbefd5aa7de29ad4d04c95c1a9c853d7d2eee037335a77"
+    },
+    {
+      "path": "capturas/The Bus/2.webp",
+      "size": 18272,
+      "sha256": "cbfe0c0e1fbeb7f6d99e9b154ae8810daf6efe5c5de2e4cefcf32a6e81646df6"
+    },
+    {
+      "path": "capturas/The Bus/3.webp",
+      "size": 18818,
+      "sha256": "f4f8023a73e1a3c980c5a56680019de48847bf370a15a7b4efdb2b43ced37362"
+    },
+    {
+      "path": "capturas/The Bus/4.webp",
+      "size": 31234,
+      "sha256": "0379081cdf4fc900252b33f5fe15a4e73a714e21517eeb0e108fcc9d99fc0fa7"
+    },
+    {
+      "path": "capturas/The Bus/5.webp",
+      "size": 21132,
+      "sha256": "02094532ed51c2e16803e2406fe7f1f2084a986a51564b63c4f1b755a3fd8fcd"
+    },
+    {
+      "path": "capturas/The Bus/6.webp",
+      "size": 36306,
+      "sha256": "d0f5fef01e38ad6d63cf63a96d589e6ee38bbcb1b2ffeb044f6d9c72cd25fe4f"
+    },
+    {
       "path": "capturas/The Butcher’s Village/1.webp",
       "size": 10948,
       "sha256": "c540169f6f7b5e29500560549113fd40ce388d93bf51d8e3410af9c8830fc962"
@@ -32457,6 +32632,36 @@
       "sha256": "00a14a608c2435aad7ccb8de3b706f1f2124324e2a8d845214deb4e564e435fd"
     },
     {
+      "path": "capturas/Warhammer Age of Sigmar Realms of Ruin/1.webp",
+      "size": 33226,
+      "sha256": "d888aefc2d9b45667ff86dc7dd1333ae2c7cc7e4953b670c31a7ed3295911063"
+    },
+    {
+      "path": "capturas/Warhammer Age of Sigmar Realms of Ruin/2.webp",
+      "size": 41872,
+      "sha256": "80c58551dfe87b6af61c058db3a5ca4826c4351e24697d289a96afb491388c5a"
+    },
+    {
+      "path": "capturas/Warhammer Age of Sigmar Realms of Ruin/3.webp",
+      "size": 31634,
+      "sha256": "2beecba2bb55820a640ae5a9ddeeb3bfd303c3e2c11b5eedc875d918edc1eca3"
+    },
+    {
+      "path": "capturas/Warhammer Age of Sigmar Realms of Ruin/4.webp",
+      "size": 37276,
+      "sha256": "bbbb2d7b2626afb0f64a050f23b9d7be08c1bf8d8f6453d594d8048da4994f1b"
+    },
+    {
+      "path": "capturas/Warhammer Age of Sigmar Realms of Ruin/5.webp",
+      "size": 19830,
+      "sha256": "285cf34169a8c605246a610483c4087d6fececd549da3702883cb5bc154b9f48"
+    },
+    {
+      "path": "capturas/Warhammer Age of Sigmar Realms of Ruin/6.webp",
+      "size": 24642,
+      "sha256": "752faf2736abd7f645854b61f1d31ca5da27b3251eb9ae76110cca31904502fd"
+    },
+    {
       "path": "capturas/WARNO Gold Edition/1.webp",
       "size": 34882,
       "sha256": "241f71f29d0fe916659df6bc5334f2aa16acc5458be06e0d83d2a2efde23dd8d"
@@ -34907,6 +35112,11 @@
       "sha256": "80baf801b53693691f8977f282fcf326e99d3dff2ce4415ecf97d5e25b1a08f5"
     },
     {
+      "path": "sinopsis/Ea Sports Madden NFL 26.txt",
+      "size": 2614,
+      "sha256": "77a8d25514d367fab9c3cb4a113efdcd6ee2a23011ac7154d27e7a9b43f50c27"
+    },
+    {
       "path": "sinopsis/Ea Sports Wrc.txt",
       "size": 253,
       "sha256": "d7089f4e6648c785ae06efa0515e530fd878daf59da8606bcdd39d983f08f4fc"
@@ -36427,6 +36637,11 @@
       "sha256": "bde54220b8a448a42a2c1bfd0e3648153d705beaba57bd0290fb19bdb8136f9f"
     },
     {
+      "path": "sinopsis/Old World.txt",
+      "size": 1605,
+      "sha256": "e9a933a4d5ee2c0ea31d982910e4ed748f43718b4a4f5d145aa8fe8ad929a198"
+    },
+    {
       "path": "sinopsis/Once Upon A Katamari.txt",
       "size": 1396,
       "sha256": "8784c30dd610f1887dfa83e311c7a6d2c87fa56c50dbaf7bde783ab14e7d0fdc"
@@ -36540,6 +36755,11 @@
       "path": "sinopsis/PBA Pro Bowling 2027.txt",
       "size": 596,
       "sha256": "bb1bab03232ef54d6e36d4c8d225aa60eae0afba3ed89d1f895227e1911aa43e"
+    },
+    {
+      "path": "sinopsis/People of Note.txt",
+      "size": 2163,
+      "sha256": "6707627e41fdf60ec8d423936f7373055ae9a896afbfc39e31420726b460fec0"
     },
     {
       "path": "sinopsis/Peregrino.txt",
@@ -36815,6 +37035,11 @@
       "path": "sinopsis/Red Dead Redemption.txt",
       "size": 747,
       "sha256": "a6d3346394b583530424a7271da32adddfad1eb4900cee06e40d33c7f21e5e8d"
+    },
+    {
+      "path": "sinopsis/Redfall.txt",
+      "size": 3414,
+      "sha256": "9df4ed24a4ae205b939826a80aa5f93c398e8be122d4104f962975a94db84f45"
     },
     {
       "path": "sinopsis/Relooted.txt",
@@ -37657,6 +37882,11 @@
       "sha256": "83dad3ccea1c089c7175f31f29dc3fe8a7a7afb1efd60ec9bec33b5342e4879e"
     },
     {
+      "path": "sinopsis/The Bus.txt",
+      "size": 3535,
+      "sha256": "30ce36b26c50d22e7771d71fd1ff45ddbf8d6dc3eb4222408ce00f38955a4e7a"
+    },
+    {
       "path": "sinopsis/The Butcher’s Village.txt",
       "size": 1529,
       "sha256": "a7f91bf0c2ef8beaccd0630817781bfe5ef2bf62580a8dfa908a32ba0bb57a3d"
@@ -38255,6 +38485,11 @@
       "path": "sinopsis/Warhammer 40000 Dawn of War Definitive Edition.txt",
       "size": 627,
       "sha256": "eb026865b376c03b574b9c280c6e5da8fbb455c5064622e4739d3b3a3df50884"
+    },
+    {
+      "path": "sinopsis/Warhammer Age of Sigmar Realms of Ruin.txt",
+      "size": 2830,
+      "sha256": "6b5e2445193ae181d558e0072f1babc41291bcab2bf5828e3e81b52d6f854ada"
     },
     {
       "path": "sinopsis/WARNO Gold Edition.txt",
@@ -39725,6 +39960,11 @@
       "path": "datos/EA SPORTS FIFA 23.txt",
       "size": 228,
       "sha256": "f80d067cc158aa13a83f15381839be78d00965eee364b786f4bf0434a96ba5a6"
+    },
+    {
+      "path": "datos/Ea Sports Madden NFL 26.txt",
+      "size": 214,
+      "sha256": "6131659e2a28391b3737bbe46af50cfc50b5e3b2d3872f49c0ce8e64cae2dc12"
     },
     {
       "path": "datos/Ea Sports Wrc.txt",
@@ -41247,6 +41487,11 @@
       "sha256": "c5d32934f486c5d64caee70fbd2b69f89d13e600f43e648698614e1813c2baca"
     },
     {
+      "path": "datos/Old World.txt",
+      "size": 212,
+      "sha256": "1dd021c16f6d242f87c0295b47379221c72155754f4320d7bfa2f670c151c750"
+    },
+    {
       "path": "datos/Once Upon A Katamari.txt",
       "size": 197,
       "sha256": "26455ef4574ca4a3d63309598cb2d203a55ef63011ecf287ace16f50a7f94e6c"
@@ -41360,6 +41605,11 @@
       "path": "datos/PBA Pro Bowling 2027.txt",
       "size": 187,
       "sha256": "1667c095504065a51d9d29d7ec8056ca25786e5deed37c8aa25ce17d77016a3c"
+    },
+    {
+      "path": "datos/People of Note.txt",
+      "size": 189,
+      "sha256": "99d153ea1b7bf0883605064b77542c5508981f17dd207c02da5775ca2cbf45bd"
     },
     {
       "path": "datos/Peregrino.txt",
@@ -41635,6 +41885,11 @@
       "path": "datos/Red Dead Redemption.txt",
       "size": 159,
       "sha256": "968cccbae8f7fe2bc91a2a4c98afa30e7c7010e0430a425446217b15aa3b4a29"
+    },
+    {
+      "path": "datos/Redfall.txt",
+      "size": 269,
+      "sha256": "e716595fa40879bb402d5ed2bdd51a147de8bea61578d98c28fb1de3f97cf832"
     },
     {
       "path": "datos/Relooted.txt",
@@ -42477,6 +42732,11 @@
       "sha256": "0906990b2434bc30cbc8cf26a8edf2871388d70423f780768693a68f3ef36ed0"
     },
     {
+      "path": "datos/The Bus.txt",
+      "size": 250,
+      "sha256": "83d916f4cd2eaf933ad981a3ae3fe21d273cafa26679e38cb8d28a758fd9be1f"
+    },
+    {
       "path": "datos/The Butcher’s Village.txt",
       "size": 191,
       "sha256": "24efd83d9f374cc347cb762f6d7651f055993b5e9fd5428ec6d7ccecbd0e6dcb"
@@ -43075,6 +43335,11 @@
       "path": "datos/Warhammer 40000 Dawn of War Definitive Edition.txt",
       "size": 183,
       "sha256": "7a221cb5a5e87edecd4547bf4952b688637e1d8a7c3d2dda4871a764eb214513"
+    },
+    {
+      "path": "datos/Warhammer Age of Sigmar Realms of Ruin.txt",
+      "size": 250,
+      "sha256": "5dc1c58c59f9ed63fe776d3d7b7cfeb272854f804eb0b4f98f6b756165f16e27"
     },
     {
       "path": "datos/WARNO Gold Edition.txt",

@@ -677,6 +677,11 @@
       "sha256": "541a23bfd6c155ff807fa5e49ecb3e48931dcc626c8210b60d1fea37cac8f073"
     },
     {
+      "path": "imagenes/City Transport Simulator 2026.webp",
+      "size": 86070,
+      "sha256": "a2ee3e397594dbb5594fb8383cce299d6f69c96ade11b3a7f0c4ea3f9d16164f"
+    },
+    {
       "path": "imagenes/Clair Obscur Expedition 33  Deluxe Edition.webp",
       "size": 65498,
       "sha256": "7953451b1871f0e6a56cf3a0b007d69d686b073811cc5dd61c6a0ebcde944534"
@@ -2617,6 +2622,11 @@
       "sha256": "d573305dfd42426e22706e17660e4d876e16c91747130c430efdecd2bce1cbfb"
     },
     {
+      "path": "imagenes/NBA 2K25.webp",
+      "size": 53322,
+      "sha256": "424238996d23f7134c5d3c6339d1f5e62894a5ae220ae477b910c16b02e38db2"
+    },
+    {
       "path": "imagenes/NBA 2K26.webp",
       "size": 67640,
       "sha256": "ee8cec57d7b6f21e5f97edb20c4d5c6c65360e43d18856964be705aacf26ce40"
@@ -3560,6 +3570,11 @@
       "path": "imagenes/Sonic Frontiers Digital Deluxe Edition.webp",
       "size": 46012,
       "sha256": "7480ee59930b7016a494552330024274793f16ce4bc48e30fd29549c6e630795"
+    },
+    {
+      "path": "imagenes/Sonic Origins Plus.webp",
+      "size": 69912,
+      "sha256": "8ec788c887083848cb473baa89788f041bbbe715119b26f12cb40f86c24d69e7"
     },
     {
       "path": "imagenes/Sonic Superstars.webp",
@@ -8720,6 +8735,36 @@
       "path": "capturas/City Tales Medieval Era/6.webp",
       "size": 44046,
       "sha256": "d22a14a2d087b8376361f6c664758ce59d290688375a2350a4d424f461b25c92"
+    },
+    {
+      "path": "capturas/City Transport Simulator 2026/1.webp",
+      "size": 24600,
+      "sha256": "731ae50ba3b398154e17f7928c9bd98c85b5283e6adfff8fac25a6d2209b8ae2"
+    },
+    {
+      "path": "capturas/City Transport Simulator 2026/2.webp",
+      "size": 23724,
+      "sha256": "82916b1bf81ce4942c0d6f2c4d55c6d8b01c5e26ae5be2cf1b58befa23420e87"
+    },
+    {
+      "path": "capturas/City Transport Simulator 2026/3.webp",
+      "size": 12972,
+      "sha256": "39b2a619770fb00cf760be2331b000f8deeb2c83415e8fa85640f7209982adad"
+    },
+    {
+      "path": "capturas/City Transport Simulator 2026/4.webp",
+      "size": 32344,
+      "sha256": "c6f3b0d4741b8bbcfc815f6db38dc659109946dbd87052062302c5b5fcf90e90"
+    },
+    {
+      "path": "capturas/City Transport Simulator 2026/5.webp",
+      "size": 23744,
+      "sha256": "5b094d79ed477c00e679a05291b1685e196ecd0b58bab570ecef3f770ca46ed7"
+    },
+    {
+      "path": "capturas/City Transport Simulator 2026/6.webp",
+      "size": 36424,
+      "sha256": "d6b1bcbf2ff25f1524a03a80598617788374a2bb7a5bae91fdb898ff008a55ec"
     },
     {
       "path": "capturas/Clair Obscur Expedition 33  Deluxe Edition/1.webp",
@@ -20352,6 +20397,36 @@
       "sha256": "0f142aeb2df63bfe076d4087b3b68bac629a79e36aaafd9a43fe6a7d72665e06"
     },
     {
+      "path": "capturas/NBA 2K25/1.webp",
+      "size": 13690,
+      "sha256": "22be8b24ed8a12aa52fce2832a6033691476eb058cbc0f488fd264e6f9adf277"
+    },
+    {
+      "path": "capturas/NBA 2K25/2.webp",
+      "size": 15320,
+      "sha256": "60882349bb1b8de5b6450910a074826420bd54ed03fcd2540c1ffaf5d6a47712"
+    },
+    {
+      "path": "capturas/NBA 2K25/3.webp",
+      "size": 14008,
+      "sha256": "d9ff7c44c8d1038db64c8531ae49f4d1c351f3499f6a9751df7519406a7b1241"
+    },
+    {
+      "path": "capturas/NBA 2K25/4.webp",
+      "size": 9684,
+      "sha256": "f730bec033590d6cc47834c48e5ebfb5c0987764513e202c1f8d1dca9c7fa779"
+    },
+    {
+      "path": "capturas/NBA 2K25/5.webp",
+      "size": 25584,
+      "sha256": "c2a5923fdf862d94ae5b78f55a643eef6c6f7fde568bd55581473c655c49df67"
+    },
+    {
+      "path": "capturas/NBA 2K25/6.webp",
+      "size": 22254,
+      "sha256": "bed1f4d6b0629058b1e60e76d6938dff575a7a8e738cac4f0b1545a84da0e263"
+    },
+    {
       "path": "capturas/NBA 2K26/1.webp",
       "size": 13514,
       "sha256": "43a430492d5ad6e8499d618c4c34cde14bfd0c013f98dbf2dc0d8574033630c3"
@@ -26005,6 +26080,36 @@
       "path": "capturas/Sonic Frontiers Digital Deluxe Edition/6.webp",
       "size": 17438,
       "sha256": "ac7fab77e21bbd0157b21737938252b0015ad6d2747db6a08d08a3da08991df6"
+    },
+    {
+      "path": "capturas/Sonic Origins Plus/1.webp",
+      "size": 43596,
+      "sha256": "b710f60b77e3a09a3f5c2740b8343d92c69d3781e11986e029fba1a5830027f3"
+    },
+    {
+      "path": "capturas/Sonic Origins Plus/2.webp",
+      "size": 48108,
+      "sha256": "19b37ad40c31f3107db6557926815493f75365981ed0df447a7bf0f4a7381f2e"
+    },
+    {
+      "path": "capturas/Sonic Origins Plus/3.webp",
+      "size": 14824,
+      "sha256": "855bc6bf52e698a8b3e7cb39d3e8393e3344243d5b21b605a2298680db802c31"
+    },
+    {
+      "path": "capturas/Sonic Origins Plus/4.webp",
+      "size": 8248,
+      "sha256": "a0131c92fdc803e575cbcf98d4ef4e5c088da792820953e94166914e54d69eb3"
+    },
+    {
+      "path": "capturas/Sonic Origins Plus/5.webp",
+      "size": 33332,
+      "sha256": "488ffc6e80dcf5a2567d8484f0e6b4b9256d77a2e5cef227f425842dc32b0e0d"
+    },
+    {
+      "path": "capturas/Sonic Origins Plus/6.webp",
+      "size": 36772,
+      "sha256": "15587a10991b24bbed3d878a6b93610b272729d6a90bdab3472883e5058746ab"
     },
     {
       "path": "capturas/Sonic Superstars/1.webp",
@@ -33587,6 +33692,11 @@
       "sha256": "faab8d90797bdeda6d80265e2bf037aeabe1b6b37f90c70e9b1930550471b793"
     },
     {
+      "path": "sinopsis/City Transport Simulator 2026.txt",
+      "size": 325,
+      "sha256": "0c137229a10e10e2bceed6eeb59bdadb9a48675997a62219372a0221776f5134"
+    },
+    {
       "path": "sinopsis/Clair Obscur Expedition 33  Deluxe Edition.txt",
       "size": 794,
       "sha256": "4031e6950778f4c362585a1ca914df7b117a481850e392eea4bd19d881559aee"
@@ -35527,6 +35637,11 @@
       "sha256": "7cf5d989eceee036f073fc725fb2d9158e878e73aa5d5403e2626941b1dbd509"
     },
     {
+      "path": "sinopsis/NBA 2K25.txt",
+      "size": 432,
+      "sha256": "b3f49eb00a6b1597157c55f7fe6120f4a9e20bc12b34917dc8c63e1558e677a7"
+    },
+    {
       "path": "sinopsis/NBA 2K26.txt",
       "size": 1961,
       "sha256": "fb3096c6c06d1c8dcf10fe36d0e83286588efdee4695c190eb11ed5ffe053ef7"
@@ -36470,6 +36585,11 @@
       "path": "sinopsis/Sonic Frontiers Digital Deluxe Edition.txt",
       "size": 395,
       "sha256": "b1628fdaa707369420674adc86d24c5c8db55972eea3ba7cd4b5fa1c098c8c14"
+    },
+    {
+      "path": "sinopsis/Sonic Origins Plus.txt",
+      "size": 409,
+      "sha256": "4f2c98dd6e6ead944f76624a03fa866f9ead7103491d9b78f56fa008964d4076"
     },
     {
       "path": "sinopsis/Sonic Superstars.txt",
@@ -38300,6 +38420,11 @@
       "path": "datos/City Tales Medieval Era.txt",
       "size": 183,
       "sha256": "04a66f243f77010169c3da5a58197d1e2fa63b6c0a6ca0f096a7183743ec7854"
+    },
+    {
+      "path": "datos/City Transport Simulator 2026.txt",
+      "size": 200,
+      "sha256": "e0cf4f9bf5c6a5b2c795953a8d67beff918433402bce6e8a8ad9b569672e23ab"
     },
     {
       "path": "datos/Clair Obscur Expedition 33  Deluxe Edition.txt",
@@ -40242,6 +40367,11 @@
       "sha256": "800e646507cc7ce17a31894851571a94711545c02963057b5c88f0d5bc6c2576"
     },
     {
+      "path": "datos/NBA 2K25.txt",
+      "size": 241,
+      "sha256": "2dc07e61c0dba547698a9875e432ad9f4ece0da07335241f915b3a96ebdd2769"
+    },
+    {
       "path": "datos/NBA 2K26.txt",
       "size": 206,
       "sha256": "303064487ea4e396330f796fdf4b868f8a13a93c056649a98d38a8cffdb0e644"
@@ -41185,6 +41315,11 @@
       "path": "datos/Sonic Frontiers Digital Deluxe Edition.txt",
       "size": 171,
       "sha256": "706686d0f2a13b477d8c67fcbd7cc85051da05d86324cc7b34e529adf3ef1a01"
+    },
+    {
+      "path": "datos/Sonic Origins Plus.txt",
+      "size": 203,
+      "sha256": "4f09892ba22d8d4262b7b533d6b3df7322c0d2c448e9df1df1857beb2e47cd9b"
     },
     {
       "path": "datos/Sonic Superstars.txt",

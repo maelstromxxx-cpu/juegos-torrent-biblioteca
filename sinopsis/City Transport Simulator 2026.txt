@@ -1,0 +1,1 @@
+Simulador de conducción de tranvías donde el jugador gestiona una red de transporte en la ciudad ficticia de Tramau. Permite operar diversos modelos de vehículos, gestionar horarios y expandir las rutas a través de un sistema de progresión. El título se enfoca en la precisión de la conducción y la logística urbana.

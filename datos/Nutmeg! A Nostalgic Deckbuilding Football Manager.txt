@@ -1,0 +1,9 @@
+Año: 2026
+Género: Board game / Cartas / Deportes / Soccer / 2D / Por turnos
+Tamaño: 1 GB
+Modo: Singleplayer
+Idioma: MULTI
+Fecha de incorporación: 28/12/2026
+Puntuación: 8,7
+Metacritic: 
+Repacker: FitGirl

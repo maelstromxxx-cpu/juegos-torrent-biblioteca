@@ -1,0 +1,30 @@
+Galaxia, un nuevo sistema que permite a los jugadores revivir el pasado, se añade a ALfheim Online. Sin embargo, Galaxia se descontrola y provoca que jugadores de cualquier momento y lugar acaben desplazados. Para volver a poner en orden la línea temporal, Kirito debe trabajar con amigos caídos... y enemigos.
+
+Un total de 21 personajes de las series de SAO, cada uno con un rol único, se unen a él en un combate más allá de los recuerdos.
+
+Además del modo para un jugador, podrás unirte a un máximo de 20 jugadores de todo el mundo para combatir juntos contra enemigos poderosos.
+
+• Modo para un jugador
+- Modo historia
+
+Una experiencia para un jugador con una historia original.
+Personajes de todas partes del tiempo y espacio, cada uno con su propio destino, se unen para hacer frente a la anomalía del mundo de RV.
+
+• Modos solo en línea
+- Asalto del jefe
+
+Un modo exclusivamente en línea donde un máximo de 20 jugadores divididos en cinco grupos de cuatro se enfrentan a un jefe gigantesco.
+En este modo te enfrentarás a poderosos jefes que una vez supusieron un desafío para Kirito y sus amigos.
+Únete a jugadores de todo el mundo para superar estas batallas a vida o muerte.
+
+- Misión cooperativa
+
+Un modo exclusivamente en línea con un máximo de 20 jugadores divididos en cinco grupos de cuatro.
+Los cinco grupos empiezan por separado, pero se unen gradualmente entre sí según avanza la misión.
+En la última zona del mapa, espera un enfrentamiento final contra el jefe que requerirá de los esfuerzos combinados de todos los participantes.
+*Si no hay suficientes participantes para el asalto del jefe o la misión cooperativa, se añaden PNJ hasta llegar al total de 20.
+
+- Modo libre
+Un modo exclusivamente en línea donde los jugadores pueden explorar con libertad un gran mapa repleto de jefes poderosos y cofres del tesoro.
+Hasta 20 jugadores pueden participar en un solo mapa, lo que permite vivir aventuras únicas con jugadores al azar.
+*Los modos exclusivamente en línea se pueden jugar en solitario mediante el emparejamiento.

@@ -402,6 +402,11 @@
       "sha256": "b0dbb9204d5fa7c15961d2ce2b9c376e7a5c6930acbb2e6edfa161b0e3b5002e"
     },
     {
+      "path": "imagenes/Before Exit Gas Station.webp",
+      "size": 13454,
+      "sha256": "289a50db9460f7670267ce0359e9726d0bdcf0c8578b926b7f858656087a45dd"
+    },
+    {
       "path": "imagenes/Before Fate.webp",
       "size": 34280,
       "sha256": "f64afa7e26e4a08089cad71b06f15313306043101b3cc867c8d6c1ccb2fda614"
@@ -790,6 +795,11 @@
       "path": "imagenes/Cricket 22.webp",
       "size": 48244,
       "sha256": "06ad680796a7aefdd553c085952baca06a53bbaaddcaca1ba1bf297b76071f2c"
+    },
+    {
+      "path": "imagenes/Crime Scene Cleaner.webp",
+      "size": 23234,
+      "sha256": "e7f5b48a42bd898d465e4c7a4b414cce4d8a581607a4365c92eecb3f4eb39911"
     },
     {
       "path": "imagenes/Crimson Desert Enhanced Deluxe Edition.webp",
@@ -2257,6 +2267,11 @@
       "sha256": "e8cfbd25be73c824a39b67e2e91ddfdbbe9b0aef88ebddfbbc0d3f1fbdfd0e29"
     },
     {
+      "path": "imagenes/Legacy of Kain Ascendance.webp",
+      "size": 64590,
+      "sha256": "09ac2ef31ad785503d1adb304d3e6958fc6e42c3bc24568e2f2c4bad21b5a441"
+    },
+    {
       "path": "imagenes/Legacy of Kain Defiance Remastered.webp",
       "size": 93470,
       "sha256": "4fb26e82d53d4655cdfbf5e81ee01b6467340a8f94f40cdc29594b26e5ce0da0"
@@ -2782,6 +2797,11 @@
       "sha256": "0e23d5749bd08494a3861ce7ca6f39b79af0b3769c0947f8834787fe2709c3cc"
     },
     {
+      "path": "imagenes/Nightmare Frontier.webp",
+      "size": 46864,
+      "sha256": "e704f14943ab845eed22fcb98924cc0f5f698c613fbe0210e997c7c89fd986c9"
+    },
+    {
       "path": "imagenes/Nine Sols.webp",
       "size": 51492,
       "sha256": "d7d24a44df1668381c4782f598b03e6ac4213b83840ed797353ee6e3d8dd0eb4"
@@ -2915,6 +2935,11 @@
       "path": "imagenes/Painkiller.webp",
       "size": 76688,
       "sha256": "8b0d2cdadd565eef0da3072ee75dfd592dbabb46feabd9fd8304a170aa5f1233"
+    },
+    {
+      "path": "imagenes/Pakinpaks.webp",
+      "size": 40606,
+      "sha256": "d876167df2bc5ff180bb88402f7722dc8ebfa7f5eb1b5abefe7710b5d17ea647"
     },
     {
       "path": "imagenes/Palworld.webp",
@@ -3417,6 +3442,11 @@
       "sha256": "e202b181386557a6e4ce9b38284f3a5c517e49531a90e4211ee4df1fe1656c95"
     },
     {
+      "path": "imagenes/Rushing Beat X Return Of Brawl Brothers.webp",
+      "size": 103870,
+      "sha256": "39ee13f8c4f9827da7a6a73e93e77a361ea94d5d46d9d2a910d6b623a082f925"
+    },
+    {
       "path": "imagenes/S.E.M.I. Side Effects May Include….webp",
       "size": 28298,
       "sha256": "8ba34eb345c18827ed8835cfa2f958d99642912e2b0f5905b2a70afa207eb686"
@@ -3430,6 +3460,11 @@
       "path": "imagenes/Sable.webp",
       "size": 40000,
       "sha256": "df91ee74657594e2e8e67b03fb6f4d878b82f6826264fbcc1fa395fa6804fa67"
+    },
+    {
+      "path": "imagenes/Salvage Shop Simulator.webp",
+      "size": 30262,
+      "sha256": "762dbbdd13e39a0b849821c208270eb9a4661197a70d6a916abe4b25fc073820"
     },
     {
       "path": "imagenes/Samson.webp",
@@ -3942,6 +3977,11 @@
       "sha256": "97905d38ed1ae2b6ac48ebdbaec6639c54dbe77862fb280af9963b466d813bb3"
     },
     {
+      "path": "imagenes/Sword Art Online Fractured Daydream.webp",
+      "size": 80118,
+      "sha256": "0a424fa85f375ab4be5dd47aba5e0d14ab5616e30db2ee1260f92af9d2038ee8"
+    },
+    {
       "path": "imagenes/Taboo Trial.webp",
       "size": 55588,
       "sha256": "9a39ce73dbd5d84f388067ec4a677e84233a9b858645a80743f6eb2407f2d880"
@@ -3970,6 +4010,11 @@
       "path": "imagenes/Tales of Berseria Remastered.webp",
       "size": 68092,
       "sha256": "c6713f4c7f58c46eea203d4a7f1ef088d80a83c962290a49c12b273b3257f0ef"
+    },
+    {
+      "path": "imagenes/Tales of Eternia Remastered.webp",
+      "size": 62278,
+      "sha256": "800931990b320dc4c812ba3125edd143d3516b8457e32693392ce3628f79c8e5"
     },
     {
       "path": "imagenes/Tales of Xillia Remastered.webp",
@@ -4070,6 +4115,11 @@
       "path": "imagenes/The Alters Deluxe Edition.webp",
       "size": 35198,
       "sha256": "a0d20a3a7c959e5d147afa202808f858088bcb29d8a406a18335a855365d35c2"
+    },
+    {
+      "path": "imagenes/The Artisan of Glimmith.webp",
+      "size": 61904,
+      "sha256": "e485040c7b1a1a618de97a79cc48cf3c326b5a49e16424a5072400d24c6dd120"
     },
     {
       "path": "imagenes/The Awakener Battle Tendency.webp",
@@ -4602,6 +4652,11 @@
       "sha256": "be6a4b8c2c5d9f32a24ac4529bb377d215e0ae4cbb3b908cf813768de83fcc62"
     },
     {
+      "path": "imagenes/Valor of Man.webp",
+      "size": 13014,
+      "sha256": "8d1ccffbb3584246d34dd814cf5e60d049e72d950a82d98995a2d7b97e66caa3"
+    },
+    {
       "path": "imagenes/Vampire Crawlers The Turbo Wildcard from Vampire Survivors.webp",
       "size": 41450,
       "sha256": "f04de5ebc67ca47015766878df8ea0332c5c2398ecbe2603ddb5ada61776fd5c"
@@ -4885,6 +4940,11 @@
       "path": "imagenes/Wéko The Mask Gatherer.webp",
       "size": 19560,
       "sha256": "fbf05f8fe76bcda7149b70474cb11bf47218e7caee87cfe8900bbccaf2f1dcda"
+    },
+    {
+      "path": "imagenes/Xenonauts 2.webp",
+      "size": 26508,
+      "sha256": "2793da6326ac08b555afc35b454213e30bf74cabaccfa34219992090e4dcd149"
     },
     {
       "path": "imagenes/Yakuza Kiwami 3 & Dark Ties.webp",
@@ -7282,6 +7342,36 @@
       "sha256": "df9d780f4258f6e7e26d2ce51177bafb9d812aab1d93db056ad9b686e96ea046"
     },
     {
+      "path": "capturas/Before Exit Gas Station/1.webp",
+      "size": 12054,
+      "sha256": "83748dac463fa1de6afb203b9e9557b9d56be555c76b16c79e71041f56f38f97"
+    },
+    {
+      "path": "capturas/Before Exit Gas Station/2.webp",
+      "size": 26054,
+      "sha256": "88a3bf054574bcf23169422b8aa6d50e216aa71718f9a1c16086dcfc2e53f60e"
+    },
+    {
+      "path": "capturas/Before Exit Gas Station/3.webp",
+      "size": 24762,
+      "sha256": "7d55e8f0a7c5e085c6126bce3295c9d0bbebbe2a3045dfbce30997cef2257428"
+    },
+    {
+      "path": "capturas/Before Exit Gas Station/4.webp",
+      "size": 7094,
+      "sha256": "d19d880ce3720d557c91862fe662160d62005aa075b11ea158155c7b4fee9a7c"
+    },
+    {
+      "path": "capturas/Before Exit Gas Station/5.webp",
+      "size": 26404,
+      "sha256": "5967e2b596ed5d877bf45d8574d6eee7936ba69e116bccca0707d07e491e5910"
+    },
+    {
+      "path": "capturas/Before Exit Gas Station/6.webp",
+      "size": 20878,
+      "sha256": "d9253d12ab376ef827ff3f557b97bd59e0d73846d235578cd2a0305c20110928"
+    },
+    {
       "path": "capturas/Before Fate/1.webp",
       "size": 28688,
       "sha256": "bc2c6353261e0d3ae2d00b0101e753135e70a80215028fef406d3d2d10d18455"
@@ -9625,6 +9715,36 @@
       "path": "capturas/Cricket 22/6.webp",
       "size": 27540,
       "sha256": "e3cea8da36e9350a931988f474ef1123d2c8dd690641709b4c0f7213cf7e08e4"
+    },
+    {
+      "path": "capturas/Crime Scene Cleaner/1.webp",
+      "size": 12138,
+      "sha256": "6749526821327d346ae01aa16e6c1ab4bc562789ffb569ba00e8fa2ecbe5501c"
+    },
+    {
+      "path": "capturas/Crime Scene Cleaner/2.webp",
+      "size": 21376,
+      "sha256": "f4bf4500e44e83b763e09b89c69d775d4e5316df7d167762db82a3f4ab6e53eb"
+    },
+    {
+      "path": "capturas/Crime Scene Cleaner/3.webp",
+      "size": 18014,
+      "sha256": "ebe23523b32318812b3b2b59e2ec9ec8718a277d8682610ef5c8be85ccdc500b"
+    },
+    {
+      "path": "capturas/Crime Scene Cleaner/4.webp",
+      "size": 20286,
+      "sha256": "46460afe7aaeb2f9c4e7a4b735edda054c7d8e7501293b2ce4b9c9e7fa64f79e"
+    },
+    {
+      "path": "capturas/Crime Scene Cleaner/5.webp",
+      "size": 15048,
+      "sha256": "4803b665b48c138d89c90a9d310b60e03cec2d9522468a4457f545a8ac7defff"
+    },
+    {
+      "path": "capturas/Crime Scene Cleaner/6.webp",
+      "size": 15854,
+      "sha256": "6af4945aaea257a89c8186532d49455838e786b52db5e861d3fa516c10f08c86"
     },
     {
       "path": "capturas/Crimson Desert Enhanced Deluxe Edition/1.webp",
@@ -18422,6 +18542,36 @@
       "sha256": "b44ef19e0a0b01a7c4a5bc9bbcd54839e270ef5da3d6a46adf688df4ac80cebc"
     },
     {
+      "path": "capturas/Legacy of Kain Ascendance/1.webp",
+      "size": 14348,
+      "sha256": "dcb28ad7e2fcf32e11cd8c5a2400015719c4c8af9cfb84b4263c81201bf767d6"
+    },
+    {
+      "path": "capturas/Legacy of Kain Ascendance/2.webp",
+      "size": 4950,
+      "sha256": "be1a21e42997f6001083ecd8062e184a2b17e998e0386138db86ec98615441de"
+    },
+    {
+      "path": "capturas/Legacy of Kain Ascendance/3.webp",
+      "size": 16534,
+      "sha256": "2ea1ed27c5d0da4c7e776bf5bebfd5603f646f6e9de5fba73a98deb2e0833c9f"
+    },
+    {
+      "path": "capturas/Legacy of Kain Ascendance/4.webp",
+      "size": 12824,
+      "sha256": "ad95796d0b1742a4882dcab3bf934124c4e7b200a3db3b0be9999c5a727836e4"
+    },
+    {
+      "path": "capturas/Legacy of Kain Ascendance/5.webp",
+      "size": 11840,
+      "sha256": "31fa98ba4a85f450d5a1f777efc22fe698a2e5551de088302b5a8ab3144e932c"
+    },
+    {
+      "path": "capturas/Legacy of Kain Ascendance/6.webp",
+      "size": 18048,
+      "sha256": "62f80ed8de6576b81661cf0a4d21ababa4976478dcac64086ae492f11490f939"
+    },
+    {
       "path": "capturas/Legacy of Kain Defiance Remastered/1.webp",
       "size": 22452,
       "sha256": "a243abce731dd04c7ef4197606f7b7015b9772ef8b91abd6aa642d680f5d3ecf"
@@ -21512,6 +21662,36 @@
       "sha256": "e4679a7a09b8257c34afb42fb9a4b13bc17ccf7f530e4babf33c9e2ea1f60b66"
     },
     {
+      "path": "capturas/Nightmare Frontier/1.webp",
+      "size": 24536,
+      "sha256": "ba9aee1b02c885966a6bfaf9b59ca0af555453adfbcb3d8adc6e928158753a30"
+    },
+    {
+      "path": "capturas/Nightmare Frontier/2.webp",
+      "size": 32834,
+      "sha256": "453b1cff4fbe95114e40685f8ca7250fd94b1344b396b184483e7d2954298ce9"
+    },
+    {
+      "path": "capturas/Nightmare Frontier/3.webp",
+      "size": 22816,
+      "sha256": "241be98abc0d34547ff39146eeb72e2ee5a33f1af32b2872b865efb129ecb0e4"
+    },
+    {
+      "path": "capturas/Nightmare Frontier/4.webp",
+      "size": 19474,
+      "sha256": "e7adf6f413f1fd1f516f731b1dec661875fb20be50ba0d65e8b08a394f087f81"
+    },
+    {
+      "path": "capturas/Nightmare Frontier/5.webp",
+      "size": 17996,
+      "sha256": "7c02e10d2142bca5fa78a2cb13d9c74603fb944eff546bd5b3a238985d80c58c"
+    },
+    {
+      "path": "capturas/Nightmare Frontier/6.webp",
+      "size": 15260,
+      "sha256": "a4e834a80a953482a83a4a40125f91117be3bc9bd784a3034cf8f408b62dce98"
+    },
+    {
       "path": "capturas/Nine Sols/1.webp",
       "size": 16086,
       "sha256": "052b1b73cd9579a7392ca22d9965aec3fbf8a5ae8ae59b54c4b9664844703eaf"
@@ -22325,6 +22505,36 @@
       "path": "capturas/Painkiller Complete Pack/6.webp",
       "size": 12524,
       "sha256": "e2f9ea5894f3f90170d914927d16a4a4813850995c8d0aa28df75cc91ed18b7a"
+    },
+    {
+      "path": "capturas/Pakinpaks/1.webp",
+      "size": 19994,
+      "sha256": "a93852d3c720f23442ecb5beda4780fa8f8af3c7ca40f665cd8bc360dce3ff5f"
+    },
+    {
+      "path": "capturas/Pakinpaks/2.webp",
+      "size": 29798,
+      "sha256": "7ce456b80600cec5ec31fee6fea5176e345546ea5c6151a9d0337cfba0b07551"
+    },
+    {
+      "path": "capturas/Pakinpaks/3.webp",
+      "size": 25358,
+      "sha256": "5562d00be65a7ba7e84346a0e61380a1d01f45a9e3698e0c1579409fa026e2b2"
+    },
+    {
+      "path": "capturas/Pakinpaks/4.webp",
+      "size": 28900,
+      "sha256": "ffc4245a10740822678ee56ea27d6758d278f6566633af480ce076bec1c6c398"
+    },
+    {
+      "path": "capturas/Pakinpaks/5.webp",
+      "size": 23960,
+      "sha256": "0e6e4628cafda173a94f2d87732335ec6c0080697b27657cc79e4db7681c2271"
+    },
+    {
+      "path": "capturas/Pakinpaks/6.webp",
+      "size": 23006,
+      "sha256": "7c834a664298f33844f63ab19fddbd05a9c03c5534bdc245e932c022c2fc9e6e"
     },
     {
       "path": "capturas/Palworld/1.webp",
@@ -25312,6 +25522,36 @@
       "sha256": "dc81a01eb0b3c581c449d2efebbc8ef71b90e472808dc780cba6d330ff94b69a"
     },
     {
+      "path": "capturas/Rushing Beat X Return Of Brawl Brothers/1.webp",
+      "size": 35564,
+      "sha256": "39703d985fbca69a66fc6a1724ddf16b89b5c48ba2aab570970d7f0342394b71"
+    },
+    {
+      "path": "capturas/Rushing Beat X Return Of Brawl Brothers/2.webp",
+      "size": 29532,
+      "sha256": "3f8115e875c37b803b1ddb53044135ab93cfce78d43a9949a9bfdc07eb347d96"
+    },
+    {
+      "path": "capturas/Rushing Beat X Return Of Brawl Brothers/3.webp",
+      "size": 22184,
+      "sha256": "3c18584553eec956c44e0204c2b606498e4801e47d000d2a2eb41bbb1e9b92bb"
+    },
+    {
+      "path": "capturas/Rushing Beat X Return Of Brawl Brothers/4.webp",
+      "size": 18700,
+      "sha256": "6158ef9d64e3a8cb812861b1ef6bdf1c2ef67093752f94e8519298fd69baf6f6"
+    },
+    {
+      "path": "capturas/Rushing Beat X Return Of Brawl Brothers/5.webp",
+      "size": 43766,
+      "sha256": "cd350040e785fb79ea37d10f63fce81bb5dda6f39d0bb60681a4fa7ef9c7266d"
+    },
+    {
+      "path": "capturas/Rushing Beat X Return Of Brawl Brothers/6.webp",
+      "size": 29694,
+      "sha256": "cd99dd117b6f4c4349cb9177cc36e01daca1f0a260ffc186c0041c3d05d90296"
+    },
+    {
       "path": "capturas/S.E.M.I. Side Effects May Include…/1.webp",
       "size": 36100,
       "sha256": "49687f3e53301adb477d0e45b2c388b2169edbf12524e76677ce9c1cbd0c2e11"
@@ -25400,6 +25640,36 @@
       "path": "capturas/Sable/6.webp",
       "size": 8022,
       "sha256": "0c4ea623a02f084715ba1bdab108844c32dd15c2888ae3715ff387c607639e70"
+    },
+    {
+      "path": "capturas/Salvage Shop Simulator/1.webp",
+      "size": 36360,
+      "sha256": "cae37f9e2b4f7e6fa917505fe1c67b1940d4b2ad4c5635378d52d1b46f2d0007"
+    },
+    {
+      "path": "capturas/Salvage Shop Simulator/2.webp",
+      "size": 22442,
+      "sha256": "ff44f7b808eac3cd38197adf3166a63cfa6df9242444e8146f94b9646d64a6f0"
+    },
+    {
+      "path": "capturas/Salvage Shop Simulator/3.webp",
+      "size": 31230,
+      "sha256": "5a44ca3295694a492147321568873e6796c5e1a725e187e74acd7689cf8550b1"
+    },
+    {
+      "path": "capturas/Salvage Shop Simulator/4.webp",
+      "size": 36120,
+      "sha256": "2939a248496fca026541bdac1e6bc09da08584270f7ce25f153325ed5c707596"
+    },
+    {
+      "path": "capturas/Salvage Shop Simulator/5.webp",
+      "size": 24626,
+      "sha256": "20a52f8102311e8d47c5273494c60c36ed804831129ee4c5d25eaf1bbf4fab9f"
+    },
+    {
+      "path": "capturas/Salvage Shop Simulator/6.webp",
+      "size": 25900,
+      "sha256": "892c2ef783bc7024c186d35f820edc71295d3c4804a167c54243075cf1f2763f"
     },
     {
       "path": "capturas/Samson/1.webp",
@@ -28467,6 +28737,36 @@
       "sha256": "afc4044cf4b5669aa5266975452179ad25e6ebd295b298859a46770f00c25236"
     },
     {
+      "path": "capturas/Sword Art Online Fractured Daydream/1.webp",
+      "size": 30956,
+      "sha256": "1788f9f14f5394707fcc0ebe83523f822bc05fe3173078bc288aadebb26ba437"
+    },
+    {
+      "path": "capturas/Sword Art Online Fractured Daydream/2.webp",
+      "size": 23986,
+      "sha256": "87eff64dfb9c5f33f2422aee43c6f9b2cf28233c2a230dc1958993fe18b9768a"
+    },
+    {
+      "path": "capturas/Sword Art Online Fractured Daydream/3.webp",
+      "size": 16270,
+      "sha256": "b444ad820e1419960fc7c0423b06135288b79b359d86506dbc206727446f427e"
+    },
+    {
+      "path": "capturas/Sword Art Online Fractured Daydream/4.webp",
+      "size": 18238,
+      "sha256": "0e6b62a52b94a99f9502cac70ee26f273628cab63673e46ffd07051837f9663b"
+    },
+    {
+      "path": "capturas/Sword Art Online Fractured Daydream/5.webp",
+      "size": 35184,
+      "sha256": "ace7561656aaf20401eb82e2429212fb41603eb63de1cf5a5d352a9730987226"
+    },
+    {
+      "path": "capturas/Sword Art Online Fractured Daydream/6.webp",
+      "size": 39886,
+      "sha256": "aec92c955cd33234499469347c51060e691e929c40ff000ed4c7a722e47e93a6"
+    },
+    {
       "path": "capturas/Taboo Trial/1.webp",
       "size": 26066,
       "sha256": "dfc2281123f288f344c35d4e76a8671c070f68797488d6cd686362e681e6e0a6"
@@ -28645,6 +28945,36 @@
       "path": "capturas/Tales of Berseria Remastered/6.webp",
       "size": 20534,
       "sha256": "a611b110b10b0efb3cd4c30bee878a47a639703c96e3669be4ddb1ba7671e1be"
+    },
+    {
+      "path": "capturas/Tales of Eternia Remastered/1.webp",
+      "size": 13012,
+      "sha256": "df77a8539363190eaeacc1f5863bba3044c8cc490e166eaf88f2c99b5c825f29"
+    },
+    {
+      "path": "capturas/Tales of Eternia Remastered/2.webp",
+      "size": 23920,
+      "sha256": "3e39c150942c9c22d39eed23544353406ab478ab65c2ead527d863376b878259"
+    },
+    {
+      "path": "capturas/Tales of Eternia Remastered/3.webp",
+      "size": 19254,
+      "sha256": "96b0a3b9ecc329b91b37caf1c1cd74f5b7c6afc6c78a1233b2583b04defc2035"
+    },
+    {
+      "path": "capturas/Tales of Eternia Remastered/4.webp",
+      "size": 25960,
+      "sha256": "4c6b66fd23715690208737f79dc9c331aaf8b20e36a2d8b80599a4e2cad2e96d"
+    },
+    {
+      "path": "capturas/Tales of Eternia Remastered/5.webp",
+      "size": 38220,
+      "sha256": "3fe3cb2a9de8fb2f850a1f1b835d8e5e2655b472149a47fbe47145225b8878ad"
+    },
+    {
+      "path": "capturas/Tales of Eternia Remastered/6.webp",
+      "size": 29302,
+      "sha256": "9486d4004c1c43469c26f829f9dc2e4b0ebf8edfa36caa40814830a4416247b7"
     },
     {
       "path": "capturas/Tales of Xillia Remastered/1.webp",
@@ -29245,6 +29575,36 @@
       "path": "capturas/The Alters Deluxe Edition/6.webp",
       "size": 25676,
       "sha256": "6da822ca7f1034ac622e87da9a8c1923ac9f3b6deaedd1c39f2941873362a596"
+    },
+    {
+      "path": "capturas/The Artisan of Glimmith/1.webp",
+      "size": 22762,
+      "sha256": "0f0b8179bd611839d82cb1005f8c6139123370f3e45492a7aece931d8b3ecee9"
+    },
+    {
+      "path": "capturas/The Artisan of Glimmith/2.webp",
+      "size": 21084,
+      "sha256": "5e8bf1dbe3394620edd0f4ba1953d4b515a5875b1d1ae0d1d0c3ee4dc7aaa45e"
+    },
+    {
+      "path": "capturas/The Artisan of Glimmith/3.webp",
+      "size": 53550,
+      "sha256": "554b1a0586de73aeb8405391c9de4da3efd782a008fcf1cb61b5d483d0fbc34d"
+    },
+    {
+      "path": "capturas/The Artisan of Glimmith/4.webp",
+      "size": 26592,
+      "sha256": "97d4d6b4e360faf3f91d0631f30a213f669ef6f8f1f460eb01c0c126576c4a64"
+    },
+    {
+      "path": "capturas/The Artisan of Glimmith/5.webp",
+      "size": 46054,
+      "sha256": "5e1f557012a6c10970b4367879c8ef70d0684a9566abd79806d884a0e848dc8f"
+    },
+    {
+      "path": "capturas/The Artisan of Glimmith/6.webp",
+      "size": 25674,
+      "sha256": "7771f4fcfc095ef1c2aa601471941258b999b8577568fa352904461aa076a7bd"
     },
     {
       "path": "capturas/The Awakener Battle Tendency/1.webp",
@@ -32432,6 +32792,36 @@
       "sha256": "54c91811e8e9de64ae91d9bf22ebcb1ce7df97eec1b84fb60b56c8df842ffce8"
     },
     {
+      "path": "capturas/Valor of Man/1.webp",
+      "size": 27426,
+      "sha256": "4c1208d6d65032005752b37270c503d736b440b41b840bab7b8e5a633e049a2b"
+    },
+    {
+      "path": "capturas/Valor of Man/2.webp",
+      "size": 20568,
+      "sha256": "5c3fb2c9f26a85d82b5eac33e032c3c28c92d0ef41b14172eee58cd0bc125ad6"
+    },
+    {
+      "path": "capturas/Valor of Man/3.webp",
+      "size": 20154,
+      "sha256": "65187175f245afa7660d072cfc42273398126fe39e1707b2b836c086d3527a10"
+    },
+    {
+      "path": "capturas/Valor of Man/4.webp",
+      "size": 22230,
+      "sha256": "48e6e9927e5c20adad65ba30479db0bfbd2c4faedb67489ed9156dfec024efd7"
+    },
+    {
+      "path": "capturas/Valor of Man/5.webp",
+      "size": 29224,
+      "sha256": "6aabee51b6d43f2efd38f04796b33e8b85ed6f25004cdc90b66362c1ff2f685b"
+    },
+    {
+      "path": "capturas/Valor of Man/6.webp",
+      "size": 24860,
+      "sha256": "fd0bb2bd6ecc3df424f3aec528352e3b0afbde1343090886490e355d357884fd"
+    },
+    {
       "path": "capturas/Vampire Crawlers The Turbo Wildcard from Vampire Survivors/1.webp",
       "size": 18132,
       "sha256": "090f809b2f5910576d89989c72b42f8a7c03ecd57cb20e6a07aa64083f43fbde"
@@ -34132,6 +34522,36 @@
       "sha256": "b68160907bee1b035015f29ab025ddb9062c712d3081e338c32d2eb93ddbbea9"
     },
     {
+      "path": "capturas/Xenonauts 2/1.webp",
+      "size": 16892,
+      "sha256": "ee39ea926c0f59391259296eb7641d9af48e671b7c3dc4b08c5cbf25e84a35dc"
+    },
+    {
+      "path": "capturas/Xenonauts 2/2.webp",
+      "size": 16258,
+      "sha256": "a40e4b12a56fc017e1a62026491c77ed72dd699ed037a32ad9d73881bd06e0d3"
+    },
+    {
+      "path": "capturas/Xenonauts 2/3.webp",
+      "size": 26250,
+      "sha256": "095e82d31d23eb5b2b986b857fc5fd546854493ebcc6836109c6ebc2890ad63f"
+    },
+    {
+      "path": "capturas/Xenonauts 2/4.webp",
+      "size": 15100,
+      "sha256": "cb9da79b980c240041c875f888852bbcff76d13338c0256714b805fbb56a529f"
+    },
+    {
+      "path": "capturas/Xenonauts 2/5.webp",
+      "size": 23422,
+      "sha256": "a318f280c5c90e04f39452fe2f2cca1828126dbdf27066e1505f193e7e58cd38"
+    },
+    {
+      "path": "capturas/Xenonauts 2/6.webp",
+      "size": 13080,
+      "sha256": "fe3e6d72b7cf940ef99003e53dfe4a0022697324116f9ee1d22d72265d047af0"
+    },
+    {
       "path": "capturas/Yakuza Kiwami 3 & Dark Ties/1.webp",
       "size": 19820,
       "sha256": "ce346f23ac94d494380b675d186deb67ed29429f5cef6acdeb8a1f9c129e9157"
@@ -34767,6 +35187,11 @@
       "sha256": "a71b5aa5591a6c19e56792c772b22411e0d48598b9146c3ea79ad72857fa3b07"
     },
     {
+      "path": "sinopsis/Before Exit Gas Station.txt",
+      "size": 1752,
+      "sha256": "5f421483b784f118b334b0a73d37e7a50d33b912224976db87848eba1eb3a713"
+    },
+    {
       "path": "sinopsis/Before Fate.txt",
       "size": 3047,
       "sha256": "2d2c65f54d90729a74d7464fce07a746366aebb4dc1cec1303abceb126fc0742"
@@ -35155,6 +35580,11 @@
       "path": "sinopsis/Cricket 22.txt",
       "size": 566,
       "sha256": "dd6569d9dca64683b958cd76455c945d8a0d7c0ff3dd48a8bf99c0528cf7c17a"
+    },
+    {
+      "path": "sinopsis/Crime Scene Cleaner.txt",
+      "size": 3255,
+      "sha256": "75aeaaeb9446992234011e9c5afb4197b8c374df5c536983097ff00e41b2a9a0"
     },
     {
       "path": "sinopsis/Crimson Desert Enhanced Deluxe Edition.txt",
@@ -36622,6 +37052,11 @@
       "sha256": "0802cd326f880ab66a31bcfdc039b492f8a2c16c7d979391deb84600a9142dfe"
     },
     {
+      "path": "sinopsis/Legacy of Kain Ascendance.txt",
+      "size": 1246,
+      "sha256": "e6cb61ebdd3bd48a5e06fdf9a2bf86ea9239bb7fdfbe50af7a341ef124882ec5"
+    },
+    {
       "path": "sinopsis/Legacy of Kain Defiance Remastered.txt",
       "size": 1911,
       "sha256": "b03f43c9196984fa0b5f79bf3d2758cca3fd1652b2b579720e992e7b3f691811"
@@ -37147,6 +37582,11 @@
       "sha256": "8c1cc9bf4d59c23b0732ce244937ea2f356fa16039029d597c8b853bcbd7c0c0"
     },
     {
+      "path": "sinopsis/Nightmare Frontier.txt",
+      "size": 4181,
+      "sha256": "f7bc3ee05d4c21de8d27f7cf23fb2dc48080eff691d9bd34d8d79ddaf7905d35"
+    },
+    {
       "path": "sinopsis/Nine Sols.txt",
       "size": 1446,
       "sha256": "dffd1db5450d39d0f26d71d4f911581db154b6a41e5383c4293d7ad4ded77fb8"
@@ -37280,6 +37720,11 @@
       "path": "sinopsis/Painkiller.txt",
       "size": 1003,
       "sha256": "56e4f2c959a02443162510a24cee2ac190dd14dab52d09491168d20803cbf142"
+    },
+    {
+      "path": "sinopsis/Pakinpaks.txt",
+      "size": 1703,
+      "sha256": "29aac2c994fe5e2506de2749c0a920059971e837bfa4b1465b0ae649da0c619d"
     },
     {
       "path": "sinopsis/Palworld.txt",
@@ -37782,6 +38227,11 @@
       "sha256": "86db8f0d666aa25418d927f7a3a471316c45561f704abffe2ae6e790ce7dd274"
     },
     {
+      "path": "sinopsis/Rushing Beat X Return Of Brawl Brothers.txt",
+      "size": 5540,
+      "sha256": "7d6699f5b9a509367e8ff5742e472df3ea35c837b5063a1841033f83117410c5"
+    },
+    {
       "path": "sinopsis/S.E.M.I. Side Effects May Include….txt",
       "size": 726,
       "sha256": "5391ae654a7d842f9fd5e16dfd1e8e710d85474b2fa2e44c5e2dfc2a5a0014dd"
@@ -37795,6 +38245,11 @@
       "path": "sinopsis/Sable.txt",
       "size": 716,
       "sha256": "3ce53ece52146129180867afe6226fbdeff889dc1c2b9c7933234bff3e45f9bc"
+    },
+    {
+      "path": "sinopsis/Salvage Shop Simulator.txt",
+      "size": 3355,
+      "sha256": "bc1f715f61cecb0ba5da71cf502664e2a52b9ec8d41f793580507931eb32fbf8"
     },
     {
       "path": "sinopsis/Samson.txt",
@@ -38307,6 +38762,11 @@
       "sha256": "bfa15d244e5b0ddadf93da801fabe19153056ea48afd0c2ec47bc554b750b7f3"
     },
     {
+      "path": "sinopsis/Sword Art Online Fractured Daydream.txt",
+      "size": 2073,
+      "sha256": "04206b752f54653fc3c45c146dee8d97e7ff4e55f11ad04bddb7742ac2c00d02"
+    },
+    {
       "path": "sinopsis/Taboo Trial.txt",
       "size": 385,
       "sha256": "e8f626b80b064bd8913a3033620577eab82eb048902d88534a36c31d287e7ab7"
@@ -38335,6 +38795,11 @@
       "path": "sinopsis/Tales of Berseria Remastered.txt",
       "size": 1530,
       "sha256": "386aea2bb6252fef44303cbec3dcafe063bc5e601b6f0e7d44033beea1d1ba74"
+    },
+    {
+      "path": "sinopsis/Tales of Eternia Remastered.txt",
+      "size": 1444,
+      "sha256": "e1dc4bc9b99335b7674a58cfdbc85a07de6f67eca51f2315665559cd84d7b601"
     },
     {
       "path": "sinopsis/Tales of Xillia Remastered.txt",
@@ -38435,6 +38900,11 @@
       "path": "sinopsis/The Alters Deluxe Edition.txt",
       "size": 1198,
       "sha256": "296b1c9e4ebdda7085697a492106ea66f8ba7517e6d02d0cfaf141ae173aab07"
+    },
+    {
+      "path": "sinopsis/The Artisan of Glimmith.txt",
+      "size": 1060,
+      "sha256": "b4d8a6c778833bee5b1de6281a981816256cd43d926b23fc486cd772ef53a859"
     },
     {
       "path": "sinopsis/The Awakener Battle Tendency.txt",
@@ -38967,6 +39437,11 @@
       "sha256": "4ea368be56623848b98b636b0c91fc8980c5090fd70ed2ea088a9952ef02af61"
     },
     {
+      "path": "sinopsis/Valor of Man.txt",
+      "size": 2500,
+      "sha256": "92ac846081998e12631f193045ea3fa1227d1f8bf5dbe1fa57efc9f9f6ccfb86"
+    },
+    {
       "path": "sinopsis/Vampire Crawlers The Turbo Wildcard from Vampire Survivors.txt",
       "size": 1475,
       "sha256": "b19bde0d4cf45c8e8951b48304e0c1bcc41d0d9dc6c43787d48c7e727b14ea9d"
@@ -39250,6 +39725,11 @@
       "path": "sinopsis/Wéko The Mask Gatherer.txt",
       "size": 1366,
       "sha256": "376358b9d983794e02f2cc08841edc37aa6c9234d8ebdbe9fa46bd10745eb7f2"
+    },
+    {
+      "path": "sinopsis/Xenonauts 2.txt",
+      "size": 9245,
+      "sha256": "fb9feacbf1a11a724aa2a23bcdcc29c4d2386cbea234f5b18973a6553c1d2a4d"
     },
     {
       "path": "sinopsis/Yakuza Kiwami 3 & Dark Ties.txt",
@@ -39692,6 +40172,11 @@
       "sha256": "75ea0c48eaa2797a4ada4954e9481ad6cff368288d30bf5eda773f5df421792a"
     },
     {
+      "path": "datos/Before Exit Gas Station.txt",
+      "size": 204,
+      "sha256": "dd4609adb7e56d727a4415d1e40172087fa8ea6319e0d94d9b026794729222b2"
+    },
+    {
       "path": "datos/Before Fate.txt",
       "size": 172,
       "sha256": "d675fb22f715b780aab243f78dc4388c1b0d549f8c062e97e07f0715b55757e2"
@@ -40080,6 +40565,11 @@
       "path": "datos/Cricket 22.txt",
       "size": 202,
       "sha256": "a704adf929eab4e776b05c6aca5adb673ad200435a517d260fc91c87d6f45175"
+    },
+    {
+      "path": "datos/Crime Scene Cleaner.txt",
+      "size": 179,
+      "sha256": "46378b4c0d8cc01686c301ffb0cdb56fa6ff3d9a5d3c372e710592bcbefa86d7"
     },
     {
       "path": "datos/Crimson Desert Enhanced Deluxe Edition.txt",
@@ -41547,6 +42037,11 @@
       "sha256": "efe1a4ed8235bfb6d4fe7f6df629ee3a2ff954ca38ffdf3a8b5b7695c282bb2b"
     },
     {
+      "path": "datos/Legacy of Kain Ascendance.txt",
+      "size": 211,
+      "sha256": "b033446e6b9edac2c272594efeecd5ac97ff3fe160d6534480c114c40f82d005"
+    },
+    {
       "path": "datos/Legacy of Kain Defiance Remastered.txt",
       "size": 197,
       "sha256": "638680f20d3e82124d64ce5cb9a2d439ab009962c989faf3d1efa758524e2e1b"
@@ -42072,6 +42567,11 @@
       "sha256": "eded5fe995f3a4fa13cfad0df14b602ff15c3f28adba44449c49e432589d87c5"
     },
     {
+      "path": "datos/Nightmare Frontier.txt",
+      "size": 267,
+      "sha256": "104561363db00d992189cdfa550215248d1ab26a6de1432ec9f636e8b9e2fbe8"
+    },
+    {
       "path": "datos/Nine Sols.txt",
       "size": 211,
       "sha256": "c98976aa919483f28a733a190c361377670295aa28b3f1a6844aa8b3c4b4ae86"
@@ -42205,6 +42705,11 @@
       "path": "datos/Painkiller.txt",
       "size": 201,
       "sha256": "2ea4877bed3c0d117dd4ed1cab4b8d9c04934b3eb5509389d5d9ccc48a1835ce"
+    },
+    {
+      "path": "datos/Pakinpaks.txt",
+      "size": 175,
+      "sha256": "f6c926406d89f3a72e698e88e0335267997c36fc72890bc48b248c34aeba4c63"
     },
     {
       "path": "datos/Palworld.txt",
@@ -42707,6 +43212,11 @@
       "sha256": "5cd4a8808634601d9894a9bd6f8a596bb8823eeb379e7616f65f5adbce3090d7"
     },
     {
+      "path": "datos/Rushing Beat X Return Of Brawl Brothers.txt",
+      "size": 205,
+      "sha256": "acbe3401f29815de818ebee9b3075bb8d45b5ea538e4d880967f338fe69230bb"
+    },
+    {
       "path": "datos/S.E.M.I. Side Effects May Include….txt",
       "size": 238,
       "sha256": "8d77794e3ac5b4a8cffa101476d13621375d5f3235f0ad24748ad4d207ad709e"
@@ -42720,6 +43230,11 @@
       "path": "datos/Sable.txt",
       "size": 252,
       "sha256": "d0c0edc31aa3ca50851c8e518c62a3f37e2e5689718f30d193a96f202e42bffb"
+    },
+    {
+      "path": "datos/Salvage Shop Simulator.txt",
+      "size": 203,
+      "sha256": "7b96264250fd9930e99e0f335c7e0124f8dfa78bdfcbad8019a669d418746ae7"
     },
     {
       "path": "datos/Samson.txt",
@@ -43232,6 +43747,11 @@
       "sha256": "c8eca573e87b98a3437d8e496fa03bb4442cf7a0f888cea4207c2e8ee613560d"
     },
     {
+      "path": "datos/Sword Art Online Fractured Daydream.txt",
+      "size": 213,
+      "sha256": "25576b81b20c717c8ba42837926b579b608a19a73800a66ab056b7cbbaf725ab"
+    },
+    {
       "path": "datos/Taboo Trial.txt",
       "size": 186,
       "sha256": "e7df8dc6ea004776d33b415a873e52b9e41d6aa9b1375d50eaf7afa769336eca"
@@ -43260,6 +43780,11 @@
       "path": "datos/Tales of Berseria Remastered.txt",
       "size": 209,
       "sha256": "7b9f5f36a24d931c04b5e42a8fe061266d01685b46bc4363cae4f8e8ef7509a5"
+    },
+    {
+      "path": "datos/Tales of Eternia Remastered.txt",
+      "size": 194,
+      "sha256": "29124af84e81bd1e8513cc60953c213597e07e4caf74dbb29f5674850dad1d3c"
     },
     {
       "path": "datos/Tales of Xillia Remastered.txt",
@@ -43360,6 +43885,11 @@
       "path": "datos/The Alters Deluxe Edition.txt",
       "size": 206,
       "sha256": "0db32f500225fe98f33f40430a155c18c5b116c0d4a58a6f1a2a40bd260c7b4f"
+    },
+    {
+      "path": "datos/The Artisan of Glimmith.txt",
+      "size": 168,
+      "sha256": "5be3dbf3c5fd9beba317d6491a4de085507dd8ee48c9d1a71d4cc58615bd5d0b"
     },
     {
       "path": "datos/The Awakener Battle Tendency.txt",
@@ -43892,6 +44422,11 @@
       "sha256": "fb5537d350c188adb879b33bfdbdf58e848f11dea91750328867402c73957821"
     },
     {
+      "path": "datos/Valor of Man.txt",
+      "size": 220,
+      "sha256": "71b6073a68edd9fc7d14a96994d9408cbc0e3ddae71cb36a7e5ea80cf0b0442a"
+    },
+    {
       "path": "datos/Vampire Crawlers The Turbo Wildcard from Vampire Survivors.txt",
       "size": 235,
       "sha256": "10cb80c6fd26848653b370aecdbb0093976423b6661e2fdac317b677b9e5f1ab"
@@ -44175,6 +44710,11 @@
       "path": "datos/Wéko The Mask Gatherer.txt",
       "size": 190,
       "sha256": "e6efc6f1e55e337f127f9e9a724d0c6d3fd7320cf20d12060a64ff22ca6ee5b4"
+    },
+    {
+      "path": "datos/Xenonauts 2.txt",
+      "size": 214,
+      "sha256": "5b5015dd40e86fac4204713040738fce001acc2feddd14d2cf6a122f08bd9a73"
     },
     {
       "path": "datos/Yakuza Kiwami 3 & Dark Ties.txt",

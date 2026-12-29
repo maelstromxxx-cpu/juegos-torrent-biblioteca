@@ -3617,11 +3617,6 @@
       "sha256": "aa97f66e5089f508b29f5a316a8d01e8c5ba0d01cdf1b97a2bd375c21678be8f"
     },
     {
-      "path": "imagenes/Sniper Elite Resistance Deluxe Edition.webp",
-      "size": 53450,
-      "sha256": "4e351c823fb4ab0facdabb9a43515c67cfcb65ff9870fbacc14b7e370d99d4b9"
-    },
-    {
       "path": "imagenes/Sniper Elite Resistance.webp",
       "size": 50660,
       "sha256": "23d6672286e8fc080a118dc7b7e8209f0bb139b69ceff6183ccd8173e8cb99d0"
@@ -26462,36 +26457,6 @@
       "sha256": "ed7197474f5322ff5c16884bb6336655d87a12ed68591389ba8c39578403839b"
     },
     {
-      "path": "capturas/Sniper Elite Resistance Deluxe Edition/1.webp",
-      "size": 10402,
-      "sha256": "27b9ec79af3022c8a225dc725f710d967a4e8fa273538ebc5aa9ceda13116816"
-    },
-    {
-      "path": "capturas/Sniper Elite Resistance Deluxe Edition/2.webp",
-      "size": 26576,
-      "sha256": "b90c898e4003b5c4ebeeade11809cc0ebac516d58f02fdbed04811fc19e138ce"
-    },
-    {
-      "path": "capturas/Sniper Elite Resistance Deluxe Edition/3.webp",
-      "size": 30750,
-      "sha256": "a3e37b9f75632ebf1c8a5e119420a819da68de2c959cf7a2dc78aaac6fddf374"
-    },
-    {
-      "path": "capturas/Sniper Elite Resistance Deluxe Edition/4.webp",
-      "size": 31306,
-      "sha256": "6211a610a67c8b686bd63f2a72b5166db00973595f171591cdef929a6bda447e"
-    },
-    {
-      "path": "capturas/Sniper Elite Resistance Deluxe Edition/5.webp",
-      "size": 42498,
-      "sha256": "1d5350e877990499198c1036c3d5f90c698b10cfb2f2f970502fd0f0024eee1d"
-    },
-    {
-      "path": "capturas/Sniper Elite Resistance Deluxe Edition/6.webp",
-      "size": 18118,
-      "sha256": "087a55357e183be407ef23d28ccdf2620c91cabe117a15456faf2146c2cb9301"
-    },
-    {
       "path": "capturas/Sniper Ghost Warrior 3/1.webp",
       "size": 9616,
       "sha256": "5016d30d3fa5e9cc18974916bbd7c223ff8b636b8630a4f43d39ec44d9e562ef"
@@ -37492,11 +37457,6 @@
       "sha256": "b86ec45fad3fb57232342e197e635f1fbb3e797b96d6037adbbce45bc3fb5c19"
     },
     {
-      "path": "sinopsis/Sniper Elite Resistance Deluxe Edition.txt",
-      "size": 472,
-      "sha256": "962f1d0ae6e75466ac088e0bb501da1099f8c4597e3a9ba8fbd62bc9600143c0"
-    },
-    {
       "path": "sinopsis/Sniper Elite Resistance.txt",
       "size": 3687,
       "sha256": "d24d2b912e3d781cfe2bed6c42106337ef7f138417f9121a42086b68d7b50084"
@@ -42345,11 +42305,6 @@
       "path": "datos/Sniper Elite 5 Complete Edition.txt",
       "size": 277,
       "sha256": "3457765b174e2aa57e0523c0cd8bef7e3d6a7981c930f5706819becf794d2c57"
-    },
-    {
-      "path": "datos/Sniper Elite Resistance Deluxe Edition.txt",
-      "size": 277,
-      "sha256": "b6c6a5fb95d2bcde50577e7e827f8114c531f41585887f44917cee07cfb118a4"
     },
     {
       "path": "datos/Sniper Elite Resistance.txt",

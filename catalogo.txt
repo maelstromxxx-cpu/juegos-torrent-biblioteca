@@ -161,7 +161,7 @@ Police Simulator Patrol Officers [Ultimate Duty Edition v22.2.2-rc2+rel.571-4041
 Ninja Gaiden 4 [Deluxe Edition – v1.0.4.0 + 3 DLCs]|1u92HZkma9IoeSNN4HXsbosY7vJZBa5zE|1wx24cylMveLTmqeIOI8m-5JDamz7hcyW
 S.T.A.L.K.E.R. Legends of the Zone Trilogy [Enhanced Edition, v1.7.0.12606]|1Ofv5PBQSUbehjUpGkE0zFwg0MbHtvpdv|1UYHh4fyO9Nkmkjk9sXZESGw_TniMK-Ew
 ---S.T.A.L.K.E.R. Legends of the Zone Trilogy [Enhanced Edition, v1.7.0.12606]|md|1M-w1aX6uEJ8oRBCpLhCTCPUY3wJ7Hstj
-F.E.A.R. Platinum Collection (Gog+Retail)|1sFzio5D_QO9w6PMgLRgk7sR9Cxep7nAi|1RjNCM-21Wh3kUj8QV8gq2DovQJ-1qrov
+F.E.A.R. Platinum Collection [Gog+Retail]|1sFzio5D_QO9w6PMgLRgk7sR9Cxep7nAi|1RjNCM-21Wh3kUj8QV8gq2DovQJ-1qrov
 Umigari [v1.63]|1eSRQGoJhoodrfXF7E6P9yUvxKFRj9GBA
 F.E.A.R. 2 Project Origin [+ Reborn – v1.05]|14lnrfFXpksIRPIDP2IUrG30ZTd44tV7B|1sH5q87pqfaJ7vgDrOHNePr_LQeWRLQlk
 F.E.A.R. 3 [v16.00.20.1060]|1ghGQagcDsfWbHsFwnGZ0wvdor8qzjtwW|1T7TnfFTyi3R-BP-ZZYSJil-AFOr5I-gx
@@ -609,7 +609,7 @@ Divine’s Howl [v1.0.107]|1fgcTaFNGH38qAhHOfIgJRQ9LLsRKdoG-
 Shin Megami Tensei III Nocturne HD Remaster [Digital Deluxe Edition, v1.0.4 + 5 DLCs + Controller Fix]|1lzP5mQCUKzoLV-b8giQdaiRoyrMZbIQE|1La9AllOqmyICPCMpJ2m3_cvpmB5jtHsw
 ---Shin Megami Tensei III Nocturne HD Remaster [Digital Deluxe Edition, v1.0.4 + 5 DLCs + Controller Fix]|md|1C0Nw872cKmnypht3ysPIK8qmE5m9VTw3
 Unmourned [v1.0]|1TN9c9eORtpcn9JinGG7suQkdzMfIS0bG
-Construction Simulator 4 Pocket Edition|1jSba3jWqyPXSzzGXeHRfCJ0T7y68hIsk
+Construction Simulator 4 [Pocket Edition]|1jSba3jWqyPXSzzGXeHRfCJ0T7y68hIsk
 Demonschool [Deluxe Edition + 2 Bonus DLCs]|1EpMFhhgUDEcgfkmMi3JIjiuOBQ4eyaQi|1okIaZignbQ28E0w_txWqAw2lFbjE5RLf
 ---Demonschool [Deluxe Edition + 2 Bonus DLCs]|md|1GDn5HXsAREEz8UgYelkCj9-e5rBRLN-k
 Hail to the Rainbow|1V21rZE7ZzqhnChWDKWvWXA0pckfZCIFW
@@ -929,7 +929,7 @@ NieR Automata [Game of the YoRHa Edition + All DLCs + Bonus]|1kyzibyT1T5TpVuc_n1
 Vanquish|1vCDePk9f3szHlwV53kFKtvrkUsgaDQpD|1WxMYP3t2iTeid91nzYvaLdtmWWCwWxqB
 AI Limit [Deluxe Edition Build 22521250 + 3 DLCs]|1MRY-iJFWSp9x_xh6s52LDlRaNOkP_oVo
 ---AI Limit Deluxe Edition|md|1OTYAXLjaU1qnuxoAouk1ssoZlkOee9Hk
-Black Mesa Definitive Edition [Build 26713286]|1x-8CTdoUebTBGW_B4iD24uK2U26myzSc|1YkLRQATW2jx37x42Kcbuz9pT8OHfucKZ
+Black Mesa [Definitive Edition Build 26713286]|1x-8CTdoUebTBGW_B4iD24uK2U26myzSc|1YkLRQATW2jx37x42Kcbuz9pT8OHfucKZ
 Star Fox [v1.2.0 + Switch 2 Emulator + Recomp]|11BEc8OS7wk4mM_QCEK9Q3n1s7s0CH5Hx|1wXs-pFneF_yg7axATSGESBSs3HR-ZpFy
 Highway Police Simulator [S.W.A.T. Edition v1.1.0.28847 + DLC]|1U4k4kMWVA5vGOKiU9DA5OXaY3ZJiwOA4|1fHlaY6awBq0th6dpq_vEaQor4QWmV9rk
 ---Highway Police Simulator S.W.A.T. Edition|md|15uXcmz8p7eBFk7qEW7X6t4MqMXMKUC-7
@@ -949,9 +949,9 @@ Silent Hill f [Digital Deluxe Edition v1.1.378720 + 7 DLCs/Bonuses]|1jrUsHd-xotO
 ---Silent Hill f Digital Deluxe Edition|md|1GEAR747gr4SVAnbehrCF5NDBVB61Qlme
 Routine [v1.7.0.0]|14MWOCdmzuUcEuJ-endmwZKJOyPOmBvvN
 ---Routine|md|1QKT_WZz4PEO7e6_fad1UrElDXH118S2B
-Onimusha Way of the Sword Premium Deluxe Edition [v01.000.001 + 23 DLCs]|1TFrek8yQ9YUNzM-Gjg3nGeDRhBN88YIG|1W0efd69VP8ohXSvV2a1conKcEL7wUsOh
+Onimusha Way of the Sword [Premium Deluxe Edition v01.000.001 + 23 DLCs]|1TFrek8yQ9YUNzM-Gjg3nGeDRhBN88YIG|1W0efd69VP8ohXSvV2a1conKcEL7wUsOh
 ---Onimusha Way of the Sword Premium Deluxe Edition|md|1qwmwcb4QlVJOZ38okNC3ysV1sDFy0mLv
-Half-Life 2 20th Anniversary Edition [Build 16431800 + Bonus Soundtracks]|1ZzViy1dmdmckqLaPP9sTHUU4yHU0VPOg|1QNVpcjd67xl2-NN9a3MRZTITtL99DmNM
+Half-Life 2 [20th Anniversary Edition Build 16431800 + Bonus Soundtracks]|1ZzViy1dmdmckqLaPP9sTHUU4yHU0VPOg|1QNVpcjd67xl2-NN9a3MRZTITtL99DmNM
 ---Half-Life 2 20th Anniversary Edition|md|1eh2QuQOJOtglQEv1Gw5zwXv-6cjl9I9O
 Half-Life Source Quadrilogy [v09.26.2019 + 4 OSTs]|19uzcpSTG_pCfBDB-jHMjrHWnBZdg70c7|1xirkkAA5mQbJx5a11rKjngWMfO59043B
 Painkiller [v224001 + 2 DLCs]|1SomAvdLa7a1kDAOkp-ZmdwbkWMdAEU8x
@@ -966,7 +966,7 @@ Project Motor Racing [Year 1 Bundle v2.3.0.3 + 7 DLCs]|1g9m0sANGozYdSUd17I9Fb5KK
 Motorcycle Ride Infinity|1rCPeWQ82HXuZahFU_aGyh09PwFbYQVd6
 Papetura [Build 9476393]|1n99esjRHnAycXzCQKeStMmbNZQGvDXoP|13k_8toPK_s8Q4rcY0E2WIf1VYEik71Hk
 Ziggurat 2 [+ Supporter Pack DLC]|1h9v_fA8Lik2JfbtvARIuMHW9ORo2gs-x
-Star Wars Galactic Racer Deluxe Edition [vCL386500 + 3 DLCs/Bonuses]|11clDscxFWdJFoesSgdGzz3mNkWtMQduJ|1rWWpOK-8zMhY7IG-kyi8n3V6jAT79yEr
+Star Wars Galactic Racer [Deluxe Edition vCL386500 + 3 DLCs/Bonuses]|11clDscxFWdJFoesSgdGzz3mNkWtMQduJ|1rWWpOK-8zMhY7IG-kyi8n3V6jAT79yEr
 Takeover 2 [Deluxe Edition + Bonus OSTs]|1EYnVaWCAC4DTwAk1EtciavCso9XYUQ2j|1JF4D5ZSEgOczosAO5Xt8sJmXJnNQPg8K
 ATOM RPG Post-apocalyptic Indie Game [Expansion Edition, v1.2.1 + 2 DLCs/Bonuses]|1VwOgusAkJV2HNg5BKPeulLbYKlOfGZIY|1cL8ujioY6A515E4fNWCwbAWIUBjeYn2A
 FIFA EA SPORTS FC 27 [v1.2.0 Live Editor]|1N7LzJ7S7GJdv-MmBWZgT1B8bVDNplYRr|1GhE7euw-o05y8Dl_KmShGBjUM4egouxM
@@ -979,9 +979,9 @@ Magenta Horizon Neverending Harvest [v1.1.4]|1NKfzCAod8_wj_yM9EIuDr7E9vlo4WvB7
 ---Magenta Horizon Neverending Harvest|md|1HBxfVtVKHFV4nQxkrmaZAc7kUyYEt2Hf
 Euro Truck Simulator 2 [v1.62.2.1s + 106 DLCs + Multiplayer]|1j7RTb-bZd117Bd7980oXCYoa33FrwK1P|1zAfAbYphdQuV3c2_fTnJ9E49NkH-d5Je
 Ashes of the Singularity II|1DAPtP-ORRRGnvarqs4uWxbuGZhrDpsnn
-Wing Commander IV The Price of Freedom 30th Anniversary Edition|1B76grr7cZ-VmbZ8AZXhJBOAG8r8fH4Wh|15XHymAWybwRnlZiSqWqeKvW2tC6y1w0h
+Wing Commander IV The Price of Freedom [30th Anniversary Edition]|1B76grr7cZ-VmbZ8AZXhJBOAG8r8fH4Wh|15XHymAWybwRnlZiSqWqeKvW2tC6y1w0h
 Sledders|1zZUgzvdA9bfAeHum8KgxFOZNau9ixt8y|1smszjPgFk3DFx5xVhuQZg0hW4gUYieqq
-Bulletstorm Full Clip Edition|1-YD9aFZRvdhX6CFpRnaga_D65HXzRSEi|1Cl-0R354umj0r-URY1aMpbQiDvCmitp7
+Bulletstorm [Full Clip Edition]|1-YD9aFZRvdhX6CFpRnaga_D65HXzRSEi|1Cl-0R354umj0r-URY1aMpbQiDvCmitp7
 Mount & Blade II Bannerlord [Digital Deluxe Edition]|18_P5VBj8cmi03RzjLsaq4XO4n4cw9QCP|1T-enXPKkyyhEhrXYBSorAz6rO57l82w0
 Battlefield Hardline [v12.12.04.15P/1.4.0.11 Denuvoless]|1NjG0Rg0v7jhfPYx0XT9jisEV69A14evl
 Breathedge [+Controller Fix]|1eU-zTxbPccLOAlO1AjySGpFwlxI-uovQ|1WUhFmFf9aQATXQIIWxj7t1Wa0vcNXbPI
@@ -992,12 +992,12 @@ Afterparty|12nRhyAM-lZtdWG--63OVp9h4ZMoLtB5B
 Forgotton Anne|1FWdrSRPZNvCzDupEHbQD9SaBx1T1q-An
 Legend of Zelda Ocarina of Time [v1.1.1 + Switch 2 Emulator]|1yBtFyS8dW72Vovv6A2UArskJbl1EDnsw|1dS5uxnksAyPfmJzoi0Yiz2UdsKoNXqrv
 Conan Exiles [Enhanced Complete Edition v3.0.1/v379176 + 17 DLCs/Bonuses]|10F2tHq1EXDgoPIAWgVtfH9n4Za7YaGF4|1b8TJb9lbzcmD5vAI9DxgqCzXU29s0r1r
-Wing Commander III Heart of the Tiger 30th Anniversary Edition [+ Bonus Content]|1GAxmIbm8ZEgkkVdVwmeRV2Fcma6VYeqO|1W0F3DDwPD54LwyjxJcEcx-Uc9O6DwZy9
+Wing Commander III Heart of the Tiger [30th Anniversary Edition + Bonus Content]|1GAxmIbm8ZEgkkVdVwmeRV2Fcma6VYeqO|1W0F3DDwPD54LwyjxJcEcx-Uc9O6DwZy9
 Pokémon Pokopia [v2.0.1 + Switch 2 Emulator]|1LV1gKjC88wCXbS0vm3VFhkv6c2moADdG|1VHi1NDPiiPGtOqmKSJEeOLZtAL9R__r1
 Knights of Honor II Sovereign|1ZezUVx6Fbcrb52hDzsZRwta_XGLmmcdU|1t0jSoKisFY9itWcMUPu_evj978dxmHJx
 Escape Academy 2 Back 2 School|1LINnXU4df3TVd32mPzyxdTeVtyZyJJhR
 Anomalith [Digital Deluxe Edition + 5 DLCs/Bonuses]|1QEeGBWjAIiV3IuMbRyYnowUc6xrhfAly|1xSJtIkNTVKlyMT2nNaKOAplLYtjjBoRs
-Road Rash 30th Anniversary Edition|1o0RyWlXGyz8E1BWBH0iv17PV_OsgEJAm|1eL9yvoniQYCNGzIGG3Tfh7j77rRniqQd
+Road Rash [30th Anniversary Edition]|1o0RyWlXGyz8E1BWBH0iv17PV_OsgEJAm|1eL9yvoniQYCNGzIGG3Tfh7j77rRniqQd
 The Berlin Apartment|1yBBPvM7z74YSkjM9R8sGdIw2QZl3yfHH
 ---The Berlin Apartment|md|1nX94Q0Z1Zmr5dIiSjReEuzbG8LRPrJBV
 The Midnight Walk|1daWF-iQnv_fgJ4pnvpBtwMxnKnDWNxAf
@@ -1018,7 +1018,7 @@ Clair Obscur Expedition 33  [Deluxe Edition v61339 (v1.5.0) + DLC + 9 Bonus Soun
 ---Clair Obscur Expedition 33  Deluxe Edition|md|1wz_5KttDYNyy7QqyGlFbGwxptOPRhtNM
 The Legend of Zelda Tears of the Kingdom [v1.0.0 + Switch Emulators]|12EikI2_3SMXpzxm8Uq25R3VhFO_ZPUjt|1sZJdwfXF4j0HTkNxO9CW9j1ddxsE9Hph
 Wing Commander II Vengeance of the Kilrathi [35th Anniversary Edition +Bonus Content]|1KrXr0T_t2jzL2SXvMuNc8LEAmviALy2x
-Wing Commander 35th Anniversary Edition [+Bonus Content]|1rSxDTxQh4O-qyudPqMT-A8cr4gA1vmSw
+Wing Commander [35th Anniversary Edition +Bonus Content]|1rSxDTxQh4O-qyudPqMT-A8cr4gA1vmSw
 Disney Pixar Toy Story Retro Roundup!|11kV7feD6qX0FjuahRPi3H8mbXwbevEwH|1OD2FLuzi0WipTo15F4GrVXw3tY7EIYos
 Giggleland|1r-02_4WNd_IMvgyzQBseO7RuYogeN9WA
 Every Day We Fight|1oD8dBoSBLPgjOLcxJTqLAhjzDfEAU1FG|1XY4QmJaxZhJPqHPzWRcqGlJKPErzUv36
@@ -1027,14 +1027,14 @@ Lightyear Frontier [& Soundtrack Bundle v1.0.2540 + 2 DLCs/Bonuses]|12nHIRpvxzEB
 Age of Wonders 4 [2026 Collector’s Bundle v1.017.001.126767 + 18 DLCs]|1FkTpNyRZN4XZvM34Vhpel4UDvM1ptBbs
 Void Breaker [v1.0.6_4488]|1of5FauAISY_-EfZQ0zBCcdyQZGXJaa3R|10j3TxBS78R6mlieUV7PnmdAGgikvmu1X
 From Space [Resistance Bundle v1.3.2249 + 7 DLCs/Bonuses]|1Uf4jFjpI1CNGC4VC7TEEyr_8nLYtrV9U|1ZtBTP6W-GCprABd26XBgBzl1pRLuhf2B
-Warhammer 40000 Dawn of War Definitive Edition [v2.0.889.0]|1ntLyGotD7fswjqvmmDP5gs9NIZvyOpag|1WCZbFDTYUv2BAlWqpTcLvmmW3LIqGnGh
+Warhammer 40000 Dawn of War [Definitive Edition v2.0.889.0]|1ntLyGotD7fswjqvmmDP5gs9NIZvyOpag|1WCZbFDTYUv2BAlWqpTcLvmmW3LIqGnGh
 ---Warhammer 40000 Dawn of War Definitive Edition|md|1EFyCOB9s28RIJcrz59glABE5djCim-jt
 Arma Reforger [Deluxe Edition v1.9.0.37 + 4 DLCs/Bonuses]|1tt1m-TLVGlI6ODPaBMbSTRNDNbl8HseE|1z5CDx4oh7GWvVXIbvoGqPwWGvc_8IIfQ
 Godzilla Destroy All Monsters Melee Remastered [Digital Deluxe Edition +DLC]|1rDt6OoyAotU-DS5tF3JaPeGoveMI-6jV|1jKzpoyBsaOV4C5pYRD7oq6ejg30YrK2o
 Far Cry Primal [Apex Edition v1.3.3 + All DLCs + Ultra HD Textures]|1B-bazgSHLS23r6fpBZazhMBVfF6lSCZ0|1MIGuisGwkdqm5DyyjWcwtYVQFneDTwOu
 Absolutely Nothing Good|1XrxoOiuIHOZFAM3MfxLH1E8OWgHL_yfj
 Cop Bastard [v1.00b3]|1da9aU4BT_0BvRl7diBkslffIA7oxkcGF
-You Are Empty Absolute Edition Complete [ Hotfix 3 + Bonus OST]|1fwpVZZCmr5w4uHNyV9lCfzqYD1Jmn2Mc
+You Are Empty [Absolute Edition Complete Hotfix 3 + Bonus OST]|1fwpVZZCmr5w4uHNyV9lCfzqYD1Jmn2Mc
 Cairn [Deluxe Edition v1.1.593s_2337 + 4 DLCs/Bonuses]|1xsZmrnm4qqggU5HtpJJN7WCBsmaKf3yH
 Silica [v1.0.15 (Release)]|1hnGerOsEtjcbyKog8kE5IgqxFpzenwyY
 Distant Worlds 2 [v1.3.7.9 + 5 DLCs]|1bvKwmSdnFtKozg05IEMfvIWXQIxX10hq
@@ -1056,7 +1056,7 @@ Assassins Creed Mirage [Master Assassin Edition v1.1.1 + 13 DLCs* + Bonus Conten
 Detroit Become Human [v20211117/Build 7662975 + Windows 7 Fix]|1TVy0qKIVQsOqulMO3tjKEVkiSvRDm7Z_|1KUNo3DSSs2G9iN6P6n8qfEiHOKAoDQJp
 Chained Together [v1.11.1 + 2 DLCs]|1qZRxH4MfS0KZvFIkOijo7wlLsUSYPEnT|1q0f5NKH2ML5cVS6qmVabHS_fF1I7eklR
 Toy Shire [v1.00]|12OXIwx7fiOCqV-Ms4fGf_puaiXLsaKy7
-Far Cry 3 Digital Deluxe Edition + Blood Dragon [v1.05/v1.02 + All DLCs]|1GYoWMppfK42rEq1Og7efKzEnh_3a3V8D|1bm1jP_e1xg310Mkg-RNG1ld7TB0xH64o
+Far Cry 3 [Digital Deluxe Edition + Blood Dragon v1.05/v1.02 + All DLCs]|1GYoWMppfK42rEq1Og7efKzEnh_3a3V8D|1bm1jP_e1xg310Mkg-RNG1ld7TB0xH64o
 Elden Ring Nightreign [Deluxe Edition v1.03/v1.03.1 + 5 DLCs/Bonuses]|1QKox_VpxTPNZRrJp-BBmoWDvor2id5GZ
 ---Elden Ring Nightreign Deluxe Edition []|md|1Te1nqxay8KYAcMe0uKlUgzHXQQjK23hJ
 GTA Grand Theft Auto The Original Trilogy [The Definitive Edition Project Modpack]|1ajWWrz8Yhjn0trVaOikeMKyDQwiCHWMA|1_sQ-ARi5FmuCrb9bd-VA7DiBEyHgTn72
@@ -1072,7 +1072,7 @@ Lust ‘n Dead [v1.0.15]|1yOxJoYXtX6Z7B7PK_wg_HXSWjswbewoZ|1l6swtj93fBkk8T4O1UGQ
 Max Payne 3 [Complete Edition v1.0.0.272 + All DLCs]|1SjMS5ObQInrEuJuhun1eLhuAcJftSwb6|1P2pVk3hKlKTwO72nchTwAZeXWAhhJpIX
 Mortal Kombat 11 [Ultimate Edition v0.384-34-CL237394 + All DLCs]|12jEKKxEijKVg_5LjMpSI_wrAMvhxOw_d|15cSYdxuPbes34UERPWa40mtq3fZ5vAUm
 Violet [+ Windows 7 Fix]|1BlN62m5lzm_Ohg28sH7QwZKsSM7DoPua
-The Elder Scrolls V Skyrim Anniversary Edition [v1.6.318.0.8 + All DLCs + CC Mods + Bonus Content]|1QrEnp9Q1KQcJhp2QBpo_wQO5_ak29BS8|1grZtnWzgucYnz94Jx2qwwsJWSRVpyy3v
+The Elder Scrolls V Skyrim [Anniversary Edition v1.6.318.0.8 + All DLCs + CC Mods + Bonus Content]|1QrEnp9Q1KQcJhp2QBpo_wQO5_ak29BS8|1grZtnWzgucYnz94Jx2qwwsJWSRVpyy3v
 Star Wars Zero Company [Deluxe Edition +2 DLCs]|1dn2uSWNEvfTtYvpvtteyoTfnGSXUah3V
 ---Star Wars Zero Company Deluxe Edition|md|12Y_7HXOdACu1BVFONY6pCbrxwyJmsiHu
 Forza Horizon 6 [v440.853 + 23 DLCs + Multiplayer]|1jjAjl5kLx09QZ681oy8mLttpfsxznGO3|1RRsQZObEzj41q8s2jby6WnWtx4LZZJGW
@@ -1087,10 +1087,10 @@ Resonance of Fate End of Eternity Enhanced Remaster [Build 25984155 + High Res T
 Mixtape [v1.1 (64146.206) MS Store]|1o6YCgD_cEJ8560y7O9pST1zp6Xtw3Oqu
 ---Mixtape|md|1LTXBEZRtwuDTt81j01vwq3_A9lKKBtTm
 Static Dread The Submarine [Deluxe Edition]|19XyOVa220ZGL4S9H4ZSFjShxQlLnWx8B
-Tomb Raider Definitive Edition|1V12n8rhZPZZjYqP2XlKtarMHOFg-_xfw|1NF4A9delUmcwfYp500D7jQuLqY5ZbvpD
+Tomb Raider [Definitive Edition]|1V12n8rhZPZZjYqP2XlKtarMHOFg-_xfw|1NF4A9delUmcwfYp500D7jQuLqY5ZbvpD
 Tomb Raider IV-VI Remastered|1O-QUE4yHvtEzREBirdW_JiZ8JYZJPPns|1qsNn0T90E8jFEaQgyAoOcY92AcuxNw6r
 ---Tomb Raider IV-VI Remastered|md|1G1rtU_xAMwP53WqioGfzYKcJSuzue3un
-Rise of the Tomb Raider 20 Year Celebration [v1.0.1.2 GOG + All DLCs]|1ib0w0yj09lAZ-JFB03lVcLUUX3V_tLE-
+Rise of the Tomb Raider [20 Year Celebration v1.0.1.2 GOG + All DLCs]|1ib0w0yj09lAZ-JFB03lVcLUUX3V_tLE-
 Tomb Raider I-III Remastered Starring Lara Croft [Build 22315089]|1NcLI4J2g7bXTTtEmuIMp-75b5sT0T_RC
 ---Tomb Raider I-III Remastered Starring Lara Croft |md|1eS364FSsUIxjTH7Fe1kUY6nmNLNkkjLq
 The Wolf Among Us Remastered|1pLmUKp7XZ0DttS9jK4BoC8bKwgDLxVnI
@@ -1100,7 +1100,7 @@ Croc 2 Kingdom of the Gobbos|1s7oMaBOb6WV7uY1uvmvzz-0v4RGOqig7
 Watch Dogs 2 [Gold Edition v1.17 + All DLCs + Bonus Content]|1Bq2qWHMcxVve6x582MlwfxWNEKKF8zLo|1azKFuNEFGrgM-5HV-tMV5AHlrIpDw0fW
 Star Wars Outlaws [Ultimate Edition v1.7 (8779316.TU7) + All DLCs + 3 Bonus OSTs]|15b80A264cVHSIQCutdoh-W8LDewIPD2c
 Resident Evil 2 [Deluxe Edition v20220613/BuildID 8814181 + 12 DLCs + Bonus Content + Windows 7 Fix]|1VPL6OUHCav-vISz3ReOUFX_PxcM92yd_|15i0VXu9PEleTCbYdO6sgmaMoBb6yigZh
-Sleeping Dogs Definitive Limited Editions Pack [(24/30 DLCs)]|13kAa1mjVy9qxFeC5yY6xHjAt4otJgDez
+Sleeping Dogs [Definitive Limited Editions Pack (24/30 DLCs)]|13kAa1mjVy9qxFeC5yY6xHjAt4otJgDez
 Batman Arkham Knight [Premium Edition v1.999 GOG + All DLCs]|1gLP1PF3uaoJvir5UHEwOhDasu04IujHF|1AsEwbcENYZ21KCi-CYFRyq5HrffHJzbz
 Assassins Creed Origins [Gold Edition v1.62 + All DLCs + Bonus OSTs]|12PfGMSC7whk8RyTDGZJ_qQ2ZABkR6_1b|1PMTxC5hO_Z0sQMjdtcL5_0BEbqOjbOmv
 Metal Gear Solid 4 Guns of the Patriots Master Collection [v1.4.0 + Pre-Order Bonus DLC]|1GAJo_p7GwpWeYzawFR-nlde2tAmuz_wZ
@@ -1111,7 +1111,7 @@ Directive 8020 [Deluxe Edition +DLC]|10xKJN36YVocyTsLDzE3ZWMkcKy43NWOR
 ---Directive 8020 Deluxe Edition|md|1XCbdwfcNiQvqQORo16qphJ941MHuwpJ2
 Invincible VS [Season 2 Patch + 22 DLCs]|1QDSK3ya6GM9HhCdnuT_0pt3TtYYY0Elc|1akpXey1T0DAg09L7NOtAOQc6mSvVBi4U
 Assassins Creed Odyssey|1jwEyXUlkkJRqBk8eN7tmL9mNRG_RLvh3|1VyL-HsH28dGp_0tw3nrmc5arRu2yH_2l
-The Lord of the Rings War in the North Legacy Edition [Build 519831]|1-vzqpM5RGFQ2yRcYQGHtBXBVCH8jeU-7
+The Lord of the Rings War in the North [Legacy Edition Build 519831]|1-vzqpM5RGFQ2yRcYQGHtBXBVCH8jeU-7
 ---The Lord of the Rings War in the North Legacy Edition|md|1Qj22GEzGsTO38ApIIhDkeO9Zc_RsZs2o
 House Party [Total Indulgence Bundle v1.5.2.14040 + 9 DLCs]|1u9zOOC-E-2sxun-8eQSWDykUX-jzfXXk
 Need for Speed Unbound [Ultimate Collection v1.0.8.2549 (Volume 9 Update) + All DLCs + Bonus OST]|1M5FCLAvaInokmg4uNjmFthIo4cYrIX6k
@@ -1125,7 +1125,7 @@ The Sims™ 4 [v1.121.361.1020 + All DLCs/Add-ons + Bonus Soundtracks + Online]|
 ---The Sims™ 4|md|1YKPmdaqCKCaFc_Xa9XK5z8ItiRCG5pc_
 WWE 2K26 [v1.06 + 6 DLCs Monkey Repack]|1B9TBG15UvjimDoIKaJHk8COm_UpcOx2Y|1Wklq-6UW-dJxLERWwVQPxgJVJd5D4lnk
 ---WWE 2K26|md|1MgHEiKbBq-mVf_QaYrZtUzCYJgJUjclt
-Marvels Spider-Man Miles Morales [v1.1116.0.0 + DLC + Bonus OST]|1jOrY0Dn5aDh8vikxEuQQWrwiEN9CWw7H|1cS0NlcsuyZac9XehQ4G0lQU_IWX8Pu_U
+Marvel’s Spider-Man Miles Morales [v1.1116.0.0 + DLC + Bonus OST]|1jOrY0Dn5aDh8vikxEuQQWrwiEN9CWw7H|1cS0NlcsuyZac9XehQ4G0lQU_IWX8Pu_U
 ---Marvels Spider-Man Miles Morales|md|1C9X7-FjOBpZmVxr_1KAM01LsehTTgkx4
 I Am Jesus Christ [ v1.1.8]|1bNL1QH6ve6ZJPl-7l33V4V0LkapIfjKl
 ---I Am Jesus Christ|md|1J7eXIr3tIyJSdGWQDID0i4K1Qmll4vDj
@@ -1157,9 +1157,9 @@ Project Hunt [Maps & Weapons Bundle Build 26240711 + 9 DLCs]|1KMTKalMPj4s7jjUd3a
 Pragmata [Deluxe Edition +3 DLCs/Bonuses]|1OCzY6c9SARMl1O9zKwTt8hAHVDCwKXne
 Stellar Blade [Complete Edition v1.4.1 + 7 DLCs + 4 Bonus Soundtracks]|1pwMaCZTAxGhNChCGkYf4qmSHoJvQW4w6|1HxzGmZWeFZlAwEgB3RoXr18shldJe1ex
 ---Stellar Blade Complete Edition|txt|1rWWZAHAT-7H3kH5RJVbjcU07qaz5Oe06
-The First Berserker Khazan Deluxe Edition [v565386 + 5 DLCs/Bonuses]|1T_EDESfpWcA8EpUmULoPa3PfargaXqjZ|1jpEUoaE84k_BZKViIWNnAxlB6bhW4fzp
+The First Berserker Khazan [Deluxe Edition v565386 + 5 DLCs/Bonuses]|1T_EDESfpWcA8EpUmULoPa3PfargaXqjZ|1jpEUoaE84k_BZKViIWNnAxlB6bhW4fzp
 Nymphomaniac Sex Addict [v11750 + Windows 7 Fix]|1rH3VC4FHUjy1zfGIMqblpFXSONGZJFlO|1pL6TAaLoIVkoCSGnNpxGVG6J-1SKZYka
-Tom Clancys Ghost Recon Wildlands Definitive Edition [Build 9820855 + 2 DLCs]|1AUp4wsyRx3dWuR7ejEPLMakNVQUqScRk|1EdbPM0Q5m0EuwzGXSmN7w1XAlpgVRtKS
+Tom Clancys Ghost Recon Wildlands [Definitive Edition Build 9820855 + 2 DLCs]|1AUp4wsyRx3dWuR7ejEPLMakNVQUqScRk|1EdbPM0Q5m0EuwzGXSmN7w1XAlpgVRtKS
 Resident Evil 4 [Gold Edition v1.5.0.0 (Denuvoless) + 26 DLCs + 3 Bonus OSTs]|1S_pggrsr6GqP3ZOpnJf-SPkYSco80fm_|17nSmFInPEA_xb7NDQVvRymbTiwXKHYPZ
 ---Resident Evil 4 Gold Edition|txt|1EpZ187sgd6w4Vekl-VqmRKMK5a-yGCYk
 Solo Leveling Arise Overdrive [v1.1.89]|1w6D-AF-kPiJz83awM8NxrJCyjOcP9b1L
@@ -1167,11 +1167,11 @@ Solo Leveling Arise Overdrive [v1.1.89]|1w6D-AF-kPiJz83awM8NxrJCyjOcP9b1L
 Returning to Mia [v1.2.3]|1JzXf-5ADWYAKIR9N6ESXd5XKob6SoYep
 Driveclub [v1.28 EU/US + All DLCs (Recompiled for PC v0.2.5)]|1VsNo_JRRSAZSVUpONEYyXF7nOJSXU_Bs|1OEJZNXnN0Cj8SQoLRSwJWdssomHPWu1q
 Uncharted The Nathan Drake Collection|1dCvwUGfnlIEeBJfs95vTTSAQKHVnW_vS|1vDf3hwlNowHejIhGKOSKpHdhF-fGs2K7
-Jurassic World Evolution 3 Premium Edition [v1.3.5.915680 + 4 DLCs]|1Y9SCM03K1AtIUNbaTtWUWyi1lrj9xiDP|1kaQzXW0Al3eB524RTodsedg1NkStHSJX
+Jurassic World Evolution 3 [Premium Edition v1.3.5.915680 + 4 DLCs]|1Y9SCM03K1AtIUNbaTtWUWyi1lrj9xiDP|1kaQzXW0Al3eB524RTodsedg1NkStHSJX
 God of War [v1.0.12 (v1.0.475.7534, Update 13, Build 8813492) + Bonus OST + Windows 7 Fix]|1JgTIzhiouFTOuaDpIgaGGoTpPW9kGOKk
 ---God of War|txt|1x6AfVL_qQh1X0_OvvfUGK-zmPkJGBh5C
 Remothered Red Nuns Legacy [v74e0052.7 + Bonus Content]|1_XIkFocxGqLuB39n-ywSPFQrJ_tOa-Mr
-Farming Simulator 25 Year 1 Bundle [v1.25.0.0 (49226/83394) + 13 DLCs]|1ohusCT4WcT7GBFl4xHSq9e_JxI9ylmBz
+Farming Simulator 25 [Year 1 Bundle v1.25.0.0 (49226/83394) + 13 DLCs]|1ohusCT4WcT7GBFl4xHSq9e_JxI9ylmBz
 Crysis [v1.1.1.6156]|1Qj4Au1oYXXLaNypLRFGwheTGFtR9B6jy
 Crysis Warhead [v1.1.1.711]|1P9tK8aKyfBXKjlzgMmVDvTAVXLyrRQtr|1_ZYSQkTFah5bSyaI--GPE0uq2ZJzyuLW
 Crysis 3 Remastered [Build 9460220 (Denuvoless) + Windows 7 Fix]|1abghcqa7eBfX2UhBYqScypFLxdEhMKb_|1ztTtOi6HweynIFBZXJuYslq_I5gQFUSo
@@ -1179,26 +1179,26 @@ Crysis 2 Remastered [Build 9461303 (Denuvoless) + Windows 7 Fix]|1TxhgSlH_6xjO5j
 Crysis Remastered [v Patch 3 (BuildID 8139684) + Bonus Content]|1mELCJFmwKj06S99ClFASJsxDOsj3FeJD|1C7vTpAx_wJxqg5FxOqkZAnXSt5z7nddX
 GTA V Grand Theft Auto V Enhanced [Build 1013.20/Online 1.72]|1YqGZZ2E1C8s9TLijngZaOvywPJbDzC8a|1YqGZZ2E1C8s9TLijngZaOvywPJbDzC8a
 ---GTA V Grand Theft Auto V Enhanced|txt|1EwzbbZGxGLq6hJUoX6VdfaNmZY6FlA-p
-GTA 4 Grand Theft Auto IV The Complete Edition [v1.2.0.43+Radio Downgrader+Vanilla Fixes Modpack v1.6.2+Wrappers]|1WQdr4v-eutirX4aPfE7yl0coYBzjDkFd|1X7J6i-DeZd8mn3kOiuWa6NT0cKqkWQvA
-Elden Ring Shadow of the Erdtree Deluxe Edition [v1.12/v1.12.1 + 9 DLCs/Bonuses + Windows 7 Fix]|1nSxIoHKoOwITnu-hw64XL2EQxvJDnCYr|12gMYFMRpxaP1fCoyRqQRdGcHQ5LKhTw5
+GTA 4 Grand Theft Auto IV [The Complete Edition v1.2.0.43+Radio Downgrader+Vanilla Fixes Modpack v1.6.2+Wrappers]|1WQdr4v-eutirX4aPfE7yl0coYBzjDkFd|1X7J6i-DeZd8mn3kOiuWa6NT0cKqkWQvA
+Elden Ring Shadow of the Erdtree ○Deluxe Edition v1.12/v1.12.1 + 9 DLCs/Bonuses + Windows 7 Fix]|1nSxIoHKoOwITnu-hw64XL2EQxvJDnCYr|12gMYFMRpxaP1fCoyRqQRdGcHQ5LKhTw5
 ---Elden Ring Shadow of the Erdtree Deluxe Edition|txt|1YxP10ku1FJVoepA2DQxUHTnTS3_Od6YR
 Uncharted Legacy of Thieves Collection [v1.0.20122 + Bonus Soundtracks]|1W-VJL2z9mIhpQeuCsilXOyaSkyMoqLmR|1xHzH8QbSUASMBju8m7ZPnPV111mW7bTR
 ---Uncharted Legacy of Thieves Collection|txt|1Fix8XShovImQdJx6WF0NE-hAoGruIX8W
-The Sinking City 2 Premium Edition [+3DLCs]|1zG_jYTyl6A6-tjBZAcTCgUg6DkzU3D_h
+The Sinking City 2 [Premium Edition +3DLCs]|1zG_jYTyl6A6-tjBZAcTCgUg6DkzU3D_h
 ---The Sinking City 2 Premium Edition|txt|1YGQIlnFN6BxDkgA5FjMxKPWk91pkPrmC
 Bravely Default Flying Fairy HD Remaster [Build 20663174 (Denuvoless)]|1KQZi8bP6DgdwuEYjFhoaaIpUHp0-2q7b
 Forza Motorsport 7 [Ultimate Edition v1.174.4791.2 + All DLCs]|1Yy2FBK8aUcR3G499LkJidE1YNqjoSM3O|1GxTniUTg76bYd8hoPNixmQ6QWfl5HWBa
 Far Cry 5 [Gold Edition v1.016 + 5 DLCs]|1FgiphZkxxWwFvXUp_b6z3ETD-MOD6RMW|1ywRDzanXoqxpDxv8SllsfTQOa-1ZEvh2
 The Relic First Guardian [+DLC]|1iwQd451GQ9mgiZmD5F2tNST59_lbW2j6
 ---The Relic First Guardian|txt|1-wt7Xf_EzdnGpi2w6lO7CfK4UKPCbVP6
-Dune Awakening Ultimate Edition [v1.5.3.0 + 16 DLCs/Bonuses]|1Io3adPYAlPwIF_lBG5FLG_2SU8bv0spQ
+Dune Awakening [Ultimate Edition v1.5.3.0 + 16 DLCs/Bonuses]|1Io3adPYAlPwIF_lBG5FLG_2SU8bv0spQ
 ---Dune Awakening Ultimate Edition|txt|1N9hUas68hHtvscMl17EgheqEbl3snQi2
-Dragons Dogma 2 Deluxe Edition [v4.0.0.0 + All DLCs + Bonus OST]|1l2WSkQoVYaP3IykSbZKQeDHbRSfD-gcJ|1AUm7LAqvElul0FLkau8xcc5FJgcqZ5Xw
+Dragons Dogma 2 [Deluxe Edition v4.0.0.0 + All DLCs + Bonus OST]|1l2WSkQoVYaP3IykSbZKQeDHbRSfD-gcJ|1AUm7LAqvElul0FLkau8xcc5FJgcqZ5Xw
 ---Dragons Dogma 2 Deluxe Edition|txt|1LY72grGrmUoB6Lm47QHXJeLZpUIdOJpa
-Blackwood Supporter Edition Act I [+DLC]|1xVaOJluCdg-dJIoqe47ol30mMUlCej6-
+Blackwood [Supporter Edition Act I +DLC]|1xVaOJluCdg-dJIoqe47ol30mMUlCej6-
 ---Blackwood Supporter Edition Act I|txt|1pIdtlrvspaEYTstDcGgKyFkpUYT5HdzU
 EA SPORTS FC 27 [v1.0.1/v1.0.140.52122 Mokey Repack]|1VEPoKKWiv7ZPN8nEZdQecmcgEjEpGsuu|1AtXf9HcfxUQGITsL_9EDHUQjlV5nC6WS
-Beast of Reincarnation Deluxe Edition [v1.0.6.0 (Day 1 Update) + 2 DLCs]|1VOVxbxUoU3skVWsYOh4PVCXAHst3ki7f
+Beast of Reincarnation [Deluxe Edition v1.0.6.0 (Day 1 Update) + 2 DLCs]|1VOVxbxUoU3skVWsYOh4PVCXAHst3ki7f
 ---Beast of Reincarnation Deluxe Edition|txt|18eXFaESr4dAjLDZEDPxN3oeilu0lvrxd
 Wicked Seed|1cWdrXfFa-rm42DabLt-H_MQkHEI9mGZy
 ---Wicked Seed|txt|1UxD_amoQEIEYxxoMTSzu_pleXSQ1CaZI
@@ -1206,16 +1206,16 @@ Mafia The Old Country Definitive Edition [Build 24657362 + 5 DLCs]|15FQVaVEqUt__
 Entity The Black Day [v1.01 + Operative DLC v0.2]|15A28SIL_yhAd-AMLAjd3rYhH6orwNJgt
 EA SPORTS FC 26 [v1.6.6/v1.0.139.20381 + Offline DLCs + The Worlds Game]|1kDLVBEV_3_bz2R4Cxp_NYFLwlB5PCyrO|1i0VOWO6JhGJfzrE7yncuW1nOPLx9nVEP
 Assassins Creed Shadows [Premium Edition v1.1.11 + All DLCs + 5 Bonus OSTs]|1LKJLzAoll37R5MbAtcSICE-UmxKdLFQL
-Crimson Desert Enhanced Deluxe Edition [v2.00.00 + 4 DLCs/Bonuses]|1fhBTPhJkqBJgdgKAaXP9i2JQjzu2pd0d|14v9Zdq-mwqJpOs129ls1gxctV9MnaI8y
-Castlevania Belmont’s Curse Midnight Edition [v1.1.5 + 3 DLCs/Bonuses]|1gxhEeE1sXiYzbFawxwDm4eQS_yLfwX8Q
-Sniper Elite 5 Complete Edition [v2.41 + 14 DLCs + Bonus OST]|1DowcOPbT1Y_ipUgkOqUryhN_hMOQHlKl|1r-SxLrxBgdOupHiLjhcdUUrxVqCVPAbM
+Crimson Desert [Enhanced Deluxe Edition v2.00.00 + 4 DLCs/Bonuses]|1fhBTPhJkqBJgdgKAaXP9i2JQjzu2pd0d|14v9Zdq-mwqJpOs129ls1gxctV9MnaI8y
+Castlevania Belmont’s Curse [Midnight Edition v1.1.5 + 3 DLCs/Bonuses]|1gxhEeE1sXiYzbFawxwDm4eQS_yLfwX8Q
+Sniper Elite 5 [Complete Edition v2.41 + 14 DLCs + Bonus OST]|1DowcOPbT1Y_ipUgkOqUryhN_hMOQHlKl|1r-SxLrxBgdOupHiLjhcdUUrxVqCVPAbM
 007 First Light [v1.1.0 (Denuvoless)]|1tZR10HakZMzZEvdUfmkc2O9CQ0eUHfcI|1GfNd94xLA3Ergb6aKW1e-dXptD1uJX80
 ---007 First Light|md|1nmvELL33QTcYIb4BiOPifhN2BklqAKjM
 EA SPORTS FIFA 23 [v1.0.82.43747 + World Cup LE Fix + 3 Bonus Soundtracks (Monkey Repack)]|1W2Et2pwGigavyZ8QCBZyefbJAav1L1MP|10E-G5PCknPztEMSjQUoi6OibxqbEQooV
 Metro Redux [2033 + Last Light - v1.0.0.4 (Next-Gen Update)]|1EopkDJG3wCn6SrVL0AmG1GuWeBd2qlov
-Mortal Shell II Devout Edition [– v97404+1875 + 2 DLCs]|1plGHPxrJmnGkx8Mo3C9_wuHKuHApTCHB|1HieTLXs8KRHyWzD3SiX5j8d_7_3WEqbb
+Mortal Shell II [Devout Edition  v97404+1875 + 2 DLCs]|1plGHPxrJmnGkx8Mo3C9_wuHKuHApTCHB|1HieTLXs8KRHyWzD3SiX5j8d_7_3WEqbb
 Terminator 2D No Fate|1-Nwd7yLaEsjBAddd5MehUNfQUZQ5U_tC
-Terminator Dark Fate Defiance Complete Bundle [v1.09.1220 + 4 DLCs/Bonuses + Windows 7 Fix]|1G_kXiMawBZgNomorQtQUVm5D2s2C6MD5
+Terminator Dark Fate Defiance [Complete Bundle v1.09.1220 + 4 DLCs/Bonuses + Windows 7 Fix]|1G_kXiMawBZgNomorQtQUVm5D2s2C6MD5
 Terminator Resistance [Update 12 + Annihilation Line DLC + Bonus]|1XZ5TW95tgVCfI1-a7okgSMkHROZgXgz_
 Sniper Elite 3 [v1.15a + All DLCs + Multiplayer]|1BKY3nfFNCxZsDXzF5WkCtgF2Z2uu0_YY|15DA0XfCzGwaqSIwNhN8ZT1Fiofe9z4ta
 Call of Duty Modern Warfare [(2019) – v8.67 (All Game Modes)]|1Vryru0m2UB5rNjXo2VZut7n74Qai5aVv|19iNcfSEQq9Q3TUlNPipFHqGgmBkf-mec
@@ -1223,19 +1223,19 @@ Call of Duty Modern Warfare III [v10.4 (Campaign) / v10.24 (Zombies/Multiplayer 
 Sexnatural MILFs Must Be Filled|1peXp0AFzfH0uc3oko7i2EjgXocgCns-u
 God of War III Remastered|1gABhL9BAcg2t9nJn-Xy7a5104KNtGeq1|1L4pVQYJdbwWFJFSV2fdC5Ba5k-tvQcm-
 Call of Duty Modern Warfare II [Multiplayer/Co-Op with Bots]|1Vryru0m2UB5rNjXo2VZut7n74Qai5aVv|19iNcfSEQq9Q3TUlNPipFHqGgmBkf-mec
-The Blood of Dawnwalker Eclipse Edition [v1.0.1 + 2 DLCs - Monkey Repack]|1mxaVxWzXy9qZiPZYo9W5cuUZ21K0wPJv
+The Blood of Dawnwalker [Eclipse Edition v1.0.1 + 2 DLCs - Monkey Repack]|1mxaVxWzXy9qZiPZYo9W5cuUZ21K0wPJv
 ---The Blood Of Dawnwalker Eclipse Edition|txt|1Mt6K8Uu_kSCSomSHn1c-qDnm6gMkAntK
 Assassins Creed Black Flag Resynced [Deluxe Edition v1.0.6 + 10 DLCs/Bonuses]|1eKgauysaIVVGKYumpMo6GWp_1Yzu60PE|1Qo5pJoDix6jiNw-_EsY3ZmUstRg_ToVu
-Marvels Spider-Man 2 Digital Deluxe Edition [v1.130.1.0/v1.131.0.0 + 2 DLCs + Unlocker + Bonus Soundtrack]|1TWQsVcSrs_BlK0OZm1TP4NOemsz4oOsQ
-Red Dead Redemption 2 Ultimate Edition [Build 1491.50 + UE Unlocker + Bonus Content]|1l_R87Tr6TJyvpfwzUQ6L4WQt_e_H95EL
-Clive Barkers Hellraiser Revival Deluxe Edition [v1.0.1.227219 + 2 DLCs]|1SpOtYrISEAHS3yls-gHN2iFcopgEgbt-
+Marvel’s Spider-Man 2 [Digital Deluxe Edition v1.130.1.0/v1.131.0.0 + 2 DLCs + Unlocker + Bonus Soundtrack]|1TWQsVcSrs_BlK0OZm1TP4NOemsz4oOsQ
+Red Dead Redemption 2 [Ultimate Edition Build 1491.50 + UE Unlocker + Bonus Content]|1l_R87Tr6TJyvpfwzUQ6L4WQt_e_H95EL
+Clive Barker’s Hellraiser Revival [Deluxe Edition v1.0.1.227219 + 2 DLCs]|1SpOtYrISEAHS3yls-gHN2iFcopgEgbt-
 The Genesis Order [v1.00 (Release)]|1FreSp7ZUIurHOB8mrGukwgCUcN9IY1yv
 ---The Genesis Order Update|txt|1GZLgwAdZhCAyMVv2MQMg0uRx2bgdThGY
 The Witcher 3 Wild Hunt Remastered [v5.00b (Steam/GOG) + All DLCs + Bonus Content]|1GnmuUxcXc84YD5FzqNGQ98cV0C1-ci5f
 Grand Theft Auto V GTA [v1.0.3725.0/1.72 + Bonus Content]|1BPPKDVbau-5JMH-Gc1Xnvyn0_L6OOKbl 
-Disney Pixar Toy Story 3 Complete Edition|1f2QF6G8nVpo34Fur7Nq0XXIhEO8ivcnH
+Disney Pixar Toy Story 3 [Complete Edition]|1f2QF6G8nVpo34Fur7Nq0XXIhEO8ivcnH
 Call Of Duty Modern Warfare 4 [57GB] [Solo Campaña v13.1.29465156]|1sfCHJw9J9zMn-MNVGVaHKg69ep_tvdYC|1Z9kHRo9f4v1I_OFeQRr-Q7AYE6IcT03U
-Bloodborne Game Of The Year Edition [All DLCs+Online]|1L0g89_pqDwOBAIrhiFYit2vBuT1A2OGn|13k07lZ97eCwBVVM0zdAlYLIxvVaBDUrA
+Bloodborne [Game Of The Year Edition All DLCs+Online]|1L0g89_pqDwOBAIrhiFYit2vBuT1A2OGn|13k07lZ97eCwBVVM0zdAlYLIxvVaBDUrA
 Call Of Duty WWII Full [All DLCs+Multiplayer+Zombies] [Fitgirl 109GB]|1yI8bA-XidXj2WumaQRUrd-57NWaB7lTP|1q2iR_GEwmjEj3INNQ1ynXre4rO-s7TM0
 Call Of Duty Vanguard Full [Campaign/Zombies+Soundtrack] [Fitgirl 42GB]|1OtOyUulc-D23xvNsm6uNMAjOiMeLLnNd|1rU34ZU5MxEIOVtQvSAp-2KZjiSNxAlXx
 Need For Speed Most Wanted HD [Repack Rohankar] [11GB]|1Il4xy_2QGi9t5u3OuPW9_FV6rmd-bwsh|1LJgErWWp7Ws3E1sF4bBPWqOMC9de3c97
@@ -1246,7 +1246,7 @@ Control Resonant|1pOMv0CoSP6RjvjeowpQhhkz9BbQbxnUY|1EpK8SFXK6JtUHC6MARuB7iE7obcr
 ---Control Resonant [Update v1.4.2 Descarga Directa]|directa|https://download2392.mediafire.com/6n8qvt1jpqogcX9s7vsfacJpLw_SX5EPUhZ5QH-zGB3TAFN_ObezbsRo58v5SWUty44ZHDPi7Q3-Ajz9hPJBn_IhKN2n-K3HvsfNbGv71mO8FtQ3r6u-m6EYruRdJiEyq_vxKs2vNbpJHi0leIvJSINo05-3O1JsqPWxQFKtlUBdJv9t/484574fedx86k4q/Cont7rolRe8sonan-Update1.4.0-elamigosgames.net.rar
 Silent Hill Townfall [Español] [46GB]|1_yXM5KbKPuKyWGK513qlFyHO38PeT0XZ|1REdeGUBLyGQkbXVeWcFlVmZ5hSbZYI6e
 ---Silent Hill Townfall [Update v1.5.154194 Varios Enlaces]|pagina|https://pastevi.com/?v=kRe
-Warhammer 40.000 Space Marine II [Español] [54GB]|1n_-_3C4fm8oSivSSGGTTQb_Rz-mrMNPf|1atnV_WGEIhocI6sxg1w-NMKxoDW8RfzC
+Warhammer 40.000 Space Marine II|1n_-_3C4fm8oSivSSGGTTQb_Rz-mrMNPf|1atnV_WGEIhocI6sxg1w-NMKxoDW8RfzC
 ---Warhammer 40.000 Space Marine II [Update v15 Descarga Directa]|directa|https://download2280.mediafire.com/dzx0uz9kgm2gWNcUmzI21W_RzofsI4ntbajNx_mMsd4PM0y1SnyZE7n9orznq0SSTJ6VGqzGhU5PSWBq5PFNtEl1hYjsfueGfCnBCB9KqfY84OVDNCRCd_Eg1SfOH5K0axqAWtyg5ZOT1Xhd4zKKh_1Zo3TGrqbwrqfskQmaR5vabtkC/wnvccyda7b7bjg2/W400200Sp2aceMa2rine-Update13.2-elamigos.rar
 ---Warhammer 40.000 Space Marine II [Update v15 Varios Enlaces]|pagina|https://pastevi.com/?v=jKc
 Stalker 2 Heart Of Chornobyl [Español v2.0.0] [153GB]|1VhdkNnIc2ok-eV-YgAVoiIQ26tGKj6XH|1R0MQKqr2s0bBw06WarIo21tD9TpIOGtD
@@ -1256,7 +1256,7 @@ Metal Gear Solid 5 The Phantom Pain [Español v1.0.15.4] [20GB]|1XFXQdCy8zGSs9sc
 Halo Campaign Evolved|1j5w0DAFo4Y5td3lu8SP1A8EE_bVwsgaV|1i5UE__Xo4jYAPYvCOkNXrkWBVnacRuPZ
 ---Halo Campaign Evolved [Update 17.08.26]|pagina|https://pastevi.com/?v=kPM
 ---Halo Campaign Evolved [Co-Op Microsoft v1.112.1610 Online]|pagina|https://pastevi.com/?v=kPj
-Doom Eternal Deluxe Edition [Español] [69GB]|1WTGf8qdbELL3OueaU-CozNNHPABKw13b|1mfnT-QZ8cnFkOoao9z-fgfk3G_dHelrs
+Doom Eternal [Deluxe Edition]|1WTGf8qdbELL3OueaU-CozNNHPABKw13b|1mfnT-QZ8cnFkOoao9z-fgfk3G_dHelrs
 ---Doom Eternal Deluxe Edition [Update v03.04.2026]|pagina|https://pastevi.com/?v=jUf
 Battlefield 1 [Build 27067632 Denuvoless]|11lWY6E4W9BH0s3zY-83ngNI4ln-4hWJC|1FK9EX7-u1yOmcx1HbLN2KUr0rf8X_VSv
 Battlefield 3 [Español] [13GB]|1mCx9xn7wTRefpdjuKVL9WxL3aKN5pf_O
@@ -1265,30 +1265,30 @@ Battlefield V  [v6624722 Denuvoless]|1JFcJzeoG4rS2RrSYJ2cRDRhW1RJKu1LM|1Z_c-ZK4o
 Elden Ring [Español]|1wlG5MRTh8AJNxXl7Opc5Kec0nmEAV5Hl|1eogVMzJZ7EF6mL4sxaDRtaSLQtUn4hnK
 ---Elden Ring [Update v1.17.01]|pagina|https://pastevi.com/?v=jno
 ---Elden Ring [Online Steam v2.0.1]|pagina|https://pastevi.com/?v=kQo
-Baldurs Gate 3 Deluxe Edition [Español] [106GB]|1QAyXOMzYQrbTLcxboc5X6kRlRRG-qK1y|1jAn2E_2ebIvwhJxh1nKSW9Kg-lTUfTwS
+Baldur’s Gate 3 [Deluxe Edition]|1QAyXOMzYQrbTLcxboc5X6kRlRRG-qK1y|1jAn2E_2ebIvwhJxh1nKSW9Kg-lTUfTwS
 ---Baldurs Gate 3 Deluxe Edition [Update v7631656]|txt|1lm4MtzT50MTWf9cyApndxSLeh4zDdlVT
 ---Baldurs Gate 3 Deluxe Edition [Online Steam]|txt|1nYz5LJVHqoOdhqrWG4Xhw6VcOo6PDCYv
-Cyberpunk 2077 Ultimate Edition [Español V2.30] [90GB]|1KChpp6UUVumGHZPPr6-JJ1b8H9mRK0Fm|1k9xEsrhlsn-OZYZBlk1Zz1BLUrh6ztkU
+Cyberpunk 2077 [Ultimate Edition v2.30]|1KChpp6UUVumGHZPPr6-JJ1b8H9mRK0Fm|1k9xEsrhlsn-OZYZBlk1Zz1BLUrh6ztkU
 ---Cyberpunk 2077 Ultimate Edition [Update v2.31]|txt|1ZsPQpvd-s6oxLV8gkulxbP9aaSVdy5Zm
 Alan Wake 2 [Español v1.2.2] [67GB]|1ODp-NOB1sSUOd3qHnf2xb2btm-SIaH6q
 ---Alan Wake 2 [Update 1.2.5 - 1.2.6 - 1.2.8 - 1.2.10]|pagina|https://pastevi.com/?v=jxy
-God Of War Ragnarok Deluxe Edition [Español v1.9.1] [75GB]|1IKLWY2akETk_fPzvaQmnWAGUl4icPhDp|1-rMFkRUGfxUSy1oabf2z4D0IBOA1REfl
+God Of War Ragnarok [Deluxe Edition v1.9.1]|1IKLWY2akETk_fPzvaQmnWAGUl4icPhDp|1-rMFkRUGfxUSy1oabf2z4D0IBOA1REfl
 ---God Of War Ragnarok Deluxe Edition [Parche Latino]|txt|1SvI4kopejs4c4V5APLR9RJhTs2zNRdVy
 Ghost Of Tsushima [Español] [45GB]|1IhdYFid5gdJTsPSG4lHlYywwioXVICtS|
 ---Ghost Of Tsushima Directors Cut [Update v1053.1807] Instalar por separado|txt|19km8lL5brUGSkg5wcEduOl_jg7SNRS1K
 ---Ghost Of Tsushima Directors Cut [Audio Latino y Japones]|pagina|https://pastevi.com/?v=jTL
 Indiana Jones And The Great Circle [Español v04.09.25] [112GB]|1FHx0109X7j6ibQ2S32hQQuwifwQV8fhu
 ---Indiana Jones And The Great Circle [Update 12.05.26]|pagina|https://pastevi.com/?v=jbn
-Horizon Forbidden West Complete Edition [Español] [95GB]|1MS5E5PnpUsXwqdG93YQ53mjADPBoj-7F|1UpGhWWp9-y_KJk16bJORSMkWMuG-O_f7
+Horizon Forbidden West [Complete Edition]|1MS5E5PnpUsXwqdG93YQ53mjADPBoj-7F|1UpGhWWp9-y_KJk16bJORSMkWMuG-O_f7
 ---Horizon Forbidden West Complete Edition [Update v1.5.80]|pagina|https://pastevi.com/?v=jSk
 ---Horizon Forbidden West Complete Edition [Pack Voces Latino]|pagina|https://pastevi.com/?v=jEh
 Doom The Dark Ages [Español] [88GB]|16IImXFh6muavYjPr1mv_G0r3YQ21x5E2
 ---Doom The Dark Ages Revelations Update [Update v07.10.26]|pagina|https://pastevi.com/?v=kao
 Call Of Duty Black Ops 6 [Español] [51GB]|1td1SdCfxK1OiBQ0Pevry8tAOtd5GS1os
 ---Call Of Duty Black Ops 6 [Pack Voces Latino]|txt|16Xem_ecdQuH8YXWDRCcDdunyqqbaYD7u
-Marvels Spider-Man Remastered  [Español v1.1122.0.0] [60GB]|1YT0Saxd73hUblpAnJOzC_UWnUgOPDrCN
+Marvel’s Spider-Man Remastered  [v1.1122.0.0]|1YT0Saxd73hUblpAnJOzC_UWnUgOPDrCN
 ---Spiderman Remastered [Update v4.630]|pagina|https://pastevi.com/?v=jIm
-Hogwarts Legacy Complete Edition [Español v1613387 (03.12.2025)] [76GB]|1YA07NKcRxtOqQni203kCEhAo85nS43PO
+Hogwarts Legacy [Complete Edition v1613387 (03.12.2025)]|1YA07NKcRxtOqQni203kCEhAo85nS43PO
 Star Wars Jedi Survivor [Español] [129GB]|1LWZnM_96BbLsK_EhXEr3Wla7U96PBN23|1Ccm8398Or6EGz3sWCB7nSvgesOm_tiuc
 Kingdom Come Deliverance 2 [Español v1.5] [91GB]|1ffiPYZM8kIbLQbKKb6dMA1BVNKHULfml
 ---Kingdom Come Deliverance 2 [Update v1.5.2]|pagina|https://pastevi.com/?v=kic
@@ -1300,7 +1300,7 @@ Dying Light 2 Stay Human [Español] [41GB]|1_giVKp89ZrAVezAoMVwVonnfKmkklc5q
 ---Dying Light 2 Stay Human [Pack Latino]|pagina|https://pastevi.com/?v=jIt
 A Plague Tale Requiem [Español] [38GB]|1iSAUZkPGgZj1zdcZ-euKLO-2u8wkXvRr
 ---A Plague Tale Requiem [Update v1.6.0.0]|pagina|https://pastevi.com/?v=jJh
-Armored Core VI Fires Of Rubicon Deluxe Edition [Español] [46GB]|1TJCV5jbnms-Wv44lSxmEWwX3-FPv9uPK
+Armored Core VI Fires Of Rubicon [Deluxe Edition]|1TJCV5jbnms-Wv44lSxmEWwX3-FPv9uPK
 ---Armored Core VI Fires Of Rubicon Deluxe Edition [Update 1.06]|pagina|https://pastevi.com/?v=jfy
 Lies Of P [Español] [35GB]|1LpdGjKvdCCM-EhpJTMnAg3u-Jn2tQU0p
 ---Lies Of P [Update 1.14.0.0]|pagina|https://pastevi.com/?v=klE

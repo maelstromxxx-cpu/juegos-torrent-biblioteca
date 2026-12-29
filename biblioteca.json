@@ -217,7 +217,7 @@
       "sha256": "4f42dbf1b790d9f89f83db5f55798bc354ed24525cdf86721b6fde6d0aec0f30"
     },
     {
-      "path": "imagenes/Armored Core VI Fires Of Rubicon Deluxe Edition.webp",
+      "path": "imagenes/Armored Core VI Fires Of Rubicon.webp",
       "size": 83546,
       "sha256": "773130cda8596648f5513191847d33091e0934805956d001140802274d6d50bb"
     },
@@ -347,7 +347,7 @@
       "sha256": "3c8ef4ea10f467f9c2dc1f4e55a6123308db1f5eddfb8f4d8c9f3fde22676570"
     },
     {
-      "path": "imagenes/Baldurs Gate 3 Deluxe Edition.webp",
+      "path": "imagenes/Baldur’s Gate 3.webp",
       "size": 72342,
       "sha256": "18f57aace6f75512e81c5064fbb48bb297e46ce2acd4f260e8150b8a7a52df0e"
     },
@@ -397,7 +397,7 @@
       "sha256": "5e4749a397be9c24eabad5cf4539a9d8f824736e8e14496e82f65a3dfc1d8269"
     },
     {
-      "path": "imagenes/Beast of Reincarnation Deluxe Edition.webp",
+      "path": "imagenes/Beast of Reincarnation.webp",
       "size": 395938,
       "sha256": "b0dbb9204d5fa7c15961d2ce2b9c376e7a5c6930acbb2e6edfa161b0e3b5002e"
     },
@@ -462,7 +462,7 @@
       "sha256": "529a8aa8d30f1fe2de87d99d949324921911d86457d105314ea15c04ecbabf0d"
     },
     {
-      "path": "imagenes/Black Mesa Definitive Edition.png",
+      "path": "imagenes/Black Mesa.png",
       "size": 1534735,
       "sha256": "6d76985116649e7c16ed384eb5f5f62d04f26f465fdbc26323356716e1bde7aa"
     },
@@ -472,7 +472,7 @@
       "sha256": "308656158386e3c0bf57b4e4b0401741fc646ea4599b6e595220d1b04a468e69"
     },
     {
-      "path": "imagenes/Blackwood Supporter Edition Act I.webp",
+      "path": "imagenes/Blackwood.webp",
       "size": 29260,
       "sha256": "ca31bf0adb9141cb0746246762b40268a3f1cff048bb0720a0f0bf6facbd424e"
     },
@@ -492,7 +492,7 @@
       "sha256": "c6a4bdee1339828ca2b69ff2588e243960f71bbea2135f2db538e2a6bbeee22e"
     },
     {
-      "path": "imagenes/Bloodborne Game Of The Year Edition.webp",
+      "path": "imagenes/Bloodborne.webp",
       "size": 31434,
       "sha256": "9bb403b00d84846aeb18b722ec4bc1ca7d7ce7e9cfe581713565b1081b64c7d9"
     },
@@ -537,7 +537,7 @@
       "sha256": "210adeac0cb9ebd8b6173547c1a337887396351e091356da496caf5b6c211bc9"
     },
     {
-      "path": "imagenes/Bulletstorm Full Clip Edition.webp",
+      "path": "imagenes/Bulletstorm.webp",
       "size": 120848,
       "sha256": "688c416651ee7fa1ec54d944a419966a76071bea624e19c563fc569b5896c5c7"
     },
@@ -647,7 +647,7 @@
       "sha256": "deb3cd17be11fba857269cdc7100052e0bf0cd8f43b43e56d5f3178b2601cedb"
     },
     {
-      "path": "imagenes/Castlevania Belmont’s Curse Midnight Edition.webp",
+      "path": "imagenes/Castlevania Belmont’s Curse.webp",
       "size": 41840,
       "sha256": "1caa23157b115858684d9c538ea25f4e645b1a45b9b61b504594eb6cccc1ba0a"
     },
@@ -712,7 +712,7 @@
       "sha256": "7953451b1871f0e6a56cf3a0b007d69d686b073811cc5dd61c6a0ebcde944534"
     },
     {
-      "path": "imagenes/Clive Barkers Hellraiser Revival Deluxe Edition.webp",
+      "path": "imagenes/Clive Barker’s Hellraiser Revival.webp",
       "size": 46782,
       "sha256": "47c33e04a45fb07e40b88d5579ae3e39b8885fa92f1a6c59dbc31ad25ea52ca2"
     },
@@ -752,7 +752,7 @@
       "sha256": "ece742f8bdca03f14272ef3bdaddd109b64a6556b3bc8170f32dc75db5527640"
     },
     {
-      "path": "imagenes/Construction Simulator 4 Pocket Edition.webp",
+      "path": "imagenes/Construction Simulator 4.webp",
       "size": 48514,
       "sha256": "59076792ec8c698b1dc7572a2bc721552a1485adf1a72b76ab16bbcdc2c0aef4"
     },
@@ -802,7 +802,7 @@
       "sha256": "e7f5b48a42bd898d465e4c7a4b414cce4d8a581607a4365c92eecb3f4eb39911"
     },
     {
-      "path": "imagenes/Crimson Desert Enhanced Deluxe Edition.webp",
+      "path": "imagenes/Crimson Desert.webp",
       "size": 48912,
       "sha256": "02c0ee34ee0dbec5d75f2c80720ecc4c6bb39077045b42f76952bf767f365bd0"
     },
@@ -882,7 +882,7 @@
       "sha256": "e43e1cfbfd201314884471be5b39dbf9267f6669544556ca5af580d5f58804e1"
     },
     {
-      "path": "imagenes/Cyberpunk 2077 Ultimate Edition.webp",
+      "path": "imagenes/Cyberpunk 2077.webp",
       "size": 25706,
       "sha256": "e5df2e454d6eab6629bce5bb7fd7de30894bfe9fc124784714ff31315f1a972c"
     },
@@ -1112,7 +1112,7 @@
       "sha256": "7fdc5477f2614da4da18da7eb724c3e9d6c6d4381f471acf74266c41824173a1"
     },
     {
-      "path": "imagenes/Disney Pixar Toy Story 3 Complete Edition.webp",
+      "path": "imagenes/Disney Pixar Toy Story 3.webp",
       "size": 42484,
       "sha256": "e359d72c08eb7b5f6e1082a2d5fca9743aaff72306f1f3fab41c8cbd9b1376d3"
     },
@@ -1147,7 +1147,7 @@
       "sha256": "b17a87b7b590d622ef6c40cfe62427cb9706dbd1029c5083046021e975356068"
     },
     {
-      "path": "imagenes/Doom Eternal Deluxe Edition.webp",
+      "path": "imagenes/Doom Eternal.webp",
       "size": 86716,
       "sha256": "9699c075f0dbc6847554a0db323328a68ab1dced4c99023cfc6157ac01714dcd"
     },
@@ -1187,7 +1187,7 @@
       "sha256": "97ee82a9c2ac244fa928303e42965cbe45a82e15c78a9255b73e3935245b64e7"
     },
     {
-      "path": "imagenes/Dragons Dogma 2 Deluxe Edition.webp",
+      "path": "imagenes/Dragons Dogma 2.webp",
       "size": 72432,
       "sha256": "e0695451d5f1e7390fc6f9eed73f525cf65feffd5bce883c33af1b94d40cabc9"
     },
@@ -1232,7 +1232,7 @@
       "sha256": "3024767937b459658dd51c3c0a0b195722e898efe69dd632bdbf38740ca6b899"
     },
     {
-      "path": "imagenes/Dune Awakening Ultimate Edition.webp",
+      "path": "imagenes/Dune Awakening.webp",
       "size": 21876,
       "sha256": "3d1f34316706dc300b7f2bb1555b49340a71fff8ed6ae4fbb9c05485d96099ba"
     },
@@ -1332,7 +1332,7 @@
       "sha256": "07a1c9e7882ecb3a5beccbaa436685b601e0cd86f8ba2504aa1cd5b48b03887f"
     },
     {
-      "path": "imagenes/Elden Ring Shadow of the Erdtree Deluxe Edition.webp",
+      "path": "imagenes/Elden Ring Shadow of the Erdtree ○Deluxe Edition v1.12_v1.12.1 + 9 DLCs_Bonuses + Windows 7 Fix].webp",
       "size": 63178,
       "sha256": "20da155ca364c88e203e124340a74dc0f69de346af23ea9e00d7607abe3f617b"
     },
@@ -1427,7 +1427,7 @@
       "sha256": "8d41e2684e43eddceefea893e1ed142a28c06525552ae3353034d5206126dba2"
     },
     {
-      "path": "imagenes/F.E.A.R. Platinum Collection (Gog+Retail).webp",
+      "path": "imagenes/F.E.A.R. Platinum Collection.webp",
       "size": 24612,
       "sha256": "014d628756c969366d976b77669ebf1082d629034cd67872d572b1b131256def"
     },
@@ -1462,7 +1462,7 @@
       "sha256": "b2065ced3e05429cd4ab1330ccd8030282ad98dfcd6992e5d6843bd0643e129f"
     },
     {
-      "path": "imagenes/Far Cry 3 Digital Deluxe Edition + Blood Dragon.webp",
+      "path": "imagenes/Far Cry 3.webp",
       "size": 118688,
       "sha256": "6391850700f5cb5ee5a003fe9ff0c2dcea61011ab278533fd5739da35ca90b5a"
     },
@@ -1492,7 +1492,7 @@
       "sha256": "8384edaa8363caf8148bfa7b65e063a7f4842f07841fa14242351fdd4d8b741e"
     },
     {
-      "path": "imagenes/Farming Simulator 25 Year 1 Bundle.webp",
+      "path": "imagenes/Farming Simulator 25.webp",
       "size": 78776,
       "sha256": "f1e2ecaedbe99f6302f5f4f1b6eaf2a549aac0a004343a8fa09b2be48f7c185e"
     },
@@ -1727,7 +1727,7 @@
       "sha256": "6d3377e94e330e62a386c6bd2fc6511dc41845bbb5b1272c57aa03c8ea049e93"
     },
     {
-      "path": "imagenes/God Of War Ragnarok Deluxe Edition.webp",
+      "path": "imagenes/God Of War Ragnarok.webp",
       "size": 48796,
       "sha256": "cfed13586fab97c4931e20e38d2ef60700daf155dcf654b96d7025128b1a0714"
     },
@@ -1817,7 +1817,7 @@
       "sha256": "be0044148b4059af8e87832fd5e1ba615287e351cc547c339b61be0b2d82abbe"
     },
     {
-      "path": "imagenes/GTA 4 Grand Theft Auto IV The Complete Edition.webp",
+      "path": "imagenes/GTA 4 Grand Theft Auto IV.webp",
       "size": 22878,
       "sha256": "251e58b7c64f7e42837f8948cd4e141092ee10bd5a03bb1f2d6cbadcc2b32ed6"
     },
@@ -1867,7 +1867,7 @@
       "sha256": "abfc83be9bb2170c93f645d472288b505bfb0bf3a5dc454ec64f998a2e1e5685"
     },
     {
-      "path": "imagenes/Half-Life 2 20th Anniversary Edition.webp",
+      "path": "imagenes/Half-Life 2.webp",
       "size": 32200,
       "sha256": "2c2e903fecbe1b341dcb8c3819a8fbdfd50c967f739e1ef58434a7bf7cae1839"
     },
@@ -1977,7 +1977,7 @@
       "sha256": "10607685b83b2407cf38f248e94f4ba400e52a181a4d8c6caac12afcc0ab241e"
     },
     {
-      "path": "imagenes/Hogwarts Legacy Complete Edition.webp",
+      "path": "imagenes/Hogwarts Legacy.webp",
       "size": 43794,
       "sha256": "50d2f8566e0cea82bd4f32b0266ca46cfd667578f871bd697da0c9ef1fb45910"
     },
@@ -2002,7 +2002,7 @@
       "sha256": "d261ebfa4d5a814943a8d18c8e3cec2faf36fa1ae08e2955d8cce90a01f4f495"
     },
     {
-      "path": "imagenes/Horizon Forbidden West Complete Edition.webp",
+      "path": "imagenes/Horizon Forbidden West.webp",
       "size": 58316,
       "sha256": "2d78a922b2dff7254ed21612114f91f8502137a12b6b76e4d671b4af1cd15d63"
     },
@@ -2147,7 +2147,7 @@
       "sha256": "94d5a517b05a2276a1361ee1fc1e4b2f988d4e3c29032012ffe65ef29b0cf199"
     },
     {
-      "path": "imagenes/Jurassic World Evolution 3 Premium Edition.webp",
+      "path": "imagenes/Jurassic World Evolution 3.webp",
       "size": 53740,
       "sha256": "8bf81212a319a9a1cfb9aaf9afccbd0ca60949a4e196329c0fb06f7a9028d745"
     },
@@ -2457,21 +2457,6 @@
       "sha256": "4f3c3c85671112e23fa28dfd9d61e53c51528b20038689eb055d682bb152960f"
     },
     {
-      "path": "imagenes/Marvels Spider-Man 2 Digital Deluxe Edition.webp",
-      "size": 31106,
-      "sha256": "bf7bd2d4ae82095c3e5a9b43544dd4809287e9039da43517655aef0875b15bc0"
-    },
-    {
-      "path": "imagenes/Marvels Spider-Man Miles Morales.webp",
-      "size": 13724,
-      "sha256": "40972080d7fc7029d519927661ef3735981741ca747a467cc7a6bdf4965b91dc"
-    },
-    {
-      "path": "imagenes/Marvels Spider-Man Remastered.webp",
-      "size": 34594,
-      "sha256": "e6e726d72e861359e4447a85bfd1bc047682dc5ab93e7df690e29c42bd361fe1"
-    },
-    {
       "path": "imagenes/Marvel’s Guardians of the Galaxy.webp",
       "size": 62912,
       "sha256": "662f111220cd3f8948cfd680db90f83fcd7047ec5d7ccb9dd451b61dab484a98"
@@ -2480,6 +2465,21 @@
       "path": "imagenes/Marvel’s Midnight Suns.webp",
       "size": 75312,
       "sha256": "26f27b5b9cc634ee218c5b576f475748f5ab4f775dccbce9a572e79ba476fb99"
+    },
+    {
+      "path": "imagenes/Marvel’s Spider-Man 2.webp",
+      "size": 31106,
+      "sha256": "bf7bd2d4ae82095c3e5a9b43544dd4809287e9039da43517655aef0875b15bc0"
+    },
+    {
+      "path": "imagenes/Marvel’s Spider-Man Miles Morales.webp",
+      "size": 13724,
+      "sha256": "40972080d7fc7029d519927661ef3735981741ca747a467cc7a6bdf4965b91dc"
+    },
+    {
+      "path": "imagenes/Marvel’s Spider-Man Remastered.webp",
+      "size": 34594,
+      "sha256": "e6e726d72e861359e4447a85bfd1bc047682dc5ab93e7df690e29c42bd361fe1"
     },
     {
       "path": "imagenes/Masks of the Void Origins.webp",
@@ -2657,7 +2657,7 @@
       "sha256": "968b54d619930ad44de1abb8dc3abaa2916606b744d3e92eff865e9e7510c838"
     },
     {
-      "path": "imagenes/Mortal Shell II Devout Edition.webp",
+      "path": "imagenes/Mortal Shell II.webp",
       "size": 37892,
       "sha256": "855bf1e75e33d10bf58651427753f72de97ef2aa3d42848df9d73fc1540fb5ed"
     },
@@ -2877,7 +2877,7 @@
       "sha256": "af3a7b0e71c9303c52097b9f7f23becd45bb449d7c8ca3a6bee81e0b9a8e5d99"
     },
     {
-      "path": "imagenes/Onimusha Way of the Sword Premium Deluxe Edition.webp",
+      "path": "imagenes/Onimusha Way of the Sword.webp",
       "size": 65376,
       "sha256": "a12a34ef68188b038db67a8becc1a372688c35fa6c9c4c4bb9ed742ea36afb9d"
     },
@@ -3252,7 +3252,7 @@
       "sha256": "668502c3dfae119af8f1f4c162ce8ac7de038a861700904801afc8b7051f48e7"
     },
     {
-      "path": "imagenes/Red Dead Redemption 2 Ultimate Edition.webp",
+      "path": "imagenes/Red Dead Redemption 2.webp",
       "size": 63114,
       "sha256": "71d02cf6a5d217df21ae8db91a2103ceb3e3bec9989983eb4ea3d561c25796d2"
     },
@@ -3372,7 +3372,7 @@
       "sha256": "0d178e7f1469e8afb88eea11b31bb1832de6676c3ca5539f1d72658dd3224923"
     },
     {
-      "path": "imagenes/Rise of the Tomb Raider 20 Year Celebration.webp",
+      "path": "imagenes/Rise of the Tomb Raider.webp",
       "size": 30316,
       "sha256": "a8ddd2f92ff74214ff232ceffab257fcc8c5198e0bdccc0771c4f3b607f9e386"
     },
@@ -3382,7 +3382,7 @@
       "sha256": "e4bdc42a0b4ceb501a9fe22de40137375ce18c9395507464f04f160e01b059ab"
     },
     {
-      "path": "imagenes/Road Rash 30th Anniversary Edition.webp",
+      "path": "imagenes/Road Rash.webp",
       "size": 51802,
       "sha256": "77770a8692f480a5b7aa8b21c2cf46f954df30690df432e13c85b7aa298ac6cb"
     },
@@ -3652,7 +3652,7 @@
       "sha256": "e7e8043e20bb17be703d81bb59dbe390b511b760eda828e5fe8e19501832be6b"
     },
     {
-      "path": "imagenes/Sleeping Dogs Definitive Limited Editions Pack.webp",
+      "path": "imagenes/Sleeping Dogs.webp",
       "size": 56354,
       "sha256": "6eb4a0db3d501ccfbb7b1f33dac0c6acfa4cdf9f5415a6f3c083e30ccfa01076"
     },
@@ -3682,7 +3682,7 @@
       "sha256": "02cb7bacf0b422e9c8fe7ec0a61609230b560e40e6d1ef7ca0a60a60f138a5ba"
     },
     {
-      "path": "imagenes/Sniper Elite 5 Complete Edition.webp",
+      "path": "imagenes/Sniper Elite 5.webp",
       "size": 64242,
       "sha256": "aa97f66e5089f508b29f5a316a8d01e8c5ba0d01cdf1b97a2bd375c21678be8f"
     },
@@ -3812,7 +3812,7 @@
       "sha256": "1e9f824d2585d34254e2be0fd20d3c0815eead7767fc33dce459f92a8b5d95ce"
     },
     {
-      "path": "imagenes/Star Wars Galactic Racer Deluxe Edition.webp",
+      "path": "imagenes/Star Wars Galactic Racer.webp",
       "size": 38864,
       "sha256": "9357f7ccc27ed139380d26362c411f30ac5d7dc0650917161d13139a60d345f3"
     },
@@ -4072,7 +4072,7 @@
       "sha256": "77e252bbd64e80178301617d6e7f8435c9c83840991202e953ba8699fd82f112"
     },
     {
-      "path": "imagenes/Terminator Dark Fate Defiance Complete Bundle.webp",
+      "path": "imagenes/Terminator Dark Fate Defiance.webp",
       "size": 29374,
       "sha256": "6b5bf627ce3adc59f54ed96a0dec59005424f6c0fcf289b2427aa968bfe60f9f"
     },
@@ -4132,7 +4132,7 @@
       "sha256": "33b09628426bfe777048a5113ffb2a11e53fa76c728433074dc6461f222ce86d"
     },
     {
-      "path": "imagenes/The Blood of Dawnwalker Eclipse Edition.webp",
+      "path": "imagenes/The Blood of Dawnwalker.webp",
       "size": 63882,
       "sha256": "e316396c87ecc4d6993567577d8d0e8f3a56cd07de7ef1ebced6ed6418b636b4"
     },
@@ -4167,7 +4167,7 @@
       "sha256": "7f8bb113bb225ba41eaf619b45f65fb1fa4f23415acdc4d5825cef3d1f0c1400"
     },
     {
-      "path": "imagenes/The Elder Scrolls V Skyrim Anniversary Edition.webp",
+      "path": "imagenes/The Elder Scrolls V Skyrim.webp",
       "size": 25794,
       "sha256": "3140be4e21647d2be552ae50bd7be8d70fcfeb81b6fffa942d97153c0be1a746"
     },
@@ -4177,7 +4177,7 @@
       "sha256": "741f0e785fac97cea1b396cd5daa6a349d63851011e3d01674c0460dc428957d"
     },
     {
-      "path": "imagenes/The First Berserker Khazan Deluxe Edition.webp",
+      "path": "imagenes/The First Berserker Khazan.webp",
       "size": 47810,
       "sha256": "7d50f57ab3c0df730549ff04f69482e9fadf342877ea98f36babb74e7e095510"
     },
@@ -4292,7 +4292,7 @@
       "sha256": "03ff63fb4b1044b8faf75d90fe0a4b82c8df504070299e8b46c664217918a45a"
     },
     {
-      "path": "imagenes/The Lord of the Rings War in the North Legacy Edition.webp",
+      "path": "imagenes/The Lord of the Rings War in the North.webp",
       "size": 36430,
       "sha256": "d28760c70637d54baab3ffd7c0d4075dd9a171935bcc3e76b29672b6ebfcc170"
     },
@@ -4372,7 +4372,7 @@
       "sha256": "2e2ab58f8453261d14b4b715cb6ac43426ff8d2b469f1ca6de5e7817b663ecde"
     },
     {
-      "path": "imagenes/The Sinking City 2 Premium Edition.webp",
+      "path": "imagenes/The Sinking City 2.webp",
       "size": 63980,
       "sha256": "cf2b1d28ea4af30a3ab37394adde14384d29d3af6b9632631f8934f77b247d0b"
     },
@@ -4467,14 +4467,9 @@
       "sha256": "02249ac21932328578b846174af1d1098e5ed2f4628865b650d7c57ed3d0e1c6"
     },
     {
-      "path": "imagenes/Tom Clancys Ghost Recon Wildlands Definitive Edition.webp",
+      "path": "imagenes/Tom Clancys Ghost Recon Wildlands.webp",
       "size": 70388,
       "sha256": "ab78169cd5715962eaa9cdde78571455f895413bbfb978a63e4ad6cd11c207d8"
-    },
-    {
-      "path": "imagenes/Tomb Raider Definitive Edition.webp",
-      "size": 66374,
-      "sha256": "9979d6c0dc04213a770737bc1074907b80abad2b5216f6b9d5eba6d277f000bb"
     },
     {
       "path": "imagenes/Tomb Raider I-III Remastered Starring Lara Croft.webp",
@@ -4485,6 +4480,11 @@
       "path": "imagenes/Tomb Raider IV-VI Remastered.webp",
       "size": 63316,
       "sha256": "72b1ed22c1227daf2ee14d277ca426d54fa0b2c795373f45b54453d3ee7880e2"
+    },
+    {
+      "path": "imagenes/Tomb Raider.webp",
+      "size": 66374,
+      "sha256": "9979d6c0dc04213a770737bc1074907b80abad2b5216f6b9d5eba6d277f000bb"
     },
     {
       "path": "imagenes/Tomba!.webp",
@@ -4772,7 +4772,7 @@
       "sha256": "3b158100f9a73d86cfb2e59fd4d1868714397ad3f1a6853b7ae5634e49ef8a7f"
     },
     {
-      "path": "imagenes/Warhammer 40000 Dawn of War Definitive Edition.webp",
+      "path": "imagenes/Warhammer 40000 Dawn of War.webp",
       "size": 74468,
       "sha256": "0c5c6010bcfcda41d0cacb10e050bd35b615c955afba49f219878a9425535f54"
     },
@@ -4852,24 +4852,24 @@
       "sha256": "e76527a3653a1d37623947984f8b5d575451f3adb64c71ee67bb676668daf46b"
     },
     {
-      "path": "imagenes/Wing Commander 35th Anniversary Edition.webp",
-      "size": 88920,
-      "sha256": "b68634da24b79394e51d0c9cd54bc0c2479d28d4728f17139b04926fbc9bb999"
-    },
-    {
       "path": "imagenes/Wing Commander II Vengeance of the Kilrathi.webp",
       "size": 47514,
       "sha256": "a256fd7f46c15255d745b340d9b727fcf4c8ebdbf03452de8399d942461bcc84"
     },
     {
-      "path": "imagenes/Wing Commander III Heart of the Tiger 30th Anniversary Edition.webp",
+      "path": "imagenes/Wing Commander III Heart of the Tiger.webp",
       "size": 43076,
       "sha256": "36d91c7c54bd14c14f386feab321db5a6db9ff7775c356748ef0b47365a1934b"
     },
     {
-      "path": "imagenes/Wing Commander IV The Price of Freedom 30th Anniversary Edition.webp",
+      "path": "imagenes/Wing Commander IV The Price of Freedom.webp",
       "size": 45748,
       "sha256": "ba0a9bdd69d09d19e50154c6b8ca3bb372ec50df9f96a40fe40bba9fc00b59cf"
+    },
+    {
+      "path": "imagenes/Wing Commander.webp",
+      "size": 88920,
+      "sha256": "b68634da24b79394e51d0c9cd54bc0c2479d28d4728f17139b04926fbc9bb999"
     },
     {
       "path": "imagenes/Winter Survival.webp",
@@ -4967,7 +4967,7 @@
       "sha256": "8b9f5fdde33ded2cf9186100ee42469a7eaa7054c65ef559db75f883b14c7bcc"
     },
     {
-      "path": "imagenes/You Are Empty Absolute Edition Complete.webp",
+      "path": "imagenes/You Are Empty.webp",
       "size": 54262,
       "sha256": "d6b7473d96cfcc2312094b8b8aa9259971a7a8578d4ea766a5c4061aa68e6c54"
     },
@@ -6262,32 +6262,32 @@
       "sha256": "de6daa7c549e018ce5a33515b7c59dfc0dff270a7a8acf2607c4f07123d8d002"
     },
     {
-      "path": "capturas/Armored Core VI Fires Of Rubicon Deluxe Edition/1.webp",
+      "path": "capturas/Armored Core VI Fires Of Rubicon/1.webp",
       "size": 16086,
       "sha256": "07ce87744a5740c4c7b8625d3403432c26f23f653fd4d582cfa38be7bc7e878f"
     },
     {
-      "path": "capturas/Armored Core VI Fires Of Rubicon Deluxe Edition/2.webp",
+      "path": "capturas/Armored Core VI Fires Of Rubicon/2.webp",
       "size": 21108,
       "sha256": "94d7313cadd632ecb423427e9443c57d7d945aedb241b2dacf4aab9826fc415e"
     },
     {
-      "path": "capturas/Armored Core VI Fires Of Rubicon Deluxe Edition/3.webp",
+      "path": "capturas/Armored Core VI Fires Of Rubicon/3.webp",
       "size": 21942,
       "sha256": "d7b3f11b3f779f6830a3f89fce6dd7ac7e528e26abc1032913036b6294f7493c"
     },
     {
-      "path": "capturas/Armored Core VI Fires Of Rubicon Deluxe Edition/4.webp",
+      "path": "capturas/Armored Core VI Fires Of Rubicon/4.webp",
       "size": 35854,
       "sha256": "33b2c1f68d3db055d12f1f7a8f2b7135656efedaa33584ba002166e1a7fe59b1"
     },
     {
-      "path": "capturas/Armored Core VI Fires Of Rubicon Deluxe Edition/5.webp",
+      "path": "capturas/Armored Core VI Fires Of Rubicon/5.webp",
       "size": 33138,
       "sha256": "4e7d9c7fcc45679b10f28f535028b3b7bb28bd8fd7c8e2c2a92a4dd2fd5c058e"
     },
     {
-      "path": "capturas/Armored Core VI Fires Of Rubicon Deluxe Edition/6.webp",
+      "path": "capturas/Armored Core VI Fires Of Rubicon/6.webp",
       "size": 20886,
       "sha256": "932a57da32cce4224d6ed0f70d1cc222a485c061a5778a2e7e9c8e2718a64ed2"
     },
@@ -7027,42 +7027,42 @@
       "sha256": "34048623ee8ba34c3df1d4c68d8dc1baf62d0b904ead2ca1f4f2722133a40cd4"
     },
     {
-      "path": "capturas/Baldurs Gate 3 Deluxe Edition/1.webp",
+      "path": "capturas/Baldur’s Gate 3/1.webp",
       "size": 15842,
       "sha256": "47eef960a21fe4b8211c14870d091d55e2a71e255beaf1d55f847e822ed1ca0f"
     },
     {
-      "path": "capturas/Baldurs Gate 3 Deluxe Edition/10.webp",
+      "path": "capturas/Baldur’s Gate 3/10.webp",
       "size": 47362,
       "sha256": "a4cbc2efca50f3391f0015177389255f34217c61dd770404cef227fb4cddf0eb"
     },
     {
-      "path": "capturas/Baldurs Gate 3 Deluxe Edition/11.webp",
+      "path": "capturas/Baldur’s Gate 3/11.webp",
       "size": 19454,
       "sha256": "a155072837884e14488c070d80a0204ef166c0fe6365676f7b068e3cc9cc7b6c"
     },
     {
-      "path": "capturas/Baldurs Gate 3 Deluxe Edition/12.webp",
+      "path": "capturas/Baldur’s Gate 3/12.webp",
       "size": 44004,
       "sha256": "1a63db396168719f3c50c833dae93f57e9a17706255501bff68ff72fd78ca833"
     },
     {
-      "path": "capturas/Baldurs Gate 3 Deluxe Edition/4.webp",
+      "path": "capturas/Baldur’s Gate 3/4.webp",
       "size": 15126,
       "sha256": "93cc2de7fa9d8d0617a6d5644f9299bdb64c2bd84e4f6434c881231829b85f76"
     },
     {
-      "path": "capturas/Baldurs Gate 3 Deluxe Edition/6.webp",
+      "path": "capturas/Baldur’s Gate 3/6.webp",
       "size": 31778,
       "sha256": "8be5c29bfa5a384741fe4c7784c29e67ccb58d9e28b3bc3c3426403f0ee0cb1d"
     },
     {
-      "path": "capturas/Baldurs Gate 3 Deluxe Edition/8.webp",
+      "path": "capturas/Baldur’s Gate 3/8.webp",
       "size": 30276,
       "sha256": "84d056793ba5b0b874354cc750d2c6a9d19aa36f791d21cd6ace882683799d1f"
     },
     {
-      "path": "capturas/Baldurs Gate 3 Deluxe Edition/9.webp",
+      "path": "capturas/Baldur’s Gate 3/9.webp",
       "size": 14838,
       "sha256": "7ca6a7d86cca71a429d074b663b29334a36c88fca68b7bddb3ce5a904aa14775"
     },
@@ -7312,32 +7312,32 @@
       "sha256": "25cea34cc01893533414df310292511658f1e3c22893c69bf6b76d059103adfe"
     },
     {
-      "path": "capturas/Beast of Reincarnation Deluxe Edition/1.webp",
+      "path": "capturas/Beast of Reincarnation/1.webp",
       "size": 27230,
       "sha256": "d78fa3bbb1e5f96f760466097896b5ab1b32e919062246e3c251e889418b726e"
     },
     {
-      "path": "capturas/Beast of Reincarnation Deluxe Edition/2.webp",
+      "path": "capturas/Beast of Reincarnation/2.webp",
       "size": 31648,
       "sha256": "82e2d3fb426b8ec26a76e715063e502f7a93b1ab11f77389d23d7fe1f9f5d479"
     },
     {
-      "path": "capturas/Beast of Reincarnation Deluxe Edition/3.webp",
+      "path": "capturas/Beast of Reincarnation/3.webp",
       "size": 41410,
       "sha256": "c72991a3290cc023bad1cb83636812c695b067a1349e8bfc7ea14ab467540a92"
     },
     {
-      "path": "capturas/Beast of Reincarnation Deluxe Edition/4.webp",
+      "path": "capturas/Beast of Reincarnation/4.webp",
       "size": 33854,
       "sha256": "550a66fe073318d08be99a09a9008d88c3e5e31240ac2ce3a7e40667b5cd586e"
     },
     {
-      "path": "capturas/Beast of Reincarnation Deluxe Edition/5.webp",
+      "path": "capturas/Beast of Reincarnation/5.webp",
       "size": 27760,
       "sha256": "3442169e5992251b6b3f438e3a9e46023d79f12b60948e27f1c4df792087f25d"
     },
     {
-      "path": "capturas/Beast of Reincarnation Deluxe Edition/6.webp",
+      "path": "capturas/Beast of Reincarnation/6.webp",
       "size": 29418,
       "sha256": "df9d780f4258f6e7e26d2ce51177bafb9d812aab1d93db056ad9b686e96ea046"
     },
@@ -7697,32 +7697,32 @@
       "sha256": "81730788cdf579e633da3c27946fc9b1cadf4c8a27b45b54514e6b0037879ff8"
     },
     {
-      "path": "capturas/Black Mesa Definitive Edition/1.webp",
+      "path": "capturas/Black Mesa/1.webp",
       "size": 12526,
       "sha256": "0f4f54367f2b14eae37d0af175b24c446737598fdff011cfb81d20f03f728264"
     },
     {
-      "path": "capturas/Black Mesa Definitive Edition/2.webp",
+      "path": "capturas/Black Mesa/2.webp",
       "size": 14300,
       "sha256": "442e13918980f8b1e05299818c76323955029ab6d160d29ef0deb49d47aabf92"
     },
     {
-      "path": "capturas/Black Mesa Definitive Edition/3.webp",
+      "path": "capturas/Black Mesa/3.webp",
       "size": 13414,
       "sha256": "d5e8e00ee494375c45c3960b481f2d9bd0150f0cdc1aa62b2a40eb97fe1a2937"
     },
     {
-      "path": "capturas/Black Mesa Definitive Edition/4.webp",
+      "path": "capturas/Black Mesa/4.webp",
       "size": 11998,
       "sha256": "9652e3bcc063bd8c16628b2053afb767f48d9407e69fdf82d4cf5b87df106b3c"
     },
     {
-      "path": "capturas/Black Mesa Definitive Edition/5.webp",
+      "path": "capturas/Black Mesa/5.webp",
       "size": 16186,
       "sha256": "ebf384a93ee545983718f57650ee9470c5ca4fddcfe452c654e1f43f8064e469"
     },
     {
-      "path": "capturas/Black Mesa Definitive Edition/6.webp",
+      "path": "capturas/Black Mesa/6.webp",
       "size": 15030,
       "sha256": "c79571dedf3721809ba103c30cefaad9c40f3853554d10739a05c8c51499e952"
     },
@@ -7757,32 +7757,32 @@
       "sha256": "fe44168ce7c090dcfa775523f6b330088d270a27645f37e9b75e1053b44b8435"
     },
     {
-      "path": "capturas/Blackwood Supporter Edition Act I/1.webp",
+      "path": "capturas/Blackwood/1.webp",
       "size": 11704,
       "sha256": "a74858c348d5f041c3696d3d0fc831ca03032bcca7bc32781c738e62b4eed6c7"
     },
     {
-      "path": "capturas/Blackwood Supporter Edition Act I/2.webp",
+      "path": "capturas/Blackwood/2.webp",
       "size": 12862,
       "sha256": "d6a90fb8586cd31a7ed98bbd48e4902032fa556d2b0ec6fc3a18d8e207825348"
     },
     {
-      "path": "capturas/Blackwood Supporter Edition Act I/3.webp",
+      "path": "capturas/Blackwood/3.webp",
       "size": 9502,
       "sha256": "4766e01d9e39d6d51106067570a5235ba06af812823c02abf3ade93d2b741e5d"
     },
     {
-      "path": "capturas/Blackwood Supporter Edition Act I/4.webp",
+      "path": "capturas/Blackwood/4.webp",
       "size": 16512,
       "sha256": "083fa36bb2175b5de48d6633927e91d0653e092590f56effaa233618beaf42e1"
     },
     {
-      "path": "capturas/Blackwood Supporter Edition Act I/5.webp",
+      "path": "capturas/Blackwood/5.webp",
       "size": 10696,
       "sha256": "098ec8e535491336149178d4dd790501bef673fa9f990ba5eefb9c98c7d46a2c"
     },
     {
-      "path": "capturas/Blackwood Supporter Edition Act I/6.webp",
+      "path": "capturas/Blackwood/6.webp",
       "size": 12348,
       "sha256": "e13597cf43f2285a50ac1a912664af5deb8748bfb2b97a6680232981585917c1"
     },
@@ -7877,42 +7877,42 @@
       "sha256": "a68da4672790afc2afda7bd84818d8d70eea6cbb4a82a6aad2df4432b46cd010"
     },
     {
-      "path": "capturas/Bloodborne Game Of The Year Edition/01.webp",
+      "path": "capturas/Bloodborne/01.webp",
       "size": 125638,
       "sha256": "969a4f38956e306e945fbda1050b6e82dbf96dcbf2ed4b7e5a041867075b20d2"
     },
     {
-      "path": "capturas/Bloodborne Game Of The Year Edition/02.webp",
+      "path": "capturas/Bloodborne/02.webp",
       "size": 107334,
       "sha256": "6c0e69186f19f305c7cbce3920e46c8d5d8a990bd7f626324bb524503d9c13e9"
     },
     {
-      "path": "capturas/Bloodborne Game Of The Year Edition/03.webp",
+      "path": "capturas/Bloodborne/03.webp",
       "size": 196596,
       "sha256": "d92a54dab02896759843dd5d09f215bbcdbb9e7c6fa19f340d4d7f32fea1cd60"
     },
     {
-      "path": "capturas/Bloodborne Game Of The Year Edition/04.webp",
+      "path": "capturas/Bloodborne/04.webp",
       "size": 207398,
       "sha256": "606903fb96e5da05c32040cb519e9ac44070f97e5bd4ef91725f9841c4a10749"
     },
     {
-      "path": "capturas/Bloodborne Game Of The Year Edition/05.webp",
+      "path": "capturas/Bloodborne/05.webp",
       "size": 161920,
       "sha256": "0ca6d6ff0f96c27a29911bf21ebc7cc50529d18c300354468fbe1a36ec7ce2a1"
     },
     {
-      "path": "capturas/Bloodborne Game Of The Year Edition/06.webp",
+      "path": "capturas/Bloodborne/06.webp",
       "size": 133052,
       "sha256": "4477ffdfea904527b4ca1ad50fea070b28f20c1c4de72bb35fca172fad9b753c"
     },
     {
-      "path": "capturas/Bloodborne Game Of The Year Edition/07.webp",
+      "path": "capturas/Bloodborne/07.webp",
       "size": 149112,
       "sha256": "cebbead48a772fff14a3ed5d3080730751d0656b6f17f9a69bd9d4d723133ae3"
     },
     {
-      "path": "capturas/Bloodborne Game Of The Year Edition/08.webp",
+      "path": "capturas/Bloodborne/08.webp",
       "size": 106268,
       "sha256": "bcdb8f01830963b5c2dc597e0e864c1507a45864a48f8be6dab9be7d4b5074e4"
     },
@@ -8157,32 +8157,32 @@
       "sha256": "6691cd42ddb4f295ce35f47d05189e177aa24e733dedc806dfed02f3bb9a10f1"
     },
     {
-      "path": "capturas/Bulletstorm Full Clip Edition/1.webp",
+      "path": "capturas/Bulletstorm/1.webp",
       "size": 40730,
       "sha256": "4aaa3c34a4eda72e3fe223b5d6fcdeb14545837dd10951260706f0a18ffd0857"
     },
     {
-      "path": "capturas/Bulletstorm Full Clip Edition/2.webp",
+      "path": "capturas/Bulletstorm/2.webp",
       "size": 18918,
       "sha256": "accca52f068a34bee3bb6596ef21f1db8b7fc75e38d5fee895b830c44045ea0e"
     },
     {
-      "path": "capturas/Bulletstorm Full Clip Edition/3.webp",
+      "path": "capturas/Bulletstorm/3.webp",
       "size": 29896,
       "sha256": "c1426c9bf766fe04912548e788218fd8e8c6a9a366828eb619dab48b475182c9"
     },
     {
-      "path": "capturas/Bulletstorm Full Clip Edition/4.webp",
+      "path": "capturas/Bulletstorm/4.webp",
       "size": 17020,
       "sha256": "d16802ec3c96d932b7a92ffc6264d92c14ed82980d4600cc378dcd75d9831aa9"
     },
     {
-      "path": "capturas/Bulletstorm Full Clip Edition/5.webp",
+      "path": "capturas/Bulletstorm/5.webp",
       "size": 23054,
       "sha256": "0afde57a8b5ebcf770a1e4a6c8f8e0cecad9cbfd2939c47222af9a048c015889"
     },
     {
-      "path": "capturas/Bulletstorm Full Clip Edition/6.webp",
+      "path": "capturas/Bulletstorm/6.webp",
       "size": 33212,
       "sha256": "0a38c5cfc34fbed4148c15c5914c3cedb903ba8ca54355e3ca39576d87d45ad7"
     },
@@ -8812,32 +8812,32 @@
       "sha256": "a2c28eb4ff36af44ba131ee755929b193d4396d6bad8e67bfa62e4c87e6f9b78"
     },
     {
-      "path": "capturas/Castlevania Belmont’s Curse Midnight Edition/1.webp",
+      "path": "capturas/Castlevania Belmont’s Curse/1.webp",
       "size": 17722,
       "sha256": "83bfa9ab7e39e24ecf6a71ad769a0661e228a14cfbadc30b71544efdeb256073"
     },
     {
-      "path": "capturas/Castlevania Belmont’s Curse Midnight Edition/2.webp",
+      "path": "capturas/Castlevania Belmont’s Curse/2.webp",
       "size": 17812,
       "sha256": "f10e66fa4d697b1908a9ae619382bdae6c4b6994fe0db8c02eb5d0f935e20381"
     },
     {
-      "path": "capturas/Castlevania Belmont’s Curse Midnight Edition/3.webp",
+      "path": "capturas/Castlevania Belmont’s Curse/3.webp",
       "size": 23636,
       "sha256": "9e2163fdeae8304c05b3b0ec619d31ff471242c64c68560cfb804436ad330073"
     },
     {
-      "path": "capturas/Castlevania Belmont’s Curse Midnight Edition/4.webp",
+      "path": "capturas/Castlevania Belmont’s Curse/4.webp",
       "size": 10838,
       "sha256": "285d935266cedc6328b6dd4a3f323b52da58dc72beaccd4de6f4288159206e31"
     },
     {
-      "path": "capturas/Castlevania Belmont’s Curse Midnight Edition/5.webp",
+      "path": "capturas/Castlevania Belmont’s Curse/5.webp",
       "size": 19784,
       "sha256": "eb5edcba8b6b73142edac19c151772d478e026e49db3e440e19e35b98529e1d1"
     },
     {
-      "path": "capturas/Castlevania Belmont’s Curse Midnight Edition/6.webp",
+      "path": "capturas/Castlevania Belmont’s Curse/6.webp",
       "size": 22010,
       "sha256": "74a4c2a392b43333dc321521e053b899d1ed6baff49ab29bdecb2cbb1310fe72"
     },
@@ -9202,32 +9202,32 @@
       "sha256": "a0f726a631030d572e132389ab5110bfbe4a7155d40203489d118d22089edca5"
     },
     {
-      "path": "capturas/Clive Barkers Hellraiser Revival Deluxe Edition/1.webp",
+      "path": "capturas/Clive Barker’s Hellraiser Revival/1.webp",
       "size": 126770,
       "sha256": "fb8178099265672c8cadaa1cd4b5382cf2542d09468b0dfcc06d63dea14f9858"
     },
     {
-      "path": "capturas/Clive Barkers Hellraiser Revival Deluxe Edition/2.webp",
+      "path": "capturas/Clive Barker’s Hellraiser Revival/2.webp",
       "size": 94162,
       "sha256": "c0ae949c42cb188ea507e067054c021c35ce4ea176df83cb2c672c2408f3cc47"
     },
     {
-      "path": "capturas/Clive Barkers Hellraiser Revival Deluxe Edition/3.webp",
+      "path": "capturas/Clive Barker’s Hellraiser Revival/3.webp",
       "size": 114888,
       "sha256": "55f5f6519832c9e384d9c81e8b11cdb70883fc5199c73af2c9526b2f07b82d6d"
     },
     {
-      "path": "capturas/Clive Barkers Hellraiser Revival Deluxe Edition/4.webp",
+      "path": "capturas/Clive Barker’s Hellraiser Revival/4.webp",
       "size": 98666,
       "sha256": "4533ccbfd849eacbf2701ba2f616327a8084912a368ad82ee371444abcb9e985"
     },
     {
-      "path": "capturas/Clive Barkers Hellraiser Revival Deluxe Edition/5.webp",
+      "path": "capturas/Clive Barker’s Hellraiser Revival/5.webp",
       "size": 47202,
       "sha256": "25229f3c97f4111a8fa7edb19ea3e5017f7a470246dc3fff0b04170e5ba029fe"
     },
     {
-      "path": "capturas/Clive Barkers Hellraiser Revival Deluxe Edition/6.webp",
+      "path": "capturas/Clive Barker’s Hellraiser Revival/6.webp",
       "size": 50734,
       "sha256": "b001ea6b13d43fabc3f7397a04bcda15a945b698dcbb020809902700f046dfae"
     },
@@ -9447,32 +9447,32 @@
       "sha256": "4e43e003b4e854bc9e8bff5c66f4e01d6ca4c42141442a71dca271d549d789ef"
     },
     {
-      "path": "capturas/Construction Simulator 4 Pocket Edition/1.webp",
+      "path": "capturas/Construction Simulator 4/1.webp",
       "size": 32014,
       "sha256": "10663c6229b50e719ccbe858511bfe43bd6e6718025d9cd869909903e633e41d"
     },
     {
-      "path": "capturas/Construction Simulator 4 Pocket Edition/2.webp",
+      "path": "capturas/Construction Simulator 4/2.webp",
       "size": 24138,
       "sha256": "79f7f85349195c0b1c01973e96598ec7db8e963061837172eb4f5530f7aae102"
     },
     {
-      "path": "capturas/Construction Simulator 4 Pocket Edition/3.webp",
+      "path": "capturas/Construction Simulator 4/3.webp",
       "size": 30850,
       "sha256": "c6399bb67160b9b77f3a63e6394ddf87ef2d9036592dccd8a0a85eff87aff75c"
     },
     {
-      "path": "capturas/Construction Simulator 4 Pocket Edition/4.webp",
+      "path": "capturas/Construction Simulator 4/4.webp",
       "size": 27944,
       "sha256": "3c54f2b1afa5f0cfedfe4840935ec76b4548ad7e0c108f2773731e4e1fca219f"
     },
     {
-      "path": "capturas/Construction Simulator 4 Pocket Edition/5.webp",
+      "path": "capturas/Construction Simulator 4/5.webp",
       "size": 23348,
       "sha256": "7235be72bd5ac28b8131d393a0657730164331753468edd5c24bda251b9577b1"
     },
     {
-      "path": "capturas/Construction Simulator 4 Pocket Edition/6.webp",
+      "path": "capturas/Construction Simulator 4/6.webp",
       "size": 25006,
       "sha256": "6eb6af06a3a19995fd3ae9c31eb421ac392fefba25803ec7814069e56b34d506"
     },
@@ -9747,32 +9747,32 @@
       "sha256": "6af4945aaea257a89c8186532d49455838e786b52db5e861d3fa516c10f08c86"
     },
     {
-      "path": "capturas/Crimson Desert Enhanced Deluxe Edition/1.webp",
+      "path": "capturas/Crimson Desert/1.webp",
       "size": 24034,
       "sha256": "edeaa8a4196b2a04d815c5edf4165860142fb9fc6c9ef279f4c95f12ece5a275"
     },
     {
-      "path": "capturas/Crimson Desert Enhanced Deluxe Edition/2.webp",
+      "path": "capturas/Crimson Desert/2.webp",
       "size": 59008,
       "sha256": "0cc441684c28c319615936f737650d2ba757a48365ace56ee3f58c388bf4ea9c"
     },
     {
-      "path": "capturas/Crimson Desert Enhanced Deluxe Edition/3.webp",
+      "path": "capturas/Crimson Desert/3.webp",
       "size": 43840,
       "sha256": "c84f3eed47b0774bfdaab9e6c0d58c87bf3448e9d0bf4a475e6053365f24b5d5"
     },
     {
-      "path": "capturas/Crimson Desert Enhanced Deluxe Edition/4.webp",
+      "path": "capturas/Crimson Desert/4.webp",
       "size": 16850,
       "sha256": "00f715e72adc626bdf08de815c28cfec1f1dcec2fe4d4ad54bb1828134df1ae3"
     },
     {
-      "path": "capturas/Crimson Desert Enhanced Deluxe Edition/5.webp",
+      "path": "capturas/Crimson Desert/5.webp",
       "size": 40148,
       "sha256": "d120f7849f9b075fcf99f66a584632551f14d0ec1608975a3746c648d6f01ee6"
     },
     {
-      "path": "capturas/Crimson Desert Enhanced Deluxe Edition/6.webp",
+      "path": "capturas/Crimson Desert/6.webp",
       "size": 59276,
       "sha256": "8d229b04c03982327f25d3bfcfa1562901152b7bd73361114f768c90db0cf7d3"
     },
@@ -10227,32 +10227,32 @@
       "sha256": "a1f9b421c884a3614df7d818a63ae6d3382ba9392c9e91526afc990bb5111c5a"
     },
     {
-      "path": "capturas/Cyberpunk 2077 Ultimate Edition/1.webp",
+      "path": "capturas/Cyberpunk 2077/1.webp",
       "size": 29398,
       "sha256": "a091a8fac320355bba40a83139e23ff0db8394f23e063e58641b7e366fb5f098"
     },
     {
-      "path": "capturas/Cyberpunk 2077 Ultimate Edition/2.webp",
+      "path": "capturas/Cyberpunk 2077/2.webp",
       "size": 29510,
       "sha256": "9610eda15ea34b0febd64cbbd865e20d1c4b323b989c5c0a6a11590ab421dcad"
     },
     {
-      "path": "capturas/Cyberpunk 2077 Ultimate Edition/3.webp",
+      "path": "capturas/Cyberpunk 2077/3.webp",
       "size": 28544,
       "sha256": "90ce5f35dbd145b25073320d7c8084aa9b04425035c42e310e60b5d7560712d0"
     },
     {
-      "path": "capturas/Cyberpunk 2077 Ultimate Edition/4.webp",
+      "path": "capturas/Cyberpunk 2077/4.webp",
       "size": 20958,
       "sha256": "cf6b5b198710837a7945e335ce707e2d7e699431c5c98809a3f2715d9e3e01f5"
     },
     {
-      "path": "capturas/Cyberpunk 2077 Ultimate Edition/5.webp",
+      "path": "capturas/Cyberpunk 2077/5.webp",
       "size": 21614,
       "sha256": "ff1625d1649f7b4856f14644f28ac07ecc601037b72e4bf2bf021d658e027b81"
     },
     {
-      "path": "capturas/Cyberpunk 2077 Ultimate Edition/6.webp",
+      "path": "capturas/Cyberpunk 2077/6.webp",
       "size": 21228,
       "sha256": "b3ae4c75963f77bd3086841c77318a3f685af848cd623b3dc13e71898bc418da"
     },
@@ -11617,32 +11617,32 @@
       "sha256": "ad07dacbec77853938aff05725684b2395dd75a19a6afa5e06c0c3b19bfe3d40"
     },
     {
-      "path": "capturas/Disney Pixar Toy Story 3 Complete Edition/01.webp",
+      "path": "capturas/Disney Pixar Toy Story 3/01.webp",
       "size": 19140,
       "sha256": "7dfed94c981fbeb0a4d80bb62630c53e3ccad862a8ea3d49a93da731673ca26c"
     },
     {
-      "path": "capturas/Disney Pixar Toy Story 3 Complete Edition/02.webp",
+      "path": "capturas/Disney Pixar Toy Story 3/02.webp",
       "size": 15922,
       "sha256": "1cb902c477e0333388cb644192a59cfe90e36cb5845168609c7c99e655b7ecba"
     },
     {
-      "path": "capturas/Disney Pixar Toy Story 3 Complete Edition/03.webp",
+      "path": "capturas/Disney Pixar Toy Story 3/03.webp",
       "size": 23730,
       "sha256": "25ba6f489d5832781443b2ef9019d87dcc08a350f5f5746a5d78b9d91a1fc401"
     },
     {
-      "path": "capturas/Disney Pixar Toy Story 3 Complete Edition/04.webp",
+      "path": "capturas/Disney Pixar Toy Story 3/04.webp",
       "size": 23634,
       "sha256": "9ad861eaa11facb32bdd1ff61cf9a1c3b4c0865df1ddb9696be341aef2dd09dd"
     },
     {
-      "path": "capturas/Disney Pixar Toy Story 3 Complete Edition/05.webp",
+      "path": "capturas/Disney Pixar Toy Story 3/05.webp",
       "size": 18824,
       "sha256": "8306f484e48b1af1b6d6a5c21315cc93b1ef25b9c68d6c59478a6734964873d8"
     },
     {
-      "path": "capturas/Disney Pixar Toy Story 3 Complete Edition/06.webp",
+      "path": "capturas/Disney Pixar Toy Story 3/06.webp",
       "size": 15284,
       "sha256": "84ca74c76648cc9ff8f7dc53a5041d41842e47d3e721f79b1799b3cbd67a3c11"
     },
@@ -11827,32 +11827,32 @@
       "sha256": "b73f70d3fbd47779e07367a7d6c8fedfcce872b876f492e327ded34bd8256ff0"
     },
     {
-      "path": "capturas/Doom Eternal Deluxe Edition/1.webp",
+      "path": "capturas/Doom Eternal/1.webp",
       "size": 26230,
       "sha256": "8b05ea3cdc843c0bed719159e27bbcac85fefcf9417b4c6e04f9f84b48ba5bf2"
     },
     {
-      "path": "capturas/Doom Eternal Deluxe Edition/2.webp",
+      "path": "capturas/Doom Eternal/2.webp",
       "size": 20584,
       "sha256": "c1cc72e28c52a14349107c5ee641f03f6c0671ce7312b8f72c80b26e4304d3c6"
     },
     {
-      "path": "capturas/Doom Eternal Deluxe Edition/3.webp",
+      "path": "capturas/Doom Eternal/3.webp",
       "size": 24998,
       "sha256": "db25b88a3f8affc72d0e6e1fff1916b0e41ac72238a579bb5bc7ea8119e44d16"
     },
     {
-      "path": "capturas/Doom Eternal Deluxe Edition/4.webp",
+      "path": "capturas/Doom Eternal/4.webp",
       "size": 26878,
       "sha256": "b8174459522a3248c52a35267883db4399b0b3a76acb593390138db783f472f0"
     },
     {
-      "path": "capturas/Doom Eternal Deluxe Edition/5.webp",
+      "path": "capturas/Doom Eternal/5.webp",
       "size": 26556,
       "sha256": "2cd8decea52053b3de633ef85b3fd2a42936dbe49d4f8665eb86e1aa88e2daae"
     },
     {
-      "path": "capturas/Doom Eternal Deluxe Edition/6.webp",
+      "path": "capturas/Doom Eternal/6.webp",
       "size": 21784,
       "sha256": "44d38abaaaa4fed154cefdf643ee5173ece98440173d3e3df9b8e8c923edfa1d"
     },
@@ -12057,32 +12057,32 @@
       "sha256": "58be178d36f8e0d9a8b9cf8f218394132ed4e278070015040ed171ce02ff6438"
     },
     {
-      "path": "capturas/Dragons Dogma 2 Deluxe Edition/1.webp",
+      "path": "capturas/Dragons Dogma 2/1.webp",
       "size": 39642,
       "sha256": "7ed031a0c59f3a5fd898217f28f8e40c3afe3ce478e081159398726e2ed46c76"
     },
     {
-      "path": "capturas/Dragons Dogma 2 Deluxe Edition/2.webp",
+      "path": "capturas/Dragons Dogma 2/2.webp",
       "size": 11030,
       "sha256": "fbf8cdd728cd507bced4d70a00f2fdecac961a24b197009536a1791648c49747"
     },
     {
-      "path": "capturas/Dragons Dogma 2 Deluxe Edition/3.webp",
+      "path": "capturas/Dragons Dogma 2/3.webp",
       "size": 17034,
       "sha256": "41a849037e93b99a8d714f4e32bb1561f0522aca1defd7fca92a56393cae8025"
     },
     {
-      "path": "capturas/Dragons Dogma 2 Deluxe Edition/4.webp",
+      "path": "capturas/Dragons Dogma 2/4.webp",
       "size": 12430,
       "sha256": "76b2061fd85d89c958b6e7221b58f4b230b4e2763800b89d08a53f38eb4f1351"
     },
     {
-      "path": "capturas/Dragons Dogma 2 Deluxe Edition/5.webp",
+      "path": "capturas/Dragons Dogma 2/5.webp",
       "size": 26464,
       "sha256": "370b664c448949e4b2e987e0f296416f9ba3cb0a3112e3237d1550123415af20"
     },
     {
-      "path": "capturas/Dragons Dogma 2 Deluxe Edition/6.webp",
+      "path": "capturas/Dragons Dogma 2/6.webp",
       "size": 14248,
       "sha256": "f3e5d87efb1918d6d572976861dd8cee5146f5172516b2fac9d9132f59675cf6"
     },
@@ -12322,32 +12322,32 @@
       "sha256": "180a482342a97808a55fd5ba966dc7d9502a805a46b69ebd5dab45054d41b455"
     },
     {
-      "path": "capturas/Dune Awakening Ultimate Edition/1.webp",
+      "path": "capturas/Dune Awakening/1.webp",
       "size": 10978,
       "sha256": "31ae6ac76fa1298dc68842ee81fef5b856b5e0a0b5a8267536fc81b210780f93"
     },
     {
-      "path": "capturas/Dune Awakening Ultimate Edition/2.webp",
+      "path": "capturas/Dune Awakening/2.webp",
       "size": 19434,
       "sha256": "06dc1827c43bb5816708495ccdfdaefc13e43c6b1436c52781768a0bc12cb031"
     },
     {
-      "path": "capturas/Dune Awakening Ultimate Edition/3.webp",
+      "path": "capturas/Dune Awakening/3.webp",
       "size": 21168,
       "sha256": "0148e42e2937689d4af4c6ce9af152e0ed0dba97fc11b13ae704c043bb68c241"
     },
     {
-      "path": "capturas/Dune Awakening Ultimate Edition/4.webp",
+      "path": "capturas/Dune Awakening/4.webp",
       "size": 22272,
       "sha256": "024e91a45928538e9585e5951bdbc6b70824a8137ae2f6e2cf40e44aae8076cf"
     },
     {
-      "path": "capturas/Dune Awakening Ultimate Edition/5.webp",
+      "path": "capturas/Dune Awakening/5.webp",
       "size": 8674,
       "sha256": "971cf78b8739e2a56be5244b005392df2a0798aaa28b25f15a222cbbdf81bad8"
     },
     {
-      "path": "capturas/Dune Awakening Ultimate Edition/6.webp",
+      "path": "capturas/Dune Awakening/6.webp",
       "size": 14790,
       "sha256": "97f6190d650d7e7ef2cb4a04176f4368640f31cc046ee54d61695264e5e5477a"
     },
@@ -12932,32 +12932,32 @@
       "sha256": "bae2eeffb64908b94ad3e9cab7253c459a9a3ada8b9cada2f7b764fc6f08fbf6"
     },
     {
-      "path": "capturas/Elden Ring Shadow of the Erdtree Deluxe Edition/1.webp",
+      "path": "capturas/Elden Ring Shadow of the Erdtree ○Deluxe Edition v1.12_v1.12.1 + 9 DLCs_Bonuses + Windows 7 Fix]/1.webp",
       "size": 16520,
       "sha256": "5fbfc18f66c292e1cdab6e4e7ef5fc2332c149c10a84edfbe68b945d073e1a28"
     },
     {
-      "path": "capturas/Elden Ring Shadow of the Erdtree Deluxe Edition/2.webp",
+      "path": "capturas/Elden Ring Shadow of the Erdtree ○Deluxe Edition v1.12_v1.12.1 + 9 DLCs_Bonuses + Windows 7 Fix]/2.webp",
       "size": 29760,
       "sha256": "6c3d45884d994e2d649f28bd577952bdcf7749447f122d8761c410b8d14f0ba9"
     },
     {
-      "path": "capturas/Elden Ring Shadow of the Erdtree Deluxe Edition/3.webp",
+      "path": "capturas/Elden Ring Shadow of the Erdtree ○Deluxe Edition v1.12_v1.12.1 + 9 DLCs_Bonuses + Windows 7 Fix]/3.webp",
       "size": 37070,
       "sha256": "e5e7c7891b59ce6a3c4f7280493997f6daab781babd9c309e27f937a99d2b2ef"
     },
     {
-      "path": "capturas/Elden Ring Shadow of the Erdtree Deluxe Edition/4.webp",
+      "path": "capturas/Elden Ring Shadow of the Erdtree ○Deluxe Edition v1.12_v1.12.1 + 9 DLCs_Bonuses + Windows 7 Fix]/4.webp",
       "size": 19514,
       "sha256": "52401f8fb96a0536758b994c2cbe0c063704c8532b0e49f6379154f132149dcb"
     },
     {
-      "path": "capturas/Elden Ring Shadow of the Erdtree Deluxe Edition/5.webp",
+      "path": "capturas/Elden Ring Shadow of the Erdtree ○Deluxe Edition v1.12_v1.12.1 + 9 DLCs_Bonuses + Windows 7 Fix]/5.webp",
       "size": 19466,
       "sha256": "af30e1b782d388f299feaee06bf310320eae24e46fcc2868d9474d3be48ee79f"
     },
     {
-      "path": "capturas/Elden Ring Shadow of the Erdtree Deluxe Edition/6.webp",
+      "path": "capturas/Elden Ring Shadow of the Erdtree ○Deluxe Edition v1.12_v1.12.1 + 9 DLCs_Bonuses + Windows 7 Fix]/6.webp",
       "size": 14362,
       "sha256": "047218a38d56bceb65aa36d85d27c5392008af8e33e8a463e7c45ec40a261636"
     },
@@ -13497,32 +13497,32 @@
       "sha256": "76705ff32d5c8f612378dd7f4b21c075d110d5e45e5b0bbad2484f743af457eb"
     },
     {
-      "path": "capturas/F.E.A.R. Platinum Collection (Gog+Retail)/1.webp",
+      "path": "capturas/F.E.A.R. Platinum Collection/1.webp",
       "size": 41248,
       "sha256": "73fb9fde39d088ff98dd670a28ee2d934fcb85344f12754c2e137b14070bfcca"
     },
     {
-      "path": "capturas/F.E.A.R. Platinum Collection (Gog+Retail)/2.webp",
+      "path": "capturas/F.E.A.R. Platinum Collection/2.webp",
       "size": 31124,
       "sha256": "11feaecb3236b6ab0ac7927ef2aa4ace7d26e55a49a1c4764f84e3bdc2956a89"
     },
     {
-      "path": "capturas/F.E.A.R. Platinum Collection (Gog+Retail)/3.webp",
+      "path": "capturas/F.E.A.R. Platinum Collection/3.webp",
       "size": 41700,
       "sha256": "640037697816af0e4faf13c5d13644adf69c42705e08dc4b86995bf54e82be49"
     },
     {
-      "path": "capturas/F.E.A.R. Platinum Collection (Gog+Retail)/4.webp",
+      "path": "capturas/F.E.A.R. Platinum Collection/4.webp",
       "size": 35682,
       "sha256": "6992ab2d8232f4d0754f80a4677fb280b0b60447fb10d8663363c6b4658b4c87"
     },
     {
-      "path": "capturas/F.E.A.R. Platinum Collection (Gog+Retail)/5.webp",
+      "path": "capturas/F.E.A.R. Platinum Collection/5.webp",
       "size": 30646,
       "sha256": "34f661ddc13b55db10038845cbad7e34423a6bf27346163d19cb57f073b3875c"
     },
     {
-      "path": "capturas/F.E.A.R. Platinum Collection (Gog+Retail)/6.webp",
+      "path": "capturas/F.E.A.R. Platinum Collection/6.webp",
       "size": 32616,
       "sha256": "44f198f28071234875b004d9449d6b3dc12670cf8f24d032be6c22b9d4a61e05"
     },
@@ -13707,32 +13707,32 @@
       "sha256": "226860b9d1dfb8fafadd9ed05ae35cfe1bcba934cd936c6c7625727f8913e8c6"
     },
     {
-      "path": "capturas/Far Cry 3 Digital Deluxe Edition + Blood Dragon/1.webp",
+      "path": "capturas/Far Cry 3/1.webp",
       "size": 32648,
       "sha256": "fd728b4ddad8d226acc6dc778e0466d9fc68890f62bbfa2b4a0d4f96b3e16d32"
     },
     {
-      "path": "capturas/Far Cry 3 Digital Deluxe Edition + Blood Dragon/2.webp",
+      "path": "capturas/Far Cry 3/2.webp",
       "size": 51022,
       "sha256": "bbed89edc8eccd2ec57353070fb2ec34b73c8a454fa97fda10630c2be08623bd"
     },
     {
-      "path": "capturas/Far Cry 3 Digital Deluxe Edition + Blood Dragon/3.webp",
+      "path": "capturas/Far Cry 3/3.webp",
       "size": 36630,
       "sha256": "c48ab2ec5c74c0d17585598d14f9bc0c8a28df4e1d1956b3d2e2504427836e2b"
     },
     {
-      "path": "capturas/Far Cry 3 Digital Deluxe Edition + Blood Dragon/4.webp",
+      "path": "capturas/Far Cry 3/4.webp",
       "size": 39290,
       "sha256": "ba4c13a726a054c68b83d7fd89c8a34483ac3974c603e505c65f6ad4c41911ad"
     },
     {
-      "path": "capturas/Far Cry 3 Digital Deluxe Edition + Blood Dragon/5.webp",
+      "path": "capturas/Far Cry 3/5.webp",
       "size": 29152,
       "sha256": "e17483eb20e168d51520092e5fa28a229907cfe0292a75d6bb4b6d2fd573b928"
     },
     {
-      "path": "capturas/Far Cry 3 Digital Deluxe Edition + Blood Dragon/6.webp",
+      "path": "capturas/Far Cry 3/6.webp",
       "size": 36510,
       "sha256": "3f4c148ea45aea3fa71dabe4d94c291d3e46da3de1844701ef57aa1cdc5e6d57"
     },
@@ -13877,27 +13877,27 @@
       "sha256": "cc1bc098e2219e22882edac1d0df59cc3e7037489b6dccfb6d9d6f69920cf2dc"
     },
     {
-      "path": "capturas/Farming Simulator 25 Year 1 Bundle/1.webp",
+      "path": "capturas/Farming Simulator 25/1.webp",
       "size": 42446,
       "sha256": "6eba38c4f1d28edcfaca5816d166cdb600cd8c4ff18f29b7784fc6779b22d0dc"
     },
     {
-      "path": "capturas/Farming Simulator 25 Year 1 Bundle/2.webp",
+      "path": "capturas/Farming Simulator 25/2.webp",
       "size": 55324,
       "sha256": "6ade93146b8f9f1f67af1b039a6888cb899f8abe69d4e0321d14caad13335c56"
     },
     {
-      "path": "capturas/Farming Simulator 25 Year 1 Bundle/3.webp",
+      "path": "capturas/Farming Simulator 25/3.webp",
       "size": 36008,
       "sha256": "ce587894cf78d2190477dc83ea12eacf6c9e085f433ae604eaae675b9c9ff930"
     },
     {
-      "path": "capturas/Farming Simulator 25 Year 1 Bundle/4.webp",
+      "path": "capturas/Farming Simulator 25/4.webp",
       "size": 24960,
       "sha256": "92017b7cc9aff539592bd7b69cf853f5ff31a4448da86669cb97857fc3b6ff8e"
     },
     {
-      "path": "capturas/Farming Simulator 25 Year 1 Bundle/5.webp",
+      "path": "capturas/Farming Simulator 25/5.webp",
       "size": 32248,
       "sha256": "60402172ac5930cf91b1b63b5ad05ec3872122a11c46b9ced03f0702de26570f"
     },
@@ -15312,32 +15312,32 @@
       "sha256": "d2fdc1b34ac34c74df51c93fe42a43d12168705a13a5027fbfdaaa9f9e0dc263"
     },
     {
-      "path": "capturas/God Of War Ragnarok Deluxe Edition/1.webp",
+      "path": "capturas/God Of War Ragnarok/1.webp",
       "size": 24962,
       "sha256": "ae29d6bf80731de647025a38712a877d57e5c9a470cf377876866d360bafc0dc"
     },
     {
-      "path": "capturas/God Of War Ragnarok Deluxe Edition/2.webp",
+      "path": "capturas/God Of War Ragnarok/2.webp",
       "size": 30574,
       "sha256": "8a27af61b902c164687451a7e610061dbdde8fd8f0a3b62321fbf45a8dcd8d54"
     },
     {
-      "path": "capturas/God Of War Ragnarok Deluxe Edition/3.webp",
+      "path": "capturas/God Of War Ragnarok/3.webp",
       "size": 30316,
       "sha256": "2f8342c2febadbbde7bb7e3b24a9468cb21047d2809f0a68b3480a307eb1f9c8"
     },
     {
-      "path": "capturas/God Of War Ragnarok Deluxe Edition/4.webp",
+      "path": "capturas/God Of War Ragnarok/4.webp",
       "size": 24686,
       "sha256": "2cf059c0bdea3301ea900ee9c34f166159c2330b1d649cb03defff7e2ddde64a"
     },
     {
-      "path": "capturas/God Of War Ragnarok Deluxe Edition/5.webp",
+      "path": "capturas/God Of War Ragnarok/5.webp",
       "size": 21120,
       "sha256": "aba79e385e6fb35c1c1d5fffc045a5cf3e1bdc3c2ad414a5a2e3757cfd8de1c9"
     },
     {
-      "path": "capturas/God Of War Ragnarok Deluxe Edition/6.webp",
+      "path": "capturas/God Of War Ragnarok/6.webp",
       "size": 23762,
       "sha256": "0dc5c5eca6fcc30b1850a3b564575465b65afa5f7e3cdee516105b61312f51b7"
     },
@@ -15832,32 +15832,32 @@
       "sha256": "d28f755e115e078e954be1f3700a582df9896aa10e5d8c852a232a437deaf56a"
     },
     {
-      "path": "capturas/GTA 4 Grand Theft Auto IV The Complete Edition/1.webp",
+      "path": "capturas/GTA 4 Grand Theft Auto IV/1.webp",
       "size": 13676,
       "sha256": "3195438cdadddd8019a32eb7d40b0d4fa92d285789d2dd0bec491177681c991e"
     },
     {
-      "path": "capturas/GTA 4 Grand Theft Auto IV The Complete Edition/2.webp",
+      "path": "capturas/GTA 4 Grand Theft Auto IV/2.webp",
       "size": 6538,
       "sha256": "dd4dc9b3d8ed3e1d81e22d8f207a5c1c9822b29d4e51c2844bcc315fb61b7c97"
     },
     {
-      "path": "capturas/GTA 4 Grand Theft Auto IV The Complete Edition/3.webp",
+      "path": "capturas/GTA 4 Grand Theft Auto IV/3.webp",
       "size": 23590,
       "sha256": "a8eb1be14519f5df9a27d7133617136b98bc0a7e815feedadc44169d526e5e79"
     },
     {
-      "path": "capturas/GTA 4 Grand Theft Auto IV The Complete Edition/4.webp",
+      "path": "capturas/GTA 4 Grand Theft Auto IV/4.webp",
       "size": 16724,
       "sha256": "a473520186bb8dd708fda798efcedf537e5adfa9394fee9ca8af6ac490796377"
     },
     {
-      "path": "capturas/GTA 4 Grand Theft Auto IV The Complete Edition/5.webp",
+      "path": "capturas/GTA 4 Grand Theft Auto IV/5.webp",
       "size": 24198,
       "sha256": "fa4222db10d4f5941ba159f34e5cccad5474ae0fdc34126242bc94c79775bef6"
     },
     {
-      "path": "capturas/GTA 4 Grand Theft Auto IV The Complete Edition/6.webp",
+      "path": "capturas/GTA 4 Grand Theft Auto IV/6.webp",
       "size": 8688,
       "sha256": "6ca2e756d248ff6510f6111147fbf189ab08b9b8186ca74590a803bfe900c751"
     },
@@ -16132,32 +16132,32 @@
       "sha256": "4be677aba809a4760759e82fd1d3ebc544724269bbe218ed0c05f0c955057bf5"
     },
     {
-      "path": "capturas/Half-Life 2 20th Anniversary Edition/1.webp",
+      "path": "capturas/Half-Life 2/1.webp",
       "size": 19586,
       "sha256": "7d579179408310e656e5ff754177fa6e5a7c36977372e68e80e368c9c5636fbf"
     },
     {
-      "path": "capturas/Half-Life 2 20th Anniversary Edition/2.webp",
+      "path": "capturas/Half-Life 2/2.webp",
       "size": 20240,
       "sha256": "a811577788d643b5557039b6ef21a742e7169cef92380c2ca6d95540a00214c8"
     },
     {
-      "path": "capturas/Half-Life 2 20th Anniversary Edition/3.webp",
+      "path": "capturas/Half-Life 2/3.webp",
       "size": 19834,
       "sha256": "c0873d020e2dc04644edd80b2a7499e29d5320e384ab3b26f318f75d179e05a3"
     },
     {
-      "path": "capturas/Half-Life 2 20th Anniversary Edition/4.webp",
+      "path": "capturas/Half-Life 2/4.webp",
       "size": 17748,
       "sha256": "1c72cbb0a9c2af18b5fb8e228995ae732d006ac448c8cc3df793f99c2577bc71"
     },
     {
-      "path": "capturas/Half-Life 2 20th Anniversary Edition/5.webp",
+      "path": "capturas/Half-Life 2/5.webp",
       "size": 18204,
       "sha256": "029c85463353125e0a0727be7a24b5cfba37a08cfadcc81b5f7b22b75134a259"
     },
     {
-      "path": "capturas/Half-Life 2 20th Anniversary Edition/6.webp",
+      "path": "capturas/Half-Life 2/6.webp",
       "size": 38466,
       "sha256": "52ec642559723d0e81693ed4d0c7d7d1718fd064c75ee6feb134b7891b5aa597"
     },
@@ -16802,32 +16802,32 @@
       "sha256": "8b19d2d2b0961b0bc4e368e1b160baa3b613bcb4a79eb4a987769a90e1447073"
     },
     {
-      "path": "capturas/Hogwarts Legacy Complete Edition/1.webp",
+      "path": "capturas/Hogwarts Legacy/1.webp",
       "size": 28366,
       "sha256": "aede184cfd064869e5b5c4e7d6679212214afea022c1e888083e26141f0226e2"
     },
     {
-      "path": "capturas/Hogwarts Legacy Complete Edition/2.webp",
+      "path": "capturas/Hogwarts Legacy/2.webp",
       "size": 27748,
       "sha256": "965ddcc4819c593285fa0d66c1e8e456e7fad05a80b45ec43b26717b9249f931"
     },
     {
-      "path": "capturas/Hogwarts Legacy Complete Edition/3.webp",
+      "path": "capturas/Hogwarts Legacy/3.webp",
       "size": 14816,
       "sha256": "d92ac2a121011b07988d235f001b3d6e68542004cfcadc6314477b36561f2973"
     },
     {
-      "path": "capturas/Hogwarts Legacy Complete Edition/4.webp",
+      "path": "capturas/Hogwarts Legacy/4.webp",
       "size": 11018,
       "sha256": "0c481748d4f3e76196f8f8433cd47a9a12503199794bf27d21ad557e778a6363"
     },
     {
-      "path": "capturas/Hogwarts Legacy Complete Edition/5.webp",
+      "path": "capturas/Hogwarts Legacy/5.webp",
       "size": 26964,
       "sha256": "bce5c4d77359f6bfb0bf47f566dd605739096e7f1265d59d5c6da2ebbaad8ba2"
     },
     {
-      "path": "capturas/Hogwarts Legacy Complete Edition/6.webp",
+      "path": "capturas/Hogwarts Legacy/6.webp",
       "size": 24324,
       "sha256": "038d6faac00442b687c1c34ecc39f8e59bd5bf06b06906a2c67d15e983563086"
     },
@@ -16952,32 +16952,32 @@
       "sha256": "1fe20fa5e53d34dad663c552a403f808c02fa699554e0b1e2724f825f0cff33a"
     },
     {
-      "path": "capturas/Horizon Forbidden West Complete Edition/1.webp",
+      "path": "capturas/Horizon Forbidden West/1.webp",
       "size": 34794,
       "sha256": "9843b20ed3cea2917a2e29df261c5ca879baff30e6519b5b94cb7df63245d850"
     },
     {
-      "path": "capturas/Horizon Forbidden West Complete Edition/2.webp",
+      "path": "capturas/Horizon Forbidden West/2.webp",
       "size": 18102,
       "sha256": "82123a6236604a9996e3b16e95f7650a85e4df4e1214484654b1e99adb497211"
     },
     {
-      "path": "capturas/Horizon Forbidden West Complete Edition/3.webp",
+      "path": "capturas/Horizon Forbidden West/3.webp",
       "size": 21100,
       "sha256": "a3a174c2ecc1e43971def3b64d2659e959509f26bd2ae1391b20fc3cbf82fa55"
     },
     {
-      "path": "capturas/Horizon Forbidden West Complete Edition/4.webp",
+      "path": "capturas/Horizon Forbidden West/4.webp",
       "size": 25364,
       "sha256": "4b5616ac9fd82695c72d4a5737be7a80320001b1cf5ac9cbf882dcf5fd1b7b5b"
     },
     {
-      "path": "capturas/Horizon Forbidden West Complete Edition/5.webp",
+      "path": "capturas/Horizon Forbidden West/5.webp",
       "size": 18508,
       "sha256": "710adb4ec53455303cedb1159b1d558b996479c035e75a5eb318c6544003625c"
     },
     {
-      "path": "capturas/Horizon Forbidden West Complete Edition/6.webp",
+      "path": "capturas/Horizon Forbidden West/6.webp",
       "size": 23760,
       "sha256": "a9b76fe95370604d7828b6a3ac6f3450e454c16ed36e9b73a81ab7d41097f415"
     },
@@ -17822,32 +17822,32 @@
       "sha256": "28fa51d73ef333d48d1cac9ecb598db41939259901569779a48856d68d03cebb"
     },
     {
-      "path": "capturas/Jurassic World Evolution 3 Premium Edition/1.webp",
+      "path": "capturas/Jurassic World Evolution 3/1.webp",
       "size": 26096,
       "sha256": "d55bd5154654669f3303cb14185702692c868146dfc6d3df78caeefc786b63ef"
     },
     {
-      "path": "capturas/Jurassic World Evolution 3 Premium Edition/2.webp",
+      "path": "capturas/Jurassic World Evolution 3/2.webp",
       "size": 20700,
       "sha256": "31833998f2f2a4d4ef804266388d9c8dfd1d3dec5a0e904162267559951bf1ee"
     },
     {
-      "path": "capturas/Jurassic World Evolution 3 Premium Edition/3.webp",
+      "path": "capturas/Jurassic World Evolution 3/3.webp",
       "size": 31788,
       "sha256": "78fe1b9d0f351b2fd0460f54d7ba14ffced211e6552e2810e608771cf819f0eb"
     },
     {
-      "path": "capturas/Jurassic World Evolution 3 Premium Edition/4.webp",
+      "path": "capturas/Jurassic World Evolution 3/4.webp",
       "size": 29212,
       "sha256": "6c07ecd1f4c9bf87908e0e6d448831acd2577200daced0b5813109ad18b58137"
     },
     {
-      "path": "capturas/Jurassic World Evolution 3 Premium Edition/5.webp",
+      "path": "capturas/Jurassic World Evolution 3/5.webp",
       "size": 36614,
       "sha256": "dd3ae0b5f818d71078d8ea9d238463044f80ccfc7bb7e8fa55489d14c61bc818"
     },
     {
-      "path": "capturas/Jurassic World Evolution 3 Premium Edition/6.webp",
+      "path": "capturas/Jurassic World Evolution 3/6.webp",
       "size": 20344,
       "sha256": "fd819c3a92c0424e8c8e6bdc180b7c2adbb994ae782acd827b0a12b9cbd09b2f"
     },
@@ -19662,96 +19662,6 @@
       "sha256": "1eceba93a72f67947afab1857b1ff27f2ae28098df5891b0d70c41141c8869e8"
     },
     {
-      "path": "capturas/Marvels Spider-Man 2 Digital Deluxe Edition/1.webp",
-      "size": 23802,
-      "sha256": "3778ccaa697422f19fe1fb1da3e7a6df22a9ca6195edc5f2f22036ebfce6f462"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man 2 Digital Deluxe Edition/2.webp",
-      "size": 19314,
-      "sha256": "3b5779b6eb12554344e950759eb0c50abc94b9e18bbf4121abb04758aaf8bc1e"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man 2 Digital Deluxe Edition/3.webp",
-      "size": 46012,
-      "sha256": "6416e4d572eaf3f5dc079715b967dfa4c20246120a724f41e4f34cd0b5320e21"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man 2 Digital Deluxe Edition/4.webp",
-      "size": 29006,
-      "sha256": "0ba901001bef8311c93cd5c52335a75ca3872480309864d5463cc5fd4c187b17"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man 2 Digital Deluxe Edition/5.webp",
-      "size": 40064,
-      "sha256": "ac572b9dac713c12ee0b9f1a8ed12eaf2a2a8e0cd4118cd3c26500ef3bfd3cca"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man 2 Digital Deluxe Edition/6.webp",
-      "size": 36080,
-      "sha256": "0728968eaa05677b3fb9b1104dcc8ffa63fbfef852313b22273ae976f6046769"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man Miles Morales/1.webp",
-      "size": 34494,
-      "sha256": "69ad3ee4b2e0bf4fed7d25166d08fcd76be794992f71d1a85b63158b80950c89"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man Miles Morales/2.webp",
-      "size": 31912,
-      "sha256": "9c2ee6aab90d06a9e6d54f826a3fc5aafc399d1b60609aec7c1888f9a91734d3"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man Miles Morales/3.webp",
-      "size": 25090,
-      "sha256": "1c3957f768c2ecc62ccafd41947b0fbf7993d064b10e614b89f88d890dbf549d"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man Miles Morales/4.webp",
-      "size": 31558,
-      "sha256": "7bd3833e4745a62522c62fd8543be3e31ddc5737d3df525e43a6956e1cf988f6"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man Miles Morales/5.webp",
-      "size": 25302,
-      "sha256": "413eaae925a26e80c9276893d5af882a78d38f0cfba74a83ec7390e6686afe2f"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man Miles Morales/6.webp",
-      "size": 26680,
-      "sha256": "d0753b92ded23e4006b9ea639f798952dfd53f4011f4a53cbe7513df007e4c02"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man Remastered/1.webp",
-      "size": 17818,
-      "sha256": "68816589ff410312ade7b4e7c6f8ccb7804acca3294e2e4827f7d6edf4b389c2"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man Remastered/2.webp",
-      "size": 27654,
-      "sha256": "e9e6fb6c20221b21e5424bda15a7ccba3cce28cdbf2f70881d8c8f7cc9802a64"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man Remastered/3.webp",
-      "size": 35464,
-      "sha256": "da43eb880da7457aeef0e94b521a154e01e3d0fbfa1cb8b1393b4d63c56e2104"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man Remastered/4.webp",
-      "size": 20376,
-      "sha256": "ac3f2a372ba23f3e26fdb51392f3a9cf90347d36f99c8f66927c3a8804e795ea"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man Remastered/5.webp",
-      "size": 27766,
-      "sha256": "ba754d1411726b2894b3f18e32be5e59625f5e34852e67f997f51a335b32a393"
-    },
-    {
-      "path": "capturas/Marvels Spider-Man Remastered/6.webp",
-      "size": 20740,
-      "sha256": "0289e51ee92ef9a3f41f2bc29ea714f98d34bf3cfd3056a2e705a096d8baf08f"
-    },
-    {
       "path": "capturas/Marvel’s Guardians of the Galaxy/1.webp",
       "size": 24534,
       "sha256": "8fbc4385f54904810948a8556789358a36acb3706aac9a22e2f21d516fae73ad"
@@ -19810,6 +19720,96 @@
       "path": "capturas/Marvel’s Midnight Suns/6.webp",
       "size": 23660,
       "sha256": "d6e50e410c47ee1f69249addd3ecc36623f369cd150e33631ed2a1fce670d240"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man 2/1.webp",
+      "size": 23802,
+      "sha256": "3778ccaa697422f19fe1fb1da3e7a6df22a9ca6195edc5f2f22036ebfce6f462"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man 2/2.webp",
+      "size": 19314,
+      "sha256": "3b5779b6eb12554344e950759eb0c50abc94b9e18bbf4121abb04758aaf8bc1e"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man 2/3.webp",
+      "size": 46012,
+      "sha256": "6416e4d572eaf3f5dc079715b967dfa4c20246120a724f41e4f34cd0b5320e21"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man 2/4.webp",
+      "size": 29006,
+      "sha256": "0ba901001bef8311c93cd5c52335a75ca3872480309864d5463cc5fd4c187b17"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man 2/5.webp",
+      "size": 40064,
+      "sha256": "ac572b9dac713c12ee0b9f1a8ed12eaf2a2a8e0cd4118cd3c26500ef3bfd3cca"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man 2/6.webp",
+      "size": 36080,
+      "sha256": "0728968eaa05677b3fb9b1104dcc8ffa63fbfef852313b22273ae976f6046769"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man Miles Morales/1.webp",
+      "size": 34494,
+      "sha256": "69ad3ee4b2e0bf4fed7d25166d08fcd76be794992f71d1a85b63158b80950c89"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man Miles Morales/2.webp",
+      "size": 31912,
+      "sha256": "9c2ee6aab90d06a9e6d54f826a3fc5aafc399d1b60609aec7c1888f9a91734d3"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man Miles Morales/3.webp",
+      "size": 25090,
+      "sha256": "1c3957f768c2ecc62ccafd41947b0fbf7993d064b10e614b89f88d890dbf549d"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man Miles Morales/4.webp",
+      "size": 31558,
+      "sha256": "7bd3833e4745a62522c62fd8543be3e31ddc5737d3df525e43a6956e1cf988f6"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man Miles Morales/5.webp",
+      "size": 25302,
+      "sha256": "413eaae925a26e80c9276893d5af882a78d38f0cfba74a83ec7390e6686afe2f"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man Miles Morales/6.webp",
+      "size": 26680,
+      "sha256": "d0753b92ded23e4006b9ea639f798952dfd53f4011f4a53cbe7513df007e4c02"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man Remastered/1.webp",
+      "size": 17818,
+      "sha256": "68816589ff410312ade7b4e7c6f8ccb7804acca3294e2e4827f7d6edf4b389c2"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man Remastered/2.webp",
+      "size": 27654,
+      "sha256": "e9e6fb6c20221b21e5424bda15a7ccba3cce28cdbf2f70881d8c8f7cc9802a64"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man Remastered/3.webp",
+      "size": 35464,
+      "sha256": "da43eb880da7457aeef0e94b521a154e01e3d0fbfa1cb8b1393b4d63c56e2104"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man Remastered/4.webp",
+      "size": 20376,
+      "sha256": "ac3f2a372ba23f3e26fdb51392f3a9cf90347d36f99c8f66927c3a8804e795ea"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man Remastered/5.webp",
+      "size": 27766,
+      "sha256": "ba754d1411726b2894b3f18e32be5e59625f5e34852e67f997f51a335b32a393"
+    },
+    {
+      "path": "capturas/Marvel’s Spider-Man Remastered/6.webp",
+      "size": 20740,
+      "sha256": "0289e51ee92ef9a3f41f2bc29ea714f98d34bf3cfd3056a2e705a096d8baf08f"
     },
     {
       "path": "capturas/Masks of the Void Origins/1.webp",
@@ -20847,32 +20847,32 @@
       "sha256": "14476eaa107105a01fa047383fb08bc331b67f80602b0a2f23a915a6804f15fd"
     },
     {
-      "path": "capturas/Mortal Shell II Devout Edition/1.webp",
+      "path": "capturas/Mortal Shell II/1.webp",
       "size": 24998,
       "sha256": "115f071e54a513c7af42dfe68b45790cc29d32e39e67533e3d0697f4a59c7b5d"
     },
     {
-      "path": "capturas/Mortal Shell II Devout Edition/2.webp",
+      "path": "capturas/Mortal Shell II/2.webp",
       "size": 12316,
       "sha256": "a6d802801d1aa0c6f9a93b0833bebf4f184ffc066caaa77fed9968dee79427bb"
     },
     {
-      "path": "capturas/Mortal Shell II Devout Edition/3.webp",
+      "path": "capturas/Mortal Shell II/3.webp",
       "size": 27992,
       "sha256": "9e25f50953d4917572c5db264b7bcf1881d1684156b8aea4c2f78992f67a1349"
     },
     {
-      "path": "capturas/Mortal Shell II Devout Edition/4.webp",
+      "path": "capturas/Mortal Shell II/4.webp",
       "size": 22464,
       "sha256": "315f12212164dfd34bcd8d28392137ef51d163009102b227637195d9dd8f6077"
     },
     {
-      "path": "capturas/Mortal Shell II Devout Edition/5.webp",
+      "path": "capturas/Mortal Shell II/5.webp",
       "size": 12918,
       "sha256": "7223b048c4e6ee25226d33c86c66f6f4ffb07feaef1b14ffdab37a2513ed55a4"
     },
     {
-      "path": "capturas/Mortal Shell II Devout Edition/6.webp",
+      "path": "capturas/Mortal Shell II/6.webp",
       "size": 32454,
       "sha256": "460d957e6d4af73a8f1ffc8c7ff2deac5102eb0872304c14017742f1b2ce94b3"
     },
@@ -22147,32 +22147,32 @@
       "sha256": "e9bae3126d33fbe83fe9272bc0f4fe282ae9c8d7346641de1a6b6026a9e1953a"
     },
     {
-      "path": "capturas/Onimusha Way of the Sword Premium Deluxe Edition/1.webp",
+      "path": "capturas/Onimusha Way of the Sword/1.webp",
       "size": 43240,
       "sha256": "e1855c679ab2d30cfd5966e0b64335f7a3904a713ceb75cf3fdb618a95294ff2"
     },
     {
-      "path": "capturas/Onimusha Way of the Sword Premium Deluxe Edition/2.webp",
+      "path": "capturas/Onimusha Way of the Sword/2.webp",
       "size": 10490,
       "sha256": "f7a49eeaf5d110d748d726e53d16e9548e1e9cd9639b70c683cab955bec76f5e"
     },
     {
-      "path": "capturas/Onimusha Way of the Sword Premium Deluxe Edition/3.webp",
+      "path": "capturas/Onimusha Way of the Sword/3.webp",
       "size": 30614,
       "sha256": "7bdf68e20122d60b7a36c2bfe66706f8427083ac99d315f63fbf6cbffcb4dd39"
     },
     {
-      "path": "capturas/Onimusha Way of the Sword Premium Deluxe Edition/4.webp",
+      "path": "capturas/Onimusha Way of the Sword/4.webp",
       "size": 14080,
       "sha256": "4c71f59aeaf8d2e0062196c3b8f73b43c55f1230b0be662f665ee256c268a189"
     },
     {
-      "path": "capturas/Onimusha Way of the Sword Premium Deluxe Edition/5.webp",
+      "path": "capturas/Onimusha Way of the Sword/5.webp",
       "size": 13230,
       "sha256": "2cee77f03cad3f7f78088b4a5b95f0cb60130e81aed71b5c4066677be98bed61"
     },
     {
-      "path": "capturas/Onimusha Way of the Sword Premium Deluxe Edition/6.webp",
+      "path": "capturas/Onimusha Way of the Sword/6.webp",
       "size": 26092,
       "sha256": "8a187a3897298f65354104cbc247cae19be0346d791e73436c4f086fcc9b960e"
     },
@@ -24422,32 +24422,32 @@
       "sha256": "7f103a7ee8234af872f8c2f63fa9307d6fba8b47c5fc5040530a101e7970cfd9"
     },
     {
-      "path": "capturas/Red Dead Redemption 2 Ultimate Edition/1.webp",
+      "path": "capturas/Red Dead Redemption 2/1.webp",
       "size": 27594,
       "sha256": "5f7e08e044e34c612fdf35b2d114fee248d788656f18e5100325c91f530c06b7"
     },
     {
-      "path": "capturas/Red Dead Redemption 2 Ultimate Edition/2.webp",
+      "path": "capturas/Red Dead Redemption 2/2.webp",
       "size": 23478,
       "sha256": "597d28aca7ccc7dc97d4562e325eedeef71d31951d70e125b8f6e4993b73a302"
     },
     {
-      "path": "capturas/Red Dead Redemption 2 Ultimate Edition/3.webp",
+      "path": "capturas/Red Dead Redemption 2/3.webp",
       "size": 29616,
       "sha256": "0a1ef2d5d67616fc1ffbd2e11ac3db8a5c128385cc41440926701f55c276683a"
     },
     {
-      "path": "capturas/Red Dead Redemption 2 Ultimate Edition/4.webp",
+      "path": "capturas/Red Dead Redemption 2/4.webp",
       "size": 13770,
       "sha256": "1c025a4b79c47d20ea4259684c83cfaceeece61f955b69c4d74c00f928062ae0"
     },
     {
-      "path": "capturas/Red Dead Redemption 2 Ultimate Edition/5.webp",
+      "path": "capturas/Red Dead Redemption 2/5.webp",
       "size": 38714,
       "sha256": "7a69dbca57b63f7d443b562b08d1b5a4d4038273b4ac4745e13cc0aac3471939"
     },
     {
-      "path": "capturas/Red Dead Redemption 2 Ultimate Edition/6.webp",
+      "path": "capturas/Red Dead Redemption 2/6.webp",
       "size": 14604,
       "sha256": "b9a5a4e25d9837ff8ac56908f875ea6a7d76b65ac757007dbcf93a186a0177b6"
     },
@@ -25107,32 +25107,32 @@
       "sha256": "be1aa61b26946160e85e62b6f153f5434a1e8347d2e422880b4e79e0d61013d3"
     },
     {
-      "path": "capturas/Rise of the Tomb Raider 20 Year Celebration/1.webp",
+      "path": "capturas/Rise of the Tomb Raider/1.webp",
       "size": 24042,
       "sha256": "1c2442c5c5b568fc579141bdfc877fd6131789dc5b0174b680fbc88facc7df7b"
     },
     {
-      "path": "capturas/Rise of the Tomb Raider 20 Year Celebration/2.webp",
+      "path": "capturas/Rise of the Tomb Raider/2.webp",
       "size": 5854,
       "sha256": "570f6117b12340111d7cd022fa6ecef84cd5735974ac3e736ff17cbaf0a021fd"
     },
     {
-      "path": "capturas/Rise of the Tomb Raider 20 Year Celebration/3.webp",
+      "path": "capturas/Rise of the Tomb Raider/3.webp",
       "size": 16642,
       "sha256": "9ccae43de7b8bd09fcdf611166b56bf5e9d34ae5ed3d5f563777a7aa90161b5a"
     },
     {
-      "path": "capturas/Rise of the Tomb Raider 20 Year Celebration/4.webp",
+      "path": "capturas/Rise of the Tomb Raider/4.webp",
       "size": 18374,
       "sha256": "479ffe03140554525a12922a9a6edf1d3a7598105a62d1d64847cf86fc6c2f09"
     },
     {
-      "path": "capturas/Rise of the Tomb Raider 20 Year Celebration/5.webp",
+      "path": "capturas/Rise of the Tomb Raider/5.webp",
       "size": 36716,
       "sha256": "56a7793c80cb5722ec98233bc23603313b3feab15c151ff409904c097e021ca0"
     },
     {
-      "path": "capturas/Rise of the Tomb Raider 20 Year Celebration/6.webp",
+      "path": "capturas/Rise of the Tomb Raider/6.webp",
       "size": 30450,
       "sha256": "b937a504ca195a5596f49f675d0a98d0fdbc0d842de0b68076f55d5b35c11a4e"
     },
@@ -25167,32 +25167,32 @@
       "sha256": "2c6cefe0d71d527d87ff9162732d45eed2ad6413706cf9a3f30b4aa5ef465de7"
     },
     {
-      "path": "capturas/Road Rash 30th Anniversary Edition/1.webp",
+      "path": "capturas/Road Rash/1.webp",
       "size": 19064,
       "sha256": "8d97d8b6e3b28aa9309a7f56e97caa7e6c324fe44d34e59d070893abb1d2b5a1"
     },
     {
-      "path": "capturas/Road Rash 30th Anniversary Edition/2.webp",
+      "path": "capturas/Road Rash/2.webp",
       "size": 14732,
       "sha256": "5793eb971baef5b2bbb4d3daa402d7d80fd138224705d3fdaacf64d32e5aedea"
     },
     {
-      "path": "capturas/Road Rash 30th Anniversary Edition/3.webp",
+      "path": "capturas/Road Rash/3.webp",
       "size": 25450,
       "sha256": "700c764826801955da2a76cc8f8c9cd51298e6021ab6feaf708a8c9bef075f7e"
     },
     {
-      "path": "capturas/Road Rash 30th Anniversary Edition/4.webp",
+      "path": "capturas/Road Rash/4.webp",
       "size": 24352,
       "sha256": "8eb258a05d669d8ce3d4b3f8a6d12f86ad20866bc51a4ab365bbcd978d325f61"
     },
     {
-      "path": "capturas/Road Rash 30th Anniversary Edition/5.webp",
+      "path": "capturas/Road Rash/5.webp",
       "size": 23144,
       "sha256": "32512c4c19521d27ef26292f22001c006ecd02b2399fcd238d1c70fa139feb10"
     },
     {
-      "path": "capturas/Road Rash 30th Anniversary Edition/6.webp",
+      "path": "capturas/Road Rash/6.webp",
       "size": 19612,
       "sha256": "f9425e05486a6c6da343339e5ea13e8be4d06d5dfda3b32b088d6b9aee323ccd"
     },
@@ -26777,32 +26777,32 @@
       "sha256": "520122db1ae74ce93aa15327c1b191528df3cd5605bd699c6e8e4108563622c5"
     },
     {
-      "path": "capturas/Sleeping Dogs Definitive Limited Editions Pack/1.webp",
+      "path": "capturas/Sleeping Dogs/1.webp",
       "size": 29974,
       "sha256": "69aa1b8132421d0e1c35e7f0b9936284dfbdc3a7e0c3b249ec6e2bad104eb0b2"
     },
     {
-      "path": "capturas/Sleeping Dogs Definitive Limited Editions Pack/2.webp",
+      "path": "capturas/Sleeping Dogs/2.webp",
       "size": 26420,
       "sha256": "940df7ada7a87d484986dc9c949df88ecd2e94095879a7e0ece345f5853a0409"
     },
     {
-      "path": "capturas/Sleeping Dogs Definitive Limited Editions Pack/3.webp",
+      "path": "capturas/Sleeping Dogs/3.webp",
       "size": 11048,
       "sha256": "d03a0f7cc8246f0d8717910179e465a4768d3fe5e71023f8e66e0d311c24e090"
     },
     {
-      "path": "capturas/Sleeping Dogs Definitive Limited Editions Pack/4.webp",
+      "path": "capturas/Sleeping Dogs/4.webp",
       "size": 31784,
       "sha256": "f27fdb46b2b162abb326ce03463d139be1512cc64250f008f5dcad201612374f"
     },
     {
-      "path": "capturas/Sleeping Dogs Definitive Limited Editions Pack/5.webp",
+      "path": "capturas/Sleeping Dogs/5.webp",
       "size": 21978,
       "sha256": "d8349942c85623bf1d42c97de9ef137589f6a92a4b0784657869eb132f54b5ac"
     },
     {
-      "path": "capturas/Sleeping Dogs Definitive Limited Editions Pack/6.webp",
+      "path": "capturas/Sleeping Dogs/6.webp",
       "size": 21724,
       "sha256": "cdb4aad17a176d412aa1da73a8e16b2d3e1035b0092914ca8b80aca15beed494"
     },
@@ -26952,32 +26952,32 @@
       "sha256": "851eb6293752d34044e8fbe9e9c45c92c5131575c96cdd8385727ad67191c0ba"
     },
     {
-      "path": "capturas/Sniper Elite 5 Complete Edition/1.webp",
+      "path": "capturas/Sniper Elite 5/1.webp",
       "size": 14068,
       "sha256": "02db8ad5ec4385aaa614dc8cc5a0a0d9636675386b024118874564e43057e51c"
     },
     {
-      "path": "capturas/Sniper Elite 5 Complete Edition/2.webp",
+      "path": "capturas/Sniper Elite 5/2.webp",
       "size": 16580,
       "sha256": "e39e35bc3168ef9b82f78da0984463ab13f9aedca806e9032a4a34b06dc49f5f"
     },
     {
-      "path": "capturas/Sniper Elite 5 Complete Edition/3.webp",
+      "path": "capturas/Sniper Elite 5/3.webp",
       "size": 37438,
       "sha256": "e4c208c3e1eea89fd18aa5619bda24a8245d24dc5614635a30cd92183c303cf5"
     },
     {
-      "path": "capturas/Sniper Elite 5 Complete Edition/4.webp",
+      "path": "capturas/Sniper Elite 5/4.webp",
       "size": 47002,
       "sha256": "0fdc727be38d060da2349c7ddd773ed1235f8ba0d7022a46bb94ec49d13c80aa"
     },
     {
-      "path": "capturas/Sniper Elite 5 Complete Edition/5.webp",
+      "path": "capturas/Sniper Elite 5/5.webp",
       "size": 21978,
       "sha256": "9f07130bf94841761546f37859be6f043c31bc0cf806c544701eb0f80be56eb8"
     },
     {
-      "path": "capturas/Sniper Elite 5 Complete Edition/6.webp",
+      "path": "capturas/Sniper Elite 5/6.webp",
       "size": 16546,
       "sha256": "edf365ee919f804f1d5b1606ea185f11ac9a8d4dbfb4ba0186c4a66db00aa618"
     },
@@ -27752,32 +27752,32 @@
       "sha256": "c7fb11c139424728f300d914a0f7dae405df7cffdfeba8333a93148dd061f216"
     },
     {
-      "path": "capturas/Star Wars Galactic Racer Deluxe Edition/1.webp",
+      "path": "capturas/Star Wars Galactic Racer/1.webp",
       "size": 9514,
       "sha256": "946ac6815dd8e629375629b1b4c31a2bb7f1b1f27f36571828e2aaf566183aee"
     },
     {
-      "path": "capturas/Star Wars Galactic Racer Deluxe Edition/2.webp",
+      "path": "capturas/Star Wars Galactic Racer/2.webp",
       "size": 30482,
       "sha256": "6febeaa1366fe50c29f1916f426627942701f3f34cbe346316299ed3ee426ab2"
     },
     {
-      "path": "capturas/Star Wars Galactic Racer Deluxe Edition/3.webp",
+      "path": "capturas/Star Wars Galactic Racer/3.webp",
       "size": 31828,
       "sha256": "beeca202baba9f76cafc67c0674302fca26942d3ae9739c60a708a7eeddad600"
     },
     {
-      "path": "capturas/Star Wars Galactic Racer Deluxe Edition/4.webp",
+      "path": "capturas/Star Wars Galactic Racer/4.webp",
       "size": 37238,
       "sha256": "2207ca2d0e9adad1bd284be651db30e9d56aaec76afba93587a32f3acad2d135"
     },
     {
-      "path": "capturas/Star Wars Galactic Racer Deluxe Edition/5.webp",
+      "path": "capturas/Star Wars Galactic Racer/5.webp",
       "size": 28022,
       "sha256": "321c1b4d77916faac14a386ac8270e7d628fd509fac235d1361ed6c409c8dbe3"
     },
     {
-      "path": "capturas/Star Wars Galactic Racer Deluxe Edition/6.webp",
+      "path": "capturas/Star Wars Galactic Racer/6.webp",
       "size": 37938,
       "sha256": "fcd33ef5dcc415a64d11691166c118c6c196764019eb2444daca73ca155abdf0"
     },
@@ -29307,32 +29307,32 @@
       "sha256": "d0b49b19cb80a319d11e2a41077fb6cae8cd6ae84eda217bd1a5e6d3238fb624"
     },
     {
-      "path": "capturas/Terminator Dark Fate Defiance Complete Bundle/1.webp",
+      "path": "capturas/Terminator Dark Fate Defiance/1.webp",
       "size": 24944,
       "sha256": "cc7c9fbe733b3cbd441e68eed632b69dad8a3d83d8cea775d70242abe70594b3"
     },
     {
-      "path": "capturas/Terminator Dark Fate Defiance Complete Bundle/2.webp",
+      "path": "capturas/Terminator Dark Fate Defiance/2.webp",
       "size": 32934,
       "sha256": "014b194890cce10cfda1ec03451f4678d51c3923be90fe11dc202a8a218faf1c"
     },
     {
-      "path": "capturas/Terminator Dark Fate Defiance Complete Bundle/3.webp",
+      "path": "capturas/Terminator Dark Fate Defiance/3.webp",
       "size": 31724,
       "sha256": "02431be76d155f267db7029120bcbfdd4db836d2097661ac268e6b4cac9cd29d"
     },
     {
-      "path": "capturas/Terminator Dark Fate Defiance Complete Bundle/4.webp",
+      "path": "capturas/Terminator Dark Fate Defiance/4.webp",
       "size": 46826,
       "sha256": "c448aa7250b9b01dad03316a6c4bf6d6570f3f454cfe1df35380c4d8669bd191"
     },
     {
-      "path": "capturas/Terminator Dark Fate Defiance Complete Bundle/5.webp",
+      "path": "capturas/Terminator Dark Fate Defiance/5.webp",
       "size": 28538,
       "sha256": "9e18ccddce575b67b1a90eda490031644ec1d49a5d039aaac3241e7a1e490609"
     },
     {
-      "path": "capturas/Terminator Dark Fate Defiance Complete Bundle/6.webp",
+      "path": "capturas/Terminator Dark Fate Defiance/6.webp",
       "size": 11322,
       "sha256": "4e158178b2eb1e789a52d2ac64411091c4ba2a1f483abb30d4ea35eb7ff45e9e"
     },
@@ -29697,32 +29697,32 @@
       "sha256": "f8488335b45059372e87cf7755dfea8f5c7b22adf22402a05b4943034d8c359f"
     },
     {
-      "path": "capturas/The Blood of Dawnwalker Eclipse Edition/1.webp",
+      "path": "capturas/The Blood of Dawnwalker/1.webp",
       "size": 28650,
       "sha256": "c01aee6f5ee2614933e9285d112ea72a6d2b412cc66121299315d28df8dd59ce"
     },
     {
-      "path": "capturas/The Blood of Dawnwalker Eclipse Edition/2.webp",
+      "path": "capturas/The Blood of Dawnwalker/2.webp",
       "size": 12220,
       "sha256": "c640682abe49bc3057f936f016b34b6ca908b78e755143891501841593dc96fc"
     },
     {
-      "path": "capturas/The Blood of Dawnwalker Eclipse Edition/3.webp",
+      "path": "capturas/The Blood of Dawnwalker/3.webp",
       "size": 8466,
       "sha256": "0b41b64f3e82258561d940b517978b7dc80e2b4643349bfcde7909773befe0c5"
     },
     {
-      "path": "capturas/The Blood of Dawnwalker Eclipse Edition/4.webp",
+      "path": "capturas/The Blood of Dawnwalker/4.webp",
       "size": 19240,
       "sha256": "dc2882922267c71f8d8234bc7672def2728799252d25f54ace19d2d8897bb7f5"
     },
     {
-      "path": "capturas/The Blood of Dawnwalker Eclipse Edition/5.webp",
+      "path": "capturas/The Blood of Dawnwalker/5.webp",
       "size": 4954,
       "sha256": "b23b3eb7d071051fed299e2226b63993be5ebb3dfdc9210ec8bf5dc033151119"
     },
     {
-      "path": "capturas/The Blood of Dawnwalker Eclipse Edition/6.webp",
+      "path": "capturas/The Blood of Dawnwalker/6.webp",
       "size": 5848,
       "sha256": "8d5a085f60cb83ce59a877a0c8520bdca0631e37cb0273d9ad7011a5f722a1a1"
     },
@@ -29907,32 +29907,32 @@
       "sha256": "ef8217ad44c6dcbe784150ec7d51e9a6ca7e45ca50e04b96938e3a647fcbbde6"
     },
     {
-      "path": "capturas/The Elder Scrolls V Skyrim Anniversary Edition/1.webp",
+      "path": "capturas/The Elder Scrolls V Skyrim/1.webp",
       "size": 41220,
       "sha256": "914d3dd4f07fb5957c6f43835c39f7c52a4d7054eddd15f76b83b476b6fee6a5"
     },
     {
-      "path": "capturas/The Elder Scrolls V Skyrim Anniversary Edition/2.webp",
+      "path": "capturas/The Elder Scrolls V Skyrim/2.webp",
       "size": 26438,
       "sha256": "5c05b73300353e6ee06900d5d93042bd5b0874026c8ffba3b81b33efa14e2c43"
     },
     {
-      "path": "capturas/The Elder Scrolls V Skyrim Anniversary Edition/3.webp",
+      "path": "capturas/The Elder Scrolls V Skyrim/3.webp",
       "size": 58788,
       "sha256": "f430c151405bf74bc687bb3573f79a3919a6f09e9b6898d5cdb2a724e0167dbb"
     },
     {
-      "path": "capturas/The Elder Scrolls V Skyrim Anniversary Edition/4.webp",
+      "path": "capturas/The Elder Scrolls V Skyrim/4.webp",
       "size": 33558,
       "sha256": "adbf73d8ab16cde0af0594a0f3788ad6eb0f2c701a7b95c5c909dd0e492e6d85"
     },
     {
-      "path": "capturas/The Elder Scrolls V Skyrim Anniversary Edition/5.webp",
+      "path": "capturas/The Elder Scrolls V Skyrim/5.webp",
       "size": 23786,
       "sha256": "d341aa255add34e1cd276fdec5b51e380ae9681e8e112b46c6a2699cf66738a1"
     },
     {
-      "path": "capturas/The Elder Scrolls V Skyrim Anniversary Edition/6.webp",
+      "path": "capturas/The Elder Scrolls V Skyrim/6.webp",
       "size": 46308,
       "sha256": "190eb6048aedc5a0f346321fd7148f6cc190dc153604a16eda49efb1b6b75389"
     },
@@ -29967,32 +29967,32 @@
       "sha256": "d3f0651e0c4d31e0baa57d7da994cdd3f575a03a17f984b7f9659e2efe58ccc0"
     },
     {
-      "path": "capturas/The First Berserker Khazan Deluxe Edition/1.webp",
+      "path": "capturas/The First Berserker Khazan/1.webp",
       "size": 23738,
       "sha256": "1678b3bba0de62eb076ccbf058bab5f9170d6ccbf8d07e71cf9f14101c241b33"
     },
     {
-      "path": "capturas/The First Berserker Khazan Deluxe Edition/2.webp",
+      "path": "capturas/The First Berserker Khazan/2.webp",
       "size": 22454,
       "sha256": "6914b3f17772d42ed832343dfa24b96f16e42168132372d741dd06d3530f1f28"
     },
     {
-      "path": "capturas/The First Berserker Khazan Deluxe Edition/3.webp",
+      "path": "capturas/The First Berserker Khazan/3.webp",
       "size": 38384,
       "sha256": "5078724cc6b06e8d6ec281e4b42fffc8888e97e1ed2f1480c08dfcbd8737d45b"
     },
     {
-      "path": "capturas/The First Berserker Khazan Deluxe Edition/4.webp",
+      "path": "capturas/The First Berserker Khazan/4.webp",
       "size": 24164,
       "sha256": "f06158592bd7cb845b9a0bdab2ea42019fee6cd4ab6671c93abfc026f9377d2b"
     },
     {
-      "path": "capturas/The First Berserker Khazan Deluxe Edition/5.webp",
+      "path": "capturas/The First Berserker Khazan/5.webp",
       "size": 27696,
       "sha256": "92ac2d17d1de8ee9576a831909201b62a305e18a82136014b1697a6bfe941796"
     },
     {
-      "path": "capturas/The First Berserker Khazan Deluxe Edition/6.webp",
+      "path": "capturas/The First Berserker Khazan/6.webp",
       "size": 14740,
       "sha256": "08096924951d4e601bf61431292e9b8fd3e861562a9e2fb8d480bd4681273c5e"
     },
@@ -30677,27 +30677,27 @@
       "sha256": "3650db9ebb8d82b2d9ca1445ede5a2673261e24568c727c3db8f70d4eee8c108"
     },
     {
-      "path": "capturas/The Lord of the Rings War in the North Legacy Edition/1.webp",
+      "path": "capturas/The Lord of the Rings War in the North/1.webp",
       "size": 22954,
       "sha256": "6f254d5fd35a02fc1c89ac422173f07794b607caf5538e3c1eba9a1ce11371e4"
     },
     {
-      "path": "capturas/The Lord of the Rings War in the North Legacy Edition/2.webp",
+      "path": "capturas/The Lord of the Rings War in the North/2.webp",
       "size": 28404,
       "sha256": "59d1dda67ec19952b30fa22754b9de6c6bd413c9eed722f1d9972bc37d513fbf"
     },
     {
-      "path": "capturas/The Lord of the Rings War in the North Legacy Edition/3.webp",
+      "path": "capturas/The Lord of the Rings War in the North/3.webp",
       "size": 17964,
       "sha256": "9fd5c7dde6d2b5b5f5853be527a3d350470bfb0c7c7f93aac0c73d5e33c54610"
     },
     {
-      "path": "capturas/The Lord of the Rings War in the North Legacy Edition/4.webp",
+      "path": "capturas/The Lord of the Rings War in the North/4.webp",
       "size": 15736,
       "sha256": "0baab35a2523725c75feda2128cf0e36a8e2728f0327196afbd8e4116ed35ddb"
     },
     {
-      "path": "capturas/The Lord of the Rings War in the North Legacy Edition/5.webp",
+      "path": "capturas/The Lord of the Rings War in the North/5.webp",
       "size": 42976,
       "sha256": "95a24d8ee4c0ab9d04defd719c67e52f71238451c0a361b8a224b2af2ed7642e"
     },
@@ -31132,32 +31132,32 @@
       "sha256": "671f73c1a5fce03176b0ed2c4db537ed9c3c3454642c7dfb1a508a475c065a32"
     },
     {
-      "path": "capturas/The Sinking City 2 Premium Edition/1.webp",
+      "path": "capturas/The Sinking City 2/1.webp",
       "size": 11992,
       "sha256": "bb70d2380beec8c0da87aa194ae3f0d87223140adfb6095ea7c5fe1d2e4c8f34"
     },
     {
-      "path": "capturas/The Sinking City 2 Premium Edition/2.webp",
+      "path": "capturas/The Sinking City 2/2.webp",
       "size": 15890,
       "sha256": "7cd728c016709df0052630e53ae51d008dfde9c75dd12d27414813aacd1ed4e0"
     },
     {
-      "path": "capturas/The Sinking City 2 Premium Edition/3.webp",
+      "path": "capturas/The Sinking City 2/3.webp",
       "size": 16608,
       "sha256": "b2fafa35e3897d5ed274b7adb1a7e48b644101e4c460fbd018b5d82337b94223"
     },
     {
-      "path": "capturas/The Sinking City 2 Premium Edition/4.webp",
+      "path": "capturas/The Sinking City 2/4.webp",
       "size": 6388,
       "sha256": "b4b2ec141194829cddc741fef9f45d696006f7dafa843e65184498b3fa321ea6"
     },
     {
-      "path": "capturas/The Sinking City 2 Premium Edition/5.webp",
+      "path": "capturas/The Sinking City 2/5.webp",
       "size": 6934,
       "sha256": "444c79889b0e24d413a515fd97280bc7b63c56216ec2d24c790b7e76a6f428c9"
     },
     {
-      "path": "capturas/The Sinking City 2 Premium Edition/6.webp",
+      "path": "capturas/The Sinking City 2/6.webp",
       "size": 10478,
       "sha256": "ca6606ea6c6d53f7ba1c22e52b992a27df8949c223093e4eeb9693ab1c4b62a3"
     },
@@ -31692,62 +31692,62 @@
       "sha256": "42ef078681b203cb3d733dee2ec0512ed9bf55cb2fd681d6c232f1d4b30d41bb"
     },
     {
-      "path": "capturas/Tom Clancys Ghost Recon Wildlands Definitive Edition/1.webp",
+      "path": "capturas/Tom Clancys Ghost Recon Wildlands/1.webp",
       "size": 12218,
       "sha256": "b125acb8b48a22f833465d450eac249f2944125c402181bcc2758cc7baa28c05"
     },
     {
-      "path": "capturas/Tom Clancys Ghost Recon Wildlands Definitive Edition/2.webp",
+      "path": "capturas/Tom Clancys Ghost Recon Wildlands/2.webp",
       "size": 29130,
       "sha256": "96104f4ae31bd5d9d9fe6d08075992a9bd8ccb32a80303a6e3a35af17fec1814"
     },
     {
-      "path": "capturas/Tom Clancys Ghost Recon Wildlands Definitive Edition/3.webp",
+      "path": "capturas/Tom Clancys Ghost Recon Wildlands/3.webp",
       "size": 21760,
       "sha256": "19a862b523c08a776fe894cca2ea18b0e556bbdc4656f722bb8ba1bd7a9880dd"
     },
     {
-      "path": "capturas/Tom Clancys Ghost Recon Wildlands Definitive Edition/4.webp",
+      "path": "capturas/Tom Clancys Ghost Recon Wildlands/4.webp",
       "size": 13512,
       "sha256": "c10cb1a07c7c8b5140aaed225cf55467e9e441142f63c5f5f5411f3095b8153b"
     },
     {
-      "path": "capturas/Tom Clancys Ghost Recon Wildlands Definitive Edition/5.webp",
+      "path": "capturas/Tom Clancys Ghost Recon Wildlands/5.webp",
       "size": 26226,
       "sha256": "22f18d3a1500804399a1223de2c826a3e4d65c16d2382db7a8200107453006f8"
     },
     {
-      "path": "capturas/Tom Clancys Ghost Recon Wildlands Definitive Edition/6.webp",
+      "path": "capturas/Tom Clancys Ghost Recon Wildlands/6.webp",
       "size": 24030,
       "sha256": "e6a32b9f061d58af472afeb351679cafb56052d452c68f3d35e0903f1fc57e27"
     },
     {
-      "path": "capturas/Tomb Raider Definitive Edition/1.webp",
+      "path": "capturas/Tomb Raider/1.webp",
       "size": 14202,
       "sha256": "6393c76f4ccb18075beb99c0386b2bb69a8b7e37a94f98167d3d76016ca91897"
     },
     {
-      "path": "capturas/Tomb Raider Definitive Edition/2.webp",
+      "path": "capturas/Tomb Raider/2.webp",
       "size": 32658,
       "sha256": "d2b9aaa825c4dbc99c2e619cce4966ee654b6c5003675c4cc4c6519687c42791"
     },
     {
-      "path": "capturas/Tomb Raider Definitive Edition/3.webp",
+      "path": "capturas/Tomb Raider/3.webp",
       "size": 34468,
       "sha256": "e83334244dacf41645dc744af31180eec648da649bb25dc2a560e249c4845096"
     },
     {
-      "path": "capturas/Tomb Raider Definitive Edition/4.webp",
+      "path": "capturas/Tomb Raider/4.webp",
       "size": 25850,
       "sha256": "a220a701eb6c47e748808ff4e5dca58b7383c49bd8c684acef65084255d059f8"
     },
     {
-      "path": "capturas/Tomb Raider Definitive Edition/5.webp",
+      "path": "capturas/Tomb Raider/5.webp",
       "size": 19238,
       "sha256": "d2360708482603afcc26ff3170d99a24602330f30f0e09d23b174b863d67be75"
     },
     {
-      "path": "capturas/Tomb Raider Definitive Edition/6.webp",
+      "path": "capturas/Tomb Raider/6.webp",
       "size": 26208,
       "sha256": "4830744d5644493c9d1b5730b1dfa33ba2f8b62f3fec68e2d2d3a09da1c5a5d7"
     },
@@ -33517,32 +33517,32 @@
       "sha256": "7ac3b5940547bf3dae478b06bbe11eab4590fb354bae02b71814ae4ebf40d17c"
     },
     {
-      "path": "capturas/Warhammer 40000 Dawn of War Definitive Edition/1.webp",
+      "path": "capturas/Warhammer 40000 Dawn of War/1.webp",
       "size": 41250,
       "sha256": "5158c1dd5a1c5160d3a68929e5c451ca71cdfad83a4676073ba86c0aab1e34d6"
     },
     {
-      "path": "capturas/Warhammer 40000 Dawn of War Definitive Edition/2.webp",
+      "path": "capturas/Warhammer 40000 Dawn of War/2.webp",
       "size": 38782,
       "sha256": "1fcb2a996ff2cc457127f480a378ff35ca605818629d07e209b916ec225c2956"
     },
     {
-      "path": "capturas/Warhammer 40000 Dawn of War Definitive Edition/3.webp",
+      "path": "capturas/Warhammer 40000 Dawn of War/3.webp",
       "size": 23530,
       "sha256": "72b818e09fedb8079e9cb87f3298461cc0ef8033e0de8fce72dc4b379f667c94"
     },
     {
-      "path": "capturas/Warhammer 40000 Dawn of War Definitive Edition/4.webp",
+      "path": "capturas/Warhammer 40000 Dawn of War/4.webp",
       "size": 36540,
       "sha256": "a0169df42bf9314bb1341e353351066f9dd9687a5d82c6e187a9498d23c3514e"
     },
     {
-      "path": "capturas/Warhammer 40000 Dawn of War Definitive Edition/5.webp",
+      "path": "capturas/Warhammer 40000 Dawn of War/5.webp",
       "size": 36908,
       "sha256": "1275bd9a736630b2dd1809ee5a84afe2f52f42ad98c5bd312987882cf6708c0c"
     },
     {
-      "path": "capturas/Warhammer 40000 Dawn of War Definitive Edition/6.webp",
+      "path": "capturas/Warhammer 40000 Dawn of War/6.webp",
       "size": 42580,
       "sha256": "00a14a608c2435aad7ccb8de3b706f1f2124324e2a8d845214deb4e564e435fd"
     },
@@ -33992,32 +33992,32 @@
       "sha256": "8f1a7cd2636fb37b1d6f2d5922c327ca83ef6633533d587ad67624255499a5f4"
     },
     {
-      "path": "capturas/Wing Commander 35th Anniversary Edition/1.webp",
+      "path": "capturas/Wing Commander/1.webp",
       "size": 24710,
       "sha256": "d709152806e0e948300bad56a52ecbe1fba0753d6b08c1e2d8c1d4c90e218b4a"
     },
     {
-      "path": "capturas/Wing Commander 35th Anniversary Edition/2.webp",
+      "path": "capturas/Wing Commander/2.webp",
       "size": 23760,
       "sha256": "e4f72679bde96f84bef6140c5662edc871b2054552b693001c9206d37f453f02"
     },
     {
-      "path": "capturas/Wing Commander 35th Anniversary Edition/3.webp",
+      "path": "capturas/Wing Commander/3.webp",
       "size": 23720,
       "sha256": "a748f9090d027cc5c47414a4776b84790ade6558e564a71ac6500976de860eaf"
     },
     {
-      "path": "capturas/Wing Commander 35th Anniversary Edition/4.webp",
+      "path": "capturas/Wing Commander/4.webp",
       "size": 16236,
       "sha256": "0b4796a652e7cb8161250bb3b7758ac11e9fffdeb9aef1db8a881f48f14a73c2"
     },
     {
-      "path": "capturas/Wing Commander 35th Anniversary Edition/5.webp",
+      "path": "capturas/Wing Commander/5.webp",
       "size": 19088,
       "sha256": "5b57debd4090fc580bb5469c56cc109d9b83685d391541e9f78fbd02ff7e821d"
     },
     {
-      "path": "capturas/Wing Commander 35th Anniversary Edition/6.webp",
+      "path": "capturas/Wing Commander/6.webp",
       "size": 18590,
       "sha256": "9542ee5cc3efc8426fadd3babdaa529c3c09c53fcf808c9b5361b7f797bf6ba5"
     },
@@ -34052,62 +34052,62 @@
       "sha256": "3d8da4e6be3143ed3d1d7b801c031da8dfdcfca80d670b78c6784a88a4afc160"
     },
     {
-      "path": "capturas/Wing Commander III Heart of the Tiger 30th Anniversary Edition/1.webp",
+      "path": "capturas/Wing Commander III Heart of the Tiger/1.webp",
       "size": 18472,
       "sha256": "67479a476610b1f1e02e51bd0f8fc1cbe4ac631692a457ba0e6ba878f5323950"
     },
     {
-      "path": "capturas/Wing Commander III Heart of the Tiger 30th Anniversary Edition/2.webp",
+      "path": "capturas/Wing Commander III Heart of the Tiger/2.webp",
       "size": 11442,
       "sha256": "64ade8a09d1e5608cf0a2e93b1982c85a9536028d615759d09b7f44260a04f08"
     },
     {
-      "path": "capturas/Wing Commander III Heart of the Tiger 30th Anniversary Edition/3.webp",
+      "path": "capturas/Wing Commander III Heart of the Tiger/3.webp",
       "size": 18276,
       "sha256": "2b1680afe6165969c8227e4db4bfcf8326505663560ef19deb24cb743a1d8c49"
     },
     {
-      "path": "capturas/Wing Commander III Heart of the Tiger 30th Anniversary Edition/4.webp",
+      "path": "capturas/Wing Commander III Heart of the Tiger/4.webp",
       "size": 11550,
       "sha256": "741ac576e58a4d586c56149fbc5fc2d4498e514aa6eca97ebc8e65227072a745"
     },
     {
-      "path": "capturas/Wing Commander III Heart of the Tiger 30th Anniversary Edition/5.webp",
+      "path": "capturas/Wing Commander III Heart of the Tiger/5.webp",
       "size": 15672,
       "sha256": "924fb3d50121abd75613340b3ca002cae970b41027c37ef89f5ae733471e4fd3"
     },
     {
-      "path": "capturas/Wing Commander III Heart of the Tiger 30th Anniversary Edition/6.webp",
+      "path": "capturas/Wing Commander III Heart of the Tiger/6.webp",
       "size": 9078,
       "sha256": "73b79cec929b6efa86733bf2f4c60c530b32e2f6c8f2b18abd7b386dca7735be"
     },
     {
-      "path": "capturas/Wing Commander IV The Price of Freedom 30th Anniversary Edition/1.webp",
+      "path": "capturas/Wing Commander IV The Price of Freedom/1.webp",
       "size": 7648,
       "sha256": "41a268f8bd9897f88ae9fa0e76942b55cd4220087c3d99aa9e04f72ef90676c7"
     },
     {
-      "path": "capturas/Wing Commander IV The Price of Freedom 30th Anniversary Edition/2.webp",
+      "path": "capturas/Wing Commander IV The Price of Freedom/2.webp",
       "size": 8756,
       "sha256": "c07d52fd1d9f654671ee8da67c0c86c59a88570ef2181e659817a4b9d541aebd"
     },
     {
-      "path": "capturas/Wing Commander IV The Price of Freedom 30th Anniversary Edition/3.webp",
+      "path": "capturas/Wing Commander IV The Price of Freedom/3.webp",
       "size": 9226,
       "sha256": "b302d3444decb9085c32bb66194334933f254b33702708a3b27d2a33df40ed2b"
     },
     {
-      "path": "capturas/Wing Commander IV The Price of Freedom 30th Anniversary Edition/4.webp",
+      "path": "capturas/Wing Commander IV The Price of Freedom/4.webp",
       "size": 14696,
       "sha256": "37a855369886b8fecfb9912b84b4ddae793849549e4a1a19d8fdc26a02cb2f93"
     },
     {
-      "path": "capturas/Wing Commander IV The Price of Freedom 30th Anniversary Edition/5.webp",
+      "path": "capturas/Wing Commander IV The Price of Freedom/5.webp",
       "size": 18152,
       "sha256": "32fd3ac18a9c342cd72051e6a57eceb8cfeb2a542320d8a060a875b3d87d95d2"
     },
     {
-      "path": "capturas/Wing Commander IV The Price of Freedom 30th Anniversary Edition/6.webp",
+      "path": "capturas/Wing Commander IV The Price of Freedom/6.webp",
       "size": 9258,
       "sha256": "f08ee4b1b93141a6fd21a6c441aa78e3c913566367663590f6117fb2d5bb19ac"
     },
@@ -34667,32 +34667,32 @@
       "sha256": "09f455e55a2f580815102a4715eef4524e73df1c640982cff983fa9984f044d0"
     },
     {
-      "path": "capturas/You Are Empty Absolute Edition Complete/1.webp",
+      "path": "capturas/You Are Empty/1.webp",
       "size": 21396,
       "sha256": "821dff32207ef4d7445d1dbd9a2669bac8859f250b67c8620d71170151fa608e"
     },
     {
-      "path": "capturas/You Are Empty Absolute Edition Complete/2.webp",
+      "path": "capturas/You Are Empty/2.webp",
       "size": 18024,
       "sha256": "85e8246f9342f60de842f569dc6141c0bd651d1bae76a4e07b8d51555ec434c9"
     },
     {
-      "path": "capturas/You Are Empty Absolute Edition Complete/3.webp",
+      "path": "capturas/You Are Empty/3.webp",
       "size": 21098,
       "sha256": "570052b30f37733938b99867eba696ffc504fd30643fce05835bbeec2a14220b"
     },
     {
-      "path": "capturas/You Are Empty Absolute Edition Complete/4.webp",
+      "path": "capturas/You Are Empty/4.webp",
       "size": 15892,
       "sha256": "6b6ea21d05439a90b54cf2a57c499b2e1925fc442b9f175bff36f4eea4290268"
     },
     {
-      "path": "capturas/You Are Empty Absolute Edition Complete/5.webp",
+      "path": "capturas/You Are Empty/5.webp",
       "size": 16290,
       "sha256": "32212595787b5ca9e59c8b2a2c532e61127da6ebefcfe76f4287daac38b18e7c"
     },
     {
-      "path": "capturas/You Are Empty Absolute Edition Complete/6.webp",
+      "path": "capturas/You Are Empty/6.webp",
       "size": 13616,
       "sha256": "00f9ac61cb6411541f918a85111d73a74c6ccad9afd30f4744639e5ff880d346"
     },
@@ -35002,7 +35002,7 @@
       "sha256": "377d7c35210c939a916114d2369150f1f9d1f5bcadb34f379a1bda8a89742d54"
     },
     {
-      "path": "sinopsis/Armored Core VI Fires Of Rubicon Deluxe Edition.txt",
+      "path": "sinopsis/Armored Core VI Fires Of Rubicon.txt",
       "size": 926,
       "sha256": "5f8b4f8bbab8b4b9f6b506df8fca389199fb8229b7a317a232f37163f162d9ff"
     },
@@ -35132,7 +35132,7 @@
       "sha256": "c32a8bfd0915dc2503f25de7c121b0acff52864f83856c132d826b347787fcde"
     },
     {
-      "path": "sinopsis/Baldurs Gate 3 Deluxe Edition.txt",
+      "path": "sinopsis/Baldur’s Gate 3.txt",
       "size": 1047,
       "sha256": "0a51b80c7124755fb609b6ac8bca9cbcc67e96b19b3a6be7b22d22de978bd230"
     },
@@ -35182,7 +35182,7 @@
       "sha256": "e03612225958e5495e0883d5a36759d8b4cf9ce7967a877c3d411943cad67553"
     },
     {
-      "path": "sinopsis/Beast of Reincarnation Deluxe Edition.txt",
+      "path": "sinopsis/Beast of Reincarnation.txt",
       "size": 246,
       "sha256": "a71b5aa5591a6c19e56792c772b22411e0d48598b9146c3ea79ad72857fa3b07"
     },
@@ -35247,7 +35247,7 @@
       "sha256": "b09bb3e7b45f914bb9fa4f436870cc2888ce493ca3032df6132b213dea3f70fe"
     },
     {
-      "path": "sinopsis/Black Mesa Definitive Edition.txt",
+      "path": "sinopsis/Black Mesa.txt",
       "size": 1410,
       "sha256": "c4d396134448806cacdad6f68911468926f14ca9e10efbe0e4480f3e690d39fc"
     },
@@ -35257,7 +35257,7 @@
       "sha256": "5e98031d877050bf362302332607c1a7eef5fbda0213e77e13c3a95590517e55"
     },
     {
-      "path": "sinopsis/Blackwood Supporter Edition Act I.txt",
+      "path": "sinopsis/Blackwood.txt",
       "size": 281,
       "sha256": "44a58a4e63707d1e35e890ef4cdc556e7d9fe5a76fc04ac02bbd5da03da900de"
     },
@@ -35277,7 +35277,7 @@
       "sha256": "26237a48b76138d7ef3c171a61a0bb253e418074c92d862950d60c32433cdfb8"
     },
     {
-      "path": "sinopsis/Bloodborne Game Of The Year Edition.txt",
+      "path": "sinopsis/Bloodborne.txt",
       "size": 957,
       "sha256": "813dc144f997a7ae7b02cee00609ec2a4e0f3157d15ee6f608c57f5d100ca3c4"
     },
@@ -35322,7 +35322,7 @@
       "sha256": "3174a06c98a22b4a1f09a3571715b415dea87e9ada9313e34198fb6259649676"
     },
     {
-      "path": "sinopsis/Bulletstorm Full Clip Edition.txt",
+      "path": "sinopsis/Bulletstorm.txt",
       "size": 913,
       "sha256": "36a98275f1b8e7bd24aca0a6f69aaba7db19c6387835bb72a2d8a0879016d21c"
     },
@@ -35432,7 +35432,7 @@
       "sha256": "d0879ff4d270976d5bd43b44b74d4ce0bf2e40d6c717e3c140a68652e36f1885"
     },
     {
-      "path": "sinopsis/Castlevania Belmont’s Curse Midnight Edition.txt",
+      "path": "sinopsis/Castlevania Belmont’s Curse.txt",
       "size": 381,
       "sha256": "1354253191f3562dbccbb0f90f923f25c592597c2fe22cb4fbd3a6fb4c64f1c0"
     },
@@ -35497,7 +35497,7 @@
       "sha256": "4031e6950778f4c362585a1ca914df7b117a481850e392eea4bd19d881559aee"
     },
     {
-      "path": "sinopsis/Clive Barkers Hellraiser Revival Deluxe Edition.txt",
+      "path": "sinopsis/Clive Barker’s Hellraiser Revival.txt",
       "size": 1272,
       "sha256": "9170a9a914321c064804f758692a39b2b4f6c8c521893a9c4736904305e44669"
     },
@@ -35537,7 +35537,7 @@
       "sha256": "52a1d97efe38ebcb19250865060296b049de3d416f45c5065c82373846b412ae"
     },
     {
-      "path": "sinopsis/Construction Simulator 4 Pocket Edition.txt",
+      "path": "sinopsis/Construction Simulator 4.txt",
       "size": 1208,
       "sha256": "c16cc035685502c9fbb72faec8c9723ce2be7a64a388def964ceab29a43ba82b"
     },
@@ -35587,7 +35587,7 @@
       "sha256": "75aeaaeb9446992234011e9c5afb4197b8c374df5c536983097ff00e41b2a9a0"
     },
     {
-      "path": "sinopsis/Crimson Desert Enhanced Deluxe Edition.txt",
+      "path": "sinopsis/Crimson Desert.txt",
       "size": 453,
       "sha256": "42b54a3528dac24a307e6b1ac6cea295b9155846871c278d997d0711be9588cf"
     },
@@ -35667,7 +35667,7 @@
       "sha256": "af60c9c674345747752ee95f313b663eb968172889051d3c2a7eb1cfee330d13"
     },
     {
-      "path": "sinopsis/Cyberpunk 2077 Ultimate Edition.txt",
+      "path": "sinopsis/Cyberpunk 2077.txt",
       "size": 828,
       "sha256": "43e45c281a2d3c4c364f38acfc684d737f62a088c56228aff05a9c6e6759283d"
     },
@@ -35897,7 +35897,7 @@
       "sha256": "82f5c3aa4c12ad3e1f229ebec186570b31ac07af490ed12ffee23284dba5379f"
     },
     {
-      "path": "sinopsis/Disney Pixar Toy Story 3 Complete Edition.txt",
+      "path": "sinopsis/Disney Pixar Toy Story 3.txt",
       "size": 468,
       "sha256": "2202660e30fe15926e0870e26361e2b40f3fab11fe98b7059030490d7966760c"
     },
@@ -35932,7 +35932,7 @@
       "sha256": "5916ecfb081ba2350b3438ae8d00d70b5eed390df6ef8d66be4c858f6dc6ece8"
     },
     {
-      "path": "sinopsis/Doom Eternal Deluxe Edition.txt",
+      "path": "sinopsis/Doom Eternal.txt",
       "size": 937,
       "sha256": "307ffa2c0439c2b739c148b5e3c82720560f4471be4271c833d86d9941f965eb"
     },
@@ -35972,7 +35972,7 @@
       "sha256": "717b7624a6abcd401e73b752c62e2c8362383f91bcbf7129c6187edb0ede39b5"
     },
     {
-      "path": "sinopsis/Dragons Dogma 2 Deluxe Edition.txt",
+      "path": "sinopsis/Dragons Dogma 2.txt",
       "size": 287,
       "sha256": "808cbc56f74d839e82bbd20904dfe8957899f4d7664d389a34dd532e99a5dd03"
     },
@@ -36017,7 +36017,7 @@
       "sha256": "7e9d3d73f95665171b8cb19fe805098630b451e85a0cfdacbcb4068c3da7cb50"
     },
     {
-      "path": "sinopsis/Dune Awakening Ultimate Edition.txt",
+      "path": "sinopsis/Dune Awakening.txt",
       "size": 309,
       "sha256": "48912c9de5e241260ce0d42528e2b3b91004e9a48b73cebe52d191a8803ab93f"
     },
@@ -36117,7 +36117,7 @@
       "sha256": "28f6445b9b7bd49338a6f55a4961fec00bfbb54af8b3be05a3b7e6417ee5f7a0"
     },
     {
-      "path": "sinopsis/Elden Ring Shadow of the Erdtree Deluxe Edition.txt",
+      "path": "sinopsis/Elden Ring Shadow of the Erdtree ○Deluxe Edition v1.12_v1.12.1 + 9 DLCs_Bonuses + Windows 7 Fix].txt",
       "size": 382,
       "sha256": "47e6e2662d2dc77e052146f601517b09ee42630a4a86edcb36be4a870465f087"
     },
@@ -36212,7 +36212,7 @@
       "sha256": "33d192f6c8b1240b363f971c963bc4035b9bcbc6ca546b55ec7cf49c32c64f3c"
     },
     {
-      "path": "sinopsis/F.E.A.R. Platinum Collection (Gog+Retail).txt",
+      "path": "sinopsis/F.E.A.R. Platinum Collection.txt",
       "size": 394,
       "sha256": "7f2a7a2938d3f90ba2b30f63a7eb66226a6703916c05fca672c2561432d3c194"
     },
@@ -36247,7 +36247,7 @@
       "sha256": "20e9a81a85580dedfdf755fd23ccc85af7c0112813f3520f7e596caf48ddd3bc"
     },
     {
-      "path": "sinopsis/Far Cry 3 Digital Deluxe Edition + Blood Dragon.txt",
+      "path": "sinopsis/Far Cry 3.txt",
       "size": 517,
       "sha256": "727af25c88ad678749c3a9ea73d440ae48776ddde1183ae1b4ff9ae5d41b4562"
     },
@@ -36277,7 +36277,7 @@
       "sha256": "ef497c20f8e4086308dc3875c01c8e1a1a5e8012177e32d04b0ffaf8fe2596c2"
     },
     {
-      "path": "sinopsis/Farming Simulator 25 Year 1 Bundle.txt",
+      "path": "sinopsis/Farming Simulator 25.txt",
       "size": 494,
       "sha256": "94d46bdfe03c00d0da05cff7ffe18bce131af18a03661cea92055e83e5e02a4e"
     },
@@ -36512,7 +36512,7 @@
       "sha256": "6347acaebfc9d6f1b68574dd96423c79ccf66cf597b7a9bdc0526e57ea9ec865"
     },
     {
-      "path": "sinopsis/God Of War Ragnarok Deluxe Edition.txt",
+      "path": "sinopsis/God Of War Ragnarok.txt",
       "size": 990,
       "sha256": "562b1562d0a727b4c5510a7933561609e7e69629aaa14f509e06cd97d6b2d475"
     },
@@ -36602,7 +36602,7 @@
       "sha256": "024cb8ff5ce5b036a63969227ebb7890d86a6bc6a16551616fa092794cab5f82"
     },
     {
-      "path": "sinopsis/GTA 4 Grand Theft Auto IV The Complete Edition.txt",
+      "path": "sinopsis/GTA 4 Grand Theft Auto IV.txt",
       "size": 404,
       "sha256": "94a58410dd26e47bd72bd136975dea45c9d3076dcf2d65fe2d2c0cba5eb5efb0"
     },
@@ -36652,7 +36652,7 @@
       "sha256": "571e673d506b38a272484aaee318e71c27866086618aae2d0333eec4d23c42c6"
     },
     {
-      "path": "sinopsis/Half-Life 2 20th Anniversary Edition.txt",
+      "path": "sinopsis/Half-Life 2.txt",
       "size": 798,
       "sha256": "7cfcbd94c4a70fc7afd7e026d940c5173984112a0b245faf06ac831b7ed94f49"
     },
@@ -36762,7 +36762,7 @@
       "sha256": "a1fe58d01676186aff814c28b5066a9a94fb583d2f76cd0fcfeae712aa3938e6"
     },
     {
-      "path": "sinopsis/Hogwarts Legacy Complete Edition.txt",
+      "path": "sinopsis/Hogwarts Legacy.txt",
       "size": 916,
       "sha256": "bb308cab92638f356f71d59c723f40b8f9856a71f1d81395996d0c17c1ee555b"
     },
@@ -36787,7 +36787,7 @@
       "sha256": "0d66d334f93c536f5c7db9de684349c2d84b8a60304e57a241d09d1adbd2df5c"
     },
     {
-      "path": "sinopsis/Horizon Forbidden West Complete Edition.txt",
+      "path": "sinopsis/Horizon Forbidden West.txt",
       "size": 870,
       "sha256": "9e198663cf6bfe08e7cc2b98c972175961a401763e5bfff76029cafc75173643"
     },
@@ -36932,7 +36932,7 @@
       "sha256": "690fa1d22ec8c9562898250c011caf7fd881ee9e61ee1a75d7d024809471bbf2"
     },
     {
-      "path": "sinopsis/Jurassic World Evolution 3 Premium Edition.txt",
+      "path": "sinopsis/Jurassic World Evolution 3.txt",
       "size": 579,
       "sha256": "86d9c88ad95138b7ef38ef254a510984698af964bec0ccd319be5263c7e81dec"
     },
@@ -37242,21 +37242,6 @@
       "sha256": "3179d49e1ab83ba2ca02b52f448fe32b05ff102d7583984430eaaba472e95edb"
     },
     {
-      "path": "sinopsis/Marvels Spider-Man 2 Digital Deluxe Edition.txt",
-      "size": 964,
-      "sha256": "4849e60e5f3b20e99241203e17ce4e77920830b1142cc3f1196d6c4cf350f465"
-    },
-    {
-      "path": "sinopsis/Marvels Spider-Man Miles Morales.txt",
-      "size": 3288,
-      "sha256": "bc48d15efc4c09f7f5e63491457f79daa54fc1fc61acf1a561d235361d2f6579"
-    },
-    {
-      "path": "sinopsis/Marvels Spider-Man Remastered.txt",
-      "size": 955,
-      "sha256": "2ab6e83a36f8751e2771c4ddb8401e60895fe3a92985bcef56f201aa3cc04179"
-    },
-    {
       "path": "sinopsis/Marvel’s Guardians of the Galaxy.txt",
       "size": 813,
       "sha256": "7971b1e51ea07c28f3bdd2bf31e0fe415be9eae0b4dca718a2482b85530c9527"
@@ -37265,6 +37250,21 @@
       "path": "sinopsis/Marvel’s Midnight Suns.txt",
       "size": 2214,
       "sha256": "56d6a6852fff5a87fa57272b61fb8963131672867bad189a24c025f8701cd3b7"
+    },
+    {
+      "path": "sinopsis/Marvel’s Spider-Man 2.txt",
+      "size": 964,
+      "sha256": "4849e60e5f3b20e99241203e17ce4e77920830b1142cc3f1196d6c4cf350f465"
+    },
+    {
+      "path": "sinopsis/Marvel’s Spider-Man Miles Morales.txt",
+      "size": 3288,
+      "sha256": "bc48d15efc4c09f7f5e63491457f79daa54fc1fc61acf1a561d235361d2f6579"
+    },
+    {
+      "path": "sinopsis/Marvel’s Spider-Man Remastered.txt",
+      "size": 955,
+      "sha256": "2ab6e83a36f8751e2771c4ddb8401e60895fe3a92985bcef56f201aa3cc04179"
     },
     {
       "path": "sinopsis/Masks of the Void Origins.txt",
@@ -37442,7 +37442,7 @@
       "sha256": "326ba8630557c65db6cfe73e2d20f804e3ebc48ef6ea48cccc6b2629408b608d"
     },
     {
-      "path": "sinopsis/Mortal Shell II Devout Edition.txt",
+      "path": "sinopsis/Mortal Shell II.txt",
       "size": 332,
       "sha256": "19825594c80d05e18295b27126801d8d9f6c73223af375dc23ab6c91df06cb3c"
     },
@@ -37662,7 +37662,7 @@
       "sha256": "0192bb901aae4e88edc8a8ed7cabed244a3b6a642daf2b6f59e30a3fe04f8fe7"
     },
     {
-      "path": "sinopsis/Onimusha Way of the Sword Premium Deluxe Edition.txt",
+      "path": "sinopsis/Onimusha Way of the Sword.txt",
       "size": 959,
       "sha256": "68c6423c84eedac29a797e9b12b627f1813c925215cdc7bb9036db6cdccd6fb5"
     },
@@ -38037,7 +38037,7 @@
       "sha256": "e1c2a625e3f8dd65a891eb79b8c0868aed828832cb105db6ec8d8c1e6a49586d"
     },
     {
-      "path": "sinopsis/Red Dead Redemption 2 Ultimate Edition.txt",
+      "path": "sinopsis/Red Dead Redemption 2.txt",
       "size": 871,
       "sha256": "0224e780d1d81c55fbabc007db90fffe1c71130fc7bd607d74b6a86863fa45fd"
     },
@@ -38157,7 +38157,7 @@
       "sha256": "9778aa6b9fa835d5aec646529fe01b8bf56faa856107a2fdc156d6f3e45c9052"
     },
     {
-      "path": "sinopsis/Rise of the Tomb Raider 20 Year Celebration.txt",
+      "path": "sinopsis/Rise of the Tomb Raider.txt",
       "size": 735,
       "sha256": "ad3ce422d298026c2f893e44608347b400340d39243abe82ede29d6fb3fa6891"
     },
@@ -38167,7 +38167,7 @@
       "sha256": "38889e50c69ed150df4be5329bb068b83bc8edce390a554b0ca3a820415e2b21"
     },
     {
-      "path": "sinopsis/Road Rash 30th Anniversary Edition.txt",
+      "path": "sinopsis/Road Rash.txt",
       "size": 1128,
       "sha256": "3fd2aeab82a1fe62607c8c57debea6bd2e7b1fe956cbdf39a246478b4386cc90"
     },
@@ -38437,7 +38437,7 @@
       "sha256": "ac192cf07a3d2470c1073d86ea708f69dd0263969e255ef3150c42a443850d55"
     },
     {
-      "path": "sinopsis/Sleeping Dogs Definitive Limited Editions Pack.txt",
+      "path": "sinopsis/Sleeping Dogs.txt",
       "size": 946,
       "sha256": "0029bf917fbd9f5cec6cbffb454bc73ebda64dbe8a1a12898bc8fadf3cd25783"
     },
@@ -38467,7 +38467,7 @@
       "sha256": "5f666afe2015706120f484551b233cf880b676a27477718cf307d79d9c79b653"
     },
     {
-      "path": "sinopsis/Sniper Elite 5 Complete Edition.txt",
+      "path": "sinopsis/Sniper Elite 5.txt",
       "size": 431,
       "sha256": "b86ec45fad3fb57232342e197e635f1fbb3e797b96d6037adbbce45bc3fb5c19"
     },
@@ -38597,7 +38597,7 @@
       "sha256": "385fe7e3bf22b0ad2b8c4e5886a2670b894828fcbc87a5d6716a401b7d572962"
     },
     {
-      "path": "sinopsis/Star Wars Galactic Racer Deluxe Edition.txt",
+      "path": "sinopsis/Star Wars Galactic Racer.txt",
       "size": 725,
       "sha256": "2bf7a896a70cf887fa4a742f56ed347c34fea2e92d84628eb4ff31158e1b6a58"
     },
@@ -38857,7 +38857,7 @@
       "sha256": "cef457304877d1ecbaf3ef3a025b5499a7388ae7f3b04a1d99da6f895e1f1af0"
     },
     {
-      "path": "sinopsis/Terminator Dark Fate Defiance Complete Bundle.txt",
+      "path": "sinopsis/Terminator Dark Fate Defiance.txt",
       "size": 384,
       "sha256": "fbde505693ca7bf7a5338d7c13f466d32cc0a4507bffbc82981e1937c40397ff"
     },
@@ -38917,7 +38917,7 @@
       "sha256": "c0a1fd12bc867fe711ba2362fbed22b8c2d862f8e3f8365615966840f399fb44"
     },
     {
-      "path": "sinopsis/The Blood of Dawnwalker Eclipse Edition.txt",
+      "path": "sinopsis/The Blood of Dawnwalker.txt",
       "size": 409,
       "sha256": "58de70b68252693fbba03096705a9ebd51e8a0df810592b3568465d4c25cf011"
     },
@@ -38952,7 +38952,7 @@
       "sha256": "a4610c0132572030bdabe3f4a5f40090a663ce442c02181a7736a2b1c360977b"
     },
     {
-      "path": "sinopsis/The Elder Scrolls V Skyrim Anniversary Edition.txt",
+      "path": "sinopsis/The Elder Scrolls V Skyrim.txt",
       "size": 980,
       "sha256": "646c6245223a134f50e1b960fec718100b109df9f00371d5785909378084f671"
     },
@@ -38962,7 +38962,7 @@
       "sha256": "5df610d1a15d6ce0e91cda04f823720370c0b347446df84246fd94b0cc914d1e"
     },
     {
-      "path": "sinopsis/The First Berserker Khazan Deluxe Edition.txt",
+      "path": "sinopsis/The First Berserker Khazan.txt",
       "size": 481,
       "sha256": "7cba120f61c9d089b48546c4624a412ed7ae08fde3a93a046387f48129badc55"
     },
@@ -39077,7 +39077,7 @@
       "sha256": "c2b734363107c9b24cf290a92043aed7dfb6cf26c1747425e46a908bda40974f"
     },
     {
-      "path": "sinopsis/The Lord of the Rings War in the North Legacy Edition.txt",
+      "path": "sinopsis/The Lord of the Rings War in the North.txt",
       "size": 707,
       "sha256": "7d70615f2167272a92d7c8ce4b343cf9de1ff976523d3dc83ff78bca4c8e1673"
     },
@@ -39157,7 +39157,7 @@
       "sha256": "6f9c6aec6279130862ca19d7a299282e4588251cb14e4aff8b01b41e81549eb6"
     },
     {
-      "path": "sinopsis/The Sinking City 2 Premium Edition.txt",
+      "path": "sinopsis/The Sinking City 2.txt",
       "size": 347,
       "sha256": "574662752878e67f9939645d97533b7490b7426b5cd65ced39fd6842eef54b85"
     },
@@ -39252,14 +39252,9 @@
       "sha256": "51d864e053829d9d7453e1081d853cbf0fc7dd366fc274b2333c096974fb5693"
     },
     {
-      "path": "sinopsis/Tom Clancys Ghost Recon Wildlands Definitive Edition.txt",
+      "path": "sinopsis/Tom Clancys Ghost Recon Wildlands.txt",
       "size": 505,
       "sha256": "f292f7023d49cf6d6c7f050ebf3d1289fa097bb5ea776cae2b67968e2bd3b9d4"
-    },
-    {
-      "path": "sinopsis/Tomb Raider Definitive Edition.txt",
-      "size": 337,
-      "sha256": "ac244a351e179ecb3a6ed0267a6f72cc51ddc71f63e14a7319ae5fb12b91c2b6"
     },
     {
       "path": "sinopsis/Tomb Raider I-III Remastered Starring Lara Croft.txt",
@@ -39270,6 +39265,11 @@
       "path": "sinopsis/Tomb Raider IV-VI Remastered.txt",
       "size": 672,
       "sha256": "afd4692966fb4d1fbaeb514753c29a28268937f2fd15f6d7152a0ea26f230feb"
+    },
+    {
+      "path": "sinopsis/Tomb Raider.txt",
+      "size": 337,
+      "sha256": "ac244a351e179ecb3a6ed0267a6f72cc51ddc71f63e14a7319ae5fb12b91c2b6"
     },
     {
       "path": "sinopsis/Tomba!.txt",
@@ -39557,7 +39557,7 @@
       "sha256": "8ac0e093d251c1d67a79698bdc739aab98156995c8aca2779b7d6306aee1a71b"
     },
     {
-      "path": "sinopsis/Warhammer 40000 Dawn of War Definitive Edition.txt",
+      "path": "sinopsis/Warhammer 40000 Dawn of War.txt",
       "size": 627,
       "sha256": "eb026865b376c03b574b9c280c6e5da8fbb455c5064622e4739d3b3a3df50884"
     },
@@ -39637,24 +39637,24 @@
       "sha256": "b62a729ceadf9cf6d5116ef540e571359f4245338a575e80c48cba3963d11bd6"
     },
     {
-      "path": "sinopsis/Wing Commander 35th Anniversary Edition.txt",
-      "size": 438,
-      "sha256": "50676ebe0046bccf3d1b0fe35f5ed584c037c9d4a935f2caf4df9ba615e6c678"
-    },
-    {
       "path": "sinopsis/Wing Commander II Vengeance of the Kilrathi.txt",
       "size": 359,
       "sha256": "995cad2ec97f828e1fe38aa16d806d6039c6f48dd6504367b11e603f4a46f880"
     },
     {
-      "path": "sinopsis/Wing Commander III Heart of the Tiger 30th Anniversary Edition.txt",
+      "path": "sinopsis/Wing Commander III Heart of the Tiger.txt",
       "size": 1114,
       "sha256": "c3761baa83db66cb5c33d69e029a8f38dc565dfb78429c263912574b88493f1e"
     },
     {
-      "path": "sinopsis/Wing Commander IV The Price of Freedom 30th Anniversary Edition.txt",
+      "path": "sinopsis/Wing Commander IV The Price of Freedom.txt",
       "size": 1473,
       "sha256": "78efc9f24b754366061fab9b840849321aeaf631bc11945f5df9a744760c0137"
+    },
+    {
+      "path": "sinopsis/Wing Commander.txt",
+      "size": 438,
+      "sha256": "50676ebe0046bccf3d1b0fe35f5ed584c037c9d4a935f2caf4df9ba615e6c678"
     },
     {
       "path": "sinopsis/Winter Survival.txt",
@@ -39752,7 +39752,7 @@
       "sha256": "4a7be78348622850eb417bf68b75ba0dbcf734ad600b25c3281fe6dfebe82ac9"
     },
     {
-      "path": "sinopsis/You Are Empty Absolute Edition Complete.txt",
+      "path": "sinopsis/You Are Empty.txt",
       "size": 442,
       "sha256": "c405cefdf46750a1c706a32ae696c01d951840298c36776de5fa7cd3f8301220"
     },
@@ -39987,7 +39987,7 @@
       "sha256": "0c10462fd9ab6cf5e42e465e90f291dfbbd51214bf155b11bed58b876e74396b"
     },
     {
-      "path": "datos/Armored Core VI Fires Of Rubicon Deluxe Edition.txt",
+      "path": "datos/Armored Core VI Fires Of Rubicon.txt",
       "size": 247,
       "sha256": "6f1eb175a4833e68a9d71d3862afaccd4ea8e8623ae18d911b3fb6e0a9c4c82c"
     },
@@ -40117,7 +40117,7 @@
       "sha256": "72017915f682740c05a864d1c3f1d5d4c5a625f7f25f797bfba8b8170d03c04e"
     },
     {
-      "path": "datos/Baldurs Gate 3 Deluxe Edition.txt",
+      "path": "datos/Baldur’s Gate 3.txt",
       "size": 234,
       "sha256": "01406bc289a528124063446e76f9a5f74fb46a18978e52404196b78d68a7f682"
     },
@@ -40167,7 +40167,7 @@
       "sha256": "98b9fb249b37de71613077233b0646f54b2a3b6492ad52695f99ff0610a273fd"
     },
     {
-      "path": "datos/Beast of Reincarnation Deluxe Edition.txt",
+      "path": "datos/Beast of Reincarnation.txt",
       "size": 264,
       "sha256": "75ea0c48eaa2797a4ada4954e9481ad6cff368288d30bf5eda773f5df421792a"
     },
@@ -40232,7 +40232,7 @@
       "sha256": "73d0dc763d411384a18bc571db92075b27c24241465510c8011b683767024e59"
     },
     {
-      "path": "datos/Black Mesa Definitive Edition.txt",
+      "path": "datos/Black Mesa.txt",
       "size": 222,
       "sha256": "c789cb2c575aa21ff6137a1456d13576d76316e92313c7288b75a463e2c7dad5"
     },
@@ -40242,7 +40242,7 @@
       "sha256": "11f417f71c463ff9440dc2050426d5ca4dc9391ed3deb75caf8a7686c98418ac"
     },
     {
-      "path": "datos/Blackwood Supporter Edition Act I.txt",
+      "path": "datos/Blackwood.txt",
       "size": 187,
       "sha256": "ebba26b780aaf2a173260bf84c43fcddefe88af64e6f15b4625f9bad4594c2a5"
     },
@@ -40262,7 +40262,7 @@
       "sha256": "efbd67173e9dc00608fbc4c3720dd0d60d42c54d8114d62a0a53b070ac758154"
     },
     {
-      "path": "datos/Bloodborne Game Of The Year Edition.txt",
+      "path": "datos/Bloodborne.txt",
       "size": 222,
       "sha256": "d02c295030f5b35438bf7c6d14062ade791f400be58a3be3133de3fa2b8df881"
     },
@@ -40307,7 +40307,7 @@
       "sha256": "06792a894a46490183a0e8f271aff9bdfedde5fc36e0d0aff57297342d84e4fa"
     },
     {
-      "path": "datos/Bulletstorm Full Clip Edition.txt",
+      "path": "datos/Bulletstorm.txt",
       "size": 206,
       "sha256": "50212152984fb3d03f6860c315acb44bb1cbb3d52049c2d9ef80f8998d7e217b"
     },
@@ -40417,7 +40417,7 @@
       "sha256": "304e0d3a27efd40a40b0f15aab8de99ac0493fe0a743d39f5a65b2ebe5ef425b"
     },
     {
-      "path": "datos/Castlevania Belmont’s Curse Midnight Edition.txt",
+      "path": "datos/Castlevania Belmont’s Curse.txt",
       "size": 243,
       "sha256": "9beb820631bd8ac6fa8fe6bc6ef4ff0ee089c59d5ecbe09ffc9d202b98d4bade"
     },
@@ -40482,7 +40482,7 @@
       "sha256": "d44d7e5d00eebb5c3828603c80980f83634ae29e8a71423c65b684768d8a4f3c"
     },
     {
-      "path": "datos/Clive Barkers Hellraiser Revival Deluxe Edition.txt",
+      "path": "datos/Clive Barker’s Hellraiser Revival.txt",
       "size": 187,
       "sha256": "aed1edef6029f09ab6863e26e3c4495c556942e8938ade457ffde09242b9bdbf"
     },
@@ -40522,7 +40522,7 @@
       "sha256": "83c4cb219203cdca293178a6e45a9071261730f7f4a8e6092dda254b6c740486"
     },
     {
-      "path": "datos/Construction Simulator 4 Pocket Edition.txt",
+      "path": "datos/Construction Simulator 4.txt",
       "size": 197,
       "sha256": "669ff3e5684f23beb9e757fae31b3aff1bfec35b790cc0300ff34aba7dc482d7"
     },
@@ -40572,7 +40572,7 @@
       "sha256": "46378b4c0d8cc01686c301ffb0cdb56fa6ff3d9a5d3c372e710592bcbefa86d7"
     },
     {
-      "path": "datos/Crimson Desert Enhanced Deluxe Edition.txt",
+      "path": "datos/Crimson Desert.txt",
       "size": 228,
       "sha256": "892c522f3440a0d42df394c8b880f9e2829ac47fc5fa79e3b623ad5ccfa7d6f1"
     },
@@ -40652,7 +40652,7 @@
       "sha256": "4751a8b3f56a03298b418cbec20cc1838e5097bf12af6e83cb60103f30d14d89"
     },
     {
-      "path": "datos/Cyberpunk 2077 Ultimate Edition.txt",
+      "path": "datos/Cyberpunk 2077.txt",
       "size": 246,
       "sha256": "168862368270ce88ac7abae99577071f10d37c0c57700be376f3d39385fba5fe"
     },
@@ -40882,7 +40882,7 @@
       "sha256": "500c6a2e9e44a6ee05d93c67367ea78dfe10567044139fa26e9a6816e89988be"
     },
     {
-      "path": "datos/Disney Pixar Toy Story 3 Complete Edition.txt",
+      "path": "datos/Disney Pixar Toy Story 3.txt",
       "size": 198,
       "sha256": "db1319af21b9e6165864249ce7de0948fb9e0f72f9b17cb8b6bed235bb781f42"
     },
@@ -40917,7 +40917,7 @@
       "sha256": "f2f926ac23ec199ab4cbab87f77d01055eaee76006dcc3ada53f1d215b63c0fe"
     },
     {
-      "path": "datos/Doom Eternal Deluxe Edition.txt",
+      "path": "datos/Doom Eternal.txt",
       "size": 194,
       "sha256": "9ad0ee04cfbc4e23970ad6f9c0d94fd8a7580e1d201c39f4da64c65fa68e390a"
     },
@@ -40957,7 +40957,7 @@
       "sha256": "b48f3e661a4bc506124666a16cc33eb1c17c82992b1416d6f2662df3bffd7e10"
     },
     {
-      "path": "datos/Dragons Dogma 2 Deluxe Edition.txt",
+      "path": "datos/Dragons Dogma 2.txt",
       "size": 193,
       "sha256": "c9d04a42ac81a353a026fdf48d8a8c8f1a8b75cdfa92b459bf90382f2490b2a0"
     },
@@ -41002,7 +41002,7 @@
       "sha256": "5dfa616faeac10435d1bd2d3b9ed24add588469683a1bebe35d9733aeecd6595"
     },
     {
-      "path": "datos/Dune Awakening Ultimate Edition.txt",
+      "path": "datos/Dune Awakening.txt",
       "size": 207,
       "sha256": "732da07a87ff041ed4ffffe35db685172acb36d0f286a8e52308acb8ea5e3b7e"
     },
@@ -41102,7 +41102,7 @@
       "sha256": "75d8262b76f7dcc5c6c165ba5255abc50b607204c3712f800c6977b5716e60dc"
     },
     {
-      "path": "datos/Elden Ring Shadow of the Erdtree Deluxe Edition.txt",
+      "path": "datos/Elden Ring Shadow of the Erdtree ○Deluxe Edition v1.12_v1.12.1 + 9 DLCs_Bonuses + Windows 7 Fix].txt",
       "size": 220,
       "sha256": "021576a3e1ea48da13a3ce6851ebef2abce22f3f3e6a0be171243d72407fc598"
     },
@@ -41197,7 +41197,7 @@
       "sha256": "f2df21b1946de934bfcd81db357376f80fc05ba0eb8f9252c387f09b4fac43d6"
     },
     {
-      "path": "datos/F.E.A.R. Platinum Collection (Gog+Retail).txt",
+      "path": "datos/F.E.A.R. Platinum Collection.txt",
       "size": 228,
       "sha256": "dcd2739d4a5c0eee1f082007d9de55eb7b5b740c496db50b90f312034b3184d1"
     },
@@ -41232,7 +41232,7 @@
       "sha256": "bb605e09ea2882e617fccbf1313e9ad3ec1c9de4f8418288a27307cb0c2c2931"
     },
     {
-      "path": "datos/Far Cry 3 Digital Deluxe Edition + Blood Dragon.txt",
+      "path": "datos/Far Cry 3.txt",
       "size": 186,
       "sha256": "b381b4fe6dbe473b4e7b9e9d0694c63d3411d59c6734b41ddadd830457443086"
     },
@@ -41262,7 +41262,7 @@
       "sha256": "25d32cee6c325bff384c4b4e0e9965a2932033bc331b222b12a3e9c632a62f6f"
     },
     {
-      "path": "datos/Farming Simulator 25 Year 1 Bundle.txt",
+      "path": "datos/Farming Simulator 25.txt",
       "size": 202,
       "sha256": "9066577474a45914d1f9630f80694fbb56d7089ab075494397e8de1ec2b0cc89"
     },
@@ -41497,7 +41497,7 @@
       "sha256": "6bfc5574f906ca8843b2fa27a9d5798320cb674b91df9fb505a724d0785b2013"
     },
     {
-      "path": "datos/God Of War Ragnarok Deluxe Edition.txt",
+      "path": "datos/God Of War Ragnarok.txt",
       "size": 191,
       "sha256": "bef4b740ed29a213b6a111ea15566495387f9fb7c235ec29ccd1bbe1dd6c0043"
     },
@@ -41587,7 +41587,7 @@
       "sha256": "da7df2ba446db2eceec9ba328ce6a7bfade14942cc8e7a2dd1fb517d85adfb49"
     },
     {
-      "path": "datos/GTA 4 Grand Theft Auto IV The Complete Edition.txt",
+      "path": "datos/GTA 4 Grand Theft Auto IV.txt",
       "size": 211,
       "sha256": "68ab556bb56a61f119c73e4de181b35332634fa175cad60ffe8d3234641e7a3e"
     },
@@ -41637,7 +41637,7 @@
       "sha256": "08bddaaca744fcaddc5572b43a0f369d5a3c8ebdd8ced54bfd4c27589e254ff4"
     },
     {
-      "path": "datos/Half-Life 2 20th Anniversary Edition.txt",
+      "path": "datos/Half-Life 2.txt",
       "size": 189,
       "sha256": "e2f45f975acf6eb8f30aeefe689b36f403f42a100ff0cd527858e677d62eb906"
     },
@@ -41747,7 +41747,7 @@
       "sha256": "ec726cb8c7bfe70e2e76cde3691e01876709c070f489323e8cfa74f33b46e59d"
     },
     {
-      "path": "datos/Hogwarts Legacy Complete Edition.txt",
+      "path": "datos/Hogwarts Legacy.txt",
       "size": 221,
       "sha256": "4011edbef3efa29baaf08f25e5d3273f930b841f2843064eaac7c36ffc115d35"
     },
@@ -41772,7 +41772,7 @@
       "sha256": "7db3630a852b12795901c99dcd3d61978aa01539eda7f1a46f21a6c7daabf8f0"
     },
     {
-      "path": "datos/Horizon Forbidden West Complete Edition.txt",
+      "path": "datos/Horizon Forbidden West.txt",
       "size": 247,
       "sha256": "8d655f3334bca8c068e6b12c75f2f856fa28db840a71d09ba674098fa9d867db"
     },
@@ -41917,7 +41917,7 @@
       "sha256": "0a59aeb125216b498c46769fd97b6a0d2c45d946d6d44a4b6a0008188ea91349"
     },
     {
-      "path": "datos/Jurassic World Evolution 3 Premium Edition.txt",
+      "path": "datos/Jurassic World Evolution 3.txt",
       "size": 254,
       "sha256": "85d1f662196f777ee938e5060d745aeab1fc608867d4ed14d2da17e110068dda"
     },
@@ -42227,21 +42227,6 @@
       "sha256": "0ebe046af75363e6d951b95c94a05c99e8ee5ffb704298dc6d3d55648ca7c8ee"
     },
     {
-      "path": "datos/Marvels Spider-Man 2 Digital Deluxe Edition.txt",
-      "size": 227,
-      "sha256": "df14abd5dcdef949697785998cd5658ba74ef40f075f69c93648906358516ee6"
-    },
-    {
-      "path": "datos/Marvels Spider-Man Miles Morales.txt",
-      "size": 171,
-      "sha256": "fb9a1bb914f83155f0a134ae068ed3e2b3684554d1ae4f5222a0744eaf91cde7"
-    },
-    {
-      "path": "datos/Marvels Spider-Man Remastered.txt",
-      "size": 212,
-      "sha256": "3df2e4af9507713d7ee459ab86fd3ccee23136c4d8759efe86d8780a7211ccee"
-    },
-    {
       "path": "datos/Marvel’s Guardians of the Galaxy.txt",
       "size": 178,
       "sha256": "ccb8ba35b0a4db6136c769264d627948c0cb397389ef529b540af7ebff1b48f0"
@@ -42250,6 +42235,21 @@
       "path": "datos/Marvel’s Midnight Suns.txt",
       "size": 222,
       "sha256": "af24e35d68a67d97e94328d3f0794c4f87e90e224e2764fefbfc78dac256cbb2"
+    },
+    {
+      "path": "datos/Marvel’s Spider-Man 2.txt",
+      "size": 227,
+      "sha256": "df14abd5dcdef949697785998cd5658ba74ef40f075f69c93648906358516ee6"
+    },
+    {
+      "path": "datos/Marvel’s Spider-Man Miles Morales.txt",
+      "size": 171,
+      "sha256": "fb9a1bb914f83155f0a134ae068ed3e2b3684554d1ae4f5222a0744eaf91cde7"
+    },
+    {
+      "path": "datos/Marvel’s Spider-Man Remastered.txt",
+      "size": 212,
+      "sha256": "3df2e4af9507713d7ee459ab86fd3ccee23136c4d8759efe86d8780a7211ccee"
     },
     {
       "path": "datos/Masks of the Void Origins.txt",
@@ -42427,7 +42427,7 @@
       "sha256": "8c4abcea72344f1d991fef18cf5d85a4dbc55eab4aad05bccef6ac94a0e90900"
     },
     {
-      "path": "datos/Mortal Shell II Devout Edition.txt",
+      "path": "datos/Mortal Shell II.txt",
       "size": 222,
       "sha256": "12b0e48df311db2ddeb5dd841bcfee650c470c3ad97f5b0de1199d1cceb6649c"
     },
@@ -42647,7 +42647,7 @@
       "sha256": "8846216fe40a42f2ebe1ca12eed0275a0c0f363469c31d4c9be515b81f81d4d6"
     },
     {
-      "path": "datos/Onimusha Way of the Sword Premium Deluxe Edition.txt",
+      "path": "datos/Onimusha Way of the Sword.txt",
       "size": 187,
       "sha256": "885b4061557eb9ecabf48b6d035f9d1d4a8ec2eae48ccb7ffa5899d7b356d279"
     },
@@ -43022,7 +43022,7 @@
       "sha256": "9aa74cc84daa983e4d04aa8711a47bb95fb7eb358516809c850e3380d35d01fb"
     },
     {
-      "path": "datos/Red Dead Redemption 2 Ultimate Edition.txt",
+      "path": "datos/Red Dead Redemption 2.txt",
       "size": 255,
       "sha256": "e39b44c49e6e74e8565bb41ae45ad691e6be6b7a8fcc5b7bb0d79f2673fd17f3"
     },
@@ -43142,7 +43142,7 @@
       "sha256": "127dd9cc805a7904500ba5ea1ea1d4f0f4a80218c5c89f751e8e241097abcb81"
     },
     {
-      "path": "datos/Rise of the Tomb Raider 20 Year Celebration.txt",
+      "path": "datos/Rise of the Tomb Raider.txt",
       "size": 173,
       "sha256": "eb7cbded6dca5e9164ab108e90dfc5554c45552c45ad9fe173960ddb1ea113ee"
     },
@@ -43152,7 +43152,7 @@
       "sha256": "1e0e7db8a02c79f4b05779e9ea1d4e176faec2a9520167dca05e69db4793114f"
     },
     {
-      "path": "datos/Road Rash 30th Anniversary Edition.txt",
+      "path": "datos/Road Rash.txt",
       "size": 186,
       "sha256": "864daff026c82d7073b88a2e661aaf53f8e06d8d52fb7ed5f47df0faf036b630"
     },
@@ -43422,7 +43422,7 @@
       "sha256": "9599e988786cc5878f61c69e9cccd55225fe73708d9a3b8931802d419745e653"
     },
     {
-      "path": "datos/Sleeping Dogs Definitive Limited Editions Pack.txt",
+      "path": "datos/Sleeping Dogs.txt",
       "size": 183,
       "sha256": "ba4d5db9d25688face797e8148ad006855a8fdc9093fe8d0e88119356adbb2d6"
     },
@@ -43452,7 +43452,7 @@
       "sha256": "413aa5c2bd5aa294dcb0f11f207ad8e8b8e9bbc9d96f26651850f6ccca45806e"
     },
     {
-      "path": "datos/Sniper Elite 5 Complete Edition.txt",
+      "path": "datos/Sniper Elite 5.txt",
       "size": 277,
       "sha256": "3457765b174e2aa57e0523c0cd8bef7e3d6a7981c930f5706819becf794d2c57"
     },
@@ -43582,7 +43582,7 @@
       "sha256": "5ef29ab2d2685ea96faecb06cae4f3773c11dbd619bab0b6eff8f1fb105ccb9f"
     },
     {
-      "path": "datos/Star Wars Galactic Racer Deluxe Edition.txt",
+      "path": "datos/Star Wars Galactic Racer.txt",
       "size": 280,
       "sha256": "234b636b8ed8c3f48025b5f8a420b93a82c7d74787133e87a85739004e978721"
     },
@@ -43842,7 +43842,7 @@
       "sha256": "58301fc927c7b64983caec0e0ed6750ee2d1966e0717888316f6e9ad91dfb97d"
     },
     {
-      "path": "datos/Terminator Dark Fate Defiance Complete Bundle.txt",
+      "path": "datos/Terminator Dark Fate Defiance.txt",
       "size": 247,
       "sha256": "3044a5e6f9bae765a97b4d0bf3ae85ceb074c28eb92d229ae1824a63adfb90f9"
     },
@@ -43902,7 +43902,7 @@
       "sha256": "a83393d1bd409f696e84deb026f9dbac18fcfc11e19e6b14e96f7d5366460fd8"
     },
     {
-      "path": "datos/The Blood of Dawnwalker Eclipse Edition.txt",
+      "path": "datos/The Blood of Dawnwalker.txt",
       "size": 216,
       "sha256": "f93141b4c2e3fdbb5ee54a9337c5c23e2a12aa39cfb32e14940ebf947238a3cf"
     },
@@ -43937,7 +43937,7 @@
       "sha256": "0260fc78d7b61d59a01c80bced348bad41727d9cf71fc9349924c1af224bcc8b"
     },
     {
-      "path": "datos/The Elder Scrolls V Skyrim Anniversary Edition.txt",
+      "path": "datos/The Elder Scrolls V Skyrim.txt",
       "size": 158,
       "sha256": "c52fc277c97042ab62acafc7a2bccf8822a150ad2b22fbcb40673b7480fe2aad"
     },
@@ -43947,7 +43947,7 @@
       "sha256": "a1e781ebf9a95c15e602bd73040c155df072406e977fa1ca11302bb0f6d22c7c"
     },
     {
-      "path": "datos/The First Berserker Khazan Deluxe Edition.txt",
+      "path": "datos/The First Berserker Khazan.txt",
       "size": 220,
       "sha256": "c261700f07153f8c8214d30c0bfb78c550507a6f137fe695a799013364e4da42"
     },
@@ -44062,7 +44062,7 @@
       "sha256": "a8da6ea7d1eba3442227c2e49581a11a7be85a34e392491b21b3ea33534c2e72"
     },
     {
-      "path": "datos/The Lord of the Rings War in the North Legacy Edition.txt",
+      "path": "datos/The Lord of the Rings War in the North.txt",
       "size": 181,
       "sha256": "5851e6ff9114583cc43434f440ff87baca52deb0d95114161a7eeaaf38da2b22"
     },
@@ -44142,7 +44142,7 @@
       "sha256": "956994600abe34479f727ffd4a3f0b7d0d14568aa0d0cea8c912316dc68c30c9"
     },
     {
-      "path": "datos/The Sinking City 2 Premium Edition.txt",
+      "path": "datos/The Sinking City 2.txt",
       "size": 197,
       "sha256": "d74638b0552b799433e4c408d83053d6f9ec0b26a96b80f22f18d26cbeb09436"
     },
@@ -44237,14 +44237,9 @@
       "sha256": "c9adff6e0532835410d652ad23b287b7b096f45a5e56996d2141f8ab26878906"
     },
     {
-      "path": "datos/Tom Clancys Ghost Recon Wildlands Definitive Edition.txt",
+      "path": "datos/Tom Clancys Ghost Recon Wildlands.txt",
       "size": 259,
       "sha256": "37d1b1d1b442c2481991193d114fb674553aaf71417ebf5967da0566976ba095"
-    },
-    {
-      "path": "datos/Tomb Raider Definitive Edition.txt",
-      "size": 172,
-      "sha256": "a973dcec801cc92bb3b8e76547ed3652359f7c78a12a90693524dc67db0cdde2"
     },
     {
       "path": "datos/Tomb Raider I-III Remastered Starring Lara Croft.txt",
@@ -44255,6 +44250,11 @@
       "path": "datos/Tomb Raider IV-VI Remastered.txt",
       "size": 186,
       "sha256": "67fcd43cdc1395087cd0cd4c63fc2d639b2d45002eed0b4c894a06011c3fe569"
+    },
+    {
+      "path": "datos/Tomb Raider.txt",
+      "size": 172,
+      "sha256": "a973dcec801cc92bb3b8e76547ed3652359f7c78a12a90693524dc67db0cdde2"
     },
     {
       "path": "datos/Tomba!.txt",
@@ -44542,7 +44542,7 @@
       "sha256": "0ae1897a78ee20622f2f172393f8baa7ead4759ce38cd47048463623bc975c2e"
     },
     {
-      "path": "datos/Warhammer 40000 Dawn of War Definitive Edition.txt",
+      "path": "datos/Warhammer 40000 Dawn of War.txt",
       "size": 183,
       "sha256": "7a221cb5a5e87edecd4547bf4952b688637e1d8a7c3d2dda4871a764eb214513"
     },
@@ -44622,24 +44622,24 @@
       "sha256": "c8bdb584af081531e5d354866b8de53362b93b8dccda88a9a887e036f2263fc3"
     },
     {
-      "path": "datos/Wing Commander 35th Anniversary Edition.txt",
-      "size": 188,
-      "sha256": "3452caec2027d45c9a86aabcc0f59c37048f729237e25a39632695476445893a"
-    },
-    {
       "path": "datos/Wing Commander II Vengeance of the Kilrathi.txt",
       "size": 189,
       "sha256": "ff4a01afc00f894e86595a7bca7594af54901a0b5a989767235767451fa60db6"
     },
     {
-      "path": "datos/Wing Commander III Heart of the Tiger 30th Anniversary Edition.txt",
+      "path": "datos/Wing Commander III Heart of the Tiger.txt",
       "size": 173,
       "sha256": "23b6a492333adc393326294cba0e4b2d7464024ef23efafe327a572bd5288889"
     },
     {
-      "path": "datos/Wing Commander IV The Price of Freedom 30th Anniversary Edition.txt",
+      "path": "datos/Wing Commander IV The Price of Freedom.txt",
       "size": 188,
       "sha256": "a5e306fe7dd44f80c20fa98957575cf89a64f94b656d4b276da83254f4733fb7"
+    },
+    {
+      "path": "datos/Wing Commander.txt",
+      "size": 188,
+      "sha256": "3452caec2027d45c9a86aabcc0f59c37048f729237e25a39632695476445893a"
     },
     {
       "path": "datos/Winter Survival.txt",
@@ -44737,7 +44737,7 @@
       "sha256": "13bb22827c92505eac93c3ca887bf9ee039205248325c4ac992505f90ec6b353"
     },
     {
-      "path": "datos/You Are Empty Absolute Edition Complete.txt",
+      "path": "datos/You Are Empty.txt",
       "size": 161,
       "sha256": "4d787ae33b7e9eaff6b7a793ffbd49265a8b04923a56a31ac299ba7d105ad950"
     },

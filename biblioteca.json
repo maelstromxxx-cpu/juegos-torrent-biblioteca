@@ -2607,11 +2607,6 @@
       "sha256": "9b7563b2b7ea510ba0e3c3d5336dee69144933e57751030a76b81988d09e8a68"
     },
     {
-      "path": "imagenes/Monster Hunter Wild.webp",
-      "size": 55228,
-      "sha256": "b58d7dcc929fd9639b86965ab15c4bbd82ec4af4fbfbde401347d47ea0ae65ef"
-    },
-    {
       "path": "imagenes/Monster Hunter Wilds.webp",
       "size": 88190,
       "sha256": "fcd3fe6516da53af6678dcba4cd3e21603f52575f70603699d4deb69646adf4f"
@@ -20477,36 +20472,6 @@
       "sha256": "ba4f72018d584a8a9d58c46770ad15dcd864728b7d87ed2ffac095e1ecd788bf"
     },
     {
-      "path": "capturas/Monster Hunter Wild/1.webp",
-      "size": 41510,
-      "sha256": "32f98083cbe8bae1d521ec9fee7f6711e51f3d8ab3fc5123a6a170315964e546"
-    },
-    {
-      "path": "capturas/Monster Hunter Wild/2.webp",
-      "size": 21412,
-      "sha256": "2110e77d2dbb6615f3794140f092df6340415def21cdf160f20e966d0914512d"
-    },
-    {
-      "path": "capturas/Monster Hunter Wild/3.webp",
-      "size": 43826,
-      "sha256": "7395cb872198af41ec78413d67bc1ff1f564f77e8429d3ee4d6011d23dbf5f90"
-    },
-    {
-      "path": "capturas/Monster Hunter Wild/4.webp",
-      "size": 25264,
-      "sha256": "91c269b2ac066c6f856f844288089d45dce9210de6a5337518047dd020b5434a"
-    },
-    {
-      "path": "capturas/Monster Hunter Wild/5.webp",
-      "size": 23522,
-      "sha256": "9bba52a631a5aa184870adac2ba9aa1972fa9021225aa8c7ea490a0e7cab15d4"
-    },
-    {
-      "path": "capturas/Monster Hunter Wild/6.webp",
-      "size": 10222,
-      "sha256": "a2a1d286a686a8aba77e005e072099cd1ef642933f0f495890a8e8a176a15f3a"
-    },
-    {
       "path": "capturas/Monster Hunter Wilds/1.webp",
       "size": 43136,
       "sha256": "6381d0eeaa33737e91945cdd68310f6d0a68a8b44a43280a10ac5813238e5a78"
@@ -36902,11 +36867,6 @@
       "sha256": "9d5a81183ebbbc6ab746124c26f69e9e46603dfb0212cb88d7555cc0b060a5ca"
     },
     {
-      "path": "sinopsis/Monster Hunter Wild.txt",
-      "size": 1088,
-      "sha256": "9a4e7b5e145cadeb16dba3de462cf3d441c912b93a904ddf826f5a656d15b4a6"
-    },
-    {
       "path": "sinopsis/Monster Hunter Wilds.txt",
       "size": 2533,
       "sha256": "62c11bd090d2168a23e3167362f0e47e137a747c87d99fd5f025ad622d73d4df"
@@ -41817,14 +41777,9 @@
       "sha256": "d8c71e3dc82a7bfcef8aadd6f55688d2e2d1f676f30c81fc128a42a1d0f5d9c8"
     },
     {
-      "path": "datos/Monster Hunter Wild.txt",
-      "size": 272,
-      "sha256": "f7f24717cf637b3fe3f5814c3ed5ccb2c6bbebcf07a58fe938031427f8d7f23c"
-    },
-    {
       "path": "datos/Monster Hunter Wilds.txt",
-      "size": 204,
-      "sha256": "f52be83749e80794f7f008b0f2001a2706b802ca0cfa3a0b7c26efe5f5bd3e66"
+      "size": 221,
+      "sha256": "68f44008e20e3d98c5d8675d275bf052ec731abba894b60289cfa990ab131be8"
     },
     {
       "path": "datos/Monster Prom 4 Monster Con.txt",

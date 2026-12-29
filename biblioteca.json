@@ -1422,6 +1422,11 @@
       "sha256": "014d628756c969366d976b77669ebf1082d629034cd67872d572b1b131256def"
     },
     {
+      "path": "imagenes/F1 25.webp",
+      "size": 33826,
+      "sha256": "6298043bec4c7d1b0209cc8c51e7fc7d783706a9dfe1651573c0f0f71e3b9c1e"
+    },
+    {
       "path": "imagenes/Fabledom.webp",
       "size": 60564,
       "sha256": "01a45582daf6bfeeba9e232f30b5902f2ee907e2a011d8bd4d674909340ef980"
@@ -3847,6 +3852,11 @@
       "sha256": "433793e96fd99a1628193a6b2eb3ba2b914b4e4b02594e2890a4d5baf87461a8"
     },
     {
+      "path": "imagenes/Street Fighter 6.webp",
+      "size": 38860,
+      "sha256": "b7e2326a7bbc9804484f81acf9ed4577a5d7c8bf8cfc655f87e7a3cfb2e795f0"
+    },
+    {
       "path": "imagenes/Streetdog BMX.webp",
       "size": 59916,
       "sha256": "b9ae64d9a6c1292bb6396b2caf6c3c2c36321063061c071cafdf578df25e3180"
@@ -4520,6 +4530,11 @@
       "path": "imagenes/Two Point Campus.webp",
       "size": 41798,
       "sha256": "4fc09ee402080bea56cc0e8f5011ecfda60ede55f8bab0cc2becc6d7ed52cc67"
+    },
+    {
+      "path": "imagenes/Two Point Museum.webp",
+      "size": 46446,
+      "sha256": "067b40b8b2829810b701161cfa171bdb15cc5558fa746759fc2b4131281de82c"
     },
     {
       "path": "imagenes/Uboat.webp",
@@ -13390,6 +13405,36 @@
       "path": "capturas/F.E.A.R. Platinum Collection (Gog+Retail)/6.webp",
       "size": 32616,
       "sha256": "44f198f28071234875b004d9449d6b3dc12670cf8f24d032be6c22b9d4a61e05"
+    },
+    {
+      "path": "capturas/F1 25/1.webp",
+      "size": 20334,
+      "sha256": "7a18644b70743f9a15711908c7433c46dc9ab131c860f28cc1d0bf9b162afd37"
+    },
+    {
+      "path": "capturas/F1 25/2.webp",
+      "size": 20776,
+      "sha256": "aa32796b501e12dc9d4db9cd141fa5dfe7f98586c2e883edff38f358af03aa68"
+    },
+    {
+      "path": "capturas/F1 25/3.webp",
+      "size": 23928,
+      "sha256": "8e0765dfb5e34b05f27f60e5b7b1fa3ec620f3d56d21a221e8b644922e65a4c4"
+    },
+    {
+      "path": "capturas/F1 25/4.webp",
+      "size": 33770,
+      "sha256": "397a3dbdb2b5c516aa574aa0d4212a87f1cbfd5ae8d993ac1140f3065efa0b71"
+    },
+    {
+      "path": "capturas/F1 25/5.webp",
+      "size": 26694,
+      "sha256": "8d693b73ef6b3dff827c494a0ad28adfcd3ddb03470b00e25b13de94514941a9"
+    },
+    {
+      "path": "capturas/F1 25/6.webp",
+      "size": 26126,
+      "sha256": "180ce638effc70b1e64787ca708cdc77437aa608c619fd4bea975b569781245f"
     },
     {
       "path": "capturas/Fabledom/1.webp",
@@ -27887,6 +27932,36 @@
       "sha256": "4a828067227d7e137e430aa6ad39b6e69ae5858423f6e7f26ac9518fae3413c2"
     },
     {
+      "path": "capturas/Street Fighter 6/1.webp",
+      "size": 42416,
+      "sha256": "4ba0a771753f40b017b8ccd9a6608c8c517ec91c3bc7f41ede05fc681c78c7b7"
+    },
+    {
+      "path": "capturas/Street Fighter 6/2.webp",
+      "size": 26070,
+      "sha256": "e4f292ea36a6d07163435c896914812f37a780fe642a50af3ddd274bdc64f58b"
+    },
+    {
+      "path": "capturas/Street Fighter 6/3.webp",
+      "size": 34996,
+      "sha256": "0a6b4467deebd7d4abcfa284b9e5e410280aeb43e6aa15af161e5a25f2dd3f15"
+    },
+    {
+      "path": "capturas/Street Fighter 6/4.webp",
+      "size": 28260,
+      "sha256": "30206c7d99c0bf1e9c9eede01855cae1e5238e837609cdf3677828fd1ba4a321"
+    },
+    {
+      "path": "capturas/Street Fighter 6/5.webp",
+      "size": 55106,
+      "sha256": "4b4df4eea4bf663f00c3cdee0b57ac4baa28487e9e80810a7919fa1d847b4d90"
+    },
+    {
+      "path": "capturas/Street Fighter 6/6.webp",
+      "size": 32390,
+      "sha256": "68af697b25a2d3c7a2da1eea89e45d5e4972168ab3101c078c019a7fdc2de222"
+    },
+    {
       "path": "capturas/Streetdog BMX/1.webp",
       "size": 26978,
       "sha256": "b325895e065d3048e16c382411a5b9aedf45618d7f5c523b5011df3d8ef189ba"
@@ -31942,6 +32017,36 @@
       "sha256": "adcc128bf395e526ef6a4cc05a0f488c88cb915051fe9a341fa30b12eccf6a61"
     },
     {
+      "path": "capturas/Two Point Museum/1.webp",
+      "size": 32906,
+      "sha256": "c23af28569323dba268ef4c378c76bf37361539badadfb60fdeb25ba63220b1e"
+    },
+    {
+      "path": "capturas/Two Point Museum/2.webp",
+      "size": 46824,
+      "sha256": "0837c9cf8d6785e55f0a852419d1cd8f4902684a687c37e5b8ce931193407413"
+    },
+    {
+      "path": "capturas/Two Point Museum/3.webp",
+      "size": 28780,
+      "sha256": "1332325b840f96446eed13ab29087e3121f13cc0de3f97efb349b01ff8fd5200"
+    },
+    {
+      "path": "capturas/Two Point Museum/4.webp",
+      "size": 37566,
+      "sha256": "00c11f9d70936f338c8ff6e41cd7e8700f001b79f82952e4b97a9859884596b6"
+    },
+    {
+      "path": "capturas/Two Point Museum/5.webp",
+      "size": 42988,
+      "sha256": "16f3191a69c6c30f88a218188923786a01f6b60275a90bd4772c371118dff268"
+    },
+    {
+      "path": "capturas/Two Point Museum/6.webp",
+      "size": 35228,
+      "sha256": "8a1e87ed2eb7c2ea8082cabdba192c6d41a9ef11cf06ca1ba493750d4c0def89"
+    },
+    {
       "path": "capturas/Uboat/1.webp",
       "size": 12760,
       "sha256": "6db380222dae5c7df18ed5271e5fe21cb12620ef8ed6e5953afcafb7b92449c9"
@@ -35682,6 +35787,11 @@
       "sha256": "7f2a7a2938d3f90ba2b30f63a7eb66226a6703916c05fca672c2561432d3c194"
     },
     {
+      "path": "sinopsis/F1 25.txt",
+      "size": 3340,
+      "sha256": "f7940bc13375fb7fa9fbb5a3a4c1aa8015a12f0f6b4023f9f993b48ebab36e22"
+    },
+    {
       "path": "sinopsis/Fabledom.txt",
       "size": 2193,
       "sha256": "1f2df6157fd85fa5580400f25832d005bae3c9d77ce272b01fcc0897303b60a2"
@@ -38107,6 +38217,11 @@
       "sha256": "e5a09ea7e9ee614a3e50d81363ea9c81e011a595588e8198f0ebc085930493ba"
     },
     {
+      "path": "sinopsis/Street Fighter 6.txt",
+      "size": 1858,
+      "sha256": "b67d15421ffee486a6f9bb346d27619998d4d297b5ec9936d508003e2d54759e"
+    },
+    {
       "path": "sinopsis/Streetdog BMX.txt",
       "size": 1866,
       "sha256": "93e088b7e9c96f6a12520102f181f62113f6d86cf7ae15b8b4a49d358d2c8121"
@@ -38780,6 +38895,11 @@
       "path": "sinopsis/Two Point Campus.txt",
       "size": 2236,
       "sha256": "a34c38b4b7932d4e33976618dba84eab6dfde0d97f4c748345228fef53708e11"
+    },
+    {
+      "path": "sinopsis/Two Point Museum.txt",
+      "size": 3983,
+      "sha256": "2274a311fed510add6941d41428f97b6e13a4396350291edd5057b35854dd859"
     },
     {
       "path": "sinopsis/Uboat.txt",
@@ -40590,6 +40710,11 @@
       "path": "datos/F.E.A.R. Platinum Collection (Gog+Retail).txt",
       "size": 228,
       "sha256": "dcd2739d4a5c0eee1f082007d9de55eb7b5b740c496db50b90f312034b3184d1"
+    },
+    {
+      "path": "datos/F1 25.txt",
+      "size": 265,
+      "sha256": "9c97ef62de133d1909f9bb1cb68210ffeab2436ae8d9cb004e9cec8fa0a52a1f"
     },
     {
       "path": "datos/Fabledom.txt",
@@ -43017,6 +43142,11 @@
       "sha256": "a0cc329f357fbad089f2fd275f880b9b629fbf371504af7620f9b9935424eaba"
     },
     {
+      "path": "datos/Street Fighter 6.txt",
+      "size": 201,
+      "sha256": "7627232133b55604a7003ba609113f92cce5563858db4c5fc3144ce0781c3ce2"
+    },
+    {
       "path": "datos/Streetdog BMX.txt",
       "size": 230,
       "sha256": "534e943fbcf41456815d6ed1b6d3f4843fbb8caa9a51d4171c6129a6c51b8a0b"
@@ -43690,6 +43820,11 @@
       "path": "datos/Two Point Campus.txt",
       "size": 203,
       "sha256": "bcbd41ae38c5b8ce24db2b10918272903065b6c21c87401aa350da988d25faec"
+    },
+    {
+      "path": "datos/Two Point Museum.txt",
+      "size": 220,
+      "sha256": "7b8abcba6615a1bf7877c7dbd63005b8a9eeffa0f81678b2d00eb3c74e6b567e"
     },
     {
       "path": "datos/Uboat.txt",

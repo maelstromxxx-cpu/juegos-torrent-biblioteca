@@ -2277,6 +2277,11 @@
       "sha256": "c10b59ded731b535a8a32421a1b2ec5a7d2f870b611a3591473e78464aeffbfc"
     },
     {
+      "path": "imagenes/Like a Dragon Infinite Wealth.webp",
+      "size": 40524,
+      "sha256": "cf808e00aca5252d581161ac358755c18a41588ab0b71110a1da455c0bdde459"
+    },
+    {
       "path": "imagenes/Little Nightmares Complete Edition.webp",
       "size": 47722,
       "sha256": "086f4565699817cd6e19926eb52f327844902ee1602dfce1e3d1b90b97bb19bd"
@@ -18460,6 +18465,36 @@
       "path": "capturas/Lightyear Frontier/6.webp",
       "size": 40546,
       "sha256": "5c5929de82d7f661b80ac56d02afcec4ef525a17e24eb9d10c14d0e0dea8d98a"
+    },
+    {
+      "path": "capturas/Like a Dragon Infinite Wealth/1.webp",
+      "size": 36738,
+      "sha256": "66b73ad26720067fcdb54cf88f43acc3576051cc5c0bf589ed77fbe00f52a092"
+    },
+    {
+      "path": "capturas/Like a Dragon Infinite Wealth/2.webp",
+      "size": 56228,
+      "sha256": "8e3a48aec9561e830cd376fc23dc289dc692a1191a4d174a9fd81c52bd0924e2"
+    },
+    {
+      "path": "capturas/Like a Dragon Infinite Wealth/3.webp",
+      "size": 23912,
+      "sha256": "0a5a5bd26a7e3173df83bf555ba766a35718c93f3a991bcbd6fcdaf8d96d92ad"
+    },
+    {
+      "path": "capturas/Like a Dragon Infinite Wealth/4.webp",
+      "size": 30874,
+      "sha256": "5f722b47ac4aa6fea33495ab1dd6013d6d9f945a63c01b99b16ec98e2547be83"
+    },
+    {
+      "path": "capturas/Like a Dragon Infinite Wealth/5.webp",
+      "size": 20562,
+      "sha256": "87d121803057062bd9fb093724b420ed78833cf28f1c6aa0f30c8f94ad94eb78"
+    },
+    {
+      "path": "capturas/Like a Dragon Infinite Wealth/6.webp",
+      "size": 33606,
+      "sha256": "c150e966d84e5e4d763316a44952b67c762ab237cc6f0e840bb080ac3d2c45d2"
     },
     {
       "path": "capturas/Little Nightmares/1.webp",
@@ -36117,6 +36152,11 @@
       "sha256": "33ef1d2ada5c15c0514304998a024bfa99367660e330130ce040297692a7d0c6"
     },
     {
+      "path": "sinopsis/Like a Dragon Infinite Wealth.txt",
+      "size": 1734,
+      "sha256": "11982c2bb26b07e6973533bbebc753a73a353ec67f7946576e75809277204308"
+    },
+    {
       "path": "sinopsis/Little Nightmares Complete Edition.txt",
       "size": 497,
       "sha256": "52e8fe26424b8f41f204e570155cdf19f8a21e12b15d35814add29b5d56a290b"
@@ -40965,6 +41005,11 @@
       "path": "datos/Lightyear Frontier.txt",
       "size": 228,
       "sha256": "120c4ee15c13009b223027a22d3907ea7cfb204f9b9854098e776ba1b218a019"
+    },
+    {
+      "path": "datos/Like a Dragon Infinite Wealth.txt",
+      "size": 215,
+      "sha256": "4cf2a3d161e25584da3934de0b3a19415122344a46cfc9fd2aee719676bdee7f"
     },
     {
       "path": "datos/Little Nightmares Complete Edition.txt",

@@ -1587,7 +1587,7 @@
       "sha256": "1cedf99ae1b491154105e7b20208525dc357eb289262e1ceb0768293d9699257"
     },
     {
-      "path": "imagenes/Forza Motorsport 7 Ultimate Edition.webp",
+      "path": "imagenes/Forza Motorsport 7.webp",
       "size": 51384,
       "sha256": "10191149f70fc1d0e07975b77a11497bc7417e2c73ddfea98c9f9ae17fc89c96"
     },
@@ -14302,32 +14302,32 @@
       "sha256": "1f01349aa1f6ccb63bd0dd096559c79476d259c85fce74505479d3965ae51fea"
     },
     {
-      "path": "capturas/Forza Motorsport 7 Ultimate Edition/1.webp",
+      "path": "capturas/Forza Motorsport 7/1.webp",
       "size": 27302,
       "sha256": "1be1173852228c14c70ebad1290eb9be40f7e68e3296150f6a845b923a0df4f9"
     },
     {
-      "path": "capturas/Forza Motorsport 7 Ultimate Edition/2.webp",
+      "path": "capturas/Forza Motorsport 7/2.webp",
       "size": 21056,
       "sha256": "b70e7851fc5c549ee8f7eefdb56c2369a513a46244265f0ef203dd7484a510f2"
     },
     {
-      "path": "capturas/Forza Motorsport 7 Ultimate Edition/3.webp",
+      "path": "capturas/Forza Motorsport 7/3.webp",
       "size": 30036,
       "sha256": "4e767167548c443a9704afc401a669e47f5986dc1d2b91ef097dbe4d0b97a36b"
     },
     {
-      "path": "capturas/Forza Motorsport 7 Ultimate Edition/4.webp",
+      "path": "capturas/Forza Motorsport 7/4.webp",
       "size": 21860,
       "sha256": "3fd668be7d0366d462ef480bd07076f05eeab09a4f311de8a234cdf4a3e15cd0"
     },
     {
-      "path": "capturas/Forza Motorsport 7 Ultimate Edition/5.webp",
+      "path": "capturas/Forza Motorsport 7/5.webp",
       "size": 16798,
       "sha256": "553859a1e37a1e114525f1e753a0bf4864dcdcf8acd096f01248d89558cbcbbb"
     },
     {
-      "path": "capturas/Forza Motorsport 7 Ultimate Edition/6.webp",
+      "path": "capturas/Forza Motorsport 7/6.webp",
       "size": 21234,
       "sha256": "800d0d05947cbb16753e80246a37fddfa826d27b0053f721294c27714cac986c"
     },
@@ -35392,7 +35392,7 @@
       "sha256": "352ed3521bb52fe718a65fa69a9edca5627289b80426a309106a032e588fe1c4"
     },
     {
-      "path": "sinopsis/Forza Motorsport 7 Ultimate Edition.txt",
+      "path": "sinopsis/Forza Motorsport 7.txt",
       "size": 377,
       "sha256": "670ec9275196e20fcaf6ef518c2ef69ac38350a370d4d1c3dbad06b737c4b324"
     },
@@ -40237,7 +40237,7 @@
       "sha256": "babdebe82270e569090ae51e52085c650d96a5914b1fc5179c0e59aaf4d64486"
     },
     {
-      "path": "datos/Forza Motorsport 7 Ultimate Edition.txt",
+      "path": "datos/Forza Motorsport 7.txt",
       "size": 200,
       "sha256": "bc5bd7babe5f64e23f78999bdb14a514ac571eb5084671608f485a83e1bd8cd0"
     },

@@ -23,7 +23,7 @@ Starfield [Digital Premium Edition – v1.16.236.0 + 6 DLCs/Bonuses + Creations 
 ---Starfield [Digital Premium Edition – v1.16.236.0 + 6 DLCs/Bonuses + Creations Mod Pack + SFCK]|md|1l_SVaPkefuSLtnqRrVFF_F9Sv26_8O6E
 Crown of Greed [v1.0.0f5]|1tGwX6rGoCxHokTR3ERHhfoiDbNN3iebW
 ---Crown of Greed [v1.0.0f5]|md|1yfmF3g1COAtgQdAT4Ixp30Yupc7t_Rai
-Intravenous 2 Supporter Bundle [v1.4.9 + 2 DLCs/Bonuses + Windows 7 Fix]|1yhePbetownGIydb_R9G30BiSok8gad4y|162EpwDBeJEIxxEAjUhoj7N7rhJ29Unqx
+Intravenous 2 [Supporter Bundle v1.4.9 + 2 DLCs/Bonuses + Windows 7 Fix]|1yhePbetownGIydb_R9G30BiSok8gad4y|162EpwDBeJEIxxEAjUhoj7N7rhJ29Unqx
 ---Intravenous 2 Supporter Bundle [v1.4.9 + 2 DLCs/Bonuses + Windows 7 Fix]|md|13cocJXXAt38PdwI8uYwBgiC_yY6Lci7j
 Nutmeg! A Nostalgic Deckbuilding Football Manager|1aoxBV4iJ-WQj6Jk74dXsx1JMi2KaTbMh|1ayQF74LbQeeyG9AM1fNthxDTHAdUX7tj
 Field of Glory Kingdoms [Complete Bundle, v1.0.8 + 2 DLCs]|1Ca8UvGN0QmFr49nVhNQfKspnOMS13Wx7|1nqEQi9rVyRgDc7YO5S6eZCD3ZEdv5lzn
@@ -392,7 +392,7 @@ Welcome to Doll Town|1VeWQ0gBVUkxSQ2vFm_equK16lTQPxlxw
 Dark Envoy Director’s Cut [Supporter Edition, v1.9.2.75237 + Bonus Content]|1GvcyJ7V3J6xC93ndu3h9SvE3tr8idJd-|1WCWapYvo2ooZp3vgcgisMZacXbm6qGJm
 ---Dark Envoy Director’s Cut [Supporter Edition, v1.9.2.75237 + Bonus Content]|md|1Iwc8fKH9F2j6dSJtx7_CW_AcmPRg8sKi
 Ys X Proud Nordics [Ultimate Edition, v1.0.3 r10 + All DLCs/Bonuses]|1Q34amd9sxwrWVrtNyitrX3Pt7ss4StS_|18unnmCh70YX64vsRj5ZZA3vlsmpYxNAR
-Trail Out Complete [v5.06 + 7 DLCs + Windows 7 Fix]|1U_JGTwya8E4cHLUZbzYOCHjOOh19hwbN|1m7MnT_vQHhkDOAbWzULbcXwreTOQ63RW
+Trail Out [Complete v5.06 + 7 DLCs + Windows 7 Fix]|1U_JGTwya8E4cHLUZbzYOCHjOOh19hwbN|1m7MnT_vQHhkDOAbWzULbcXwreTOQ63RW
 ---Trail Out Complete [v5.06 + 7 DLCs + Windows 7 Fix]|md|1DscX06uXU_s2-Xf1wOC7g_Uz94ga48-c
 Recycling Center Simulator [v1.7.1 + DLC]|11aTGnc_4c9o0Ag1CZJnUz2r5F4e01SnC|1JZdsvubd8ZSN3G2UHKn-Q-upODA-VPWB
 WiZmans World Re Try [+ DLC]|1rfG5FxKftIV1K7SQtRTu5TsgW7SSAYUy|1Tg_apG_3c9nwDGRgUZ4gII-wrfkuz_95
@@ -669,7 +669,7 @@ Samson|10YlPduh00J3hDT04UNNfc_LKKnXSxI02
 ---Samson|md|11Rjl-sIHWbRkgiB8d-B9vhOuVMWpPiDo
 Star Wars Squadrons [Build 27245789 (Denuvoless)]|1mnuEYa5bqNEkJ2qO5j30lqAnlqt_ySRr|1ox_qDZzSSHF9H0AK2Xtndso1DUbcGvRf
 Hela of Mice & Magic [v1.2.0.28766]|1cCFg_juScv4WCSf5taTpFn2PqQ8crE29|1EzZuC_SO5uXqE2EVvBtVSrQ89K--4EAw
-Marvel’s Midnight Suns Legendary Edition [Build CL-1335213 (Denuvoless) + 8 DLCs/Bonuses]|1dxtgQIpbXAuLKCocCq-3In7pG20CSx3L|10jUagCN2ne0Uatq446hH3V1zKaV9bJ2o
+Marvel’s Midnight Suns [Legendary Edition Build CL-1335213 (Denuvoless) + 8 DLCs/Bonuses]|1dxtgQIpbXAuLKCocCq-3In7pG20CSx3L|10jUagCN2ne0Uatq446hH3V1zKaV9bJ2o
 Golden Swirl [+ Bonus OST]|1WSzcyCF6IbpSbosYKHcIVAygQxD2Bxht
 Frostpunk 2 [Deluxe Edition, v1.7.0-697602 + 7 DLCs]|19mj2hI4yXm6IhbPUAtVQmbY_T5HkhLQN|1Bo0SqROPXUFgtRYUhKNGMu_hH7mS2euj
 ---Frostpunk 2 [Deluxe Edition, v1.7.0-697602 + 7 DLCs]|md|1Yxg88NBy1Y-3P3KQPv4-MEoAj42UTnLn
@@ -681,7 +681,7 @@ Night Machine [+ Bonus OST]|14aulntLhGZ29FLMH4kjCAHuEFONdIVYw
 Town to City [Deluxe Bundle v1.1 (11260M) + 3 DLCs/Bonuses]|1Q3GTTBU3W8MKJr5gegPZDOOmckcvVINU
 Sombras Negative Frames [v1.0.0.6]|19mis-eBtkYDgiD7p7sti2OPOTdXZlEag
 Silent Still 3|1FwYcDx9pn4Rfk9QL5xfKuplP5ITY-cqi
-Goat Simulator 3 Multiversal Travelers Bundle|17mefo2z3OtyR0aEimVITrO5iASolBZ82|1h3r-InFmX1NBKRLkypELYjzVaYZP_32Z
+Goat Simulator 3 [Multiversal Travelers Bundle]|17mefo2z3OtyR0aEimVITrO5iASolBZ82|1h3r-InFmX1NBKRLkypELYjzVaYZP_32Z
 Gears of War 4 [v14.4.0.2]|1CY77Nm1-TamVvRf_VxrRu6geMql_RAgn|1tPpx9WaKen1a-m7A5iW3ArCllnLRmigZ
 Gears of War Reloaded [v1.0.1.3689997/v1.0.1.3725653 (Update 1)]|1vSOiwBn3eb6DAl-H0Z9PqSGsbwzRQRqn|1HKCpSTjDZDJGbV_pk6ptRi8JCxBodDNK
 ---Gears of War Reloaded [v1.0.1.3689997/v1.0.1.3725653 (Update 1)]|md|1wVql6-1IzR2o9GQbilk3ut7g52SP5stv
@@ -822,7 +822,7 @@ Annihilated [+ Bonus OST]|1avruda9EBCC9-xv9MACAh2YPYf6kQpVN|1FAOYr26d7tXdpqMcO9l
 Forbidden Solitaire [Deluxe Edition v1.08 + 2 DLCs/Bonuses]|1C4yqd67Zl9yASyrrdgmAttnltTU09pPJ
 The Talos Principle 2 [Deluxe Edition v791437 + 4 DLCs/Bonuses]|1azI-_2pMREpufHjzrzBSGV1d4RKJwM5A|1Jz3dQnxfYrO6_8ryYPc5MKcybKNeBEOQ
 Curse of Resthaven [v1.0.2354 + Bonus Content]|1Q-WQb3G8mgKdaK33hsmPAWqDK-pjWp5n|1LbOhTMKryh0W7FrB1KcrbbtsC41ZfEv-
-Aeterna Noctis Ultimate Edition [v3.11.0 + 6 DLCs/Bonuses]|1kS0IR6zbKsMyMO2sA_9AJj76eogyMICY|109kWWJv0UXIkZCNTpJWOe_G8pMtLDsO_
+Aeterna Noctis [Ultimate Edition v3.11.0 + 6 DLCs/Bonuses]|1kS0IR6zbKsMyMO2sA_9AJj76eogyMICY|109kWWJv0UXIkZCNTpJWOe_G8pMtLDsO_
 John Carpenter’s Toxic Commando [Blood Edition, v4.0 + 3 DLCs]|1lZKTH16tdtGw03wYUZMh11PQe4Nrb9bK
 Taenera’s Offer [v1.0.0.7]|1y0jxLmBLTg5rDbh64X4J6tNgcwYTgYvi
 Dungeon Defenders Ultimate Collection [v10.10.0 + 51 DLCs]|1DOAe-QbgMnkhEiXHtd6s4xdzMDXyGHAG|1Jxr3udVzLpLuSq6ja_vlbxErkHimYUE4
@@ -830,9 +830,9 @@ Warhammer 40.000 Dawn of War IV|1Jc550H35nBEm5TNTNCRRWfKqoiI0Z6JQ
 Astro Bot [v1.019.000 (Recompiled for PC v1.2.33)]|11ALrgbeuqkIcxl7DuxeaEZ-9UwEMZP96|1KvJjVFDIugonT8UcnV98aP_rWNRcYGLh
 The Boss Gangster Criminal Empire [v1.0.2]|1oyscXvSlU0EJjsCJNrPdPmkanJd5BJXY
 Mutant Football League 2 [Build 26226769 + 2 DLCs]|14jjNb9Tcre1Si27EmOZG7r0WmCF675Xh
-Mr. Prepper Complete Edition [v1.44h + 4 DLCs/Bonuses]|1mhr4jpRW88Tja8a7CDNomqbP5_bkWCTm
+Mr. Prepper [Complete Edition v1.44h + 4 DLCs/Bonuses]|1mhr4jpRW88Tja8a7CDNomqbP5_bkWCTm
 Frontier Paladin [Build 25255980]|1hTz6ptd8SnAIFgkmCrlKc6QcorrR5Qu3
-I Am Your Beast Complete Edition|1ndx_dl_Zi8rz4cHGRytw4F91kBUsFWR4
+I Am Your Beast [Complete Edition]|1ndx_dl_Zi8rz4cHGRytw4F91kBUsFWR4
 Sniper Ghost Warrior 3 [Season Pass Edition, v1.8 + All DLCs]|1I4rQpPhTeXOIkuJ2hfkdh10a-bRF-tS9|1KMSo-Bhye8hlVHWLUjFLtKakG4JrslSC
 Sniper Ghost Warrior Contracts 2 [Deluxe Arsenal Edition + Update 4 (Butcher’s Banquet) + 23 DLCs]|1ywcmCC_X_mqrkwm7GUSBZNJglQyU5FcK|1pIGQq2veicPKUMaG5HlAe9yBh7iwDOod
 Sniper Ghost Warrior Contracts [v20211130 + 24 DLCs/Bonuses]|1Fc0FYGGHOdMURMvb9UTLSpvIxR9MCbxc|1jbrqvGjrH9d41eQ7aBHFTjJHGkzVXslK
@@ -859,7 +859,7 @@ The Strange City [v1.1]|1fK1sqWPdmMq9uEw05YMvtukUWKG5LfZJ
 BioShock 2 [Legacy Edition – v1.0.29840]|15_219DGhq8_ykLkVPb3tp_civBE0Y6Dp|1dDdslgdvV2CiQNt5Hja3uzLja3PuD1ZV
 BioShock [Legacy Edition – v1.0.29839]|1gqeZaPNmut9yfo8YpPS5WMvuKLeHWxtT|13hUntR17IX4eRGOpUV3FFDxY2SKQzT5c
 Tape to Tape [v1.0.0-CS 13980]|1g5B-O7psIic5rP59RIYPO_7OmnnEKuuK
-Stray Soundtrack Edition [v1.5#368 Revision 26632 (Patch 4) + Bonus OST + Windows 7 Fix]|1BRAEjW-RtMSEFTBZRQq72Z31ilv_CNIY|15s5AfwJDSMS3lgxu6wXTqkF-KagGF10F
+Stray [Soundtrack Edition v1.5#368 Revision 26632 (Patch 4) + Bonus OST + Windows 7 Fix]|1BRAEjW-RtMSEFTBZRQq72Z31ilv_CNIY|15s5AfwJDSMS3lgxu6wXTqkF-KagGF10F
 Hollow Knight Silksong [Soundtrack Bundle v1.1.33339 + Bonus OST]|12q22LLElnfbaTlzdEUGlWk2A2feIfVuZ
 Hollow Knight [v1.5.68.11808 + 2 Bonus Soundtracks]|1JidEeWhp891hgzOwcjOQ4epUpZl4Zx42|1H5h9xfonhbj_n0PpmXXRHsLoHXti4q7J
 MOUSE P.I. For Hire [v1.2.2.8822 + 2 Bonus DLCs]|1N1dyKF_-MTN0O9rKGFRfWzBy14P-IpDy
@@ -875,21 +875,21 @@ Demon Tides [v1.0.2]|1OEb8m3gRVoPx5Cqhz25vkL9dckl29yeu
 Darwin’s Paradox! [+ Pre-Order Skin Pack DLC]|1q7I_sgjZIGYELz9cyTs_FWh2XWgTeElb
 ---Darwin’s Paradox! [+ Pre-Order Skin Pack DLC]|md|1GEwyjw7xLVVclqSSvpG6K9YUN8Sv4W1Z
 Tokyo Xtreme Racer [v1.6.1 + 4 DLCs/Bonuses]|11dhcczYBhQTV3ma4F0-kd2Qk8nN6HG2C|1pKga6XpLvlSSAWnyj7pFGgluKQsOMHc6
-Blitzkrieg 3 Deluxe Edition [Build 26763333 + All DLCs]|1nKSRrkgwRaWpczPswbXh33WCMg20lrGT
-Stellaris Ultimate Bundle [v4.6.0 (3d1a) + 47 DLCs/Bonuses]|16atXXdEraANtUIfGeItMqBujnAkEzg69|1_zjM7YU2EyLcgzsqhL4nA6cVg7ZDPY6I
+Blitzkrieg 3 [Deluxe Edition Build 26763333 + All DLCs]|1nKSRrkgwRaWpczPswbXh33WCMg20lrGT
+Stellaris [Ultimate Bundle v4.6.0 (3d1a) + 47 DLCs/Bonuses]|16atXXdEraANtUIfGeItMqBujnAkEzg69|1_zjM7YU2EyLcgzsqhL4nA6cVg7ZDPY6I
 Serious Sam Fusion [v791116]|1iHlVkehEUVJpsuVwm08QrEepMz4OUICq
 Flick|1gWG_Qpyu2_MfbFPe2p9uj136tKixEhlr
 Slime Rancher 2 [Game & Soundtrack[v1.3.0 + Bonus OST (2 volumes)]|1tGmfrw62Z8Q0MngGSRR7M13acIdeUKg0|1EDEVo9QfDpoHBhrUbkdLvMPwudo88JR2
 The Killing Stone [v18032]|1dOw6H-fZyaineJ8Y6KiNR2NBT3IWF1xw
 Phantom Blade Zero [Deluxe Edition v302256-17280 + 2 DLCs]|17ZcKz6Xfrht-VOPmyx8Cb9ZMfudc1NJk
-Dinkum Official Soundtrack Edition [v1.0.9 + Bonus OST]|1LbFIDAtg32kZMerV61lH1ge9SmgTsOVk|1NuHgAaClmZLf3gl2sB2I16GXAdLdn3d4
+Dinkum [Official Soundtrack Edition v1.0.9 + Bonus OST]|1LbFIDAtg32kZMerV61lH1ge9SmgTsOVk|1NuHgAaClmZLf3gl2sB2I16GXAdLdn3d4
 Eternal Palace Sakura|1CuZXlN8OGy9b0BfqiaVXqvdDxDK2EGzo
 Mafia The Old Country [Build 20951841 + 4 DLCs]|1PrJ5QDjBK1FCZso9CE1a_nA1WTgEBW1R|1Sp7FsWLj8H34p3cHC_Dfq6nbPGSaU7fj
 Zombie Graveyard Simulator [v1.2.0]|1-hd7iAG26AgutAXe3RPsm7f0aFV_ZeSb
 Graveyard Keeper 2 [v1.004.2]|1QHWs4Q-bIsQSJvT5l2L6VqJ4K7WjYnut
 ---Graveyard Keeper 2 [v1.004.2]|md|1HyqgtUIhVF3m_5LJHc9iMVqtTQTdjjHF
 Graveyard Keeper [v1.400 + 4 DLCs + Bonus Content]|11ktjokQZ4zRzY7_LQP45GLO6kYywPsxw|16vUiuJ3r7rlqwZpoB3Se90y2fiEXXLrd
-Yasuke Simulator Digital Deluxe Edition [Build 24405904 + 4 DLCs]|1_-XKw_zfiZ8B8eSxIwOG0ZCtpnwP0S7s
+Yasuke Simulator [Digital Deluxe Edition Build 24405904 + 4 DLCs]|1_-XKw_zfiZ8B8eSxIwOG0ZCtpnwP0S7s
 ---Yasuke Simulator Digital Deluxe Edition [Build 24405904 + 4 DLCs]|md|1mNUOLuNNm8-DVVUR-EudjlNk0ZP2OWPg
 Dragon Ball Sparking! Zero [Legendary Edition, v3020.019.003.012.013 + 13 DLCs]|1BolRu285JtNORmKUHDiOUqm2RKeGXY1a|1kjiJK-0qoFtxfH5HUcL1krTC0tv2UWas
 ---Dragon Ball Sparking! Zero|md|1B_0DTSeoT3hS5SRKBg6ZnJkrfUHY3RvU
@@ -899,7 +899,7 @@ Ranger’s Path National Park Simulator|1vEUGnP5Q88QKEYcfud1OxwJmbjWm4nAM
 Frontier Tale [v2.1.2]|1tfZO53FfHhkCiLqkVgPpDBJNG3wXRZ0v
 Medal of Honor Warfighter [v1.0.0.2 build 319074]|1TtXfRxsO8jyMUsdk1wQE2fsIZPYgWsYg
 Crown and Adventure|1uWn9xUlcKt9qaVAnSnZgZUg6fSlzx8b9
-Railway Empire 2 Deluxe Edition [v1.8.0.64729 + 11 DLCs/Bonuses]|11YjAaN58pQ_DseUZouceOtQyavL5inR1|161pjJbQuFnjzkkuP-eu_FhC1DpY7_1QV
+Railway Empire 2 [Deluxe Edition v1.8.0.64729 + 11 DLCs/Bonuses]|11YjAaN58pQ_DseUZouceOtQyavL5inR1|161pjJbQuFnjzkkuP-eu_FhC1DpY7_1QV
 ---Railway Empire 2|md|1r6rXxBaO1Sl6rRg25mwiorJ3coKmOHY6
 Successor [v1.0.0.233]|1tGJVymQ5kwJe5VSyEs9u34xxm-JCys8N
 Tales of Xillia Remastered [Deluxe Edition, v1.0.2 + 5 DLC/Bonuses]|1DMmfpVAc7MVVejWHMwJCfqrun9h-dXZv|1C4SDOhTyk26wWj0VmB1BTlluRlhOjFWy
@@ -907,13 +907,13 @@ Tales of Xillia Remastered [Deluxe Edition, v1.0.2 + 5 DLC/Bonuses]|1DMmfpVAc7MV
 One More Night [+ Windows 7 Fix]|1Kn09-sJL10w_XNryOzWqdmJvC_da9htN|1DkMhIc4xa7aw2lpsbwyMVHWEEzRmfUCS
 The Riftbreaker [Complete Pack, v2.0 (1092/718) + 3 DLCs + Bonus Soundtrack]|1ylK8mhhdRHSmuvrFuB0FExoO_pvdRDPe
 ---The Riftbreaker|md|1vjml8UVGc6X7lcR33d7Q1Nwvff_8A5S5
-Psycho-Sleuth Deluxe Edition [v0.0.233 + Bonus Content]|13jveWbA6V5MU1i7hRfgXRtDu99bXI45f|1qH2dTonXGwiKGwOo54kYOP7yaqYKPgSC
+Psycho-Sleuth [Deluxe Edition v0.0.233 + Bonus Content]|13jveWbA6V5MU1i7hRfgXRtDu99bXI45f|1qH2dTonXGwiKGwOo54kYOP7yaqYKPgSC
 Halls of Torment [Tormented Supporter Bundle v2026-10-20 + 4 DLCs/Bonuses]|1dw52GKPFkUrPSrjgz0luKbzrF-_1oUoY
-Rage 2 Deluxe Edition [v1.09 + All DLCs and Expansions]|1N6TcJs7nb9k5CpQxDsUf1GxcfezM2qrQ|1oByB0bJX5y_cboSf0LYLh8bRSk-T_V7U
-Rage Anarchy Edition [v1.0.35 + All DLCs]|1be0G7jX4m0v3hl1mYUUrhnZ89QA6Jrhi
+Rage 2 [Deluxe Edition v1.09 + All DLCs and Expansions]|1N6TcJs7nb9k5CpQxDsUf1GxcfezM2qrQ|1oByB0bJX5y_cboSf0LYLh8bRSk-T_V7U
+Rage [Anarchy Edition v1.0.35 + All DLCs]|1be0G7jX4m0v3hl1mYUUrhnZ89QA6Jrhi
 Deus Ex Mankind Divided [Digital Deluxe Edition – v1.19 build 801.0 + All DLCs + Bonus Content (Re-repack)]|1aWJzTcQmRpgZL5c3VhQ6OrsaZfsnVQK0|1E5HjBLprvxja1e9j0GyJiYlAyLYL8URw
 Lost In Vivo|pagina|https://drive.google.com/open?id=1Tdm9a4_1ZgQWKeJSGs8HRkUHv1k5s3N6&usp=drive_fs|1_1KqucH36zj6tH7XWPByjmZWU7tz68WV
-Enslaved Odyssey To The West Premium Edition [Build 159687 + DLCs]|1wMlA1drI8EFq98aHnqtlxjMct_RJHduW|1NIKeJ5DpSQuWns9BA4kZTGe3OqDlFpk_
+Enslaved Odyssey To The West [Premium Edition Build 159687 + DLCs]|1wMlA1drI8EFq98aHnqtlxjMct_RJHduW|1NIKeJ5DpSQuWns9BA4kZTGe3OqDlFpk_
 The Saboteur [GOG DRM-Free]|1__FVD5EYFKJk46kt1Yr82IFRY19ozij2|1rtwFM-pWndWRtSEe45bwqpwSWE07d0kI
 Binary Domain [19.02.2013 (Update 3) Dan Marshall Pack DLC, Multiplayer Map Pack]|1NwjZG1doFjWdGWQJt8k36-YhNCvwtSEC
 Singularity [v.1.1]|1VRmJ1toY3XsBPEJddRkMCtg-dEk6Wi2t
@@ -924,20 +924,20 @@ Full Metal Schoolgirl [v1.01 + 17 DLCs]|1tKO8cpN3JIFwLVPK8cMvAgA-O1lKZMrk
 Titanfall 2 [v2.0.11.0]|10UX6jwN6DuTX1TA8MIpZ5sspuRIlDW4L|1kWYKxwTTVHLXBzqtx62Q-RXBeWe--VGi
 Vampyr|11Sfty4S2MAs41Ky3l78rmipxrBEaMNKn|1ccdVeKx1QeIhddCgGxyZZ7lUyeC5D-oo
 The Order 1886|1f0kwWy6LKYpEI8Dfs-mxtKL3QDQX8P8F|16pmSPFuWEMf9yj4JSXVdRf5YNbET3RY7
-Prey Digital Deluxe Edition [Build 10966486 (38551) GOG + 2 DLCs]|1fAfXDBqiO0HkeATM84gVDdlh_9G_iCyX|1Zw--t4oJCdn-5DNMeugpIDMg3QfT0Yt1
-NieR Automata Game of the YoRHa Edition [+ All DLCs + Bonus]|1kyzibyT1T5TpVuc_n1JiyaLpi-XlBDND|1e2hovwiMBS6NreptzKa21Yr3Fh-G9xj4
+Prey [Digital Deluxe Edition Build 10966486 (38551) GOG + 2 DLCs]|1fAfXDBqiO0HkeATM84gVDdlh_9G_iCyX|1Zw--t4oJCdn-5DNMeugpIDMg3QfT0Yt1
+NieR Automata [Game of the YoRHa Edition + All DLCs + Bonus]|1kyzibyT1T5TpVuc_n1JiyaLpi-XlBDND|1e2hovwiMBS6NreptzKa21Yr3Fh-G9xj4
 Vanquish|1vCDePk9f3szHlwV53kFKtvrkUsgaDQpD|1WxMYP3t2iTeid91nzYvaLdtmWWCwWxqB
-AI Limit Deluxe Edition [Build 22521250 + 3 DLCs]|1MRY-iJFWSp9x_xh6s52LDlRaNOkP_oVo
+AI Limit [Deluxe Edition Build 22521250 + 3 DLCs]|1MRY-iJFWSp9x_xh6s52LDlRaNOkP_oVo
 ---AI Limit Deluxe Edition|md|1OTYAXLjaU1qnuxoAouk1ssoZlkOee9Hk
 Black Mesa Definitive Edition [Build 26713286]|1x-8CTdoUebTBGW_B4iD24uK2U26myzSc|1YkLRQATW2jx37x42Kcbuz9pT8OHfucKZ
 Star Fox [v1.2.0 + Switch 2 Emulator + Recomp]|11BEc8OS7wk4mM_QCEK9Q3n1s7s0CH5Hx|1wXs-pFneF_yg7axATSGESBSs3HR-ZpFy
-Highway Police Simulator S.W.A.T. Edition [v1.1.0.28847 + DLC]|1U4k4kMWVA5vGOKiU9DA5OXaY3ZJiwOA4|1fHlaY6awBq0th6dpq_vEaQor4QWmV9rk
+Highway Police Simulator [S.W.A.T. Edition v1.1.0.28847 + DLC]|1U4k4kMWVA5vGOKiU9DA5OXaY3ZJiwOA4|1fHlaY6awBq0th6dpq_vEaQor4QWmV9rk
 ---Highway Police Simulator S.W.A.T. Edition|md|15uXcmz8p7eBFk7qEW7X6t4MqMXMKUC-7
 The Rogue Prince of Persia [v1.1.0]|1Mx_6AZg_DLrnLP-pip9lnq7bo7BRL0M2|1vKW_1zg3fbO5_2sc9HkCVn7qoA5vGl2t
 Nocturnal 2|1-qUc1GIr0lll737RF94mVKl10QeCk3VU|19cqc0wm7xaYH-C_OxA5M4uRyvx7IZfQk
 Football Manager 27 [v27.0.1]|1scC_Kqe7ai5GHr8JsGfc2Fo28wxILJdA|1zeFnNNvNdSYpus2xU_AmxLgoHDxtWvu1
 Ground Branch [v1.1.0 Build 22612]|1StScR_hENidhwKzUCgThnDN0nzpV4k69
-BALL x PIT The Rise and Fall of Ballbylon Bundle [v1.308 + 3 DLCs/Bonuses]|1syQ1-s3nKfSNKZPUhx9ZgUDPAhXAZDea|1TVnCMkrN0nTsaRSiMifVUnxJYgqnJKAX
+BALL x PIT [The Rise and Fall of Ballbylon Bundle [v1.308 + 3 DLCs/Bonuses]|1syQ1-s3nKfSNKZPUhx9ZgUDPAhXAZDea|1TVnCMkrN0nTsaRSiMifVUnxJYgqnJKAX
 Survival Fountain of Youth Captain’s Edition [Build_1835 + 3 DLCs]|1mWhjp-WVsCVQvwx1w5oe5y7n7QXoiE40
 The Witchs Bakery|1Fo2CGybb5S50bjb4S_qmvxU6ItvvS2Dk
 Witch Cabin Cleanup|1sDARChjghMg6N0UTXbv9SLlFJAZYS-sS

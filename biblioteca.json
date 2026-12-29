@@ -62,7 +62,7 @@
       "sha256": "21b1727bd9592b55e5f77a3bcbbf512fc11a654b8d8b7159e2c42ccdbf7e95e6"
     },
     {
-      "path": "imagenes/Aeterna Noctis Ultimate Edition.webp",
+      "path": "imagenes/Aeterna Noctis.webp",
       "size": 39160,
       "sha256": "abff01625a53368355852375651297cfe50fd0f61b1048ea48513d7fcb23f7b6"
     },
@@ -102,7 +102,7 @@
       "sha256": "186af2aff7bc82b2f884827d733e32e94e85b286a316edb5d229ba0bc1b760bb"
     },
     {
-      "path": "imagenes/AI Limit Deluxe Edition.webp",
+      "path": "imagenes/AI Limit.webp",
       "size": 70386,
       "sha256": "cd710f43e11be69419f8e6e81ee48a750713e73751a3341290dc02d91ab66b8c"
     },
@@ -352,7 +352,7 @@
       "sha256": "18f57aace6f75512e81c5064fbb48bb297e46ce2acd4f260e8150b8a7a52df0e"
     },
     {
-      "path": "imagenes/BALL x PIT The Rise and Fall of Ballbylon Bundle.webp",
+      "path": "imagenes/BALL x PIT.webp",
       "size": 47168,
       "sha256": "ff1d053fcd3de7b033f2fde02f439582f19eabd205be95a0a847c3a555e32cdd"
     },
@@ -487,7 +487,7 @@
       "sha256": "a7faee689c3668385262c2aaca041067b849da63a71cebc30444ff2fe294eff1"
     },
     {
-      "path": "imagenes/Blitzkrieg 3 Deluxe Edition.webp",
+      "path": "imagenes/Blitzkrieg 3.webp",
       "size": 28622,
       "sha256": "c6a4bdee1339828ca2b69ff2588e243960f71bbea2135f2db538e2a6bbeee22e"
     },
@@ -1082,7 +1082,7 @@
       "sha256": "291e058f6e38a5a4ef62f445a9a796c400e1d2da429abc5ae2392013947393f9"
     },
     {
-      "path": "imagenes/Dinkum Official Soundtrack Edition.webp",
+      "path": "imagenes/Dinkum.webp",
       "size": 62808,
       "sha256": "8589b9b193e230198dabf0886b1eb47933837c2375944f174413ecf925f4083c"
     },
@@ -1347,7 +1347,7 @@
       "sha256": "17b41c767f36c6be1cb15985a91970108ed9f0a8e1bf70e1f33b01f55dd43b78"
     },
     {
-      "path": "imagenes/Enslaved Odyssey To The West Premium Edition.webp",
+      "path": "imagenes/Enslaved Odyssey To The West.webp",
       "size": 81102,
       "sha256": "d1722b10150ff1aa2ea68c996d107fd1561ea8458dffb4dfeb3c20081c5f46ca"
     },
@@ -1712,7 +1712,7 @@
       "sha256": "9c356f94384bd8963431c631c3c3c1506dab91d5f04f3ffd95f3a3fdd7ea0f87"
     },
     {
-      "path": "imagenes/Goat Simulator 3 Multiversal Travelers Bundle.webp",
+      "path": "imagenes/Goat Simulator 3.webp",
       "size": 54660,
       "sha256": "aff44d50e848922dfa81949f21d9b86bf46f2c58ac5bec205280913cbe28472f"
     },
@@ -1957,7 +1957,7 @@
       "sha256": "f206df84e0bbb068f495cb95708da214416e3b2c80177d7aa8f8313a80e1a029"
     },
     {
-      "path": "imagenes/Highway Police Simulator S.W.A.T. Edition.webp",
+      "path": "imagenes/Highway Police Simulator.webp",
       "size": 22380,
       "sha256": "7d775106a1a7d9046b596c712da1cdcb55bf2c27a5e9d05dfcb5f0271616386e"
     },
@@ -2057,7 +2057,7 @@
       "sha256": "ca8e0e1fffcfc5cf6e5a2ba1eeb89bc2bd0e03023589f1c2006797abb82969f7"
     },
     {
-      "path": "imagenes/I Am Your Beast Complete Edition.webp",
+      "path": "imagenes/I Am Your Beast.webp",
       "size": 73874,
       "sha256": "44cac273f28e904e3472e9bd24ae4ead6388e1e5da54cda6fc735dbce3a123d1"
     },
@@ -2102,7 +2102,7 @@
       "sha256": "0ee90fc13f722a7f8f944fd66689cc9589a5bce2044373832dd75ed37e4dc8f4"
     },
     {
-      "path": "imagenes/Intravenous 2 Supporter Bundle.webp",
+      "path": "imagenes/Intravenous 2.webp",
       "size": 21076,
       "sha256": "cd06148bcc65726964a27dafee0614fc79221db8431e4b6ad322cdbbf65695e6"
     },
@@ -2477,7 +2477,7 @@
       "sha256": "662f111220cd3f8948cfd680db90f83fcd7047ec5d7ccb9dd451b61dab484a98"
     },
     {
-      "path": "imagenes/Marvel’s Midnight Suns Legendary Edition.webp",
+      "path": "imagenes/Marvel’s Midnight Suns.webp",
       "size": 75312,
       "sha256": "26f27b5b9cc634ee218c5b576f475748f5ab4f775dccbce9a572e79ba476fb99"
     },
@@ -2682,7 +2682,7 @@
       "sha256": "b301609456ff5cfcb8f9128bbc825022c30e4d56908beded110f07f6af365015"
     },
     {
-      "path": "imagenes/Mr. Prepper Complete Edition.webp",
+      "path": "imagenes/Mr. Prepper.webp",
       "size": 85906,
       "sha256": "5ba82796e635fea3c3d62d337c9ba1dac53c45a8172628abe1cc366f6232e0ce"
     },
@@ -2777,7 +2777,7 @@
       "sha256": "f049e2ef1a77e0be2aa70bf0a349e03816a9d825f2d98f98a8d45a228cf64baf"
     },
     {
-      "path": "imagenes/NieR Automata Game of the YoRHa Edition.webp",
+      "path": "imagenes/NieR Automata.webp",
       "size": 51260,
       "sha256": "776cc397d0d9dc9a31e52440dd5bda5321eaabbc9c97ec75b7442c2ccdf26634"
     },
@@ -3087,7 +3087,7 @@
       "sha256": "030902fc18c9bb5888e4e08aed85a8ba372de38b7b41adecf1f651e47a681275"
     },
     {
-      "path": "imagenes/Prey Digital Deluxe Edition.webp",
+      "path": "imagenes/Prey.webp",
       "size": 37598,
       "sha256": "5205dd89941137e32166858e523e3a51631e4e94ad174eaf2bd78cad24d3bd37"
     },
@@ -3122,7 +3122,7 @@
       "sha256": "24006c3d5437846765662a883a98df3b91117258ea18a91122fc4fd49af84dd4"
     },
     {
-      "path": "imagenes/Psycho-Sleuth Deluxe Edition.webp",
+      "path": "imagenes/Psycho-Sleuth.webp",
       "size": 32128,
       "sha256": "f40ba469929097093190897e0d08305a0f917217b680da7a2314fbe6f722a5aa"
     },
@@ -3172,19 +3172,19 @@
       "sha256": "bee2ca4ee64f212b84304b0e8abef2d2b60c4d3c3df11cc0cc50e3c1f09b056e"
     },
     {
-      "path": "imagenes/Rage 2 Deluxe Edition.webp",
+      "path": "imagenes/Rage 2.webp",
       "size": 87418,
       "sha256": "d367ed92bf55f15d7f05fce840e98f92352d88e2e743c8fb0066d209de7f362b"
-    },
-    {
-      "path": "imagenes/Rage Anarchy Edition.webp",
-      "size": 98632,
-      "sha256": "1504315f6e8d79fe9c5e9c98da016e8ae375106b648c04d6d4bb7d63263013a1"
     },
     {
       "path": "imagenes/Rage of Towers.webp",
       "size": 26070,
       "sha256": "7c22d259dd21fcdc4422fcf792307d5c6310683622f3ccff61623a27134e1adc"
+    },
+    {
+      "path": "imagenes/Rage.webp",
+      "size": 98632,
+      "sha256": "1504315f6e8d79fe9c5e9c98da016e8ae375106b648c04d6d4bb7d63263013a1"
     },
     {
       "path": "imagenes/Raidou Remastered The Mystery of the Soulless Army.webp",
@@ -3197,7 +3197,7 @@
       "sha256": "76bccf120d7c9f1f79629361a0ce7931c97e2103cf9328f4c8977dfd61165f33"
     },
     {
-      "path": "imagenes/Railway Empire 2 Deluxe Edition.webp",
+      "path": "imagenes/Railway Empire 2.webp",
       "size": 88900,
       "sha256": "247bb725cd09bf2903f855cea47e1a062d3e5d4371cb6de5ea80e32cfa78413e"
     },
@@ -3862,7 +3862,7 @@
       "sha256": "1f905ebbd4bf7a3f72e9925bcb27a3e75964e9484eb5e939d4a987a461b3896e"
     },
     {
-      "path": "imagenes/Stellaris Ultimate Bundle.webp",
+      "path": "imagenes/Stellaris.webp",
       "size": 28132,
       "sha256": "f64eccbdcead3950dbd4b85d18dca0ccab330f53d970f27503c2d8aa51cfa28d"
     },
@@ -3872,7 +3872,7 @@
       "sha256": "36f5fcdd59304a855016f59c4ddbdce64a251fd168a7760bf0ad50ef5f1dedcb"
     },
     {
-      "path": "imagenes/Stray Soundtrack Edition.webp",
+      "path": "imagenes/Stray.webp",
       "size": 35978,
       "sha256": "7084ec0a77f72bde7ff636b5d140e3498b7c99484e3b30246822322e38407e67"
     },
@@ -4542,7 +4542,7 @@
       "sha256": "5a83a45ed4c815936bd9561ccc808440aef208f0825dd1d2dc5a15efadad1d10"
     },
     {
-      "path": "imagenes/Trail Out Complete.webp",
+      "path": "imagenes/Trail Out.webp",
       "size": 22248,
       "sha256": "bef7c8db521cf9bb83894f1810037124c0fb1e44188fe7810733df411996ae2b"
     },
@@ -4957,7 +4957,7 @@
       "sha256": "172246b006eea485ff313da7aed5592a397d8603de9b8897644a8786b840205c"
     },
     {
-      "path": "imagenes/Yasuke Simulator Digital Deluxe Edition.webp",
+      "path": "imagenes/Yasuke Simulator.webp",
       "size": 57912,
       "sha256": "aa21b8dc771c23ed9f35eb359883028958447d6afa4e9f26acb06b96a134a729"
     },
@@ -5342,32 +5342,32 @@
       "sha256": "0b739d3538f3eb71ddcfcd8d1714131340809872b253f264aa04134789279787"
     },
     {
-      "path": "capturas/Aeterna Noctis Ultimate Edition/1.webp",
+      "path": "capturas/Aeterna Noctis/1.webp",
       "size": 9940,
       "sha256": "271f037973aad57cf0cd0c4f8ea3ab3db522ee57f9274e9959234e480cb929ac"
     },
     {
-      "path": "capturas/Aeterna Noctis Ultimate Edition/2.webp",
+      "path": "capturas/Aeterna Noctis/2.webp",
       "size": 13424,
       "sha256": "99718aa25a3e97ce614ecba073eb10c56354cb7869d1d2c07318ff7da7dc5aa9"
     },
     {
-      "path": "capturas/Aeterna Noctis Ultimate Edition/3.webp",
+      "path": "capturas/Aeterna Noctis/3.webp",
       "size": 16360,
       "sha256": "d8a872c819d6cf2927b0a237f0ad03e1de179ba2b7448becf15260619cfd168c"
     },
     {
-      "path": "capturas/Aeterna Noctis Ultimate Edition/4.webp",
+      "path": "capturas/Aeterna Noctis/4.webp",
       "size": 25112,
       "sha256": "2d9e45e9913a9296c25362f61636b718990aad6dc412a6336ef6a40e5805ce48"
     },
     {
-      "path": "capturas/Aeterna Noctis Ultimate Edition/5.webp",
+      "path": "capturas/Aeterna Noctis/5.webp",
       "size": 11330,
       "sha256": "260e47f39f1d6b552f1b6fe2226a1af47970f3554857276c206c38199b05e19f"
     },
     {
-      "path": "capturas/Aeterna Noctis Ultimate Edition/6.webp",
+      "path": "capturas/Aeterna Noctis/6.webp",
       "size": 32104,
       "sha256": "2de38074f44882a1cb4077bd7578ca2c9b8b18ca6832b03c27feb5a30364cf40"
     },
@@ -5582,27 +5582,27 @@
       "sha256": "de69dc4dadc1f9874ea0000ce006f8c232ee3fd4fce0e6610090143a891d0b08"
     },
     {
-      "path": "capturas/AI Limit Deluxe Edition/1.webp",
+      "path": "capturas/AI Limit/1.webp",
       "size": 11030,
       "sha256": "195b0eb777703eaebdcde7b33c4938cff7e11cad9def46e22172cf8f59cd82c1"
     },
     {
-      "path": "capturas/AI Limit Deluxe Edition/2.webp",
+      "path": "capturas/AI Limit/2.webp",
       "size": 13990,
       "sha256": "8d6649751effe97397f36c4f477960aa1c160277d8d323b389a4b2e1cd9a988e"
     },
     {
-      "path": "capturas/AI Limit Deluxe Edition/3.webp",
+      "path": "capturas/AI Limit/3.webp",
       "size": 22170,
       "sha256": "4a3f1895c6537a14feeba7f2e0810fbf6b1abdf0e305d815e3a4ee8aef8297a2"
     },
     {
-      "path": "capturas/AI Limit Deluxe Edition/4.webp",
+      "path": "capturas/AI Limit/4.webp",
       "size": 14094,
       "sha256": "b3a247dab922197c52d7496703371ce4b6ec0c4433e87b36d4ac9f8f9078ad09"
     },
     {
-      "path": "capturas/AI Limit Deluxe Edition/5.webp",
+      "path": "capturas/AI Limit/5.webp",
       "size": 8808,
       "sha256": "55d3d62dfb11358c61eec208b17fc663d367a117c7e4ea35bd07e2972bc8495b"
     },
@@ -7067,32 +7067,32 @@
       "sha256": "7ca6a7d86cca71a429d074b663b29334a36c88fca68b7bddb3ce5a904aa14775"
     },
     {
-      "path": "capturas/BALL x PIT The Rise and Fall of Ballbylon Bundle/1.webp",
+      "path": "capturas/BALL x PIT/1.webp",
       "size": 29768,
       "sha256": "c27a4d46c1d5dd014bc41ad46a94cdee555502b5200cb94fd1e27fd41467dec9"
     },
     {
-      "path": "capturas/BALL x PIT The Rise and Fall of Ballbylon Bundle/2.webp",
+      "path": "capturas/BALL x PIT/2.webp",
       "size": 28512,
       "sha256": "af120834e2755b64b2a31d80e68dd1d86b4474363ac4ea030de60faa47cba7da"
     },
     {
-      "path": "capturas/BALL x PIT The Rise and Fall of Ballbylon Bundle/3.webp",
+      "path": "capturas/BALL x PIT/3.webp",
       "size": 23326,
       "sha256": "8cc796d307b33ffedeb02241e923343f69d4c9c2123ac85b589911811ac7fd23"
     },
     {
-      "path": "capturas/BALL x PIT The Rise and Fall of Ballbylon Bundle/4.webp",
+      "path": "capturas/BALL x PIT/4.webp",
       "size": 42548,
       "sha256": "4811e6c3efe40e63b43eee0bb61e03ff9f33480007c583e14aa0a1bd55297664"
     },
     {
-      "path": "capturas/BALL x PIT The Rise and Fall of Ballbylon Bundle/5.webp",
+      "path": "capturas/BALL x PIT/5.webp",
       "size": 28352,
       "sha256": "da89ab38270941cd459111725a6a05af025ca3b6a0669493de3f4fcea62455ae"
     },
     {
-      "path": "capturas/BALL x PIT The Rise and Fall of Ballbylon Bundle/6.webp",
+      "path": "capturas/BALL x PIT/6.webp",
       "size": 23026,
       "sha256": "e3d0e15ae0f6b179d001742e0ce50b8cd023c1161a4da2c6544ca0d63ede2967"
     },
@@ -7847,32 +7847,32 @@
       "sha256": "38ed24dc0f7ef169f2380699a5bc06a10f40c530d58ab169c5804590d7511589"
     },
     {
-      "path": "capturas/Blitzkrieg 3 Deluxe Edition/1.webp",
+      "path": "capturas/Blitzkrieg 3/1.webp",
       "size": 54692,
       "sha256": "54d275e70e7a0a1af90a77f2922e27255fab9db7d902f42cdd5f3fca7f65a54e"
     },
     {
-      "path": "capturas/Blitzkrieg 3 Deluxe Edition/2.webp",
+      "path": "capturas/Blitzkrieg 3/2.webp",
       "size": 43494,
       "sha256": "fbe6e2f33e82e02e1d58986ec6490a210ed666572bd3eff479794b4131bb05ae"
     },
     {
-      "path": "capturas/Blitzkrieg 3 Deluxe Edition/3.webp",
+      "path": "capturas/Blitzkrieg 3/3.webp",
       "size": 39598,
       "sha256": "fa545a24966c30b5af1d7d01bf94bc27634fab3ba0de47234f9afee41851ea35"
     },
     {
-      "path": "capturas/Blitzkrieg 3 Deluxe Edition/4.webp",
+      "path": "capturas/Blitzkrieg 3/4.webp",
       "size": 51912,
       "sha256": "b6dac468d1db197326298939572e42e37a2808051fe7423408891592b99f22b3"
     },
     {
-      "path": "capturas/Blitzkrieg 3 Deluxe Edition/5.webp",
+      "path": "capturas/Blitzkrieg 3/5.webp",
       "size": 63134,
       "sha256": "be2c8b4474b27c7515437173bc2a93fb82d355c1f6a3f786e689d717d81dae6e"
     },
     {
-      "path": "capturas/Blitzkrieg 3 Deluxe Edition/6.webp",
+      "path": "capturas/Blitzkrieg 3/6.webp",
       "size": 54472,
       "sha256": "a68da4672790afc2afda7bd84818d8d70eea6cbb4a82a6aad2df4432b46cd010"
     },
@@ -11437,32 +11437,32 @@
       "sha256": "1c504d006699ec00d0056a893eeec8e9b2ba652f658e4a0176a3b5abe65370f3"
     },
     {
-      "path": "capturas/Dinkum Official Soundtrack Edition/1.webp",
+      "path": "capturas/Dinkum/1.webp",
       "size": 54810,
       "sha256": "0932b7d7f9bbc1ef9f10443d86ee66fd4fbfa300355289cb208262feff19f986"
     },
     {
-      "path": "capturas/Dinkum Official Soundtrack Edition/2.webp",
+      "path": "capturas/Dinkum/2.webp",
       "size": 36252,
       "sha256": "aeaad084bc64ede2e871a4f3b4827aa9ede992b42ef070e061202d50ef4e2eab"
     },
     {
-      "path": "capturas/Dinkum Official Soundtrack Edition/3.webp",
+      "path": "capturas/Dinkum/3.webp",
       "size": 60452,
       "sha256": "3837ad9d416c15203d08c6d1495c3108f64a8d57e82af88468f0dc36ae651288"
     },
     {
-      "path": "capturas/Dinkum Official Soundtrack Edition/4.webp",
+      "path": "capturas/Dinkum/4.webp",
       "size": 19910,
       "sha256": "dbeb4107f4ef4aaa0bc8e0469b096c9019e2b177bcef18c031d1d634ff057038"
     },
     {
-      "path": "capturas/Dinkum Official Soundtrack Edition/5.webp",
+      "path": "capturas/Dinkum/5.webp",
       "size": 55000,
       "sha256": "c8337c4226e497379eb5af963a58fb160e18ba281006bd63e825e45d173ede79"
     },
     {
-      "path": "capturas/Dinkum Official Soundtrack Edition/6.webp",
+      "path": "capturas/Dinkum/6.webp",
       "size": 31746,
       "sha256": "d96b843aa40ed5d349d5a8af9ec40b001dbfb49bde265d4d31b46d326cc913f7"
     },
@@ -12992,32 +12992,32 @@
       "sha256": "6e3c87810e03e330842a2bc6a38d0a4295c0c3da6692da610b7b8b49e0659351"
     },
     {
-      "path": "capturas/Enslaved Odyssey To The West Premium Edition/1.webp",
+      "path": "capturas/Enslaved Odyssey To The West/1.webp",
       "size": 31520,
       "sha256": "ec948d7eb6e9e65c55d2b7da0c6e28db1ff8adcf1b0b0d6f43b8f09a95eb4707"
     },
     {
-      "path": "capturas/Enslaved Odyssey To The West Premium Edition/2.webp",
+      "path": "capturas/Enslaved Odyssey To The West/2.webp",
       "size": 34900,
       "sha256": "452258cad8774134aa96e7e5d904ecf7e98b58b03642f86e8b3d5711150ba50f"
     },
     {
-      "path": "capturas/Enslaved Odyssey To The West Premium Edition/3.webp",
+      "path": "capturas/Enslaved Odyssey To The West/3.webp",
       "size": 31832,
       "sha256": "0c8552b9d1fd1767573bc32f98b211a1bb513ed40d8a0718b7f4aff759637268"
     },
     {
-      "path": "capturas/Enslaved Odyssey To The West Premium Edition/4.webp",
+      "path": "capturas/Enslaved Odyssey To The West/4.webp",
       "size": 10320,
       "sha256": "b2d07be11571d6c79d8ff16f3da3e254e0ff51fe9ce04edfe156273c0b237db7"
     },
     {
-      "path": "capturas/Enslaved Odyssey To The West Premium Edition/5.webp",
+      "path": "capturas/Enslaved Odyssey To The West/5.webp",
       "size": 37284,
       "sha256": "9a2bf7921ec973dc09929c4d21139d100ac28aab7d68b51dfff6afee5f538ede"
     },
     {
-      "path": "capturas/Enslaved Odyssey To The West Premium Edition/6.webp",
+      "path": "capturas/Enslaved Odyssey To The West/6.webp",
       "size": 40952,
       "sha256": "2b1e4253a67f1970986771d56ba6ea3506a603e958775e30f427d789520aade0"
     },
@@ -15192,32 +15192,32 @@
       "sha256": "dcec30fcc187e189e3aace60a5b4ac776987610e8d52fe0f62501b052f42bb0e"
     },
     {
-      "path": "capturas/Goat Simulator 3 Multiversal Travelers Bundle/1.webp",
+      "path": "capturas/Goat Simulator 3/1.webp",
       "size": 30812,
       "sha256": "5c1243ed99828550e84e284e2c3589584c726322bd7ac772a2325b0e9f89129a"
     },
     {
-      "path": "capturas/Goat Simulator 3 Multiversal Travelers Bundle/2.webp",
+      "path": "capturas/Goat Simulator 3/2.webp",
       "size": 24618,
       "sha256": "4505352fc602616fd696383358e966510fe076b1ab6699aaa81da26b8f7f69f6"
     },
     {
-      "path": "capturas/Goat Simulator 3 Multiversal Travelers Bundle/3.webp",
+      "path": "capturas/Goat Simulator 3/3.webp",
       "size": 33448,
       "sha256": "92d33187a78f142b46cb8e0fcc198b37c3c0a86dda8ab1b5b70e3e1281535ec4"
     },
     {
-      "path": "capturas/Goat Simulator 3 Multiversal Travelers Bundle/4.webp",
+      "path": "capturas/Goat Simulator 3/4.webp",
       "size": 22606,
       "sha256": "2a3a5cab34bc9c69c4bf606345527fb5e68181baefdaf465590592aa201ef1da"
     },
     {
-      "path": "capturas/Goat Simulator 3 Multiversal Travelers Bundle/5.webp",
+      "path": "capturas/Goat Simulator 3/5.webp",
       "size": 25788,
       "sha256": "f8da65b86298adddc89eee6bd4b17337da20a746eb008b414a7557b635be4c9c"
     },
     {
-      "path": "capturas/Goat Simulator 3 Multiversal Travelers Bundle/6.webp",
+      "path": "capturas/Goat Simulator 3/6.webp",
       "size": 28712,
       "sha256": "d732dc0d4a6a718011818fcb74288513f30770b651fe0e9ea0d3ff69587aaa93"
     },
@@ -16682,37 +16682,37 @@
       "sha256": "743177989e4e23a4625213a49c288e041dcb759ca9a1360d60183fb7ceee0af7"
     },
     {
-      "path": "capturas/Highway Police Simulator S.W.A.T. Edition/1.webp",
+      "path": "capturas/Highway Police Simulator/1.webp",
       "size": 10648,
       "sha256": "5ce94737ad92bb6c970ebd4ae66271f61ad7cae4fea15cbd69c7b3a6ebfa6354"
     },
     {
-      "path": "capturas/Highway Police Simulator S.W.A.T. Edition/2.webp",
+      "path": "capturas/Highway Police Simulator/2.webp",
       "size": 20324,
       "sha256": "1409c42fd798ff0aef7286f90e5b7af2ed75d6c536b1ccdd0d51a17ccc8204d0"
     },
     {
-      "path": "capturas/Highway Police Simulator S.W.A.T. Edition/3.webp",
+      "path": "capturas/Highway Police Simulator/3.webp",
       "size": 16796,
       "sha256": "097e0f6726eb6af345f976133db883c66c1f52d29b3e7a28c0b45e5c5e4f7b6e"
     },
     {
-      "path": "capturas/Highway Police Simulator S.W.A.T. Edition/4.webp",
+      "path": "capturas/Highway Police Simulator/4.webp",
       "size": 16050,
       "sha256": "b6e469ccdfb7d8a1cddde08f35b3ebcde999c8784d928ecc433e83b35c66f3b4"
     },
     {
-      "path": "capturas/Highway Police Simulator S.W.A.T. Edition/5.webp",
+      "path": "capturas/Highway Police Simulator/5.webp",
       "size": 27104,
       "sha256": "05c2703dfca39ffaf6535ecb749dd250495c2a7ce7b7b78c637142409fb7ceac"
     },
     {
-      "path": "capturas/Highway Police Simulator S.W.A.T. Edition/6.webp",
+      "path": "capturas/Highway Police Simulator/6.webp",
       "size": 23052,
       "sha256": "ac0c99a7e8f4a92ad9ace04715dea620f5f868f5c7f360a8d516fdbb976c106e"
     },
     {
-      "path": "capturas/Highway Police Simulator S.W.A.T. Edition/7.webp",
+      "path": "capturas/Highway Police Simulator/7.webp",
       "size": 13224,
       "sha256": "328603f531bb1dbda7426c8ede0b432aee4e9f0625d79c4dfbfd945928866ff2"
     },
@@ -17282,32 +17282,32 @@
       "sha256": "4e3e6512a9648413ee3836773172202aa8f3bedc31be95a1c50d8ef99825ecca"
     },
     {
-      "path": "capturas/I Am Your Beast Complete Edition/1.webp",
+      "path": "capturas/I Am Your Beast/1.webp",
       "size": 19756,
       "sha256": "c8e46666f6072385bda1ddf557acf1129acf21c6ef4c89c6ff4d07e2c7aff8e7"
     },
     {
-      "path": "capturas/I Am Your Beast Complete Edition/2.webp",
+      "path": "capturas/I Am Your Beast/2.webp",
       "size": 18276,
       "sha256": "d42f12e57978c80b58fe5e9f992b49f2591d743a9d023eb4c75eb9d13a29ad66"
     },
     {
-      "path": "capturas/I Am Your Beast Complete Edition/3.webp",
+      "path": "capturas/I Am Your Beast/3.webp",
       "size": 31364,
       "sha256": "d98b8d37f6a781dfa503a2eb4230094879b5d754d7c4ad686d64c495ef657314"
     },
     {
-      "path": "capturas/I Am Your Beast Complete Edition/4.webp",
+      "path": "capturas/I Am Your Beast/4.webp",
       "size": 26144,
       "sha256": "6974b2061df3aef1886fd2f9526b3671cfcd283a112c1853b9f855acc9c21016"
     },
     {
-      "path": "capturas/I Am Your Beast Complete Edition/5.webp",
+      "path": "capturas/I Am Your Beast/5.webp",
       "size": 18014,
       "sha256": "34451ba8729d2a571863b91e70721bc8cfddbdb37d879fc0854cb02ef79f6005"
     },
     {
-      "path": "capturas/I Am Your Beast Complete Edition/6.webp",
+      "path": "capturas/I Am Your Beast/6.webp",
       "size": 12094,
       "sha256": "07a2ddf9965f29c91554392e13b3e43ae98d3f732913d6ba72bcebf60406638d"
     },
@@ -17552,32 +17552,32 @@
       "sha256": "bd180a7c23b52ff27647d9451c7cad179d19f13a62d6403d8a15d705403ac22b"
     },
     {
-      "path": "capturas/Intravenous 2 Supporter Bundle/1.webp",
+      "path": "capturas/Intravenous 2/1.webp",
       "size": 20004,
       "sha256": "47199eabef28f056e11d1dfcf9745a60d1f7e7dd5c891a758d2dd8e61ba738b7"
     },
     {
-      "path": "capturas/Intravenous 2 Supporter Bundle/2.webp",
+      "path": "capturas/Intravenous 2/2.webp",
       "size": 12102,
       "sha256": "ab83c28e2b1aed9b7fe4ba41bc00bc15abe590b0be7bcc362153c70084b24294"
     },
     {
-      "path": "capturas/Intravenous 2 Supporter Bundle/3.webp",
+      "path": "capturas/Intravenous 2/3.webp",
       "size": 14856,
       "sha256": "8218c00274b62bddcd608b7e57ee7dd0e95d75db1d6e7e0c27d8e672f0288699"
     },
     {
-      "path": "capturas/Intravenous 2 Supporter Bundle/4.webp",
+      "path": "capturas/Intravenous 2/4.webp",
       "size": 20042,
       "sha256": "33de4ebf6844adb8010349ffef73a0df941500d75d9908927d806a9846830463"
     },
     {
-      "path": "capturas/Intravenous 2 Supporter Bundle/5.webp",
+      "path": "capturas/Intravenous 2/5.webp",
       "size": 16162,
       "sha256": "64caf12d1f4e22753c8da728d6d2539bd76c1b6cc592423c7eb1fea0b1b61011"
     },
     {
-      "path": "capturas/Intravenous 2 Supporter Bundle/6.webp",
+      "path": "capturas/Intravenous 2/6.webp",
       "size": 14208,
       "sha256": "becc6ebfb91cb7b20d504437f078ed01b7a800e9e02eb2283ca6697f5dbc482b"
     },
@@ -19782,32 +19782,32 @@
       "sha256": "83eecec5c4d725a14e47c57a88216962a2dc6584400421f07440e0b6a86e240f"
     },
     {
-      "path": "capturas/Marvel’s Midnight Suns Legendary Edition/1.webp",
+      "path": "capturas/Marvel’s Midnight Suns/1.webp",
       "size": 31728,
       "sha256": "2cfa5a675afae836a8e74c1efb3b47294c44ea2d06ff4fb13cde0770dd52cd2d"
     },
     {
-      "path": "capturas/Marvel’s Midnight Suns Legendary Edition/2.webp",
+      "path": "capturas/Marvel’s Midnight Suns/2.webp",
       "size": 22482,
       "sha256": "ff219ebc811ed1a6f5669ee92470e27333c21c5ba5e31a200ec3b81e85b813b0"
     },
     {
-      "path": "capturas/Marvel’s Midnight Suns Legendary Edition/3.webp",
+      "path": "capturas/Marvel’s Midnight Suns/3.webp",
       "size": 21708,
       "sha256": "5f8849a3815ad84a3ad911de6f7ed7d7d338fd9318d015609e52ef37639a2dc7"
     },
     {
-      "path": "capturas/Marvel’s Midnight Suns Legendary Edition/4.webp",
+      "path": "capturas/Marvel’s Midnight Suns/4.webp",
       "size": 32998,
       "sha256": "af3f37b3b818b818b4505c47bae9573872ca8138f970650acf025552ff6bb79f"
     },
     {
-      "path": "capturas/Marvel’s Midnight Suns Legendary Edition/5.webp",
+      "path": "capturas/Marvel’s Midnight Suns/5.webp",
       "size": 20382,
       "sha256": "0110d3ac337e5fd56b6b43ffb4edbbdffb01ad15f4b58b1923d801e80a5f8800"
     },
     {
-      "path": "capturas/Marvel’s Midnight Suns Legendary Edition/6.webp",
+      "path": "capturas/Marvel’s Midnight Suns/6.webp",
       "size": 23660,
       "sha256": "d6e50e410c47ee1f69249addd3ecc36623f369cd150e33631ed2a1fce670d240"
     },
@@ -20997,32 +20997,32 @@
       "sha256": "20b6c5e54b57f31ff695203a0a3e7512e1270842f1d5262e1b06424b16c6b3dd"
     },
     {
-      "path": "capturas/Mr. Prepper Complete Edition/1.webp",
+      "path": "capturas/Mr. Prepper/1.webp",
       "size": 32710,
       "sha256": "7b875f66a7e4561c86c93ab7182430e18720305b5d729955d2b75fe714858673"
     },
     {
-      "path": "capturas/Mr. Prepper Complete Edition/2.webp",
+      "path": "capturas/Mr. Prepper/2.webp",
       "size": 24532,
       "sha256": "c5bc6be405d3c0a0a825c555689f21e96f30af78d99aabe0027eca8e0e9a5be3"
     },
     {
-      "path": "capturas/Mr. Prepper Complete Edition/3.webp",
+      "path": "capturas/Mr. Prepper/3.webp",
       "size": 10200,
       "sha256": "a221205cedaca36d0f192fa00c5a56f4edcf695846b06b278b4924d3ce56f846"
     },
     {
-      "path": "capturas/Mr. Prepper Complete Edition/4.webp",
+      "path": "capturas/Mr. Prepper/4.webp",
       "size": 16180,
       "sha256": "c9a2cd69fe191ae987fa73ca469e9022f601ce2cde918a864315d56e94b5c369"
     },
     {
-      "path": "capturas/Mr. Prepper Complete Edition/5.webp",
+      "path": "capturas/Mr. Prepper/5.webp",
       "size": 21390,
       "sha256": "e3d8250c7f63741b47a4a9f250d333e34370af13e7389e9f5db38a32600f14b3"
     },
     {
-      "path": "capturas/Mr. Prepper Complete Edition/6.webp",
+      "path": "capturas/Mr. Prepper/6.webp",
       "size": 14944,
       "sha256": "4926ed3ae088c5dc8011a5039c17fcdc1feec2accf58b414598d18e81856f2d2"
     },
@@ -21537,37 +21537,37 @@
       "sha256": "21fa03008d6ed282aac29608cc52445676afa7db66c15f778c0e4e6f406e833e"
     },
     {
-      "path": "capturas/NieR Automata Game of the YoRHa Edition/1.webp",
+      "path": "capturas/NieR Automata/1.webp",
       "size": 27636,
       "sha256": "7e928ef8746d7b6a915c853f04661d20247fdd013fd6bde2b753a9d4d29c294a"
     },
     {
-      "path": "capturas/NieR Automata Game of the YoRHa Edition/2.webp",
+      "path": "capturas/NieR Automata/2.webp",
       "size": 25016,
       "sha256": "4aa1a201da421c84a5dc979e03c6070ea64b10c4931c0282c8ccba830e94830c"
     },
     {
-      "path": "capturas/NieR Automata Game of the YoRHa Edition/3.webp",
+      "path": "capturas/NieR Automata/3.webp",
       "size": 10242,
       "sha256": "cf345b2863d5873909913710881e210ca5a6328fb5f7dda0590c3124f22cadf0"
     },
     {
-      "path": "capturas/NieR Automata Game of the YoRHa Edition/4.webp",
+      "path": "capturas/NieR Automata/4.webp",
       "size": 14676,
       "sha256": "c8dc9feb0bcd16e7dcc578a224e5eb3df0f1caad11f7bfded17b4e3abc3b5ec4"
     },
     {
-      "path": "capturas/NieR Automata Game of the YoRHa Edition/5.webp",
+      "path": "capturas/NieR Automata/5.webp",
       "size": 30392,
       "sha256": "ac02a52fd17558bca33fd4efa10d44eaecca31fef27f74fb5a10c4b19d22e0e0"
     },
     {
-      "path": "capturas/NieR Automata Game of the YoRHa Edition/6.webp",
+      "path": "capturas/NieR Automata/6.webp",
       "size": 27106,
       "sha256": "7143ef25c9becd5e58e42eb2cf08f473499dc2a26aeaaf793e0072d99603a5cd"
     },
     {
-      "path": "capturas/NieR Automata Game of the YoRHa Edition/7.webp",
+      "path": "capturas/NieR Automata/7.webp",
       "size": 33294,
       "sha256": "1e2d5a5c9b231f159cbec640e7dbfa267a095c33bf9c657595ae5ccaee8d71ca"
     },
@@ -23387,32 +23387,32 @@
       "sha256": "a21d8bdf9a3f27b113bdfb8a9dbd2c7e2d65ca52881833f2068abd0f6701d214"
     },
     {
-      "path": "capturas/Prey Digital Deluxe Edition/1.webp",
+      "path": "capturas/Prey/1.webp",
       "size": 40938,
       "sha256": "6c196234bb91964df4d61b8f5d51557eb0618f352e75d733592bea16a92213cc"
     },
     {
-      "path": "capturas/Prey Digital Deluxe Edition/2.webp",
+      "path": "capturas/Prey/2.webp",
       "size": 23060,
       "sha256": "00abccc59113ee313d9956f810f910cc622dade2ff1968b34560ef34c40129c9"
     },
     {
-      "path": "capturas/Prey Digital Deluxe Edition/3.webp",
+      "path": "capturas/Prey/3.webp",
       "size": 29584,
       "sha256": "669feb45498df9b5ed4bc30067a9d5fb101ddf03d81915dfafd54378b7a0538e"
     },
     {
-      "path": "capturas/Prey Digital Deluxe Edition/4.webp",
+      "path": "capturas/Prey/4.webp",
       "size": 22600,
       "sha256": "8f1dd508a205ac5f955e9d8654f19993d9fea38203948f9dd8d98f3d1bfe5c5e"
     },
     {
-      "path": "capturas/Prey Digital Deluxe Edition/5.webp",
+      "path": "capturas/Prey/5.webp",
       "size": 31764,
       "sha256": "158f16369f074d4a923cb14e6411867191547bedfb41d2aa08c7220166ff5a6b"
     },
     {
-      "path": "capturas/Prey Digital Deluxe Edition/6.webp",
+      "path": "capturas/Prey/6.webp",
       "size": 26934,
       "sha256": "a6d9cf5038c6dfe717fb271e58b3e15fe9f48f939100106c4e149049676d13ce"
     },
@@ -23592,32 +23592,32 @@
       "sha256": "f2cda42a9edaa22c1611636a3fa4bc62c6db27606371c21dd35e8887db177aab"
     },
     {
-      "path": "capturas/Psycho-Sleuth Deluxe Edition/1.webp",
+      "path": "capturas/Psycho-Sleuth/1.webp",
       "size": 24638,
       "sha256": "a3016a4f5fb9b5c060d8a3840c26cc6a922401d5b1719680f8a43945079f9bb6"
     },
     {
-      "path": "capturas/Psycho-Sleuth Deluxe Edition/2.webp",
+      "path": "capturas/Psycho-Sleuth/2.webp",
       "size": 22030,
       "sha256": "6244d4405ef559540078e8e936201560b0965ac5152a1442490ae466c440b708"
     },
     {
-      "path": "capturas/Psycho-Sleuth Deluxe Edition/3.webp",
+      "path": "capturas/Psycho-Sleuth/3.webp",
       "size": 27654,
       "sha256": "f069e219b2450eca77fb5774e070192c0d1c20a1627c5b6b50d6b2f4dee494bd"
     },
     {
-      "path": "capturas/Psycho-Sleuth Deluxe Edition/4.webp",
+      "path": "capturas/Psycho-Sleuth/4.webp",
       "size": 19786,
       "sha256": "81f7ae1c6c477003e6fb1fd30f26b8b919319efc8011bac7c1303cc9a822612d"
     },
     {
-      "path": "capturas/Psycho-Sleuth Deluxe Edition/5.webp",
+      "path": "capturas/Psycho-Sleuth/5.webp",
       "size": 19128,
       "sha256": "c26b331d1173be777f202aebdb040d1ccc2deabfd7df65ab8b98ba3fbffbb7de"
     },
     {
-      "path": "capturas/Psycho-Sleuth Deluxe Edition/6.webp",
+      "path": "capturas/Psycho-Sleuth/6.webp",
       "size": 20624,
       "sha256": "cb871829e6911d0309c384d62b5e47bdc1fd2fe4b38bfe33a442dca05de655fb"
     },
@@ -23882,64 +23882,64 @@
       "sha256": "7a1694652294323a5cefbcd93ae86ce4324a19ca749ab781add9bc9e38e279bd"
     },
     {
-      "path": "capturas/Rage 2 Deluxe Edition/1.webp",
-      "size": 19172,
-      "sha256": "ef18eedd06354f266283f3b9ad3282aef7ef4502584dfe77789f74cd629fc67c"
-    },
-    {
-      "path": "capturas/Rage 2 Deluxe Edition/2.webp",
-      "size": 23726,
-      "sha256": "ee1a5ae6360bef4cd8249a317f2b8cdedbf9ae5aa2c809f8ccfe8b546a323557"
-    },
-    {
-      "path": "capturas/Rage 2 Deluxe Edition/3.webp",
-      "size": 27496,
-      "sha256": "a347477c6cc7d0a26443e0411d176f95772f05380bc6d0fbc3f2a83f286645cd"
-    },
-    {
-      "path": "capturas/Rage 2 Deluxe Edition/4.webp",
-      "size": 24072,
-      "sha256": "ba16eb298a578c2fe49fe4d5ad772b6931e7d28f2b07775b186882f5caff8f8f"
-    },
-    {
-      "path": "capturas/Rage 2 Deluxe Edition/5.webp",
-      "size": 17158,
-      "sha256": "f5c97edd929abe8c5bf341902d31c32b1370e10d191cc3def0b55f92e9e4e672"
-    },
-    {
-      "path": "capturas/Rage 2 Deluxe Edition/6.webp",
-      "size": 14086,
-      "sha256": "3b5267328c50b1feef6481be531b8566d383d988beb70f9bfaec13077e26840c"
-    },
-    {
-      "path": "capturas/Rage Anarchy Edition/1.webp",
+      "path": "capturas/Rage/1.webp",
       "size": 20278,
       "sha256": "b5c1e184346fdbf90d50a4fde34ba008e5d6038c786b9230b5780020769e7089"
     },
     {
-      "path": "capturas/Rage Anarchy Edition/2.webp",
+      "path": "capturas/Rage/2.webp",
       "size": 19246,
       "sha256": "f85403e8c91dec1b65ce20ce685663cb165c5368215b4a0144fb79b8d7df18d5"
     },
     {
-      "path": "capturas/Rage Anarchy Edition/3.webp",
+      "path": "capturas/Rage/3.webp",
       "size": 28114,
       "sha256": "96fb79951cfbd52a48bdeb6f48f2898daf851ccd9bde50703bc1ebe060fd0b55"
     },
     {
-      "path": "capturas/Rage Anarchy Edition/4.webp",
+      "path": "capturas/Rage/4.webp",
       "size": 22278,
       "sha256": "8f8c58121279a0e6071202cf45e5be85803d9a0643ef3387fc885408d2485273"
     },
     {
-      "path": "capturas/Rage Anarchy Edition/5.webp",
+      "path": "capturas/Rage/5.webp",
       "size": 18292,
       "sha256": "cc0d401c6ca2286c74d8cbe3ca40a6bbc893e4d1650fd3a7e8e3e0f2fb14c50e"
     },
     {
-      "path": "capturas/Rage Anarchy Edition/6.webp",
+      "path": "capturas/Rage/6.webp",
       "size": 10072,
       "sha256": "c4f21f7f97d4f814081a6ce2b5bd258ab8dddbbd8d8bd21ec73cfaebeb82ec89"
+    },
+    {
+      "path": "capturas/Rage 2/1.webp",
+      "size": 19172,
+      "sha256": "ef18eedd06354f266283f3b9ad3282aef7ef4502584dfe77789f74cd629fc67c"
+    },
+    {
+      "path": "capturas/Rage 2/2.webp",
+      "size": 23726,
+      "sha256": "ee1a5ae6360bef4cd8249a317f2b8cdedbf9ae5aa2c809f8ccfe8b546a323557"
+    },
+    {
+      "path": "capturas/Rage 2/3.webp",
+      "size": 27496,
+      "sha256": "a347477c6cc7d0a26443e0411d176f95772f05380bc6d0fbc3f2a83f286645cd"
+    },
+    {
+      "path": "capturas/Rage 2/4.webp",
+      "size": 24072,
+      "sha256": "ba16eb298a578c2fe49fe4d5ad772b6931e7d28f2b07775b186882f5caff8f8f"
+    },
+    {
+      "path": "capturas/Rage 2/5.webp",
+      "size": 17158,
+      "sha256": "f5c97edd929abe8c5bf341902d31c32b1370e10d191cc3def0b55f92e9e4e672"
+    },
+    {
+      "path": "capturas/Rage 2/6.webp",
+      "size": 14086,
+      "sha256": "3b5267328c50b1feef6481be531b8566d383d988beb70f9bfaec13077e26840c"
     },
     {
       "path": "capturas/Rage of Towers/1.webp",
@@ -24032,32 +24032,32 @@
       "sha256": "3f1de9799bd97756e0b8bb27d6d8179f56bc539c708c489cde458a9a30c68fac"
     },
     {
-      "path": "capturas/Railway Empire 2 Deluxe Edition/1.webp",
+      "path": "capturas/Railway Empire 2/1.webp",
       "size": 29800,
       "sha256": "659f8e0c19d53c2a2f468081fc2c7df3cb096dcfa040094ed032d2902a451e59"
     },
     {
-      "path": "capturas/Railway Empire 2 Deluxe Edition/2.webp",
+      "path": "capturas/Railway Empire 2/2.webp",
       "size": 43612,
       "sha256": "084688cbf734694514c7c3044b99ca49983ad5ed485f6a6b9108c092b1954bc9"
     },
     {
-      "path": "capturas/Railway Empire 2 Deluxe Edition/3.webp",
+      "path": "capturas/Railway Empire 2/3.webp",
       "size": 26524,
       "sha256": "7aa6466bc1b7ab25d14cfe7365be412dd3c5a263d4d6c53889d59ade02c49da9"
     },
     {
-      "path": "capturas/Railway Empire 2 Deluxe Edition/4.webp",
+      "path": "capturas/Railway Empire 2/4.webp",
       "size": 33586,
       "sha256": "856a6d623ce8e7439f0d62d4bed725b904043bbf12c535fd5aa97a691f07ff51"
     },
     {
-      "path": "capturas/Railway Empire 2 Deluxe Edition/5.webp",
+      "path": "capturas/Railway Empire 2/5.webp",
       "size": 43018,
       "sha256": "f4d7da3ce358316d29d58ee76593f6b7d6010ba0960b61cc421f77a940a0a9ff"
     },
     {
-      "path": "capturas/Railway Empire 2 Deluxe Edition/6.webp",
+      "path": "capturas/Railway Empire 2/6.webp",
       "size": 35056,
       "sha256": "6aa958bc574127d3712fef70ffefe045ca0d83d0488caabe949c5ca38e7f1131"
     },
@@ -28052,32 +28052,32 @@
       "sha256": "b4e6fa096c984fc44c0fba904e9b7a2d7d14966b5326f8b9de8eef8491499353"
     },
     {
-      "path": "capturas/Stellaris Ultimate Bundle/1.webp",
+      "path": "capturas/Stellaris/1.webp",
       "size": 18250,
       "sha256": "4b7d2d0e61241d38d04b978d7c5cfe911897d2adecbf9de9db31090131a781dc"
     },
     {
-      "path": "capturas/Stellaris Ultimate Bundle/2.webp",
+      "path": "capturas/Stellaris/2.webp",
       "size": 8344,
       "sha256": "d60e3ea904c831bc15e17df7d92c9450179d83605a0c7f75f7f07a0d1c9ee10f"
     },
     {
-      "path": "capturas/Stellaris Ultimate Bundle/3.webp",
+      "path": "capturas/Stellaris/3.webp",
       "size": 16734,
       "sha256": "b26f1538eaf590e38c3456ce3b047ae2701b5fdb06453adfdf5d8301182237e9"
     },
     {
-      "path": "capturas/Stellaris Ultimate Bundle/4.webp",
+      "path": "capturas/Stellaris/4.webp",
       "size": 18898,
       "sha256": "b75f0c5cd187ce46449cfac1f522b05281b16e5ee2da9bea3a46e3bf59013279"
     },
     {
-      "path": "capturas/Stellaris Ultimate Bundle/5.webp",
+      "path": "capturas/Stellaris/5.webp",
       "size": 11424,
       "sha256": "2c847d42c0cbba07502cd5bded0b61e13785ace819352a0c6b60aac05d3ddbd5"
     },
     {
-      "path": "capturas/Stellaris Ultimate Bundle/6.webp",
+      "path": "capturas/Stellaris/6.webp",
       "size": 19242,
       "sha256": "8547dd5c292e3c188df31bc2161c3fd97f40bf32e4e635b5bf9f6ab4f74f84f0"
     },
@@ -28112,32 +28112,32 @@
       "sha256": "22c893ca07a7a534f1a5d68277afa4c94cd039608a546afe182a8e8515728278"
     },
     {
-      "path": "capturas/Stray Soundtrack Edition/1.webp",
+      "path": "capturas/Stray/1.webp",
       "size": 24704,
       "sha256": "22e8776bbf40f87fbc519c872cc23b08b02ef6e2c7ff9c30bf90cb9258853eb4"
     },
     {
-      "path": "capturas/Stray Soundtrack Edition/2.webp",
+      "path": "capturas/Stray/2.webp",
       "size": 11488,
       "sha256": "381d7b01719e55e0c07a25870322e1a4f93e5c39ea4e3363dd8a05fca45b8987"
     },
     {
-      "path": "capturas/Stray Soundtrack Edition/3.webp",
+      "path": "capturas/Stray/3.webp",
       "size": 21878,
       "sha256": "972deddcfbabf8a03381e0961ae45271ca7f14fad75323304bdd485d7d52f66e"
     },
     {
-      "path": "capturas/Stray Soundtrack Edition/4.webp",
+      "path": "capturas/Stray/4.webp",
       "size": 18828,
       "sha256": "89468ddf5a25c1f098cc28642ee48ce02401cd13020c53382372ca6bd8409a9a"
     },
     {
-      "path": "capturas/Stray Soundtrack Edition/5.webp",
+      "path": "capturas/Stray/5.webp",
       "size": 13050,
       "sha256": "15e502453315e5b717f7bfbdeee167def3d262512391a62a97f1436125ed6954"
     },
     {
-      "path": "capturas/Stray Soundtrack Edition/6.webp",
+      "path": "capturas/Stray/6.webp",
       "size": 8090,
       "sha256": "65122016b559d830945630b5839252f00631468c3d6a1716a423a507eecbc61b"
     },
@@ -32142,32 +32142,32 @@
       "sha256": "b92f47f7bb38ace06fd549765acf01214450f7fe49ef949b53959849e89c33aa"
     },
     {
-      "path": "capturas/Trail Out Complete/1.webp",
+      "path": "capturas/Trail Out/1.webp",
       "size": 31240,
       "sha256": "8370e08a872bcf28f2aca5edfef4ecef0c2bdc89b7f59f1c6a74c9171b3d01a0"
     },
     {
-      "path": "capturas/Trail Out Complete/2.webp",
+      "path": "capturas/Trail Out/2.webp",
       "size": 29132,
       "sha256": "38d4fc6ea2f96f19afa2e20e3ac35f423f0202a0a26b1110bb074293f7eda04c"
     },
     {
-      "path": "capturas/Trail Out Complete/3.webp",
+      "path": "capturas/Trail Out/3.webp",
       "size": 16738,
       "sha256": "b7cd266358454ff0f1830113c3e1734a26f8c5c8e81e02896ad5a72e26a59d6d"
     },
     {
-      "path": "capturas/Trail Out Complete/4.webp",
+      "path": "capturas/Trail Out/4.webp",
       "size": 17444,
       "sha256": "a1c3146d1b36969e773448dc5a21c411019c910843ab26a2636331cecbe2bc5e"
     },
     {
-      "path": "capturas/Trail Out Complete/5.webp",
+      "path": "capturas/Trail Out/5.webp",
       "size": 23176,
       "sha256": "0f9410a415be3aec389feaca33337d56a1481cf8a009be6a291ec35cc5fc0a4c"
     },
     {
-      "path": "capturas/Trail Out Complete/6.webp",
+      "path": "capturas/Trail Out/6.webp",
       "size": 18002,
       "sha256": "04ad2d944a23c1cff488c00ffc1726b147800439e197067cd78401f42b28e188"
     },
@@ -34612,27 +34612,27 @@
       "sha256": "ecdcaec950d11b6b83a61c17e74ed5ffe188b42cc742e1996d88343727fc73d2"
     },
     {
-      "path": "capturas/Yasuke Simulator Digital Deluxe Edition/1.webp",
+      "path": "capturas/Yasuke Simulator/1.webp",
       "size": 18416,
       "sha256": "7ff29c0e0aa323cae524c169de970831b42673fce08068ee006a03b38668dbbf"
     },
     {
-      "path": "capturas/Yasuke Simulator Digital Deluxe Edition/2.webp",
+      "path": "capturas/Yasuke Simulator/2.webp",
       "size": 20676,
       "sha256": "fb8fa758b76da032814ead2e96ea7211abac53362c49f1d4b94a47fe8616ebb3"
     },
     {
-      "path": "capturas/Yasuke Simulator Digital Deluxe Edition/3.webp",
+      "path": "capturas/Yasuke Simulator/3.webp",
       "size": 24092,
       "sha256": "958ba66a6e3ca7706d0b5b977b1d6122976c33bea6c6c7bd61d0f5fa0028c3cc"
     },
     {
-      "path": "capturas/Yasuke Simulator Digital Deluxe Edition/4.webp",
+      "path": "capturas/Yasuke Simulator/4.webp",
       "size": 31488,
       "sha256": "4626cb5cc5a4d4d94defb93e5af3a641e212f4e08eca0725e4210166a232a312"
     },
     {
-      "path": "capturas/Yasuke Simulator Digital Deluxe Edition/5.webp",
+      "path": "capturas/Yasuke Simulator/5.webp",
       "size": 30794,
       "sha256": "d1ee049175c267fd41309a5b749bd7a3e36a1ed991a35a58f02c85f1167cc80b"
     },
@@ -34847,7 +34847,7 @@
       "sha256": "9837c4362e7afa5fac986d6f354db1ee46527921292ff9fad5256c8e1a73c3de"
     },
     {
-      "path": "sinopsis/Aeterna Noctis Ultimate Edition.txt",
+      "path": "sinopsis/Aeterna Noctis.txt",
       "size": 925,
       "sha256": "6806e647cda732e05f9492c85f39840ff8a7275ddd2b82247502d4f348deb821"
     },
@@ -34887,7 +34887,7 @@
       "sha256": "2b005edfaf619c4d2842bea145a55b67dce6a0725207a47bc537a7fa1656c40e"
     },
     {
-      "path": "sinopsis/AI Limit Deluxe Edition.txt",
+      "path": "sinopsis/AI Limit.txt",
       "size": 852,
       "sha256": "037613c1c93cc476707094fa517bb7a3a5e613d11840b68076a5a2259e0fda72"
     },
@@ -35137,7 +35137,7 @@
       "sha256": "0a51b80c7124755fb609b6ac8bca9cbcc67e96b19b3a6be7b22d22de978bd230"
     },
     {
-      "path": "sinopsis/BALL x PIT The Rise and Fall of Ballbylon Bundle.txt",
+      "path": "sinopsis/BALL x PIT.txt",
       "size": 418,
       "sha256": "221baa1c080acd1127ccc620537e8f99f387242f20ea31ac3d7c34121f9a8c94"
     },
@@ -35272,7 +35272,7 @@
       "sha256": "ac20939da92935f7a5bf4e6b92e5c3993a2103723d68f11dd8e269eb6b8944c0"
     },
     {
-      "path": "sinopsis/Blitzkrieg 3 Deluxe Edition.txt",
+      "path": "sinopsis/Blitzkrieg 3.txt",
       "size": 1310,
       "sha256": "26237a48b76138d7ef3c171a61a0bb253e418074c92d862950d60c32433cdfb8"
     },
@@ -35867,7 +35867,7 @@
       "sha256": "dbed84d76649c1af98508dc288bd1eaaf660618b340278d6b711bfa57642e6f2"
     },
     {
-      "path": "sinopsis/Dinkum Official Soundtrack Edition.txt",
+      "path": "sinopsis/Dinkum.txt",
       "size": 1066,
       "sha256": "f8f7f2d0e36dd68d049f3f595d50715cd9d6486be2f55e8fa52bde2b1bbda348"
     },
@@ -36132,7 +36132,7 @@
       "sha256": "8ab86c8726ab7f41cb1429e2b4b37256b6d4db1ec145baa2f0de4adc9d93cd56"
     },
     {
-      "path": "sinopsis/Enslaved Odyssey To The West Premium Edition.txt",
+      "path": "sinopsis/Enslaved Odyssey To The West.txt",
       "size": 1291,
       "sha256": "2d0576d4daf3e1fba332bc974ba4713d493c2b921d97b705a7ea3ebbbd302e6d"
     },
@@ -36497,7 +36497,7 @@
       "sha256": "2c0397b0b0f22867cb19d3f8542a3ff79f0c6e39fe28b11c81a24aedf7a40400"
     },
     {
-      "path": "sinopsis/Goat Simulator 3 Multiversal Travelers Bundle.txt",
+      "path": "sinopsis/Goat Simulator 3.txt",
       "size": 1007,
       "sha256": "41f881ddbc594e6ffa8f57e03113ae054e93c20aa019761b0169bf69a81f2e8f"
     },
@@ -36742,7 +36742,7 @@
       "sha256": "b49885057b2636db568097ccb7eb7f6db34de6c26fb3fd2f501d5bafd911fc81"
     },
     {
-      "path": "sinopsis/Highway Police Simulator S.W.A.T. Edition.txt",
+      "path": "sinopsis/Highway Police Simulator.txt",
       "size": 1088,
       "sha256": "57f7a1573f7d53baab18ae4927dca38c818efa0e38b44f3cf9025c67d9568b39"
     },
@@ -36842,7 +36842,7 @@
       "sha256": "1ab24730e6c659e5dfb4bf136a1aea943f970be1d7171823f1e7584698a1bb49"
     },
     {
-      "path": "sinopsis/I Am Your Beast Complete Edition.txt",
+      "path": "sinopsis/I Am Your Beast.txt",
       "size": 754,
       "sha256": "61432934a1c731e47e9d61ae1edfa96741a47f4a978f7c951aaa9c633411335e"
     },
@@ -36887,7 +36887,7 @@
       "sha256": "0632a074679260a230ae5bb8d1e51e9de0c88bfa2dc902e7237dc6e04d51057b"
     },
     {
-      "path": "sinopsis/Intravenous 2 Supporter Bundle.txt",
+      "path": "sinopsis/Intravenous 2.txt",
       "size": 1602,
       "sha256": "2fbb1f5331faf4b6a040cd840ce1d80c50990f18442e2bc3c6446b763f0e9290"
     },
@@ -37262,7 +37262,7 @@
       "sha256": "7971b1e51ea07c28f3bdd2bf31e0fe415be9eae0b4dca718a2482b85530c9527"
     },
     {
-      "path": "sinopsis/Marvel’s Midnight Suns Legendary Edition.txt",
+      "path": "sinopsis/Marvel’s Midnight Suns.txt",
       "size": 2214,
       "sha256": "56d6a6852fff5a87fa57272b61fb8963131672867bad189a24c025f8701cd3b7"
     },
@@ -37467,7 +37467,7 @@
       "sha256": "1d1bd332e60e54e6e4782e77f7b163b10441c88db54c32f2d055b7265d5c89e1"
     },
     {
-      "path": "sinopsis/Mr. Prepper Complete Edition.txt",
+      "path": "sinopsis/Mr. Prepper.txt",
       "size": 1211,
       "sha256": "fa3b0a3402d1196070d5b17c7fcac6db738f9588fe5704f6cdcff2937762466d"
     },
@@ -37562,7 +37562,7 @@
       "sha256": "7645e6bff56eb9017d4707bf494ac66df5a5087bc4501d60ef7d1e8099a1ae11"
     },
     {
-      "path": "sinopsis/NieR Automata Game of the YoRHa Edition.txt",
+      "path": "sinopsis/NieR Automata.txt",
       "size": 1058,
       "sha256": "65a7292b7abcaa585049d6089f5004518e36bfb44d090c96cebd764c79f510ad"
     },
@@ -37872,7 +37872,7 @@
       "sha256": "b3c81ca02e0e238961bb892cd635bc87e8aeb70d7bd6386a0fe6fe201753aeef"
     },
     {
-      "path": "sinopsis/Prey Digital Deluxe Edition.txt",
+      "path": "sinopsis/Prey.txt",
       "size": 963,
       "sha256": "521656d3f8699dc42f152d3600e5a57b347ccbceadb672a443b1b68cd9f49295"
     },
@@ -37907,7 +37907,7 @@
       "sha256": "a82e09d397c1c2a304787bf4e2ddc281cd97114aa0d3b7ba10fdad38be761642"
     },
     {
-      "path": "sinopsis/Psycho-Sleuth Deluxe Edition.txt",
+      "path": "sinopsis/Psycho-Sleuth.txt",
       "size": 558,
       "sha256": "17430e166c24259348e36168823457e6d65a5157edf970b8e72ee0edf5390100"
     },
@@ -37957,19 +37957,19 @@
       "sha256": "3a4819204ce9dab4adc986c8c1ec90d7c9a93bdcb956e354ef32819d663e334b"
     },
     {
-      "path": "sinopsis/Rage 2 Deluxe Edition.txt",
+      "path": "sinopsis/Rage 2.txt",
       "size": 476,
       "sha256": "6a783ccd3f3eaad7ae2ae70695d2a165d0679f2f1ecea67ed856c927747e597b"
-    },
-    {
-      "path": "sinopsis/Rage Anarchy Edition.txt",
-      "size": 547,
-      "sha256": "d6df7e2f27a7bae4a917b9873ae84edef033eac2e01d098294ffad801170b3e7"
     },
     {
       "path": "sinopsis/Rage of Towers.txt",
       "size": 729,
       "sha256": "6df51d149c2bc7852e0e36d8ed985efb73a571b869d6282e4b15524ea25e5c34"
+    },
+    {
+      "path": "sinopsis/Rage.txt",
+      "size": 547,
+      "sha256": "d6df7e2f27a7bae4a917b9873ae84edef033eac2e01d098294ffad801170b3e7"
     },
     {
       "path": "sinopsis/Raidou Remastered The Mystery of the Soulless Army.txt",
@@ -37982,7 +37982,7 @@
       "sha256": "5b74e6364cf17f247d900cf0e5c30360ce137ae996ac90dcf5ddac098ef55cac"
     },
     {
-      "path": "sinopsis/Railway Empire 2 Deluxe Edition.txt",
+      "path": "sinopsis/Railway Empire 2.txt",
       "size": 1726,
       "sha256": "88e870a7d1d822c0b0b5c2e852952c1d26a54d529e12b2f6dcae66147b50397b"
     },
@@ -38647,7 +38647,7 @@
       "sha256": "58e49cd99bc48c1f605e99f6c6366a069654e05b489b4ea624709f96be6a5222"
     },
     {
-      "path": "sinopsis/Stellaris Ultimate Bundle.txt",
+      "path": "sinopsis/Stellaris.txt",
       "size": 851,
       "sha256": "30b3602363100b0b8b04fd102795e3b1f92f9d37372d5354ce84ab0d8ef22f87"
     },
@@ -38657,7 +38657,7 @@
       "sha256": "50ea9faf502bd96abb5fc001fa5dc6f9c5bb5e5a426e7a969e45a121f5ed6f96"
     },
     {
-      "path": "sinopsis/Stray Soundtrack Edition.txt",
+      "path": "sinopsis/Stray.txt",
       "size": 1020,
       "sha256": "7debdf818c26fdfba3deaea55cae02391de049e656f81e0f05ecdd18f04e7a3b"
     },
@@ -39327,7 +39327,7 @@
       "sha256": "a249d5ed93738627239c0af269703c9daa9bab01b0f167be18637252cc067822"
     },
     {
-      "path": "sinopsis/Trail Out Complete.txt",
+      "path": "sinopsis/Trail Out.txt",
       "size": 433,
       "sha256": "b633bec851ace1c570aaee69728e7fb0a4076c4061b09e439c8bacc8bf5a3d46"
     },
@@ -39742,7 +39742,7 @@
       "sha256": "5b98791e471320d439daf7c71f97d62b9c68f344000b9c536be2ae7f3a7d6223"
     },
     {
-      "path": "sinopsis/Yasuke Simulator Digital Deluxe Edition.txt",
+      "path": "sinopsis/Yasuke Simulator.txt",
       "size": 364,
       "sha256": "cf2c48d7f2d2c57c124f41ae14bd0f408d90dc16f7680c1e455620ac33d92168"
     },
@@ -39832,7 +39832,7 @@
       "sha256": "aac57fec8b763bbd8cbe61d6870ad4f032736b50f672f944796ba3e04130bbab"
     },
     {
-      "path": "datos/Aeterna Noctis Ultimate Edition.txt",
+      "path": "datos/Aeterna Noctis.txt",
       "size": 225,
       "sha256": "6ad50121fa5354fa33dcbe5524aae348e5a6920f82b73c525b84d62f3b6bcc12"
     },
@@ -39872,7 +39872,7 @@
       "sha256": "96bf13b8ec37e06310ecee433066cc6024169b6dc7aa809508ba8e164cbdb8f7"
     },
     {
-      "path": "datos/AI Limit Deluxe Edition.txt",
+      "path": "datos/AI Limit.txt",
       "size": 206,
       "sha256": "fb4ba3b73fe5b5d2b3274b207a647aba00ad1cf7b3eb41ed6388fcedbaecf367"
     },
@@ -40122,7 +40122,7 @@
       "sha256": "01406bc289a528124063446e76f9a5f74fb46a18978e52404196b78d68a7f682"
     },
     {
-      "path": "datos/BALL x PIT The Rise and Fall of Ballbylon Bundle.txt",
+      "path": "datos/BALL x PIT.txt",
       "size": 206,
       "sha256": "2c35d092f7eaee4eac35a1d8fab3940deb25c57bed12771f43e73bd044e0546a"
     },
@@ -40257,7 +40257,7 @@
       "sha256": "9d26d9adeb70b073187972cf404cce9f223ad812c2fa5ffc282e9458e69b00dd"
     },
     {
-      "path": "datos/Blitzkrieg 3 Deluxe Edition.txt",
+      "path": "datos/Blitzkrieg 3.txt",
       "size": 209,
       "sha256": "efbd67173e9dc00608fbc4c3720dd0d60d42c54d8114d62a0a53b070ac758154"
     },
@@ -40852,7 +40852,7 @@
       "sha256": "7a1eb205eb9f38791da1de316be4349a56cd0fbdd423086c53e6c144c1062698"
     },
     {
-      "path": "datos/Dinkum Official Soundtrack Edition.txt",
+      "path": "datos/Dinkum.txt",
       "size": 213,
       "sha256": "484823a7dd8f77369053655b74c040fc378c61c1e4be2ad200e16595be239084"
     },
@@ -41117,7 +41117,7 @@
       "sha256": "78e0909591781a9f3a8d2241e284f75bcc6930233977255d3f635d4416c89ab3"
     },
     {
-      "path": "datos/Enslaved Odyssey To The West Premium Edition.txt",
+      "path": "datos/Enslaved Odyssey To The West.txt",
       "size": 248,
       "sha256": "e92cd4f9c7e085671e124249eba10000dd7d70c57a3979e177a5711143399aa8"
     },
@@ -41482,7 +41482,7 @@
       "sha256": "508b888b7a9b816276c34db2835f8e2e021565d8900ff5dc96481549fc43ceff"
     },
     {
-      "path": "datos/Goat Simulator 3 Multiversal Travelers Bundle.txt",
+      "path": "datos/Goat Simulator 3.txt",
       "size": 224,
       "sha256": "0b25fb7350b5bb37c5d79cbfed0d662b1ab6af0b1a80a8bd6a6240d1cbe03edd"
     },
@@ -41727,7 +41727,7 @@
       "sha256": "29bb1dc04d2b5008453ed83a8419bdd7097633623dffb897955a5561909d8a24"
     },
     {
-      "path": "datos/Highway Police Simulator S.W.A.T. Edition.txt",
+      "path": "datos/Highway Police Simulator.txt",
       "size": 285,
       "sha256": "0b5b5d2ff3e13cd651f7ad703accf505718661491460835ba8efc72ed032b81e"
     },
@@ -41827,7 +41827,7 @@
       "sha256": "d98c2811f4c28c9cac0e5ce1102661d16f9e8fdc2a8b417ec6bfd0edd67a696a"
     },
     {
-      "path": "datos/I Am Your Beast Complete Edition.txt",
+      "path": "datos/I Am Your Beast.txt",
       "size": 161,
       "sha256": "422a7be4af7e0c01c24b89416a2a10417dfd0b9e82834be6032a9d0f110a6377"
     },
@@ -41872,7 +41872,7 @@
       "sha256": "88f77dfdd2058b76cb4b77d215af004f89988a5054d5abcf272670c780e09001"
     },
     {
-      "path": "datos/Intravenous 2 Supporter Bundle.txt",
+      "path": "datos/Intravenous 2.txt",
       "size": 186,
       "sha256": "536ea2e1d24aa9246eb0e07288a5cbf1055be0efebb93ce4e7943c2fb37d5b1b"
     },
@@ -42247,7 +42247,7 @@
       "sha256": "ccb8ba35b0a4db6136c769264d627948c0cb397389ef529b540af7ebff1b48f0"
     },
     {
-      "path": "datos/Marvel’s Midnight Suns Legendary Edition.txt",
+      "path": "datos/Marvel’s Midnight Suns.txt",
       "size": 222,
       "sha256": "af24e35d68a67d97e94328d3f0794c4f87e90e224e2764fefbfc78dac256cbb2"
     },
@@ -42452,7 +42452,7 @@
       "sha256": "34bcd8e6894ff437d7b6e03531cce9bfb1229b325a004f0fce1c536870a40c47"
     },
     {
-      "path": "datos/Mr. Prepper Complete Edition.txt",
+      "path": "datos/Mr. Prepper.txt",
       "size": 209,
       "sha256": "75db42c0a8a0a0de10e5d284dd6f978c5f68309fe1d989995b93822633e64250"
     },
@@ -42547,7 +42547,7 @@
       "sha256": "dfb857f92cfb0b9d5334390d76d2c44d2a007dffc5dbb267dc2d861ccfeefa04"
     },
     {
-      "path": "datos/NieR Automata Game of the YoRHa Edition.txt",
+      "path": "datos/NieR Automata.txt",
       "size": 199,
       "sha256": "dfc0165d06d91baad008f1bef031ec8f5a876cc7f53d0f069f28190b3053b307"
     },
@@ -42857,7 +42857,7 @@
       "sha256": "132c7e10fd3be54636dc27a6ca557d7c019d1338c0720f865b899f2879e941bf"
     },
     {
-      "path": "datos/Prey Digital Deluxe Edition.txt",
+      "path": "datos/Prey.txt",
       "size": 207,
       "sha256": "9d2d86b81a3fe0e3a2549b4e485395551b6db4598f116da454f9419cd8be40a4"
     },
@@ -42892,7 +42892,7 @@
       "sha256": "ac7c002e1d66da7df74c1d73533da8dbeb6f938b1a9ee3b8eadc3daa77d40613"
     },
     {
-      "path": "datos/Psycho-Sleuth Deluxe Edition.txt",
+      "path": "datos/Psycho-Sleuth.txt",
       "size": 189,
       "sha256": "ced537d883345e295375ec3acc5e07504146380441dd29c5f65d2687814ff3a7"
     },
@@ -42942,19 +42942,19 @@
       "sha256": "d3a56235ada11f4677419b754586f7e67395053bc762c41fc4656729f06fdc57"
     },
     {
-      "path": "datos/Rage 2 Deluxe Edition.txt",
+      "path": "datos/Rage 2.txt",
       "size": 189,
       "sha256": "06dc12607a9d3c0250edd177bbf20eaf6459a2b9785d33b131f208c8aa8117ac"
-    },
-    {
-      "path": "datos/Rage Anarchy Edition.txt",
-      "size": 239,
-      "sha256": "d551acd5702b2e5cb85bc1dd13783d453d7cdffe48b8d09c47e4c9f785843cd0"
     },
     {
       "path": "datos/Rage of Towers.txt",
       "size": 209,
       "sha256": "94bf244463761e57f011a056218aca7b8ab7f13c997036b2c42ee096cbad64e3"
+    },
+    {
+      "path": "datos/Rage.txt",
+      "size": 239,
+      "sha256": "d551acd5702b2e5cb85bc1dd13783d453d7cdffe48b8d09c47e4c9f785843cd0"
     },
     {
       "path": "datos/Raidou Remastered The Mystery of the Soulless Army.txt",
@@ -42967,7 +42967,7 @@
       "sha256": "e0d94d5048751595c91e8e1ce073c4fac6c068b683c70a4b93bbf1b8df3f04d5"
     },
     {
-      "path": "datos/Railway Empire 2 Deluxe Edition.txt",
+      "path": "datos/Railway Empire 2.txt",
       "size": 193,
       "sha256": "c297b80d8cb943d6ad192b5e5bfcb3965e67dcc950fd5ad395db468b9b5110bd"
     },
@@ -43632,7 +43632,7 @@
       "sha256": "b46c5fb7240ce15c288a1ecb0f64a432ddc981a8db68a5a7e17007d1f0022789"
     },
     {
-      "path": "datos/Stellaris Ultimate Bundle.txt",
+      "path": "datos/Stellaris.txt",
       "size": 212,
       "sha256": "46e99b1ee6015fc38516bd2d3ca29c3a7e3d02a9cc2eb8dd84c66e3b778ddb7c"
     },
@@ -43642,7 +43642,7 @@
       "sha256": "3efd1462fb90c633f1a46514cc918deb7b4a2fdb3beb338e1945270b5ff464e7"
     },
     {
-      "path": "datos/Stray Soundtrack Edition.txt",
+      "path": "datos/Stray.txt",
       "size": 229,
       "sha256": "30bd3bf8d1d594bef3b11b3f244715ba25cf9490367b2d6fd3b0c1dcea2a88fd"
     },
@@ -44312,7 +44312,7 @@
       "sha256": "b01a6463f9ed6fcfb22d9477f01afc7f1134ecb4b507fe29dad1c9ba0decd740"
     },
     {
-      "path": "datos/Trail Out Complete.txt",
+      "path": "datos/Trail Out.txt",
       "size": 258,
       "sha256": "1d5dc92b8035343dad5a8bedfabebc359e3524e6319dfe6a863be7a64bd028cc"
     },
@@ -44727,7 +44727,7 @@
       "sha256": "be1743a5ef1789d73958d400e0012eb006db49dd205c92d1f28a78657262ae88"
     },
     {
-      "path": "datos/Yasuke Simulator Digital Deluxe Edition.txt",
+      "path": "datos/Yasuke Simulator.txt",
       "size": 199,
       "sha256": "a9cd1aafee906ae2f28f0ce29e2306e785ea266ad50129ac57103102ad1d3e7f"
     },

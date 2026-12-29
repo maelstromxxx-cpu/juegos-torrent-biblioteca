@@ -327,7 +327,7 @@
       "sha256": "8f6f14614eb5df5ae217225b6e4a52feb6873bc2953a90a0c37de7565ed0be03"
     },
     {
-      "path": "imagenes/Avatar Frontiers of Pandora Complete Edition.webp",
+      "path": "imagenes/Avatar Frontiers of Pandora.webp",
       "size": 36790,
       "sha256": "4e6ddfa742b3f1244905173496973f2db71675cec75dc7b6654a6d522ccd4daf"
     },
@@ -362,7 +362,7 @@
       "sha256": "6f06dee50bb150a6a3acbc1dd7d494ec57c351cd7f5233a87fb9c36b6e4938d1"
     },
     {
-      "path": "imagenes/Batman Arkham Knight Premium Edition.webp",
+      "path": "imagenes/Batman Arkham Knight.webp",
       "size": 67854,
       "sha256": "fd226b7525e9d4273ed7eb3c41d32292f3013d701ac743018b4c5e6780e04f19"
     },
@@ -1087,7 +1087,7 @@
       "sha256": "8589b9b193e230198dabf0886b1eb47933837c2375944f174413ecf925f4083c"
     },
     {
-      "path": "imagenes/Directive 8020 Deluxe Edition.webp",
+      "path": "imagenes/Directive 8020.webp",
       "size": 42204,
       "sha256": "5158c5b938a454d88015e0c299b245b7907ab281ce38e4775a02443c0686923a"
     },
@@ -2017,7 +2017,7 @@
       "sha256": "509dcdad81a729c607fe8c7f7760fea9a1bd58d1441e05846308cbdc467fe31c"
     },
     {
-      "path": "imagenes/House Party Total Indulgence Bundle.webp",
+      "path": "imagenes/House Party.webp",
       "size": 36626,
       "sha256": "a33d544c0cb039d1e5174068cfbdf71ce396162b5c8d2646d0132546da42706a"
     },
@@ -3082,7 +3082,7 @@
       "sha256": "4c4c81cc405e52fbcc92656884304eb7fc2e8267aeea0aed10148d30c4c5d8bc"
     },
     {
-      "path": "imagenes/Pragmata Deluxe Edition.webp",
+      "path": "imagenes/Pragmata.webp",
       "size": 26900,
       "sha256": "030902fc18c9bb5888e4e08aed85a8ba372de38b7b41adecf1f651e47a681275"
     },
@@ -3107,7 +3107,7 @@
       "sha256": "85bb3fc4b2daae0d6fb8b2bb91480497de355d42e616477bca3e12287b69b6a1"
     },
     {
-      "path": "imagenes/Project Hunt Maps & Weapons Bundle.webp",
+      "path": "imagenes/Project Hunt.webp",
       "size": 14344,
       "sha256": "88c5a0696151cef56ed1bba11e5c7696c908902badeda6cf5c4d8f076a21716b"
     },
@@ -3217,7 +3217,7 @@
       "sha256": "98e8bcb37a67b54bda012b3dbec26ff51be4bcd42201ec645808069cf3c86961"
     },
     {
-      "path": "imagenes/Ravenswatch Year One Edition.webp",
+      "path": "imagenes/Ravenswatch.webp",
       "size": 63460,
       "sha256": "267e28aeeb94de245397e09a19d27ed081a295382d3ac371453139e72cb9449c"
     },
@@ -3312,12 +3312,12 @@
       "sha256": "bbfec9a8dfe6379295d2cfe19a834bf93fbf36cb4635d34d05b090c08daf41f2"
     },
     {
-      "path": "imagenes/Resident Evil 2 Deluxe Edition.webp",
+      "path": "imagenes/Resident Evil 2.webp",
       "size": 43304,
       "sha256": "5c523cdc6c0ef88ed684ec04773eed74565a721d5732dd5e24c36e3d5cda418e"
     },
     {
-      "path": "imagenes/Resident Evil 4 Gold Edition.webp",
+      "path": "imagenes/Resident Evil 4.webp",
       "size": 15878,
       "sha256": "458080b7add56dd75d93ceddb9010def373c17e2ca40a6c5ab61facd73e582bb"
     },
@@ -3822,7 +3822,7 @@
       "sha256": "f1a36c397640ae98e4c75214b39f2aee2884fe5117f7aaa5fef34eab4ab18867"
     },
     {
-      "path": "imagenes/Star Wars Outlaws Ultimate Edition.webp",
+      "path": "imagenes/Star Wars Outlaws.webp",
       "size": 80656,
       "sha256": "63ab290e8a6f46c8153eddafce5236e5d1b5ce4a153b9bda00d233eaf9a1cc20"
     },
@@ -3847,7 +3847,7 @@
       "sha256": "072bab5fe71fcd97cf937d344c140d0fa5c4e89bd9f88f22b46a08fbad60a848"
     },
     {
-      "path": "imagenes/Stellar Blade Complete Edition.webp",
+      "path": "imagenes/Stellar Blade.webp",
       "size": 28932,
       "sha256": "e8aeeebd64cf32b63b774a4c22643b71230bd7b75dda4deb2b4a91311710f68b"
     },
@@ -6917,32 +6917,32 @@
       "sha256": "0519eafe075eed6c86b5130d16a1fbbf6d1e677627bfc93183887d2e100a5057"
     },
     {
-      "path": "capturas/Avatar Frontiers of Pandora Complete Edition/1.webp",
+      "path": "capturas/Avatar Frontiers of Pandora/1.webp",
       "size": 32894,
       "sha256": "8b77e176f443478dfcee6df97389d9316aa4113fdea4e47effe8b59b9c671823"
     },
     {
-      "path": "capturas/Avatar Frontiers of Pandora Complete Edition/2.webp",
+      "path": "capturas/Avatar Frontiers of Pandora/2.webp",
       "size": 38008,
       "sha256": "9504e43ba756ebc62f779ca25e75df2b535f731829c36d8d344ebe401288301e"
     },
     {
-      "path": "capturas/Avatar Frontiers of Pandora Complete Edition/3.webp",
+      "path": "capturas/Avatar Frontiers of Pandora/3.webp",
       "size": 36170,
       "sha256": "be89b642ec52346f8ca91e1e4b7974e199b88386fbf3200fc8a2977d1b0f0a1b"
     },
     {
-      "path": "capturas/Avatar Frontiers of Pandora Complete Edition/4.webp",
+      "path": "capturas/Avatar Frontiers of Pandora/4.webp",
       "size": 44520,
       "sha256": "6f20a9d2e43f2c378a2a2267b1afdcfa1ca368aaf422bc52457ddeba8274ea48"
     },
     {
-      "path": "capturas/Avatar Frontiers of Pandora Complete Edition/5.webp",
+      "path": "capturas/Avatar Frontiers of Pandora/5.webp",
       "size": 32830,
       "sha256": "04a9614e4b5f2653fbccb4bb0d48c24d15952d81867c5be47a1994614ce93d5e"
     },
     {
-      "path": "capturas/Avatar Frontiers of Pandora Complete Edition/6.webp",
+      "path": "capturas/Avatar Frontiers of Pandora/6.webp",
       "size": 37062,
       "sha256": "30fe7bdab492592fad9fda8cd43d653a4e045cf7f822b5962ea84ef439fc5b9f"
     },
@@ -7127,32 +7127,32 @@
       "sha256": "3e64354846eb50bfd773ba53075a63e2541dce7189d693c4218774fe17354bf0"
     },
     {
-      "path": "capturas/Batman Arkham Knight Premium Edition/1.webp",
+      "path": "capturas/Batman Arkham Knight/1.webp",
       "size": 24518,
       "sha256": "9fdc0177fd41795e84a0209955f71a82b117dffa54459d081ee89076cbb28762"
     },
     {
-      "path": "capturas/Batman Arkham Knight Premium Edition/2.webp",
+      "path": "capturas/Batman Arkham Knight/2.webp",
       "size": 24726,
       "sha256": "de86744fcbe9b85ffe716da5cd57785204ba15d9d9bc58b4a1b2a5c16915439d"
     },
     {
-      "path": "capturas/Batman Arkham Knight Premium Edition/3.webp",
+      "path": "capturas/Batman Arkham Knight/3.webp",
       "size": 24388,
       "sha256": "5bcd3416760bef51db476abbc1d19ff976a34d89f271c68a2c30da12fbb08397"
     },
     {
-      "path": "capturas/Batman Arkham Knight Premium Edition/4.webp",
+      "path": "capturas/Batman Arkham Knight/4.webp",
       "size": 27896,
       "sha256": "e7f5ca6c6b567b5b0ccb72005c294491395647217f084688e9bcfaa446c60695"
     },
     {
-      "path": "capturas/Batman Arkham Knight Premium Edition/5.webp",
+      "path": "capturas/Batman Arkham Knight/5.webp",
       "size": 23004,
       "sha256": "8251d3f5762c196d11f8f90694c83b4b73072130b13fb54b0d3c9d06d9854d8e"
     },
     {
-      "path": "capturas/Batman Arkham Knight Premium Edition/6.webp",
+      "path": "capturas/Batman Arkham Knight/6.webp",
       "size": 29770,
       "sha256": "dfa9f9efd4fb851fea8b994ddf2c4d0327345f216704df8f508ba0f39649904a"
     },
@@ -11467,32 +11467,32 @@
       "sha256": "d96b843aa40ed5d349d5a8af9ec40b001dbfb49bde265d4d31b46d326cc913f7"
     },
     {
-      "path": "capturas/Directive 8020 Deluxe Edition/1.webp",
+      "path": "capturas/Directive 8020/1.webp",
       "size": 7762,
       "sha256": "d862ecafc6b82b6e696a324eafaba8c3eea2e8a6533482ff2a23e3af429a8303"
     },
     {
-      "path": "capturas/Directive 8020 Deluxe Edition/2.webp",
+      "path": "capturas/Directive 8020/2.webp",
       "size": 15906,
       "sha256": "a71b65316aabe9dae8ec3a44c2ed609fca3c66699caab9f6e550f4c897a50089"
     },
     {
-      "path": "capturas/Directive 8020 Deluxe Edition/3.webp",
+      "path": "capturas/Directive 8020/3.webp",
       "size": 11626,
       "sha256": "3e8c86764a2c9e395596080e654d8e1f7d0857aa979e55389f635e3fa59249c4"
     },
     {
-      "path": "capturas/Directive 8020 Deluxe Edition/4.webp",
+      "path": "capturas/Directive 8020/4.webp",
       "size": 12144,
       "sha256": "1f09a25c78bbe0da8751edb8d289804ce9d13cc24d344fc76d0b393c2a455fa7"
     },
     {
-      "path": "capturas/Directive 8020 Deluxe Edition/5.webp",
+      "path": "capturas/Directive 8020/5.webp",
       "size": 9408,
       "sha256": "6af5df863397f8c768324335c17bde12354e2fef8a9b4462078aa95bb90b13ac"
     },
     {
-      "path": "capturas/Directive 8020 Deluxe Edition/6.webp",
+      "path": "capturas/Directive 8020/6.webp",
       "size": 11826,
       "sha256": "4dc1eb2b6ac96a5075d56424977801ef1f931a24b3639f0f5e70ed0a10930966"
     },
@@ -17042,32 +17042,32 @@
       "sha256": "df3485c32a29fe3a703c4c7fc5c7035931024dbec02873c6df389bae37ab7379"
     },
     {
-      "path": "capturas/House Party Total Indulgence Bundle/1.webp",
+      "path": "capturas/House Party/1.webp",
       "size": 20578,
       "sha256": "1c9f86504c6a19b94bc86fc2fa9b871c3ce9c2019943ae56b5d859cb07a62b09"
     },
     {
-      "path": "capturas/House Party Total Indulgence Bundle/2.webp",
+      "path": "capturas/House Party/2.webp",
       "size": 18542,
       "sha256": "b2a683e7df84867c2ab4105a87e831a0771a7213eaca17124bc3456ff5f3430f"
     },
     {
-      "path": "capturas/House Party Total Indulgence Bundle/3.webp",
+      "path": "capturas/House Party/3.webp",
       "size": 13200,
       "sha256": "6ce66743c4e0086ddcbc91610c7783f69094f498fadd5613987da3bd0d7805f9"
     },
     {
-      "path": "capturas/House Party Total Indulgence Bundle/4.webp",
+      "path": "capturas/House Party/4.webp",
       "size": 17394,
       "sha256": "4e2dce582031102fac3c42da57973dae1707f25439309361c576c38783f4cb50"
     },
     {
-      "path": "capturas/House Party Total Indulgence Bundle/5.webp",
+      "path": "capturas/House Party/5.webp",
       "size": 32378,
       "sha256": "690284836ad66844660a23b141708216676b976d4f046a145c32ddaaccc2a2fb"
     },
     {
-      "path": "capturas/House Party Total Indulgence Bundle/6.webp",
+      "path": "capturas/House Party/6.webp",
       "size": 17548,
       "sha256": "f76c151e8937a30827246bd1bce03ca7fbbc809566845f4399e3d90d2bca8a6a"
     },
@@ -23357,32 +23357,32 @@
       "sha256": "be7f28dce562fee82a024de6c522d7c365ae804151d6e09155039c5e8b056b91"
     },
     {
-      "path": "capturas/Pragmata Deluxe Edition/1.webp",
+      "path": "capturas/Pragmata/1.webp",
       "size": 22312,
       "sha256": "fadb39c0c640d9ebd93f35fa7cfb43afbf85b569181add44b1ec2c4e232df424"
     },
     {
-      "path": "capturas/Pragmata Deluxe Edition/2.webp",
+      "path": "capturas/Pragmata/2.webp",
       "size": 30652,
       "sha256": "e1938cb70eb7ba5fce66179e2ad38c9c92ae15d02d7a70ad24b0f0614d90418e"
     },
     {
-      "path": "capturas/Pragmata Deluxe Edition/3.webp",
+      "path": "capturas/Pragmata/3.webp",
       "size": 15202,
       "sha256": "d2c683d4d2ec62f89f8b4d2c95a33d6045bce3c3a700972dd00d5cf368f92662"
     },
     {
-      "path": "capturas/Pragmata Deluxe Edition/4.webp",
+      "path": "capturas/Pragmata/4.webp",
       "size": 24780,
       "sha256": "49bb1a00c41b1e4d4135efdb76567071ef3ada3a0a76dd62bbd5ab4614a96b6e"
     },
     {
-      "path": "capturas/Pragmata Deluxe Edition/5.webp",
+      "path": "capturas/Pragmata/5.webp",
       "size": 24362,
       "sha256": "c26422a1c1a91d6ba024872638dbb1c42641ea0abfc0cd3ae08b82e4e048dd7a"
     },
     {
-      "path": "capturas/Pragmata Deluxe Edition/6.webp",
+      "path": "capturas/Pragmata/6.webp",
       "size": 29206,
       "sha256": "a21d8bdf9a3f27b113bdfb8a9dbd2c7e2d65ca52881833f2068abd0f6701d214"
     },
@@ -23502,32 +23502,32 @@
       "sha256": "486c728956ef690701923dccf255477597254294e41f037d53ec72705de7ae3d"
     },
     {
-      "path": "capturas/Project Hunt Maps & Weapons Bundle/1.webp",
+      "path": "capturas/Project Hunt/1.webp",
       "size": 15134,
       "sha256": "f2a1465ffd5d3a55efd366090069746054fb4cbf3a16bbc49f072d4f2906c9ec"
     },
     {
-      "path": "capturas/Project Hunt Maps & Weapons Bundle/2.webp",
+      "path": "capturas/Project Hunt/2.webp",
       "size": 47222,
       "sha256": "503bd709eb447eac2a5a151294d480e9f125e7bb58f4ae968675811d12979250"
     },
     {
-      "path": "capturas/Project Hunt Maps & Weapons Bundle/3.webp",
+      "path": "capturas/Project Hunt/3.webp",
       "size": 27876,
       "sha256": "bb6539e4c6d2cf65af1b0b743585437174ada654be46213ba658c0ef595c7993"
     },
     {
-      "path": "capturas/Project Hunt Maps & Weapons Bundle/4.webp",
+      "path": "capturas/Project Hunt/4.webp",
       "size": 45768,
       "sha256": "30d5234a51899ba067869c48201f303bd1b2c3d2715ce1976b51c861da4afb35"
     },
     {
-      "path": "capturas/Project Hunt Maps & Weapons Bundle/5.webp",
+      "path": "capturas/Project Hunt/5.webp",
       "size": 29610,
       "sha256": "4cb63f54cda2e7743d9d404890b9006c0fe2595a2d1ebd45c6a4b78377ddb010"
     },
     {
-      "path": "capturas/Project Hunt Maps & Weapons Bundle/6.webp",
+      "path": "capturas/Project Hunt/6.webp",
       "size": 26486,
       "sha256": "043b0d5b021c1cfd1570c0e06899f59008abaa78a255340f8b2078efaca16dc6"
     },
@@ -24182,32 +24182,32 @@
       "sha256": "24c2829e3c22e8aa45449fb803b6f929b2c80e3acf3c2faba34db459baff1e04"
     },
     {
-      "path": "capturas/Ravenswatch Year One Edition/1.webp",
+      "path": "capturas/Ravenswatch/1.webp",
       "size": 19000,
       "sha256": "240fa2557ed9bee661ad9d3435759e9509b8de6372ae719283d63711ad749ea8"
     },
     {
-      "path": "capturas/Ravenswatch Year One Edition/2.webp",
+      "path": "capturas/Ravenswatch/2.webp",
       "size": 19800,
       "sha256": "2ae8f165c48cb7a1af558910500eb28a04c30e18665f070832ee78c415e385e1"
     },
     {
-      "path": "capturas/Ravenswatch Year One Edition/3.webp",
+      "path": "capturas/Ravenswatch/3.webp",
       "size": 14966,
       "sha256": "7d042b968c9fc6d977e2d4ca6036496070099afa99ddff1d86339c24c4f3ea8b"
     },
     {
-      "path": "capturas/Ravenswatch Year One Edition/4.webp",
+      "path": "capturas/Ravenswatch/4.webp",
       "size": 22420,
       "sha256": "d6eef60a765f01acfa2c3d461ab72513f5b1ff48928570b9d412e192d110c082"
     },
     {
-      "path": "capturas/Ravenswatch Year One Edition/5.webp",
+      "path": "capturas/Ravenswatch/5.webp",
       "size": 15076,
       "sha256": "396fae14e3cbd476975eda8dac137dc8b2262bdcf8edb2a5a3021e0638a44b97"
     },
     {
-      "path": "capturas/Ravenswatch Year One Edition/6.webp",
+      "path": "capturas/Ravenswatch/6.webp",
       "size": 17508,
       "sha256": "219c93c8f646dee9d2696a58a4dd9c69a8d73bdecff288aea9e13d72044d50fe"
     },
@@ -24747,62 +24747,62 @@
       "sha256": "123bde0283af8255091d6254991df1757a71ffaf31ecd092682995e9abc9c6fe"
     },
     {
-      "path": "capturas/Resident Evil 2 Deluxe Edition/1.webp",
+      "path": "capturas/Resident Evil 2/1.webp",
       "size": 9474,
       "sha256": "16d1ec40b59aa6aa43f375a6a2256203b665e445f3ee22857a899415886ab752"
     },
     {
-      "path": "capturas/Resident Evil 2 Deluxe Edition/2.webp",
+      "path": "capturas/Resident Evil 2/2.webp",
       "size": 11722,
       "sha256": "a9a62bb984d556ca8cc8898c1313ba69ab9cf0762832f2757a357bb7ab293aee"
     },
     {
-      "path": "capturas/Resident Evil 2 Deluxe Edition/3.webp",
+      "path": "capturas/Resident Evil 2/3.webp",
       "size": 8150,
       "sha256": "8ea0a35f5afeab74f94f30d42bb5c54a5828d029d9916907d0c06525e62941de"
     },
     {
-      "path": "capturas/Resident Evil 2 Deluxe Edition/4.webp",
+      "path": "capturas/Resident Evil 2/4.webp",
       "size": 4558,
       "sha256": "fb9bb24ed4fc9a5de20a46fdbe3437aba56a7ceeed918d2e6ba2c23d0880c826"
     },
     {
-      "path": "capturas/Resident Evil 2 Deluxe Edition/5.webp",
+      "path": "capturas/Resident Evil 2/5.webp",
       "size": 7570,
       "sha256": "46b221d0c42eb8f9ef38ad44b329803a62e8577d0f1df32b8a4a85f988ad4e8e"
     },
     {
-      "path": "capturas/Resident Evil 2 Deluxe Edition/6.webp",
+      "path": "capturas/Resident Evil 2/6.webp",
       "size": 10036,
       "sha256": "13e31aae10fd966c491a6ef94985dac5fd22106c1166feb2ca69dfab4249887a"
     },
     {
-      "path": "capturas/Resident Evil 4 Gold Edition/1.webp",
+      "path": "capturas/Resident Evil 4/1.webp",
       "size": 10100,
       "sha256": "3153e1b011de16b5459ba94c6a356c066e5deb403bbc951ea3b57fefbd35ef40"
     },
     {
-      "path": "capturas/Resident Evil 4 Gold Edition/2.webp",
+      "path": "capturas/Resident Evil 4/2.webp",
       "size": 16972,
       "sha256": "1b4793611200c2cba0a141c0c421372d0167e80def1c2f940579fa441150d24f"
     },
     {
-      "path": "capturas/Resident Evil 4 Gold Edition/3.webp",
+      "path": "capturas/Resident Evil 4/3.webp",
       "size": 16270,
       "sha256": "7b0a462465894c53b7269730adcd0b7cefc76262dc840ccc9e65ee1fae78bbf5"
     },
     {
-      "path": "capturas/Resident Evil 4 Gold Edition/4.webp",
+      "path": "capturas/Resident Evil 4/4.webp",
       "size": 23300,
       "sha256": "29f640eed2bb36fa035df43482690b075c13cde2afe1e54ee7de8fd1eff9f999"
     },
     {
-      "path": "capturas/Resident Evil 4 Gold Edition/5.webp",
+      "path": "capturas/Resident Evil 4/5.webp",
       "size": 12064,
       "sha256": "687e03e73c2cae04d0a1f0177fde693d1bd2d3704a7f52de35f3ab1ccd6d2570"
     },
     {
-      "path": "capturas/Resident Evil 4 Gold Edition/6.webp",
+      "path": "capturas/Resident Evil 4/6.webp",
       "size": 16176,
       "sha256": "b48ea5ade3900cd7aa014bea6d8d19115633f0a8d6d8e7b818a000f57efa2651"
     },
@@ -27812,32 +27812,32 @@
       "sha256": "0c70cf9dfd28d51dfbd702b00a7760d17061f43b8ab053902e5cfac14def7970"
     },
     {
-      "path": "capturas/Star Wars Outlaws Ultimate Edition/1.webp",
+      "path": "capturas/Star Wars Outlaws/1.webp",
       "size": 12032,
       "sha256": "49c3c3abb63587b4c7a29e941ca5cdd5de91bb5066223a664b36275d4247f1dc"
     },
     {
-      "path": "capturas/Star Wars Outlaws Ultimate Edition/2.webp",
+      "path": "capturas/Star Wars Outlaws/2.webp",
       "size": 18634,
       "sha256": "e793de7284dbd99d46231ffb9de7fab557d94fbd8f024c5971e069da8886af53"
     },
     {
-      "path": "capturas/Star Wars Outlaws Ultimate Edition/3.webp",
+      "path": "capturas/Star Wars Outlaws/3.webp",
       "size": 13600,
       "sha256": "0297597e1756753a7de2ad82ba446bb6a89b82c5b62e8c5a536470835c4c5c89"
     },
     {
-      "path": "capturas/Star Wars Outlaws Ultimate Edition/4.webp",
+      "path": "capturas/Star Wars Outlaws/4.webp",
       "size": 19782,
       "sha256": "af41194e669de1116249b391c0eac407875833f4973d68867f04dc074989f2c8"
     },
     {
-      "path": "capturas/Star Wars Outlaws Ultimate Edition/5.webp",
+      "path": "capturas/Star Wars Outlaws/5.webp",
       "size": 23332,
       "sha256": "5ee3f8544021580e3590f88ca2674f7322b349d5f1a0d3a27a276af473a32630"
     },
     {
-      "path": "capturas/Star Wars Outlaws Ultimate Edition/6.webp",
+      "path": "capturas/Star Wars Outlaws/6.webp",
       "size": 37872,
       "sha256": "b73618765bedc1f7191256b4ec374017d43fecf621ca1928d2b3a91008c4001b"
     },
@@ -27962,32 +27962,32 @@
       "sha256": "31d5a3eb1b3d48d2b97099dc2c60f54c5c1a9b3bfd492d0475dc902531573f5b"
     },
     {
-      "path": "capturas/Stellar Blade Complete Edition/1.webp",
+      "path": "capturas/Stellar Blade/1.webp",
       "size": 22190,
       "sha256": "0c9d2d605a2f322e2f824369393fc8d63f7b935e507e1eb11bc11744cc91522e"
     },
     {
-      "path": "capturas/Stellar Blade Complete Edition/2.webp",
+      "path": "capturas/Stellar Blade/2.webp",
       "size": 13178,
       "sha256": "ea567d25f46535fbda8b678c3c1feeb26e8fc9d6c935bdc1b325bfadd6b735b2"
     },
     {
-      "path": "capturas/Stellar Blade Complete Edition/3.webp",
+      "path": "capturas/Stellar Blade/3.webp",
       "size": 36652,
       "sha256": "ac080bdb58cb54e501c2530f3c53e7371c93e604110da8439d6136e6e929907c"
     },
     {
-      "path": "capturas/Stellar Blade Complete Edition/4.webp",
+      "path": "capturas/Stellar Blade/4.webp",
       "size": 7832,
       "sha256": "0acf0c1a58bcfef0e7a6182f26299ebd10e626fd6fc9d9027ae7263f6985ccff"
     },
     {
-      "path": "capturas/Stellar Blade Complete Edition/5.webp",
+      "path": "capturas/Stellar Blade/5.webp",
       "size": 21798,
       "sha256": "cd34be5bfc5ece85ebde8d0b8668bc40b6461877811bf671bc1bd89f99e5396e"
     },
     {
-      "path": "capturas/Stellar Blade Complete Edition/6.webp",
+      "path": "capturas/Stellar Blade/6.webp",
       "size": 29624,
       "sha256": "88af68cb135ec54fda5617ee9c8d13072bbf1aefebd2148f16f45465935167a7"
     },
@@ -35112,7 +35112,7 @@
       "sha256": "a9972937bd8f20ae76a221aaa7da943e3a7e568a1f0eec33fc640f9ffa2cebea"
     },
     {
-      "path": "sinopsis/Avatar Frontiers of Pandora Complete Edition.txt",
+      "path": "sinopsis/Avatar Frontiers of Pandora.txt",
       "size": 2090,
       "sha256": "99e1b3ef7013f355c5ce0ed5ecb33bef491a3e0251dc82fdcbf521bcac5bc14b"
     },
@@ -35147,7 +35147,7 @@
       "sha256": "fd856e861b8c74e66ba7d1998bc1af3eb0b944cb0f8cfa97f2cfa4cb98958100"
     },
     {
-      "path": "sinopsis/Batman Arkham Knight Premium Edition.txt",
+      "path": "sinopsis/Batman Arkham Knight.txt",
       "size": 782,
       "sha256": "b7d40d0f91b21e310a05f88e1cfa1970718548fe0b765299556142df9c33f36d"
     },
@@ -35872,7 +35872,7 @@
       "sha256": "f8f7f2d0e36dd68d049f3f595d50715cd9d6486be2f55e8fa52bde2b1bbda348"
     },
     {
-      "path": "sinopsis/Directive 8020 Deluxe Edition.txt",
+      "path": "sinopsis/Directive 8020.txt",
       "size": 1789,
       "sha256": "214588aaa3e2790ce5ffeb8bec657e73b085f1841c16badc911665ab9eb8595b"
     },
@@ -36802,7 +36802,7 @@
       "sha256": "9bd17d723643c56ccb1c5a5e1f15c9d907076e819c312d2b071ad95ab129410c"
     },
     {
-      "path": "sinopsis/House Party Total Indulgence Bundle.txt",
+      "path": "sinopsis/House Party.txt",
       "size": 691,
       "sha256": "c32410e921e8abd48e3277f7f48f0b7fb750b056cd67edb13ebe00289731c99e"
     },
@@ -37867,7 +37867,7 @@
       "sha256": "f062c6f24403b4550709e4c7f8741597edea298c7ea41aeac38d44ed7d1d05f1"
     },
     {
-      "path": "sinopsis/Pragmata Deluxe Edition.txt",
+      "path": "sinopsis/Pragmata.txt",
       "size": 530,
       "sha256": "b3c81ca02e0e238961bb892cd635bc87e8aeb70d7bd6386a0fe6fe201753aeef"
     },
@@ -37892,7 +37892,7 @@
       "sha256": "91e24c61a583e5aa92e0aaadaeb117e93c0265bf967d4621ed9cd027226a9384"
     },
     {
-      "path": "sinopsis/Project Hunt Maps & Weapons Bundle.txt",
+      "path": "sinopsis/Project Hunt.txt",
       "size": 760,
       "sha256": "48c3217558560e50a4cd4f18ebbbed7255c0a6ad6322c7fe2fe5bc98da6aac82"
     },
@@ -38002,7 +38002,7 @@
       "sha256": "bf07655833300a73dc27181f5bcd119b8e4429adeb2e1edd974da68a1be67b95"
     },
     {
-      "path": "sinopsis/Ravenswatch Year One Edition.txt",
+      "path": "sinopsis/Ravenswatch.txt",
       "size": 420,
       "sha256": "733de9c8fc2c35e18adac6436b7aa6505acc0ecbafe095758574842e2f2f8db4"
     },
@@ -38097,12 +38097,12 @@
       "sha256": "4572315dc61377d031c78e3c1058dae3ff7f428bc0a5d66136a9b0cadc66365a"
     },
     {
-      "path": "sinopsis/Resident Evil 2 Deluxe Edition.txt",
+      "path": "sinopsis/Resident Evil 2.txt",
       "size": 1184,
       "sha256": "38031f3ab291c316ef44f39a254aed8d91f01444eb3d212d999cfa640e893c66"
     },
     {
-      "path": "sinopsis/Resident Evil 4 Gold Edition.txt",
+      "path": "sinopsis/Resident Evil 4.txt",
       "size": 545,
       "sha256": "31681d57424d891a192f626d0e2f0631efb65ce985b26ca8f465c2166da699ad"
     },
@@ -38607,7 +38607,7 @@
       "sha256": "7ad18bf2ee5251da82364343db209f299418ae3ea59e18410e017e1d5c7cf570"
     },
     {
-      "path": "sinopsis/Star Wars Outlaws Ultimate Edition.txt",
+      "path": "sinopsis/Star Wars Outlaws.txt",
       "size": 483,
       "sha256": "cf86ace57c044bd3113f986134e4ae88a384c76017f642479a835b2c38fd437d"
     },
@@ -38632,7 +38632,7 @@
       "sha256": "99590bf6954cd06f784bf7f2fee563cdab37427d6f182ecd7eede2f2f4be3818"
     },
     {
-      "path": "sinopsis/Stellar Blade Complete Edition.txt",
+      "path": "sinopsis/Stellar Blade.txt",
       "size": 588,
       "sha256": "415bf5aadc7349778744ec2c0b25b92bcf15579841e2d77437cb1d72832ca25a"
     },
@@ -40097,7 +40097,7 @@
       "sha256": "8956ec9097bb507a864c33d2b90447bb4702ae4bc9ed4103aab9643b917063f7"
     },
     {
-      "path": "datos/Avatar Frontiers of Pandora Complete Edition.txt",
+      "path": "datos/Avatar Frontiers of Pandora.txt",
       "size": 182,
       "sha256": "0fa8cf45867fb2b84dc45854e9b686de098ac4b0ba803fcdb6f822df622796b2"
     },
@@ -40132,7 +40132,7 @@
       "sha256": "5181e9a3c88367db84731a003cacb53b5ae1ee94ee8a6cd562b6f86073fdec33"
     },
     {
-      "path": "datos/Batman Arkham Knight Premium Edition.txt",
+      "path": "datos/Batman Arkham Knight.txt",
       "size": 171,
       "sha256": "8bd6aeebe61538d6b1ee1740a4208552bdc221cafc43fff2b671dda6af99499a"
     },
@@ -40857,7 +40857,7 @@
       "sha256": "484823a7dd8f77369053655b74c040fc378c61c1e4be2ad200e16595be239084"
     },
     {
-      "path": "datos/Directive 8020 Deluxe Edition.txt",
+      "path": "datos/Directive 8020.txt",
       "size": 187,
       "sha256": "3705d536c7b5001f0c2f10feb0ea1660e100aae179ef37ca5ec9026dc9a2b2ee"
     },
@@ -41787,7 +41787,7 @@
       "sha256": "068d52d7cbd6f4d4e1592725d360e68194618f1378669a62a72397030cd5d445"
     },
     {
-      "path": "datos/House Party Total Indulgence Bundle.txt",
+      "path": "datos/House Party.txt",
       "size": 208,
       "sha256": "b19707e331bb905739f8916f64abc99d8ed3816a0d0c88da368cea71725e2c60"
     },
@@ -42852,7 +42852,7 @@
       "sha256": "3b06f7b9402ddd244213805c3b922219564c2213bcde2dfb76cb61eddcec4094"
     },
     {
-      "path": "datos/Pragmata Deluxe Edition.txt",
+      "path": "datos/Pragmata.txt",
       "size": 228,
       "sha256": "132c7e10fd3be54636dc27a6ca557d7c019d1338c0720f865b899f2879e941bf"
     },
@@ -42877,7 +42877,7 @@
       "sha256": "abe550dab15e0195e17769e0434ff7d3ed81bc703e7eea35c92b1b6e5cfa4441"
     },
     {
-      "path": "datos/Project Hunt Maps & Weapons Bundle.txt",
+      "path": "datos/Project Hunt.txt",
       "size": 213,
       "sha256": "3bb2f4c51ce4aa2c99591f989cf7f21bb24db053b4f5f64dd032bc7d57c1da41"
     },
@@ -42987,7 +42987,7 @@
       "sha256": "960ba02db1082af38fbb43a53a64fd0cab99dcb2efa54039fec65e21e3c2f150"
     },
     {
-      "path": "datos/Ravenswatch Year One Edition.txt",
+      "path": "datos/Ravenswatch.txt",
       "size": 209,
       "sha256": "e62468cbedce55dffcca712856ce5e3da4f0944066091835a7d8fb8784e125f5"
     },
@@ -43082,12 +43082,12 @@
       "sha256": "e04e0c0941d9dabcfdd519e1de2d0a474663f38631107b697d01574ffe637bfd"
     },
     {
-      "path": "datos/Resident Evil 2 Deluxe Edition.txt",
+      "path": "datos/Resident Evil 2.txt",
       "size": 188,
       "sha256": "fd91fb0f4b23c31690569dab6ce1c9e059df73636f8493c3eff4e537de0a438e"
     },
     {
-      "path": "datos/Resident Evil 4 Gold Edition.txt",
+      "path": "datos/Resident Evil 4.txt",
       "size": 214,
       "sha256": "e95cb3c69de4ed1e1b93f15b2d9b2e39215b4172537a5ff50f993b7fe2182cc4"
     },
@@ -43592,7 +43592,7 @@
       "sha256": "2395a8747e68ede566cd59fc61dbebf2542bfd21f67938c09340b00ad5436802"
     },
     {
-      "path": "datos/Star Wars Outlaws Ultimate Edition.txt",
+      "path": "datos/Star Wars Outlaws.txt",
       "size": 195,
       "sha256": "b9f8221df64352f63a5d4a0d2a77db52b46969bb2e237b8d06e7f1356879f5a2"
     },
@@ -43617,7 +43617,7 @@
       "sha256": "e82afbbc8cdd8eab9c0af4a59d8bf2cd6438538603faf1fe82ac70b446858cbf"
     },
     {
-      "path": "datos/Stellar Blade Complete Edition.txt",
+      "path": "datos/Stellar Blade.txt",
       "size": 222,
       "sha256": "b5b1a060c7c5dac73bb8082e2b7c7583e44024db8f6417c2387dc332aaabda34"
     },

@@ -3327,11 +3327,6 @@
       "sha256": "887962f047b907e7d4b4e67b0cf62a36e06768f5853b6c8acee346b42c606bc7"
     },
     {
-      "path": "imagenes/Resident Evil Requiem Deluxe Edition.webp",
-      "size": 81472,
-      "sha256": "6b868e3247c5d9db1908ed5618e1833f9ae6d5538de25fe53852d56c5c80c8d8"
-    },
-    {
       "path": "imagenes/Resident Evil Requiem.webp",
       "size": 76266,
       "sha256": "5a00d469311e483ae3ea0258517dd308d66cd707b83dfb5026abd3102280146e"
@@ -24872,36 +24867,6 @@
       "sha256": "60c3c185c1ceb459dc42279d9b23730cc959ac52517b32a3a0cb9eff7895163c"
     },
     {
-      "path": "capturas/Resident Evil Requiem Deluxe Edition/1.webp",
-      "size": 7048,
-      "sha256": "9f8b5532f27310d83002befe782f10a06cc13b1d2db628b82d5dd0c596f3d290"
-    },
-    {
-      "path": "capturas/Resident Evil Requiem Deluxe Edition/2.webp",
-      "size": 14454,
-      "sha256": "77063229109a653c53a18927211e788d23bb05e12f6a38ace26bc6e3ef348421"
-    },
-    {
-      "path": "capturas/Resident Evil Requiem Deluxe Edition/3.webp",
-      "size": 13012,
-      "sha256": "f78afe546b09d9d1fd3203994c5c547a80191d4811b97568489b5906271795de"
-    },
-    {
-      "path": "capturas/Resident Evil Requiem Deluxe Edition/4.webp",
-      "size": 16850,
-      "sha256": "32440523db97e7291e17b95c60c471b28130c0f78c533ef7ebaeecc608289031"
-    },
-    {
-      "path": "capturas/Resident Evil Requiem Deluxe Edition/5.webp",
-      "size": 10990,
-      "sha256": "8bf1fdfbc6ad72105b9b001cce0f50f8ebddc9fe05c7eaa984c0f944ff4c7236"
-    },
-    {
-      "path": "capturas/Resident Evil Requiem Deluxe Edition/6.webp",
-      "size": 13408,
-      "sha256": "875c3affb86095f9a65acc90181dc36a27407cb94d449017afdbeff8f852baaf"
-    },
-    {
       "path": "capturas/Resonance A Plague Tale Legacy/1.webp",
       "size": 18334,
       "sha256": "3798ad319a43b0a67ccaed00baec073ab1a79a4326e23cc64ab3df1f7fefdea8"
@@ -38147,11 +38112,6 @@
       "sha256": "884c954721d3ec8c408c5170b61017cf59ec72cc58bad5c8271a84a1248ccc2c"
     },
     {
-      "path": "sinopsis/Resident Evil Requiem Deluxe Edition.txt",
-      "size": 335,
-      "sha256": "4b2c7682c31cd3d40320eab67f0598aeaf09a70e8b49c335ef5168e769c899f6"
-    },
-    {
       "path": "sinopsis/Resident Evil Requiem.txt",
       "size": 2022,
       "sha256": "213c84aebae083054d157772f9dda5eca97f41bc7cacedef8d71ab05d8c8605c"
@@ -39843,8 +39803,8 @@
     },
     {
       "path": "datos/A Total War Saga Troy.txt",
-      "size": 220,
-      "sha256": "18bbdfa69950d04a5ea82ccd667cd718799663e6da5c11bf2ec927268ab4764c"
+      "size": 238,
+      "sha256": "2a210da3ff59ed0ddc99c4093de1857474eaeb42b17615eaea5387c3f3da4486"
     },
     {
       "path": "datos/Absolutely Nothing Good.txt",
@@ -40093,8 +40053,8 @@
     },
     {
       "path": "datos/Assassin’s Creed Valhalla.txt",
-      "size": 215,
-      "sha256": "30763ef737c77ce6b219f8d9c1ec967ac0b1b0eb4ee220018692a27bc5859b80"
+      "size": 233,
+      "sha256": "d5b67ffc91cf21084a22673acdf6a8908e129eff0dddb72767182e77939ed4cf"
     },
     {
       "path": "datos/Astra Exodus.txt",
@@ -40233,8 +40193,8 @@
     },
     {
       "path": "datos/Beyond Good & Evil.txt",
-      "size": 222,
-      "sha256": "0309525228d839e72f36e8c7268711771c5292eccb8e28a492fe475702af2936"
+      "size": 240,
+      "sha256": "7b9bcbbf5679f53bef41d1d923e34b4d0fe9b8f728c817c31e6aabb7e66d2267"
     },
     {
       "path": "datos/Big Helmet Heroes.txt",
@@ -40513,8 +40473,8 @@
     },
     {
       "path": "datos/City Transport Simulator 2026.txt",
-      "size": 200,
-      "sha256": "e0cf4f9bf5c6a5b2c795953a8d67beff918433402bce6e8a8ad9b569672e23ab"
+      "size": 217,
+      "sha256": "1d61077a01920401dc0e4797f0e791a1f7966eb8b924130d473eff2720333c65"
     },
     {
       "path": "datos/Clair Obscur Expedition 33  Deluxe Edition.txt",
@@ -41608,8 +41568,8 @@
     },
     {
       "path": "datos/Grid Legends.txt",
-      "size": 263,
-      "sha256": "512b6537776564f76fcd8415cab02a30b804f7d53926f57494a73fa8e1713f40"
+      "size": 281,
+      "sha256": "8a9f16427feb5b73adb71ce5c55aa0754b02c75a68bbb68832c7d86c82dcecb2"
     },
     {
       "path": "datos/Grime II.txt",
@@ -42133,8 +42093,8 @@
     },
     {
       "path": "datos/Like a Dragon Infinite Wealth.txt",
-      "size": 215,
-      "sha256": "4cf2a3d161e25584da3934de0b3a19415122344a46cfc9fd2aee719676bdee7f"
+      "size": 233,
+      "sha256": "c11d0c29bde1ee6421760b874ab7610dd0f7c8d0b5b1f563070bd396bd1878b1"
     },
     {
       "path": "datos/Little Nightmares Complete Edition.txt",
@@ -42978,8 +42938,8 @@
     },
     {
       "path": "datos/Rabbids Party of Legends.txt",
-      "size": 188,
-      "sha256": "43cdc307db82273ecc8cb9b42479bd828a725901944687918b4028f6f939327f"
+      "size": 206,
+      "sha256": "d3a56235ada11f4677419b754586f7e67395053bc762c41fc4656729f06fdc57"
     },
     {
       "path": "datos/Rage 2 Deluxe Edition.txt",
@@ -42998,8 +42958,8 @@
     },
     {
       "path": "datos/Raidou Remastered The Mystery of the Soulless Army.txt",
-      "size": 201,
-      "sha256": "2ba11651b60239d684b18c9cfe29ef1199e2d7b55d9dbd0ef609f9a23474672a"
+      "size": 219,
+      "sha256": "ed41612c06f5b660d6bb24e3ba64b38ad230bdbb341f33080c4689b575507b71"
     },
     {
       "path": "datos/Railroad Corporation 2.txt",
@@ -43135,11 +43095,6 @@
       "path": "datos/Resident Evil 8 Village.txt",
       "size": 218,
       "sha256": "de8825b7b0e39d6f4d7d207e537e1e32c15d5e6d39a1211c9bd028d58cb002a2"
-    },
-    {
-      "path": "datos/Resident Evil Requiem Deluxe Edition.txt",
-      "size": 214,
-      "sha256": "cc465339bdb04e5d24afb959e7eef335380d0fac68330682dd734de9d377b8b5"
     },
     {
       "path": "datos/Resident Evil Requiem.txt",
@@ -43393,8 +43348,8 @@
     },
     {
       "path": "datos/Shinobi Art of Vengeance.txt",
-      "size": 212,
-      "sha256": "669e17b1ee385fc27f2a3c3116e61206b789f0581d67226fb6ff3222cdd246cc"
+      "size": 230,
+      "sha256": "6a5ad181dd45bbaa4334201793bf099b85d7f07e5d0ab0ca3940d630b7fe850b"
     },
     {
       "path": "datos/Shujinkou.txt",
@@ -43548,13 +43503,13 @@
     },
     {
       "path": "datos/Sonic Origins Plus.txt",
-      "size": 203,
-      "sha256": "4f09892ba22d8d4262b7b533d6b3df7322c0d2c448e9df1df1857beb2e47cd9b"
+      "size": 220,
+      "sha256": "400468ebf9c4eb9c754d8e4067c76ba5142ff2a1d77e6d0b1cfca9688f1b702e"
     },
     {
       "path": "datos/Sonic Superstars.txt",
-      "size": 195,
-      "sha256": "8c6e3a823be34fcabf5140339990afe1d194c0525eda29b434608d1668e70262"
+      "size": 213,
+      "sha256": "f69e48efbd50ac4a3c8410178806055128f3a11f49f474ee15e1de4cf80ee2d3"
     },
     {
       "path": "datos/Soul Hackers 2.txt",
@@ -44168,8 +44123,8 @@
     },
     {
       "path": "datos/The Settlers New Allies.txt",
-      "size": 215,
-      "sha256": "2a0571a90917c4997d3b3d677bec1a88689b71a52f9a19ff9ca366b92389ebd6"
+      "size": 233,
+      "sha256": "2cc0839a0b28996649211ab731d16efee9ffa10fdad85f90227b5d26bccfa03a"
     },
     {
       "path": "datos/The Sims 2 Legacy Collection.txt",

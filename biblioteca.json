@@ -4352,6 +4352,11 @@
       "sha256": "c819d469054cbf90444f4ca0920ebd63551a34ea6e77661f90a6ab4129a471f0"
     },
     {
+      "path": "imagenes/The Scourge Tai Uong.webp",
+      "size": 11360,
+      "sha256": "becec1c28b0ed6282d51ac34b2ab75c44fd9aff1752c4ba5a80ef2b64f0c97d7"
+    },
+    {
       "path": "imagenes/The Settlers New Allies.webp",
       "size": 80910,
       "sha256": "22a048bfac8fa093cacd1a98646afd76ea408852a35b411bf16aafd69c95c7e6"
@@ -31027,6 +31032,36 @@
       "sha256": "9f9764b65af9f9ca82f930cb25a424f6035bcd41bb47d7ab70464a8bca48fe51"
     },
     {
+      "path": "capturas/The Scourge Tai Uong/1.webp",
+      "size": 19568,
+      "sha256": "c6a48c6c03b1a42ab07902cfc9d7f604bac3c95ed839e9869f6235000a58f768"
+    },
+    {
+      "path": "capturas/The Scourge Tai Uong/2.webp",
+      "size": 10674,
+      "sha256": "a90d8007345136e9c89235549525b18e76e3e8a99d401184f74cfca4ba15b157"
+    },
+    {
+      "path": "capturas/The Scourge Tai Uong/3.webp",
+      "size": 17342,
+      "sha256": "4844208b2afb9d17aa0731f6b2dbd4f0c2aae32a08e35f20ed865f94642e307a"
+    },
+    {
+      "path": "capturas/The Scourge Tai Uong/4.webp",
+      "size": 22490,
+      "sha256": "33dc83caf1d7d0eb4e140495edc723844e0d4231557a67cb130eb60f0d4d21e2"
+    },
+    {
+      "path": "capturas/The Scourge Tai Uong/5.webp",
+      "size": 14188,
+      "sha256": "ad0acd3c70cc7a1b63100bb7cce6fd00103da0b96f7ce89c05627ea9ff9459c9"
+    },
+    {
+      "path": "capturas/The Scourge Tai Uong/6.webp",
+      "size": 17966,
+      "sha256": "c925a300ec0eba154a58b30c6f925c0fede499be3605246083a2fadabc2dd0d5"
+    },
+    {
       "path": "capturas/The Settlers New Allies/1.webp",
       "size": 41516,
       "sha256": "e29618ad155d43c58087f377cb7e9487196f757f20e3c8269c10c474aa8493fd"
@@ -39137,6 +39172,11 @@
       "sha256": "a93d21ca89d5d0a99faed77059347433ab48b50b30142852d2a8b047cfa35a6f"
     },
     {
+      "path": "sinopsis/The Scourge Tai Uong.txt",
+      "size": 1219,
+      "sha256": "4339c6d4ac5cc2e7186c6fc3abc73b580272d883e1fc9655b90c3c7590121caa"
+    },
+    {
       "path": "sinopsis/The Settlers New Allies.txt",
       "size": 837,
       "sha256": "e385e94e1fa6154abec02c36a3e47ff8b299d7518743c5f2f279ffcdcde4ff13"
@@ -40948,8 +40988,8 @@
     },
     {
       "path": "datos/Dragon Quest Monsters The Withered World.txt",
-      "size": 227,
-      "sha256": "94f51e8c2500880337acd3c9edae8a4e0c466cedadfd204371865ed24b9f807a"
+      "size": 244,
+      "sha256": "2ee90753abf103696640f401cbdf60b018f8fc853ae741d04357b86165faa962"
     },
     {
       "path": "datos/Dragon Quest VII Reimagined.txt",
@@ -42138,8 +42178,8 @@
     },
     {
       "path": "datos/Lost in Random.txt",
-      "size": 197,
-      "sha256": "27e7f486a6f98d9bb6a6255d807a89ea533de321306e6994dfb2739d87bd667c"
+      "size": 214,
+      "sha256": "2dc99bac05d134d263aaee3d1bd9763b34d78dcd1c1703e81a4946cdb91424fc"
     },
     {
       "path": "datos/Lost In Vivo.txt",
@@ -43348,8 +43388,8 @@
     },
     {
       "path": "datos/Shin Megami Tensei V Vengeance.txt",
-      "size": 204,
-      "sha256": "db413a0e3042e74afc6120a0c80ad13d93a5f08d975c4032e9dc290790a7807c"
+      "size": 221,
+      "sha256": "3a1db294901ed62e7231cb6a14ef0bad514350d60501335fbd009bfc18996c97"
     },
     {
       "path": "datos/Shinobi Art of Vengeance.txt",
@@ -44120,6 +44160,11 @@
       "path": "datos/The Saboteur.txt",
       "size": 172,
       "sha256": "b54172398d702caf899f4383232dcf944a5a8f7911aa33dc5cba788d3592ea42"
+    },
+    {
+      "path": "datos/The Scourge Tai Uong.txt",
+      "size": 190,
+      "sha256": "a56741bfb0608e5d02d961ec8c013fba79169f3d490789ea05f02f3bea5d057b"
     },
     {
       "path": "datos/The Settlers New Allies.txt",

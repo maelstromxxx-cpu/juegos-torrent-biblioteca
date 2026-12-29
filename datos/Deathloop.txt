@@ -7,5 +7,6 @@ Fecha de incorporación: 27/12/2026
 Puntuación: 7,6
 Metacritic: 87
 Repacker: FitGirl
+Crack: Hypervisor
 Aviso instrucciones: Sí
 Motivo instrucciones: <--- Este juego usa Hypervisor. Leer instrucciones.

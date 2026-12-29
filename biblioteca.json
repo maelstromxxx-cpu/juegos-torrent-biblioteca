@@ -3808,8 +3808,8 @@
     },
     {
       "path": "imagenes/Starfield.webp",
-      "size": 14508,
-      "sha256": "2e04a15d0fc19dbde43b5847d678d3a9754c430eee76f8f12c4177e179adf565"
+      "size": 44774,
+      "sha256": "f99fb0a6d8ec56761d22b19bdf784a3c9c63b9879e1ca87bfd60023238086248"
     },
     {
       "path": "imagenes/Static Dread The Submarine Deluxe Edition.webp",
@@ -27653,33 +27653,33 @@
     },
     {
       "path": "capturas/Starfield/1.webp",
-      "size": 28506,
-      "sha256": "ad3df4fe5725320efe77c5ac2147e47349f46c76dcb0fcda01a27c5d3f86580e"
+      "size": 19818,
+      "sha256": "6dac3ffd1b0fcf693ddadcc80d981a3dd01cd3d16836b2b38e82d9330546258c"
     },
     {
       "path": "capturas/Starfield/2.webp",
-      "size": 16496,
-      "sha256": "5265dea27154d82cf72994194dd129107c58d7c16f9a214be77522bbd22409ba"
+      "size": 20036,
+      "sha256": "34a46064f439fbc4fdd6354dba1c0312d48541bbc782e652ccc1878ee227dd00"
     },
     {
       "path": "capturas/Starfield/3.webp",
-      "size": 10222,
-      "sha256": "b89523137528f886c5a9e83e1c7cdcb222ddbed650b3cb9ce653f9023a07dca7"
+      "size": 25356,
+      "sha256": "634e7c5d0654e5d97c79ba24168fb01eb19038ea39ea7dd94c7e24f8c2accdda"
     },
     {
       "path": "capturas/Starfield/4.webp",
-      "size": 19768,
-      "sha256": "82975e4ba3247e1630be82cad85daa1ef1a6a06278df9560ad00ec576326d17f"
+      "size": 11640,
+      "sha256": "dc39f0848d4a3e3b9ace0b49c5bc624e2992aa2792d5588b4161d948cf37c98c"
     },
     {
       "path": "capturas/Starfield/5.webp",
-      "size": 25640,
-      "sha256": "564651855c81bb160090dd0eb517a240f27a9c6280ade0b73911c4c846504db3"
+      "size": 24598,
+      "sha256": "843ab5548493d15f30e8d87ec3534878d3f9bfd08fedaff0fda332965419bd7d"
     },
     {
       "path": "capturas/Starfield/6.webp",
-      "size": 24910,
-      "sha256": "03ac8f89fdca6d966880b946ff88795fd3ec66b047ea8b906852639adac4aa51"
+      "size": 15496,
+      "sha256": "d62e6f34ed90934e21d2091d32798659fca849cf29f9758d0f8b181e81f35959"
     },
     {
       "path": "capturas/Static Dread The Submarine Deluxe Edition/1.webp",
@@ -38103,8 +38103,8 @@
     },
     {
       "path": "sinopsis/Starfield.txt",
-      "size": 916,
-      "sha256": "b6ce686a2cdb4a256e767af610a9e95b33c84eedebbb3b02408d10d22b33fc7d"
+      "size": 3118,
+      "sha256": "a45cbdb1dbf8fb98c20f0b838dc21e7a6b740f9730f525ecb6796b625e1a4f17"
     },
     {
       "path": "sinopsis/Static Dread The Submarine Deluxe Edition.txt",
@@ -41918,8 +41918,8 @@
     },
     {
       "path": "datos/NBA 2K25.txt",
-      "size": 241,
-      "sha256": "2dc07e61c0dba547698a9875e432ad9f4ece0da07335241f915b3a96ebdd2769"
+      "size": 259,
+      "sha256": "1d6bad760ddfb0e9d04668cf2242d18390b9c0b87b91a0a37e3292393dafb90b"
     },
     {
       "path": "datos/NBA 2K26.txt",
@@ -43019,7 +43019,7 @@
     {
       "path": "datos/Starfield.txt",
       "size": 206,
-      "sha256": "022349a416ac80abf4edfdc7014d8e19ced2974bf475ff5507c15f7710e1e36a"
+      "sha256": "36485f296e9db2cc5f05a1a1072c29f8ffef5360ecab3490eada8e725f9ffb4e"
     },
     {
       "path": "datos/Static Dread The Submarine Deluxe Edition.txt",

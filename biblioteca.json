@@ -1562,7 +1562,7 @@
       "sha256": "ec09f0d59ab071cb4609cb4de3777e1e22a4916413f2e4781a35f7e8d76db0d9"
     },
     {
-      "path": "imagenes/Forza Horizon 2 Ultimate Edition.webp",
+      "path": "imagenes/Forza Horizon 2.webp",
       "size": 38876,
       "sha256": "9e0f646d867716501e297d78a08f3e4fce18bedf22720ff03a547b94a7b3a974"
     },
@@ -1572,12 +1572,12 @@
       "sha256": "5ae2a3f538e4b359222c393e7b768e27dd9321c6f777324bd432e715bb3ef483"
     },
     {
-      "path": "imagenes/Forza Horizon 4 Ultimate Edition.webp",
+      "path": "imagenes/Forza Horizon 4.webp",
       "size": 72572,
       "sha256": "6e8194c9519796f5e34ee0f874fcec6ffab555568ee3dc22fed6830d1a595282"
     },
     {
-      "path": "imagenes/Forza Horizon 5 Premium Edition.webp",
+      "path": "imagenes/Forza Horizon 5.webp",
       "size": 78628,
       "sha256": "8fe71f60295609156038c808be92b77d4179e1278d6ae0723005998313a1c36f"
     },
@@ -14152,32 +14152,32 @@
       "sha256": "13f89670e85d25f2e9755bcd960ff5aee49b89e59b49cf4709e278c1d8f632f7"
     },
     {
-      "path": "capturas/Forza Horizon 2 Ultimate Edition/1.webp",
+      "path": "capturas/Forza Horizon 2/1.webp",
       "size": 20960,
       "sha256": "b52ba8f46afff6870143695049294c1987e0ed3cf5a51894bb4070efcd548aad"
     },
     {
-      "path": "capturas/Forza Horizon 2 Ultimate Edition/2.webp",
+      "path": "capturas/Forza Horizon 2/2.webp",
       "size": 20002,
       "sha256": "937f7ced2842b380199ed1066e24a7a44d67aa29654bfc7be7931bd923b495a0"
     },
     {
-      "path": "capturas/Forza Horizon 2 Ultimate Edition/3.webp",
+      "path": "capturas/Forza Horizon 2/3.webp",
       "size": 23808,
       "sha256": "9e1ded094f805519129aa29a76d5610caae101c8851ca3005820e2aa3513590b"
     },
     {
-      "path": "capturas/Forza Horizon 2 Ultimate Edition/4.webp",
+      "path": "capturas/Forza Horizon 2/4.webp",
       "size": 28604,
       "sha256": "60d4c9082ee40e367bd37d933c6fd8d47407d0c8ebad337d5b5a394b111efa08"
     },
     {
-      "path": "capturas/Forza Horizon 2 Ultimate Edition/5.webp",
+      "path": "capturas/Forza Horizon 2/5.webp",
       "size": 23424,
       "sha256": "02aac9d9e5d9536151ea9adb93fcbe1910e98346e96bac3ba803d79ca51af1b8"
     },
     {
-      "path": "capturas/Forza Horizon 2 Ultimate Edition/6.webp",
+      "path": "capturas/Forza Horizon 2/6.webp",
       "size": 17658,
       "sha256": "9ffec73d3d0b71012ed6b0720e5ee808bfaf81ca7019a742bb74e969345468e4"
     },
@@ -14212,62 +14212,62 @@
       "sha256": "3001442d5a2bbd828731bcd08102a59f786a135456d00659502fff402e68415b"
     },
     {
-      "path": "capturas/Forza Horizon 4 Ultimate Edition/1.webp",
+      "path": "capturas/Forza Horizon 4/1.webp",
       "size": 16478,
       "sha256": "564c2d521d82771726523ac57f04ffc5b0a46e1cca924c7ceab70b16bef13dac"
     },
     {
-      "path": "capturas/Forza Horizon 4 Ultimate Edition/2.webp",
+      "path": "capturas/Forza Horizon 4/2.webp",
       "size": 34400,
       "sha256": "d21f28a7a7091484186726261ce4cce934314af2eb1220073d63853faf8193d3"
     },
     {
-      "path": "capturas/Forza Horizon 4 Ultimate Edition/3.webp",
+      "path": "capturas/Forza Horizon 4/3.webp",
       "size": 22712,
       "sha256": "af2bc06a85de6cf6398bd0bd3071b1c794d40bb23605e0878bd1d3fdcc26482b"
     },
     {
-      "path": "capturas/Forza Horizon 4 Ultimate Edition/4.webp",
+      "path": "capturas/Forza Horizon 4/4.webp",
       "size": 40282,
       "sha256": "b1cfeb87e14e3cc8650abccffb2ec2c95c8d8c218d96a5d22cf1eb613924d516"
     },
     {
-      "path": "capturas/Forza Horizon 4 Ultimate Edition/5.webp",
+      "path": "capturas/Forza Horizon 4/5.webp",
       "size": 31158,
       "sha256": "012c3f7891bae46674c77b53e64476cd06c7773c2faa267175cda1e4f2bd90f6"
     },
     {
-      "path": "capturas/Forza Horizon 4 Ultimate Edition/6.webp",
+      "path": "capturas/Forza Horizon 4/6.webp",
       "size": 45494,
       "sha256": "af2984bb40f48f36b8497c0c587433a30c914528670daf608247d7f515e47f95"
     },
     {
-      "path": "capturas/Forza Horizon 5 Premium Edition/1.webp",
+      "path": "capturas/Forza Horizon 5/1.webp",
       "size": 26258,
       "sha256": "a96b4d3bdf57f24d827ba9df99bb634bc5528fb4481b478b2e80cc02f572b7f0"
     },
     {
-      "path": "capturas/Forza Horizon 5 Premium Edition/2.webp",
+      "path": "capturas/Forza Horizon 5/2.webp",
       "size": 35584,
       "sha256": "64832c4caabb3accf2df1f81a8b0d39ce2cf44e75b412592375b22bba54a4d8e"
     },
     {
-      "path": "capturas/Forza Horizon 5 Premium Edition/3.webp",
+      "path": "capturas/Forza Horizon 5/3.webp",
       "size": 11684,
       "sha256": "7a3efb21c299b92e1ed0a1557751132f6e189c7dd8e439b71a69d30cbd34e204"
     },
     {
-      "path": "capturas/Forza Horizon 5 Premium Edition/4.webp",
+      "path": "capturas/Forza Horizon 5/4.webp",
       "size": 28590,
       "sha256": "149960d679f66fa1b5c17a35e555230ae47aa34b0835233e5ca571c54f056a52"
     },
     {
-      "path": "capturas/Forza Horizon 5 Premium Edition/5.webp",
+      "path": "capturas/Forza Horizon 5/5.webp",
       "size": 17646,
       "sha256": "027257815fb81708295e6b86cfb8eedfc9853de2e6668d10c4587810a8728fc9"
     },
     {
-      "path": "capturas/Forza Horizon 5 Premium Edition/6.webp",
+      "path": "capturas/Forza Horizon 5/6.webp",
       "size": 22054,
       "sha256": "db3201d6c40e19fd882f5548fe1081601b7e98c183d1eba872905a35394b8223"
     },
@@ -35367,7 +35367,7 @@
       "sha256": "ff0d7a7aedcb102d5882937475a9f0a7eab011aad6c441632f92782b7a2841ce"
     },
     {
-      "path": "sinopsis/Forza Horizon 2 Ultimate Edition.txt",
+      "path": "sinopsis/Forza Horizon 2.txt",
       "size": 464,
       "sha256": "cc905a120ea55cf8358d2800b89aff87fba572cee34d2dc342cd97df9d73f6fa"
     },
@@ -35377,12 +35377,12 @@
       "sha256": "c85f39c13cf9688ea60146e54da90f5e689da923ef211b7727af9c6321f68f83"
     },
     {
-      "path": "sinopsis/Forza Horizon 4 Ultimate Edition.txt",
+      "path": "sinopsis/Forza Horizon 4.txt",
       "size": 474,
       "sha256": "14d7dd7b7629e84d674ede3cc4d6015d3754568df8ef41196cda486b01dd7866"
     },
     {
-      "path": "sinopsis/Forza Horizon 5 Premium Edition.txt",
+      "path": "sinopsis/Forza Horizon 5.txt",
       "size": 2314,
       "sha256": "cb260331eb791162ea713fbc98ebc7d73a0ea0c25f40b773a9e3a958177f5068"
     },
@@ -39493,8 +39493,8 @@
     },
     {
       "path": "datos/Crysis.txt",
-      "size": 182,
-      "sha256": "15dbd9f75a5902b6b2b9bf1f4a1e015b34868def53d1e4570be84c156f697287"
+      "size": 200,
+      "sha256": "80b93d9c5f4d9d44724a9fb4377c8e7a4c23f8d99fcaccf7583a1b9d7cef823f"
     },
     {
       "path": "datos/Cthulhu The Cosmic Abyss.txt",
@@ -40212,7 +40212,7 @@
       "sha256": "79fe96722327aef0d066a23530363e23e050f214900766702677e744ef1f5e8b"
     },
     {
-      "path": "datos/Forza Horizon 2 Ultimate Edition.txt",
+      "path": "datos/Forza Horizon 2.txt",
       "size": 231,
       "sha256": "7f6976205ce5e2ebf8d8cba3dcde1bef07ce1f546f13b66e6215d2e1bd5a1dc9"
     },
@@ -40222,12 +40222,12 @@
       "sha256": "b22ce3168ece31be04391910a8ded8e94fcf26ad071c7389d1a98be3c7d08840"
     },
     {
-      "path": "datos/Forza Horizon 4 Ultimate Edition.txt",
+      "path": "datos/Forza Horizon 4.txt",
       "size": 241,
       "sha256": "f38eaf3146ca4d9f64d1ba51c32ef905efd332b1094d59883c485a083dca0bcc"
     },
     {
-      "path": "datos/Forza Horizon 5 Premium Edition.txt",
+      "path": "datos/Forza Horizon 5.txt",
       "size": 221,
       "sha256": "b969b9c7ea7eb5e663f3ed6b9d89880c9e10c3b80f57ec51a05ae80cdb3c75ad"
     },

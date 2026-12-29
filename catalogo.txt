@@ -938,14 +938,14 @@ Nocturnal 2|1-qUc1GIr0lll737RF94mVKl10QeCk3VU|19cqc0wm7xaYH-C_OxA5M4uRyvx7IZfQk
 Football Manager 27 [v27.0.1]|1scC_Kqe7ai5GHr8JsGfc2Fo28wxILJdA|1zeFnNNvNdSYpus2xU_AmxLgoHDxtWvu1
 Ground Branch [v1.1.0 Build 22612]|1StScR_hENidhwKzUCgThnDN0nzpV4k69
 BALL x PIT [The Rise and Fall of Ballbylon Bundle [v1.308 + 3 DLCs/Bonuses]|1syQ1-s3nKfSNKZPUhx9ZgUDPAhXAZDea|1TVnCMkrN0nTsaRSiMifVUnxJYgqnJKAX
-Survival Fountain of Youth Captain’s Edition [Build_1835 + 3 DLCs]|1mWhjp-WVsCVQvwx1w5oe5y7n7QXoiE40
+Survival Fountain of Youth [Captain’s Edition Build_1835 + 3 DLCs]|1mWhjp-WVsCVQvwx1w5oe5y7n7QXoiE40
 The Witchs Bakery|1Fo2CGybb5S50bjb4S_qmvxU6ItvvS2Dk
 Witch Cabin Cleanup|1sDARChjghMg6N0UTXbv9SLlFJAZYS-sS
-World War Z Aftermath Deluxe Edition Viral State [v2.51 (0.1.MS.1400437/1403270) + 25 DLCs]|18OpP9ajtDtL3NVoSWoOrn2aGORJxMEqe|1odB05Qu3ntVDTbqM2c4sxyOHW39TRnfS
+World War Z Aftermath Viral State [Deluxe Edition v2.51 (0.1.MS.1400437/1403270) + 25 DLCs]|18OpP9ajtDtL3NVoSWoOrn2aGORJxMEqe|1odB05Qu3ntVDTbqM2c4sxyOHW39TRnfS
 Silent Hill 4 The Room|1TvURLpBu-pwD9N70Pk8o4n2xeUMeeeeK|1NbEoZBgCCo6Aekg8roPlywovl_C9oIGs
-Silent Hill 2 Digital Deluxe Edition [v1.1.236.114 + 4 DLCs/Bonuses]|1WN4arxs1ExIdqrKHA_BL3yYX1LVmVoHZ|1vE-OwkLO-780rAnIzkMWIHGBABdyD8-w
+Silent Hill 2 [Digital Deluxe Edition v1.1.236.114 + 4 DLCs/Bonuses]|1WN4arxs1ExIdqrKHA_BL3yYX1LVmVoHZ|1vE-OwkLO-780rAnIzkMWIHGBABdyD8-w
 ---Silent Hill 2 Digital Deluxe Edition|md|1LSHmDGBnTJp-A2Wksiuzd1rAnJcXmhg7
-Silent Hill f Digital Deluxe Edition [v1.1.378720 + 7 DLCs/Bonuses]|1jrUsHd-xotOYZ5XsYrXqcleUczX3mfIN|1gOfZ1UV_wLzpsK4T-V2iyeDW0qb453nh
+Silent Hill f [Digital Deluxe Edition v1.1.378720 + 7 DLCs/Bonuses]|1jrUsHd-xotOYZ5XsYrXqcleUczX3mfIN|1gOfZ1UV_wLzpsK4T-V2iyeDW0qb453nh
 ---Silent Hill f Digital Deluxe Edition|md|1GEAR747gr4SVAnbehrCF5NDBVB61Qlme
 Routine [v1.7.0.0]|14MWOCdmzuUcEuJ-endmwZKJOyPOmBvvN
 ---Routine|md|1QKT_WZz4PEO7e6_fad1UrElDXH118S2B
@@ -960,21 +960,21 @@ Painkiller Complete Pack [Six Games + All DLCs + Bonus Content]|1K6WnLlfChCLUwp1
 Quake II Enhanced [v1.0.5663 + Q2 Classic + Add-ons]|1CFZYQop0KSPrKWtVGtKNvldJTMgv-i3E|1Ioh67a6DwNvhNmlhly09rsh_AGtaUliJ
 Quake Enhanced [v5582]|1HGmAReDk_5vxmC44cRoLZRpQuKvr3MdR
 Mario Kart World [v1.8.0 + Switch 2 Emulator]|1zqM2fUxsTtXo_Zxrq7cTZQ3ZpDPqufK0|1nFEFk-o2jBQJLhjibloX1buS49RvhblI
-WARNO Gold Edition [v210942 + 25 DLCs]|1-hBrlipY8jGwqqqROgrgDkvut6GAYI83
+WARNO [Gold Edition v210942 + 25 DLCs]|1-hBrlipY8jGwqqqROgrgDkvut6GAYI83
 Terrible Lizards|1xwgRdUndbc3RHpgHnvNLvpqBT3BH_JgW
-Project Motor Racing Year 1 Bundle [v2.3.0.3 + 7 DLCs]|1g9m0sANGozYdSUd17I9Fb5KK0m6LS3zj|1s7dGbE1bIddtIFNkAwCO6oNWvfGNYyXV
+Project Motor Racing [Year 1 Bundle v2.3.0.3 + 7 DLCs]|1g9m0sANGozYdSUd17I9Fb5KK0m6LS3zj|1s7dGbE1bIddtIFNkAwCO6oNWvfGNYyXV
 Motorcycle Ride Infinity|1rCPeWQ82HXuZahFU_aGyh09PwFbYQVd6
 Papetura [Build 9476393]|1n99esjRHnAycXzCQKeStMmbNZQGvDXoP|13k_8toPK_s8Q4rcY0E2WIf1VYEik71Hk
 Ziggurat 2 [+ Supporter Pack DLC]|1h9v_fA8Lik2JfbtvARIuMHW9ORo2gs-x
 Star Wars Galactic Racer Deluxe Edition [vCL386500 + 3 DLCs/Bonuses]|11clDscxFWdJFoesSgdGzz3mNkWtMQduJ|1rWWpOK-8zMhY7IG-kyi8n3V6jAT79yEr
-Takeover 2 Deluxe Edition [+ Bonus OSTs]|1EYnVaWCAC4DTwAk1EtciavCso9XYUQ2j|1JF4D5ZSEgOczosAO5Xt8sJmXJnNQPg8K
+Takeover 2 [Deluxe Edition + Bonus OSTs]|1EYnVaWCAC4DTwAk1EtciavCso9XYUQ2j|1JF4D5ZSEgOczosAO5Xt8sJmXJnNQPg8K
 ATOM RPG Post-apocalyptic Indie Game [Expansion Edition, v1.2.1 + 2 DLCs/Bonuses]|1VwOgusAkJV2HNg5BKPeulLbYKlOfGZIY|1cL8ujioY6A515E4fNWCwbAWIUBjeYn2A
 FIFA EA SPORTS FC 27 [v1.2.0 Live Editor]|1N7LzJ7S7GJdv-MmBWZgT1B8bVDNplYRr|1GhE7euw-o05y8Dl_KmShGBjUM4egouxM
 ---FIFA EA SPORTS FC 27|md|1_ddAoLd6jsKsh8gAj8h-OdUNAlOO5OAw
 DreamWorks Shrek 2 Remastered|1FBNWFvujxbgmyscsbGDqddoz1_vbU72u|1_1R7zp9JKo6J8M8F1TQClEeEAXiXOiDQ
 S.E.M.I. Side Effects May Include…|14MvlnEbmWUtlZubAbEYb9HyEcBhZJgft
-Sonic Frontiers Digital Deluxe Edition [v1.42 + 6 DLCs]|171w_ljIIzpIsZVP0WkrG3x9P_g6uTJ39|1Ie7ALn244C9z_jtznpA4BFRc1upO6zZN
-Anno Mutationem Collectors Edition [v1.2.00.00 + 2 DLC/Bonuses]|1w5caVWv7TCX1eK86qgS4jqkwNh9C-Kb-|1R6LjIR00D67dBRGSww_QO190jAXTEo8u
+Sonic Frontiers [Digital Deluxe Edition v1.42 + 6 DLCs]|171w_ljIIzpIsZVP0WkrG3x9P_g6uTJ39|1Ie7ALn244C9z_jtznpA4BFRc1upO6zZN
+Anno Mutationem [Collectors Edition v1.2.00.00 + 2 DLC/Bonuses]|1w5caVWv7TCX1eK86qgS4jqkwNh9C-Kb-|1R6LjIR00D67dBRGSww_QO190jAXTEo8u
 Magenta Horizon Neverending Harvest [v1.1.4]|1NKfzCAod8_wj_yM9EIuDr7E9vlo4WvB7
 ---Magenta Horizon Neverending Harvest|md|1HBxfVtVKHFV4nQxkrmaZAc7kUyYEt2Hf
 Euro Truck Simulator 2 [v1.62.2.1s + 106 DLCs + Multiplayer]|1j7RTb-bZd117Bd7980oXCYoa33FrwK1P|1zAfAbYphdQuV3c2_fTnJ9E49NkH-d5Je
@@ -991,30 +991,30 @@ Shady Part of Me|1mUwmnVlkwY43DTdd83YNEiA--JGcEEI6
 Afterparty|12nRhyAM-lZtdWG--63OVp9h4ZMoLtB5B
 Forgotton Anne|1FWdrSRPZNvCzDupEHbQD9SaBx1T1q-An
 Legend of Zelda Ocarina of Time [v1.1.1 + Switch 2 Emulator]|1yBtFyS8dW72Vovv6A2UArskJbl1EDnsw|1dS5uxnksAyPfmJzoi0Yiz2UdsKoNXqrv
-Conan Exiles Enhanced Complete Edition [v3.0.1/v379176 + 17 DLCs/Bonuses]|10F2tHq1EXDgoPIAWgVtfH9n4Za7YaGF4|1b8TJb9lbzcmD5vAI9DxgqCzXU29s0r1r
+Conan Exiles [Enhanced Complete Edition v3.0.1/v379176 + 17 DLCs/Bonuses]|10F2tHq1EXDgoPIAWgVtfH9n4Za7YaGF4|1b8TJb9lbzcmD5vAI9DxgqCzXU29s0r1r
 Wing Commander III Heart of the Tiger 30th Anniversary Edition [+ Bonus Content]|1GAxmIbm8ZEgkkVdVwmeRV2Fcma6VYeqO|1W0F3DDwPD54LwyjxJcEcx-Uc9O6DwZy9
 Pokémon Pokopia [v2.0.1 + Switch 2 Emulator]|1LV1gKjC88wCXbS0vm3VFhkv6c2moADdG|1VHi1NDPiiPGtOqmKSJEeOLZtAL9R__r1
 Knights of Honor II Sovereign|1ZezUVx6Fbcrb52hDzsZRwta_XGLmmcdU|1t0jSoKisFY9itWcMUPu_evj978dxmHJx
 Escape Academy 2 Back 2 School|1LINnXU4df3TVd32mPzyxdTeVtyZyJJhR
-Anomalith Digital Deluxe Edition [+ 5 DLCs/Bonuses]|1QEeGBWjAIiV3IuMbRyYnowUc6xrhfAly|1xSJtIkNTVKlyMT2nNaKOAplLYtjjBoRs
+Anomalith [Digital Deluxe Edition + 5 DLCs/Bonuses]|1QEeGBWjAIiV3IuMbRyYnowUc6xrhfAly|1xSJtIkNTVKlyMT2nNaKOAplLYtjjBoRs
 Road Rash 30th Anniversary Edition|1o0RyWlXGyz8E1BWBH0iv17PV_OsgEJAm|1eL9yvoniQYCNGzIGG3Tfh7j77rRniqQd
 The Berlin Apartment|1yBBPvM7z74YSkjM9R8sGdIw2QZl3yfHH
 ---The Berlin Apartment|md|1nX94Q0Z1Zmr5dIiSjReEuzbG8LRPrJBV
 The Midnight Walk|1daWF-iQnv_fgJ4pnvpBtwMxnKnDWNxAf
 ---The Midnight Walk|md|1vXPRDxPBtPKB9E2oPxUNh5kXqvnz-jqK
-Until Then Deluxe Edition [Build 23785927 + DLC]|1OjSzr6hURObvZsuA5q5dBhRllZQmo388
-Halo Wars 2 Complete Edition [v1.11.2931.2 + All DLCs]|1nUo6ojIW3JjSggGD7OrUkDsMx2O4x0oh|15I_l4lkx4BYkZIH4cwgUWMrzwt4E5n4u
-Atomic Heart Ultimate Edition [– Build 23005793 + 9 DLCs/Bonuses]|1LHbp54K55iBho3-_sJIiouG5zF_KASZs|1Y9Ot4TOP36a0gVGP8Wi4u0IBo4-Kr9fP
-The Alters Deluxe Edition [v2.0.1.146 + 4 DLCs/Bonuses]|1zUw7gFoppHR4goImVy04S94ZFzFJ4Wgu|1QTurqlC4moJbYBcse9QdBCh1ZbskCcAJ
+Until Then [Deluxe Edition Build 23785927 + DLC]|1OjSzr6hURObvZsuA5q5dBhRllZQmo388
+Halo Wars 2 [Complete Edition v1.11.2931.2 + All DLCs]|1nUo6ojIW3JjSggGD7OrUkDsMx2O4x0oh|15I_l4lkx4BYkZIH4cwgUWMrzwt4E5n4u
+Atomic Heart [Ultimate Edition Build 23005793 + 9 DLCs/Bonuses]|1LHbp54K55iBho3-_sJIiouG5zF_KASZs|1Y9Ot4TOP36a0gVGP8Wi4u0IBo4-Kr9fP
+The Alters [Deluxe Edition v2.0.1.146 + 4 DLCs/Bonuses]|1zUw7gFoppHR4goImVy04S94ZFzFJ4Wgu|1QTurqlC4moJbYBcse9QdBCh1ZbskCcAJ
 ---The Alters Deluxe Edition|md|1HbZtSeZbov4GaJkLSMCkHWYpy_89fDH9
-Woodo Endless Summer Edition|1QIBNXWp5_PfRUtMDmvXQveEC6v9e79Q9|17uz_Grp9U5SRJ-Z4uxkh6Y6PM9jSoQoG
-Demons Souls Black Phantom Edition [RPCS3 Emu + Essential Mods + Multiplayer]|1h6Xwl1rRkju6NhUjxQ5A_BuSJHtiTVil|18-I_hN4eXNOS9nYZYsY39KsVTwf5_i0n
-Granblue Fantasy Relink Endless Ragnarok Special Edition [v2.0.2 + 36 DLCs]|1156eTltpjZc6sWFFjGVoQi6RtsrVK5aQ|1-CoanA3ufz8bYKu5_9ETJbewTbi-4Yv3
+Woodo [Endless Summer Edition]|1QIBNXWp5_PfRUtMDmvXQveEC6v9e79Q9|17uz_Grp9U5SRJ-Z4uxkh6Y6PM9jSoQoG
+Demons Souls [Black Phantom Edition RPCS3 Emu + Essential Mods + Multiplayer]|1h6Xwl1rRkju6NhUjxQ5A_BuSJHtiTVil|18-I_hN4eXNOS9nYZYsY39KsVTwf5_i0n
+Granblue Fantasy Relink Endless Ragnarok [Special Edition v2.0.2 + 36 DLCs]|1156eTltpjZc6sWFFjGVoQi6RtsrVK5aQ|1-CoanA3ufz8bYKu5_9ETJbewTbi-4Yv3
 ---Granblue Fantasy Relink Endless Ragnarok Special Edition|md|1LQVVFEd5IQT6k2ZUs1Oex3RNtwhrdbmY
 Battlefield 6 [Campaign Only v1.1.2.0 + Bonus OST + HD Textures Pack]|1h2FdCr5OP8SKxbYu0W9h-196BOmOSMvx|1JxTj-GhzddDGTSa_BCAOHxSTBp_DFdCu
 Taboo Trial [v5.0 + 4 DLCs + Bonus ArtBook + Modding Tools]|1BPLn3Sq6g9dy3zDhmsUSOSwTsXzVz-6d|13jU-rQBOO4MsxLgT0ubpmCb-6t-bqwBD
 ---Taboo Trial|md|1WSmIFEepEw6UMau2oxB8R84qVAnr4C9I
-Clair Obscur Expedition 33  Deluxe Edition [v61339 (v1.5.0) + DLC + 9 Bonus Soundtracks]|1CBf1_JzwOGxZN2BZ3l_jGZ4HiFe-qWiF|1rYMExEmBo8sjUaCY2f3LFdO__73ZWSAY
+Clair Obscur Expedition 33  [Deluxe Edition v61339 (v1.5.0) + DLC + 9 Bonus Soundtracks]|1CBf1_JzwOGxZN2BZ3l_jGZ4HiFe-qWiF|1rYMExEmBo8sjUaCY2f3LFdO__73ZWSAY
 ---Clair Obscur Expedition 33  Deluxe Edition|md|1wz_5KttDYNyy7QqyGlFbGwxptOPRhtNM
 The Legend of Zelda Tears of the Kingdom [v1.0.0 + Switch Emulators]|12EikI2_3SMXpzxm8Uq25R3VhFO_ZPUjt|1sZJdwfXF4j0HTkNxO9CW9j1ddxsE9Hph
 Wing Commander II Vengeance of the Kilrathi [35th Anniversary Edition +Bonus Content]|1KrXr0T_t2jzL2SXvMuNc8LEAmviALy2x
@@ -1024,13 +1024,13 @@ Giggleland|1r-02_4WNd_IMvgyzQBseO7RuYogeN9WA
 Every Day We Fight|1oD8dBoSBLPgjOLcxJTqLAhjzDfEAU1FG|1XY4QmJaxZhJPqHPzWRcqGlJKPErzUv36
 Save Amani|1WYT3Epq2213bDr094Fm1_P4NEjc5rI0t
 Lightyear Frontier [& Soundtrack Bundle v1.0.2540 + 2 DLCs/Bonuses]|12nHIRpvxzEBd6c5MSYN1LoUv2_R9uidX
-Age of Wonders 4 2026 Collector’s Bundle [v1.017.001.126767 + 18 DLCs]|1FkTpNyRZN4XZvM34Vhpel4UDvM1ptBbs
+Age of Wonders 4 [2026 Collector’s Bundle v1.017.001.126767 + 18 DLCs]|1FkTpNyRZN4XZvM34Vhpel4UDvM1ptBbs
 Void Breaker [v1.0.6_4488]|1of5FauAISY_-EfZQ0zBCcdyQZGXJaa3R|10j3TxBS78R6mlieUV7PnmdAGgikvmu1X
-From Space Resistance Bundle [v1.3.2249 + 7 DLCs/Bonuses]|1Uf4jFjpI1CNGC4VC7TEEyr_8nLYtrV9U|1ZtBTP6W-GCprABd26XBgBzl1pRLuhf2B
+From Space [Resistance Bundle v1.3.2249 + 7 DLCs/Bonuses]|1Uf4jFjpI1CNGC4VC7TEEyr_8nLYtrV9U|1ZtBTP6W-GCprABd26XBgBzl1pRLuhf2B
 Warhammer 40000 Dawn of War Definitive Edition [v2.0.889.0]|1ntLyGotD7fswjqvmmDP5gs9NIZvyOpag|1WCZbFDTYUv2BAlWqpTcLvmmW3LIqGnGh
 ---Warhammer 40000 Dawn of War Definitive Edition|md|1EFyCOB9s28RIJcrz59glABE5djCim-jt
-Arma Reforger Deluxe Edition [v1.9.0.37 + 4 DLCs/Bonuses]|1tt1m-TLVGlI6ODPaBMbSTRNDNbl8HseE|1z5CDx4oh7GWvVXIbvoGqPwWGvc_8IIfQ
-Godzilla Destroy All Monsters Melee Remastered Digital Deluxe Edition [+DLC]|1rDt6OoyAotU-DS5tF3JaPeGoveMI-6jV|1jKzpoyBsaOV4C5pYRD7oq6ejg30YrK2o
+Arma Reforger [Deluxe Edition v1.9.0.37 + 4 DLCs/Bonuses]|1tt1m-TLVGlI6ODPaBMbSTRNDNbl8HseE|1z5CDx4oh7GWvVXIbvoGqPwWGvc_8IIfQ
+Godzilla Destroy All Monsters Melee Remastered [Digital Deluxe Edition +DLC]|1rDt6OoyAotU-DS5tF3JaPeGoveMI-6jV|1jKzpoyBsaOV4C5pYRD7oq6ejg30YrK2o
 Far Cry Primal Apex Edition [v1.3.3 + All DLCs + Ultra HD Textures]|1B-bazgSHLS23r6fpBZazhMBVfF6lSCZ0|1MIGuisGwkdqm5DyyjWcwtYVQFneDTwOu
 Absolutely Nothing Good|1XrxoOiuIHOZFAM3MfxLH1E8OWgHL_yfj
 Cop Bastard [v1.00b3]|1da9aU4BT_0BvRl7diBkslffIA7oxkcGF

@@ -97,7 +97,7 @@
       "sha256": "fe159500cf119bc373aaed268b1841111e92b7047291f332537ec1a0c14ce1f8"
     },
     {
-      "path": "imagenes/Age of Wonders 4 2026 Collector’s Bundle.webp",
+      "path": "imagenes/Age of Wonders 4.webp",
       "size": 47620,
       "sha256": "186af2aff7bc82b2f884827d733e32e94e85b286a316edb5d229ba0bc1b760bb"
     },
@@ -177,12 +177,12 @@
       "sha256": "77cb4ad8cef4b1a23219346ac6723b9d45064be6ac9b9b89e7884ff863f23e52"
     },
     {
-      "path": "imagenes/Anno Mutationem Collectors Edition.webp",
+      "path": "imagenes/Anno Mutationem.webp",
       "size": 55310,
       "sha256": "ccfc6a53f9a090e7443dad7bcb14d6aef2b74922e463493822db2a9ef7d90fae"
     },
     {
-      "path": "imagenes/Anomalith Digital Deluxe Edition.webp",
+      "path": "imagenes/Anomalith.webp",
       "size": 37758,
       "sha256": "b45d6e752ff4a706f9212184124ce2454e955bfff5f6acbbd7b632bcb29fe166"
     },
@@ -207,7 +207,7 @@
       "sha256": "2e7837f8af0600d212fe3eae861ee94f230adf0d1b9c6c6c4c381c8cc25fea7d"
     },
     {
-      "path": "imagenes/Arma Reforger Deluxe Edition.webp",
+      "path": "imagenes/Arma Reforger.webp",
       "size": 29604,
       "sha256": "7698ca0906c0b38788abc3303cb6a9fbbb111d5625d1958f85907ed8bf04c4fe"
     },
@@ -317,7 +317,7 @@
       "sha256": "4bd619c31e9aa131c03239c59afe10ab513da553b335c17d850750dc019a40c8"
     },
     {
-      "path": "imagenes/Atomic Heart Ultimate Edition.webp",
+      "path": "imagenes/Atomic Heart.webp",
       "size": 76358,
       "sha256": "7a50d4d32944753da127023214fc82262753ba93da3f7ba45599c03562d42d62"
     },
@@ -707,7 +707,7 @@
       "sha256": "a2ee3e397594dbb5594fb8383cce299d6f69c96ade11b3a7f0c4ea3f9d16164f"
     },
     {
-      "path": "imagenes/Clair Obscur Expedition 33  Deluxe Edition.webp",
+      "path": "imagenes/Clair Obscur Expedition 33.webp",
       "size": 65498,
       "sha256": "7953451b1871f0e6a56cf3a0b007d69d686b073811cc5dd61c6a0ebcde944534"
     },
@@ -742,7 +742,7 @@
       "sha256": "50cc78fb42e955c7f182114c0ebe66b6e434370201ca490a5bed04d9897e1191"
     },
     {
-      "path": "imagenes/Conan Exiles Enhanced Complete Edition.webp",
+      "path": "imagenes/Conan Exiles.webp",
       "size": 55716,
       "sha256": "7467ff3f1da75a8469a8645066fb412cc98c2e40005a9bcb95c45c1884ba4c2e"
     },
@@ -1022,7 +1022,7 @@
       "sha256": "b673b0a73f270eef349302d7639774045ed6dbfd300593a58801ecec5836d314"
     },
     {
-      "path": "imagenes/Demons Souls Black Phantom Edition.webp",
+      "path": "imagenes/Demons Souls.webp",
       "size": 25858,
       "sha256": "6c86d8eef4864f3a3ac0bb9002f20a6a7fc2611691fce30d9fcb21b052e3614f"
     },
@@ -1622,7 +1622,7 @@
       "sha256": "10191149f70fc1d0e07975b77a11497bc7417e2c73ddfea98c9f9ae17fc89c96"
     },
     {
-      "path": "imagenes/From Space Resistance Bundle.webp",
+      "path": "imagenes/From Space.webp",
       "size": 47720,
       "sha256": "cabd417c7df7420b7b5a8b73d7c306cda05b657e038cfcc39cd3ee09ba7f0e2d"
     },
@@ -1737,7 +1737,7 @@
       "sha256": "9632152fd61c787641a229e38da101fb3c680d766edbfb005bdddf0a006dc6ca"
     },
     {
-      "path": "imagenes/Godzilla Destroy All Monsters Melee Remastered Digital Deluxe Edition.webp",
+      "path": "imagenes/Godzilla Destroy All Monsters Melee Remastered.webp",
       "size": 138498,
       "sha256": "162e5a688d3df9739b49865c7e9fb9a79d1020f26c00114eaeb0f4bae0c46a7b"
     },
@@ -1767,7 +1767,7 @@
       "sha256": "abc5795a189e1ac949dcdf808a72d8e36b2bae7108f98ff7a6b957f432348366"
     },
     {
-      "path": "imagenes/Granblue Fantasy Relink Endless Ragnarok Special Edition.webp",
+      "path": "imagenes/Granblue Fantasy Relink Endless Ragnarok.webp",
       "size": 97642,
       "sha256": "761581c252f2b8bea0da0057dc13587ceca18bd675245313221952ab2c78a991"
     },
@@ -1897,7 +1897,7 @@
       "sha256": "c5ce2a940ac16534b919f62b7f5a5103f8daa052164dfb9ec40bf4bd83adc14e"
     },
     {
-      "path": "imagenes/Halo Wars 2 Complete Edition.webp",
+      "path": "imagenes/Halo Wars 2.webp",
       "size": 42200,
       "sha256": "9f10f2f4358725318aac46c0160b16ca949a4f7a3b7ef1d94e4d032e6128b8df"
     },
@@ -3112,7 +3112,7 @@
       "sha256": "88c5a0696151cef56ed1bba11e5c7696c908902badeda6cf5c4d8f076a21716b"
     },
     {
-      "path": "imagenes/Project Motor Racing Year 1 Bundle.webp",
+      "path": "imagenes/Project Motor Racing.webp",
       "size": 63784,
       "sha256": "2fc7fc3669fcfad559650a83f6fec9e19f73bb007cdef573b31310b0091c714d"
     },
@@ -3592,7 +3592,7 @@
       "sha256": "4d82e4a35850deb4f20337645622dd9e32f5595ed2688bc8cc641214a824a6e8"
     },
     {
-      "path": "imagenes/Silent Hill 2 Digital Deluxe Edition.webp",
+      "path": "imagenes/Silent Hill 2.webp",
       "size": 50532,
       "sha256": "6da102a30377f0c179fbed1d1af85a031ff2a24a4084d4f31bbb7be8cd32f897"
     },
@@ -3602,7 +3602,7 @@
       "sha256": "a323710463fb2b7d0bc4b3e4a16b81db68552c535cfa0b3899a0ce0863b93d8d"
     },
     {
-      "path": "imagenes/Silent Hill f Digital Deluxe Edition.webp",
+      "path": "imagenes/Silent Hill f.webp",
       "size": 54934,
       "sha256": "e9d701263461ebf29a447b544483dbb871dacec28dcc540d8b6f1603c9613d0e"
     },
@@ -3727,7 +3727,7 @@
       "sha256": "06b3ede74c901b388ee768ba8c1f63ac11225f8434e5625d52a810abbeec74b7"
     },
     {
-      "path": "imagenes/Sonic Frontiers Digital Deluxe Edition.webp",
+      "path": "imagenes/Sonic Frontiers.webp",
       "size": 46012,
       "sha256": "7480ee59930b7016a494552330024274793f16ce4bc48e30fd29549c6e630795"
     },
@@ -3962,7 +3962,7 @@
       "sha256": "e2204fa4f74c66821b36351d4d927728e09ef2aee88041d92e3b616c30c76cc8"
     },
     {
-      "path": "imagenes/Survival Fountain of Youth Captain’s Edition.webp",
+      "path": "imagenes/Survival Fountain of Youth.webp",
       "size": 50810,
       "sha256": "7f8213e5b6e30c42642cb162f99b11bf55b70f4f2413beb5c546bb7b346e5100"
     },
@@ -3992,7 +3992,7 @@
       "sha256": "2199bad9f09ed070a4cce11cb13959a9e9c15bfd960b646239bee16fd1f96db0"
     },
     {
-      "path": "imagenes/Takeover 2 Deluxe Edition.webp",
+      "path": "imagenes/Takeover 2.webp",
       "size": 87494,
       "sha256": "ce7ff4734fb64b2d57c22480a9737bcdbcd69585cbcf2e74ae7315ca906bb428"
     },
@@ -4107,7 +4107,7 @@
       "sha256": "17f5b60a5ddbe23b912fa7d315601ff7ef2f730ded017ef5c5dba806acf2c214"
     },
     {
-      "path": "imagenes/The Alters Deluxe Edition.webp",
+      "path": "imagenes/The Alters.webp",
       "size": 35198,
       "sha256": "a0d20a3a7c959e5d147afa202808f858088bcb29d8a406a18335a855365d35c2"
     },
@@ -4632,7 +4632,7 @@
       "sha256": "635b92e672ffcc299bac4ba4a26f79bf2fde3c4b7e5b9a1c0b4250c2743f114b"
     },
     {
-      "path": "imagenes/Until Then Deluxe Edition.webp",
+      "path": "imagenes/Until Then.webp",
       "size": 53344,
       "sha256": "335e3d0663d91285cca17b4d9bedf2ab2d9d34040a7b5470a4a1666bda0ab4d4"
     },
@@ -4782,7 +4782,7 @@
       "sha256": "f1eeaf8eadcf3bc47cd02d4a2430df6ec4b153644d6a1d88dcb6befd344f3cb9"
     },
     {
-      "path": "imagenes/WARNO Gold Edition.webp",
+      "path": "imagenes/WARNO.webp",
       "size": 89708,
       "sha256": "2ef0b04836113595a82d990f325f52972f72e95d6b40046f64b358c1c7fd3c41"
     },
@@ -4907,7 +4907,7 @@
       "sha256": "96671dcc40f355fa210799ebdd0c07a5e7df85cae95e6c18eebc6095e24cbf1e"
     },
     {
-      "path": "imagenes/Woodo Endless Summer Edition.webp",
+      "path": "imagenes/Woodo.webp",
       "size": 25404,
       "sha256": "6c506860f2c1a7b8414241a6dffcb012eb03b391036a73cdd8b2e775146da999"
     },
@@ -4922,7 +4922,7 @@
       "sha256": "761084171400836d6ed8802643a41e019d510005febfd9cd1d32e2eafd7dd8ee"
     },
     {
-      "path": "imagenes/World War Z Aftermath Deluxe Edition Viral State.webp",
+      "path": "imagenes/World War Z Aftermath Viral State.webp",
       "size": 48592,
       "sha256": "0372e677b4743b832a4268e4e17a956cad2bf9746382323db5b2d310bd178d57"
     },
@@ -5552,32 +5552,32 @@
       "sha256": "40dcd66317f15522b58ba3d480c9ac9950113f532289e17967b1a342e30e515a"
     },
     {
-      "path": "capturas/Age of Wonders 4 2026 Collector’s Bundle/1.webp",
+      "path": "capturas/Age of Wonders 4/1.webp",
       "size": 37768,
       "sha256": "c05cecf52d4bf26e3fd51d0c376405630d0687157bfabc594ed9f985fad7c9dd"
     },
     {
-      "path": "capturas/Age of Wonders 4 2026 Collector’s Bundle/2.webp",
+      "path": "capturas/Age of Wonders 4/2.webp",
       "size": 29526,
       "sha256": "f9cdc3f6a6c3a8a5127e459c5f84bbd7a9aa38a802288e28594108237839c923"
     },
     {
-      "path": "capturas/Age of Wonders 4 2026 Collector’s Bundle/3.webp",
+      "path": "capturas/Age of Wonders 4/3.webp",
       "size": 24966,
       "sha256": "a6ec6045e80232b3115461d8d4745dbccabeaa666f832cd30338c53acb31a1e6"
     },
     {
-      "path": "capturas/Age of Wonders 4 2026 Collector’s Bundle/4.webp",
+      "path": "capturas/Age of Wonders 4/4.webp",
       "size": 44534,
       "sha256": "f6554f38458879ccb8faaefbc2e007889c60c9db2f01cc913574b82b97535ed1"
     },
     {
-      "path": "capturas/Age of Wonders 4 2026 Collector’s Bundle/5.webp",
+      "path": "capturas/Age of Wonders 4/5.webp",
       "size": 14516,
       "sha256": "5b9aa0a332bf0495e75a73b7dae88eabe74a0b76b35489e386446ebd9f6f6587"
     },
     {
-      "path": "capturas/Age of Wonders 4 2026 Collector’s Bundle/6.webp",
+      "path": "capturas/Age of Wonders 4/6.webp",
       "size": 23498,
       "sha256": "de69dc4dadc1f9874ea0000ce006f8c232ee3fd4fce0e6610090143a891d0b08"
     },
@@ -6027,62 +6027,62 @@
       "sha256": "780a40e796a8994af9b99938e4041e0287cc80f556006c7834c658c053d59099"
     },
     {
-      "path": "capturas/Anno Mutationem Collectors Edition/1.webp",
+      "path": "capturas/Anno Mutationem/1.webp",
       "size": 16778,
       "sha256": "3e35b085af3e52601976d464908755bd3580afed1eda772ee0f0f24de803fc9e"
     },
     {
-      "path": "capturas/Anno Mutationem Collectors Edition/2.webp",
+      "path": "capturas/Anno Mutationem/2.webp",
       "size": 25046,
       "sha256": "cb2ee6721a92672b244f9e7f1645f728a452f99d68919fd83f1942e12cbcc505"
     },
     {
-      "path": "capturas/Anno Mutationem Collectors Edition/3.webp",
+      "path": "capturas/Anno Mutationem/3.webp",
       "size": 24506,
       "sha256": "3f10205e3ae644600277eb6c3cd2a55b9153734db2a8b57903f6d34333dd8f83"
     },
     {
-      "path": "capturas/Anno Mutationem Collectors Edition/4.webp",
+      "path": "capturas/Anno Mutationem/4.webp",
       "size": 13652,
       "sha256": "d60c1ab35df2a83959d0fa58cf21d2ddac22a634a1c1abe587c47d362305218c"
     },
     {
-      "path": "capturas/Anno Mutationem Collectors Edition/5.webp",
+      "path": "capturas/Anno Mutationem/5.webp",
       "size": 19890,
       "sha256": "a67f11dcbd4cec923d398d64ac34d27f142c6b7cc37ea45fd67bfe3ade6ed60d"
     },
     {
-      "path": "capturas/Anno Mutationem Collectors Edition/6.webp",
+      "path": "capturas/Anno Mutationem/6.webp",
       "size": 17300,
       "sha256": "b9e06836466a8a75cad599e7877d6f06d7471bdabb21ca8cdf7f634b9becbf50"
     },
     {
-      "path": "capturas/Anomalith Digital Deluxe Edition/1.webp",
+      "path": "capturas/Anomalith/1.webp",
       "size": 21064,
       "sha256": "b5d52161f0e2a5da3c2315d84235632834bb13cdcdfed831b7f32a0fb07b0abd"
     },
     {
-      "path": "capturas/Anomalith Digital Deluxe Edition/2.webp",
+      "path": "capturas/Anomalith/2.webp",
       "size": 45438,
       "sha256": "c7713aa991ac420ed9b8270a354346502c35d99c67fa01b411cfa88d9db5b46f"
     },
     {
-      "path": "capturas/Anomalith Digital Deluxe Edition/3.webp",
+      "path": "capturas/Anomalith/3.webp",
       "size": 15826,
       "sha256": "af077cb7f8c5327fc0d4d9ee06b5a527a320b60bd07d6e9e6d5f98d779fde9d5"
     },
     {
-      "path": "capturas/Anomalith Digital Deluxe Edition/4.webp",
+      "path": "capturas/Anomalith/4.webp",
       "size": 18368,
       "sha256": "dcfe7bcdd2322fff4ea16beebbc15fc412735795f4a723966da64e7c08da5938"
     },
     {
-      "path": "capturas/Anomalith Digital Deluxe Edition/5.webp",
+      "path": "capturas/Anomalith/5.webp",
       "size": 18654,
       "sha256": "76c07f99b1d31dcfb5abd1945790f72d7449f2af462fe707dc545ad93b7a7736"
     },
     {
-      "path": "capturas/Anomalith Digital Deluxe Edition/6.webp",
+      "path": "capturas/Anomalith/6.webp",
       "size": 10000,
       "sha256": "42d94fbb6a9471ff566580343d32e6e7d999e540223187fa7f4978e7e7af8a75"
     },
@@ -6202,32 +6202,32 @@
       "sha256": "7845e853fbf0fcef7539090023aaeebf438789879de158a28ddbded94046b841"
     },
     {
-      "path": "capturas/Arma Reforger Deluxe Edition/1.webp",
+      "path": "capturas/Arma Reforger/1.webp",
       "size": 28284,
       "sha256": "2f8dd368b257a847ee12b1d1161532f4e84b30af5721408ba1aa6501c19f652b"
     },
     {
-      "path": "capturas/Arma Reforger Deluxe Edition/2.webp",
+      "path": "capturas/Arma Reforger/2.webp",
       "size": 25590,
       "sha256": "606ea3bc5612a2da8e6d7c1b9194a7180ed5cbd9e6a478ad41f907ac6d877d63"
     },
     {
-      "path": "capturas/Arma Reforger Deluxe Edition/3.webp",
+      "path": "capturas/Arma Reforger/3.webp",
       "size": 27390,
       "sha256": "21cc6b52ef0b56b2e47545ef08e6a1c10e6711ec19c97788575f2075223d1033"
     },
     {
-      "path": "capturas/Arma Reforger Deluxe Edition/4.webp",
+      "path": "capturas/Arma Reforger/4.webp",
       "size": 21448,
       "sha256": "2b419c4625dab4e14893fc6f3ad0893a294a9e430934957aa4220dc2475a51b5"
     },
     {
-      "path": "capturas/Arma Reforger Deluxe Edition/5.webp",
+      "path": "capturas/Arma Reforger/5.webp",
       "size": 21684,
       "sha256": "b4244058f23892b19f367fed8a0f05d267d9214a1ae82ab0f463f0c2d0610d90"
     },
     {
-      "path": "capturas/Arma Reforger Deluxe Edition/6.webp",
+      "path": "capturas/Arma Reforger/6.webp",
       "size": 36154,
       "sha256": "8759de563d2da2fa02bb132ab6b2b3d8f5244cc79d3c29b163b8f49d66d4e669"
     },
@@ -6857,32 +6857,32 @@
       "sha256": "f801e5587f2e9e892b2322cb9b0ea3fa1afc64859f54749afa026cdde8cedf22"
     },
     {
-      "path": "capturas/Atomic Heart Ultimate Edition/1.webp",
+      "path": "capturas/Atomic Heart/1.webp",
       "size": 39470,
       "sha256": "cb14299bccb002e8eaca4a189b1fb8f2d36e39b566161e25f2ed8dcfc847dfb8"
     },
     {
-      "path": "capturas/Atomic Heart Ultimate Edition/2.webp",
+      "path": "capturas/Atomic Heart/2.webp",
       "size": 24290,
       "sha256": "59ba911a9fcfbd3a1e917fecb31bc16203b77e971550f0c3b234a7c7f7d97717"
     },
     {
-      "path": "capturas/Atomic Heart Ultimate Edition/3.webp",
+      "path": "capturas/Atomic Heart/3.webp",
       "size": 19614,
       "sha256": "f94f320b9d3268c4ef691acbbe7d7886d95846d991b3ea913953ecb825ada08b"
     },
     {
-      "path": "capturas/Atomic Heart Ultimate Edition/4.webp",
+      "path": "capturas/Atomic Heart/4.webp",
       "size": 6562,
       "sha256": "31e5ab2407bb73803f240ad07ffaa857f4cdfb377efc02eeec724d8f9d50f01d"
     },
     {
-      "path": "capturas/Atomic Heart Ultimate Edition/5.webp",
+      "path": "capturas/Atomic Heart/5.webp",
       "size": 25126,
       "sha256": "242663cffc1fbdda5a59bc99c15c03b01676f7d44a229c61c7acba382bf76c39"
     },
     {
-      "path": "capturas/Atomic Heart Ultimate Edition/6.webp",
+      "path": "capturas/Atomic Heart/6.webp",
       "size": 25538,
       "sha256": "75c9090588913c79c8b28cb5b9f77d5a08c6c214f27456191e6f312d6dac9e5c"
     },
@@ -9172,32 +9172,32 @@
       "sha256": "d6b1bcbf2ff25f1524a03a80598617788374a2bb7a5bae91fdb898ff008a55ec"
     },
     {
-      "path": "capturas/Clair Obscur Expedition 33  Deluxe Edition/1.webp",
+      "path": "capturas/Clair Obscur Expedition 33/1.webp",
       "size": 31962,
       "sha256": "bb0cc2017bdcfcf8dacefc90fe87da110b9fdb247fb905b04d9276658267e894"
     },
     {
-      "path": "capturas/Clair Obscur Expedition 33  Deluxe Edition/2.webp",
+      "path": "capturas/Clair Obscur Expedition 33/2.webp",
       "size": 15182,
       "sha256": "3afb77c388a3f5b1f439bf847d848316f1144af646dcfc5ac048199346dfb2e0"
     },
     {
-      "path": "capturas/Clair Obscur Expedition 33  Deluxe Edition/3.webp",
+      "path": "capturas/Clair Obscur Expedition 33/3.webp",
       "size": 8542,
       "sha256": "c84f618ae2d35c349b2e8a3734cfc5f4fb13fb99c7a491a6e0fe3aebc9509186"
     },
     {
-      "path": "capturas/Clair Obscur Expedition 33  Deluxe Edition/4.webp",
+      "path": "capturas/Clair Obscur Expedition 33/4.webp",
       "size": 28946,
       "sha256": "12000f08273cc5e746191bd7262f6625155ca83a57f749bd8a50b1992fce9777"
     },
     {
-      "path": "capturas/Clair Obscur Expedition 33  Deluxe Edition/5.webp",
+      "path": "capturas/Clair Obscur Expedition 33/5.webp",
       "size": 18876,
       "sha256": "85c5f9e378a15d6748765de55f13486deb277cc754c4f6a0d94227b4e8980106"
     },
     {
-      "path": "capturas/Clair Obscur Expedition 33  Deluxe Edition/6.webp",
+      "path": "capturas/Clair Obscur Expedition 33/6.webp",
       "size": 41570,
       "sha256": "a0f726a631030d572e132389ab5110bfbe4a7155d40203489d118d22089edca5"
     },
@@ -9387,32 +9387,32 @@
       "sha256": "d74fdbb2d7e4c196c19443dba2b789f9c7e45a44ce66823f87deffc7b9c93b0e"
     },
     {
-      "path": "capturas/Conan Exiles Enhanced Complete Edition/1.webp",
+      "path": "capturas/Conan Exiles/1.webp",
       "size": 33340,
       "sha256": "4c45007a408b8fafe902b6ba5225ad859f30795c44502c4f728c16f42220a5da"
     },
     {
-      "path": "capturas/Conan Exiles Enhanced Complete Edition/2.webp",
+      "path": "capturas/Conan Exiles/2.webp",
       "size": 24522,
       "sha256": "ee060d9bfafd770a6afbef1f56045c7846da1e09bb124b7771dd508a0f3106ca"
     },
     {
-      "path": "capturas/Conan Exiles Enhanced Complete Edition/3.webp",
+      "path": "capturas/Conan Exiles/3.webp",
       "size": 15156,
       "sha256": "147adee1dee13894089135895fb104b8973a69fe7be883bbf87f2ff75463afe0"
     },
     {
-      "path": "capturas/Conan Exiles Enhanced Complete Edition/4.webp",
+      "path": "capturas/Conan Exiles/4.webp",
       "size": 13512,
       "sha256": "afde9263c2eb6af79c60a17e4154d5a3ae6cba0cda775e4ca0c35dd44d6d5c8e"
     },
     {
-      "path": "capturas/Conan Exiles Enhanced Complete Edition/5.webp",
+      "path": "capturas/Conan Exiles/5.webp",
       "size": 18512,
       "sha256": "421ccdb88b576de1b4d99cf18e40bef074546c693bd8fbf89ad666eb3b4d9dfc"
     },
     {
-      "path": "capturas/Conan Exiles Enhanced Complete Edition/6.webp",
+      "path": "capturas/Conan Exiles/6.webp",
       "size": 20312,
       "sha256": "77eff04149fcc6d1e9ec99a1269b93bf4eb7acf39ccb6a5c4647864ed4ca5fa3"
     },
@@ -11077,32 +11077,32 @@
       "sha256": "091d2470554a0a600ce46f61e8fe3caefbcbdb0855c42ca463f6be559c7a4a7e"
     },
     {
-      "path": "capturas/Demons Souls Black Phantom Edition/1.webp",
+      "path": "capturas/Demons Souls/1.webp",
       "size": 21680,
       "sha256": "c593c906fffb2994bd95808a72ca7f5ce4cff0c4e708abb2dc74f62b6b3d349d"
     },
     {
-      "path": "capturas/Demons Souls Black Phantom Edition/2.webp",
+      "path": "capturas/Demons Souls/2.webp",
       "size": 18068,
       "sha256": "f17821dcaacdb4ae20279b6820739e1597d67f08bef6db39cd8b8ff8a307ba51"
     },
     {
-      "path": "capturas/Demons Souls Black Phantom Edition/3.webp",
+      "path": "capturas/Demons Souls/3.webp",
       "size": 21192,
       "sha256": "a814843fef11477c26f33215e004592948573eb5278465348deb3016a55f651b"
     },
     {
-      "path": "capturas/Demons Souls Black Phantom Edition/4.webp",
+      "path": "capturas/Demons Souls/4.webp",
       "size": 27940,
       "sha256": "7d6c2e2b86c4974dacc5c7d1ed5a5823dabfbbf82ae5ed6e574f483ea7790a5f"
     },
     {
-      "path": "capturas/Demons Souls Black Phantom Edition/5.webp",
+      "path": "capturas/Demons Souls/5.webp",
       "size": 29516,
       "sha256": "bb939da6f0121c3beeb7af0166b5471528e8c1c0c78b9da728f1570a4e1ad72a"
     },
     {
-      "path": "capturas/Demons Souls Black Phantom Edition/6.webp",
+      "path": "capturas/Demons Souls/6.webp",
       "size": 19366,
       "sha256": "cb63fbfc73597334d45789b2ec1795b4c7fba468b284153094514284597a06ed"
     },
@@ -14652,32 +14652,32 @@
       "sha256": "800d0d05947cbb16753e80246a37fddfa826d27b0053f721294c27714cac986c"
     },
     {
-      "path": "capturas/From Space Resistance Bundle/1.webp",
+      "path": "capturas/From Space/1.webp",
       "size": 25542,
       "sha256": "e1b5d58b5cca2f64be9cd21a1a7d1f16cb72187f786b4a803446a77819347478"
     },
     {
-      "path": "capturas/From Space Resistance Bundle/2.webp",
+      "path": "capturas/From Space/2.webp",
       "size": 25072,
       "sha256": "180adbb94d9419d158c6f0adde4d576ac4af910501858a4a1ddc6de18d16df0a"
     },
     {
-      "path": "capturas/From Space Resistance Bundle/3.webp",
+      "path": "capturas/From Space/3.webp",
       "size": 26940,
       "sha256": "832ae9d9ef5b752316c6b0afe7e42c48965ae605d68f8ceb1f402932ff8af449"
     },
     {
-      "path": "capturas/From Space Resistance Bundle/4.webp",
+      "path": "capturas/From Space/4.webp",
       "size": 20980,
       "sha256": "6c00c17af78f65e2ec0d9f8cd5c01bfb7aa7817893a4d78d913e16a368b64fa6"
     },
     {
-      "path": "capturas/From Space Resistance Bundle/5.webp",
+      "path": "capturas/From Space/5.webp",
       "size": 20602,
       "sha256": "ecb98ee040588de365e305ac5623d0b69c64bb122d54510408eb25e295bac844"
     },
     {
-      "path": "capturas/From Space Resistance Bundle/6.webp",
+      "path": "capturas/From Space/6.webp",
       "size": 18436,
       "sha256": "6f0692df3aed27b50614f0adcfe202d77d3e9f0dcdd6a19fe52c8e2eec4678a9"
     },
@@ -15342,32 +15342,32 @@
       "sha256": "0dc5c5eca6fcc30b1850a3b564575465b65afa5f7e3cdee516105b61312f51b7"
     },
     {
-      "path": "capturas/Godzilla Destroy All Monsters Melee Remastered Digital Deluxe Edition/1.webp",
+      "path": "capturas/Godzilla Destroy All Monsters Melee Remastered/1.webp",
       "size": 57766,
       "sha256": "61c90d8e2ca783362ee271757d89ae48a33381f47a5f0a9fb46eb35e73de27d6"
     },
     {
-      "path": "capturas/Godzilla Destroy All Monsters Melee Remastered Digital Deluxe Edition/2.webp",
+      "path": "capturas/Godzilla Destroy All Monsters Melee Remastered/2.webp",
       "size": 21636,
       "sha256": "6f9bca8263bc67a5d5fcb0e6746886770cdb7e4c0363a080768e7d89e3123390"
     },
     {
-      "path": "capturas/Godzilla Destroy All Monsters Melee Remastered Digital Deluxe Edition/3.webp",
+      "path": "capturas/Godzilla Destroy All Monsters Melee Remastered/3.webp",
       "size": 29684,
       "sha256": "6b028824043d207cac9fa732e1a087eb54a056f3c78a97b2805da8ac51c04d67"
     },
     {
-      "path": "capturas/Godzilla Destroy All Monsters Melee Remastered Digital Deluxe Edition/4.webp",
+      "path": "capturas/Godzilla Destroy All Monsters Melee Remastered/4.webp",
       "size": 20322,
       "sha256": "05d4dfaab5eebdb68781057c01d388432c8f6d6454315978611b48bce9f34286"
     },
     {
-      "path": "capturas/Godzilla Destroy All Monsters Melee Remastered Digital Deluxe Edition/5.webp",
+      "path": "capturas/Godzilla Destroy All Monsters Melee Remastered/5.webp",
       "size": 17808,
       "sha256": "c9e91652475902663b1358c682dec0ea000875d7496d147e4e942aecde379fa5"
     },
     {
-      "path": "capturas/Godzilla Destroy All Monsters Melee Remastered Digital Deluxe Edition/6.webp",
+      "path": "capturas/Godzilla Destroy All Monsters Melee Remastered/6.webp",
       "size": 33268,
       "sha256": "204194105b7083b19cba87bb56179ff62e7085f110ef63f2743b290c0b83a64e"
     },
@@ -15522,32 +15522,32 @@
       "sha256": "4465763ac24626abdb98f04d289b382bf0b618b67b00e47e9f96e61b0fa81394"
     },
     {
-      "path": "capturas/Granblue Fantasy Relink Endless Ragnarok Special Edition/1.webp",
+      "path": "capturas/Granblue Fantasy Relink Endless Ragnarok/1.webp",
       "size": 19648,
       "sha256": "7c1466386e5068b5673018c898ea0271399482cdb8da500417eab44cbca82874"
     },
     {
-      "path": "capturas/Granblue Fantasy Relink Endless Ragnarok Special Edition/2.webp",
+      "path": "capturas/Granblue Fantasy Relink Endless Ragnarok/2.webp",
       "size": 29984,
       "sha256": "045b6a93d53381b8ab5b217a47ca2fd6c1ae938aafbb5e9cf0dedae8143161c5"
     },
     {
-      "path": "capturas/Granblue Fantasy Relink Endless Ragnarok Special Edition/3.webp",
+      "path": "capturas/Granblue Fantasy Relink Endless Ragnarok/3.webp",
       "size": 11470,
       "sha256": "7d50afa3513a1d0b6f69125d37a433758ccc18c88a2b1247e98c0f6f7dd1251f"
     },
     {
-      "path": "capturas/Granblue Fantasy Relink Endless Ragnarok Special Edition/4.webp",
+      "path": "capturas/Granblue Fantasy Relink Endless Ragnarok/4.webp",
       "size": 13326,
       "sha256": "c30bfd1e2b11a64f9610f034e355f04bf16f5f0d1f97eb190f97d5555c419a6d"
     },
     {
-      "path": "capturas/Granblue Fantasy Relink Endless Ragnarok Special Edition/5.webp",
+      "path": "capturas/Granblue Fantasy Relink Endless Ragnarok/5.webp",
       "size": 16378,
       "sha256": "a8c381ccb5848a1ea86eb57eeb8554f29f1eea0469e41b172b8d3541eda694e1"
     },
     {
-      "path": "capturas/Granblue Fantasy Relink Endless Ragnarok Special Edition/6.webp",
+      "path": "capturas/Granblue Fantasy Relink Endless Ragnarok/6.webp",
       "size": 20078,
       "sha256": "fdc74caa81600d83c5b8c5e4dec479cfd553e412f61095fbc89a598576a8d006"
     },
@@ -16322,32 +16322,32 @@
       "sha256": "3abffce9e625d01dc5faa9f7b66be0bf8bf05a25180570d3c6566d17463605d4"
     },
     {
-      "path": "capturas/Halo Wars 2 Complete Edition/1.webp",
+      "path": "capturas/Halo Wars 2/1.webp",
       "size": 24952,
       "sha256": "c13e0501a9e47a6eab40fff2e1f98237ad0eedf7194af284e79e36a9d55c9fe3"
     },
     {
-      "path": "capturas/Halo Wars 2 Complete Edition/2.webp",
+      "path": "capturas/Halo Wars 2/2.webp",
       "size": 35354,
       "sha256": "6932fd352ec934a2b7de1799fc987ef01b8c8b1a904c02cdcbc03b09eb4f2e1c"
     },
     {
-      "path": "capturas/Halo Wars 2 Complete Edition/3.webp",
+      "path": "capturas/Halo Wars 2/3.webp",
       "size": 26664,
       "sha256": "a6a8b6092e21461d2a88567425027bae0b0c40d9259e0d88f6a28e84560869db"
     },
     {
-      "path": "capturas/Halo Wars 2 Complete Edition/4.webp",
+      "path": "capturas/Halo Wars 2/4.webp",
       "size": 31996,
       "sha256": "d981caf142009e6b8746d919b829ceb610bf27b3ee9ed31bd0bc14c086cf6ac7"
     },
     {
-      "path": "capturas/Halo Wars 2 Complete Edition/5.webp",
+      "path": "capturas/Halo Wars 2/5.webp",
       "size": 45302,
       "sha256": "c3d4bb6254f0ff41d12c6bf293d148748c93e0902e762c50048acbeff612b5fd"
     },
     {
-      "path": "capturas/Halo Wars 2 Complete Edition/6.webp",
+      "path": "capturas/Halo Wars 2/6.webp",
       "size": 27510,
       "sha256": "6609a1d52c18fec74c321cac9e85f954ee1404b19e574260fabffd89446ba047"
     },
@@ -23532,32 +23532,32 @@
       "sha256": "043b0d5b021c1cfd1570c0e06899f59008abaa78a255340f8b2078efaca16dc6"
     },
     {
-      "path": "capturas/Project Motor Racing Year 1 Bundle/1.webp",
+      "path": "capturas/Project Motor Racing/1.webp",
       "size": 15004,
       "sha256": "0905d5af35afc761b78c631a72ae3865ddae763ad347a5cdde7224dd6f633e8d"
     },
     {
-      "path": "capturas/Project Motor Racing Year 1 Bundle/2.webp",
+      "path": "capturas/Project Motor Racing/2.webp",
       "size": 15074,
       "sha256": "a94b4966127fe92de4b5cb74b5d528418436d8b6daadb2ccda8a6f32c1226b66"
     },
     {
-      "path": "capturas/Project Motor Racing Year 1 Bundle/3.webp",
+      "path": "capturas/Project Motor Racing/3.webp",
       "size": 12972,
       "sha256": "a86630e49a2d021fa82eb9a8b771eb12c53d17f02826fe3f9de976891ee0ba0c"
     },
     {
-      "path": "capturas/Project Motor Racing Year 1 Bundle/4.webp",
+      "path": "capturas/Project Motor Racing/4.webp",
       "size": 10526,
       "sha256": "7a786eea9fca6f3427af8fe7b22a861781b7ead6f5a7d63337a77dd8b45ae5cd"
     },
     {
-      "path": "capturas/Project Motor Racing Year 1 Bundle/5.webp",
+      "path": "capturas/Project Motor Racing/5.webp",
       "size": 18602,
       "sha256": "a519367d4252bea1f2dee1c974746a564ca357a4d8505489dc6aa44833756e61"
     },
     {
-      "path": "capturas/Project Motor Racing Year 1 Bundle/6.webp",
+      "path": "capturas/Project Motor Racing/6.webp",
       "size": 18772,
       "sha256": "e36ff922aadee10677913fb88cfeedd0507e0bea9590b3b86924adbabbf89e23"
     },
@@ -26417,32 +26417,32 @@
       "sha256": "53abb40f5473d57b94d0fc33b0a65815f099bd6fd7ae81a89aede62a7154a4b4"
     },
     {
-      "path": "capturas/Silent Hill 2 Digital Deluxe Edition/1.webp",
+      "path": "capturas/Silent Hill 2/1.webp",
       "size": 6948,
       "sha256": "17ce6ce2fdd4826099b7f567ec0ce79b3e52bd54fcc9d22af8ec2b0e9a478179"
     },
     {
-      "path": "capturas/Silent Hill 2 Digital Deluxe Edition/2.webp",
+      "path": "capturas/Silent Hill 2/2.webp",
       "size": 17504,
       "sha256": "9b34259f28322d38cc95276a40f67210697dc45f6e0d1b9128a3b2d44cff4fa8"
     },
     {
-      "path": "capturas/Silent Hill 2 Digital Deluxe Edition/3.webp",
+      "path": "capturas/Silent Hill 2/3.webp",
       "size": 14760,
       "sha256": "0914cffcfe441f3cad4f19d2abbecc3b269421f083697603f988b34d94e2e417"
     },
     {
-      "path": "capturas/Silent Hill 2 Digital Deluxe Edition/4.webp",
+      "path": "capturas/Silent Hill 2/4.webp",
       "size": 8320,
       "sha256": "7ac77dc48a6574687af6b89dbfed0f3ed7f9bfc37664539e4bd76df46bbfa410"
     },
     {
-      "path": "capturas/Silent Hill 2 Digital Deluxe Edition/5.webp",
+      "path": "capturas/Silent Hill 2/5.webp",
       "size": 3208,
       "sha256": "3e9b29cf98d8fcbaa9716e92862acbfe744da4e5d7d6124a6eb11f7eb0a69f6f"
     },
     {
-      "path": "capturas/Silent Hill 2 Digital Deluxe Edition/6.webp",
+      "path": "capturas/Silent Hill 2/6.webp",
       "size": 11674,
       "sha256": "cc0974c35bac1d60914c6cdb98fba84473b9f3a135dee3eea0f23a909a65ba29"
     },
@@ -26477,32 +26477,32 @@
       "sha256": "43c7c8841de34ea77d826e0dedc3f989f163da442ca1694deceffac449dec512"
     },
     {
-      "path": "capturas/Silent Hill f Digital Deluxe Edition/1.webp",
+      "path": "capturas/Silent Hill f/1.webp",
       "size": 4770,
       "sha256": "528c57cf1f3a6eecc8c65d2b0b7176c6e55a3b90592ec06a7bae40372420c794"
     },
     {
-      "path": "capturas/Silent Hill f Digital Deluxe Edition/2.webp",
+      "path": "capturas/Silent Hill f/2.webp",
       "size": 10680,
       "sha256": "4c22db4406cac25e596220e782c561682dffddcca34dd1c2ae42fcbc3abb6580"
     },
     {
-      "path": "capturas/Silent Hill f Digital Deluxe Edition/3.webp",
+      "path": "capturas/Silent Hill f/3.webp",
       "size": 30912,
       "sha256": "c21f3562a6c1457054cc5c24969a5809b7c72c1ff146843d3a5bf74c177ef4ca"
     },
     {
-      "path": "capturas/Silent Hill f Digital Deluxe Edition/4.webp",
+      "path": "capturas/Silent Hill f/4.webp",
       "size": 12030,
       "sha256": "a783e628c4d6da56263a28062f76fc103083999dc7bed512485b72bb61857804"
     },
     {
-      "path": "capturas/Silent Hill f Digital Deluxe Edition/5.webp",
+      "path": "capturas/Silent Hill f/5.webp",
       "size": 9358,
       "sha256": "544dc5af63c0850404d1fa8027f38ef7b33b468433be55788b14ff6e8e1bd8b3"
     },
     {
-      "path": "capturas/Silent Hill f Digital Deluxe Edition/6.webp",
+      "path": "capturas/Silent Hill f/6.webp",
       "size": 8844,
       "sha256": "c2b25c6f7347f3247d95618364921e69acc7891830b9a755c6e6ed2a518ada9d"
     },
@@ -27252,32 +27252,32 @@
       "sha256": "603098d8bdff8873303457f8370f372092b0d194b11118be304ef7e055d76e62"
     },
     {
-      "path": "capturas/Sonic Frontiers Digital Deluxe Edition/1.webp",
+      "path": "capturas/Sonic Frontiers/1.webp",
       "size": 29002,
       "sha256": "511082eca74373aa2026472be521a2a4200aca768b6ea36a0f18da5f73b82810"
     },
     {
-      "path": "capturas/Sonic Frontiers Digital Deluxe Edition/2.webp",
+      "path": "capturas/Sonic Frontiers/2.webp",
       "size": 23778,
       "sha256": "2c3021d7fb8722cc5a32ac9b6632da6583e5378285cbf346925cfe086477be06"
     },
     {
-      "path": "capturas/Sonic Frontiers Digital Deluxe Edition/3.webp",
+      "path": "capturas/Sonic Frontiers/3.webp",
       "size": 30748,
       "sha256": "fdf951062d9bed03a3f4cf3f89fb3e1fb0437183eac15085403b8b26f4b7940b"
     },
     {
-      "path": "capturas/Sonic Frontiers Digital Deluxe Edition/4.webp",
+      "path": "capturas/Sonic Frontiers/4.webp",
       "size": 27798,
       "sha256": "5ecd26ab2544a54515d7c685201064ed4ee27875f06d48dde46d72f6662b8c95"
     },
     {
-      "path": "capturas/Sonic Frontiers Digital Deluxe Edition/5.webp",
+      "path": "capturas/Sonic Frontiers/5.webp",
       "size": 26516,
       "sha256": "fa9af61e44a8745b96c3998a2d95f649c85a28bd750f30a5c9bad9d5009d9b22"
     },
     {
-      "path": "capturas/Sonic Frontiers Digital Deluxe Edition/6.webp",
+      "path": "capturas/Sonic Frontiers/6.webp",
       "size": 17438,
       "sha256": "ac7fab77e21bbd0157b21737938252b0015ad6d2747db6a08d08a3da08991df6"
     },
@@ -28647,32 +28647,32 @@
       "sha256": "5e5d580fc07eab348270a8381205e6ea9839eb8443abb6acdfb811327930bb42"
     },
     {
-      "path": "capturas/Survival Fountain of Youth Captain’s Edition/1.webp",
+      "path": "capturas/Survival Fountain of Youth/1.webp",
       "size": 32206,
       "sha256": "d03231bc608e4f4804c759a573328a0d7aee2e2cb9c28b16683567e4b7f3e405"
     },
     {
-      "path": "capturas/Survival Fountain of Youth Captain’s Edition/2.webp",
+      "path": "capturas/Survival Fountain of Youth/2.webp",
       "size": 15026,
       "sha256": "64f4aa9863dd56ffe8eabbdf69a2a527026e1fcbb28fbe23a23d090ae1b63fef"
     },
     {
-      "path": "capturas/Survival Fountain of Youth Captain’s Edition/3.webp",
+      "path": "capturas/Survival Fountain of Youth/3.webp",
       "size": 47682,
       "sha256": "7b64ed7f231b16bebe7f8aec820c95feb0f401a232274f0a3098dc3d8ad90c3c"
     },
     {
-      "path": "capturas/Survival Fountain of Youth Captain’s Edition/4.webp",
+      "path": "capturas/Survival Fountain of Youth/4.webp",
       "size": 18432,
       "sha256": "7867f8a7e0248cb68420116aa58bbe91d5044e5c0bb839ba60f15751008dcea9"
     },
     {
-      "path": "capturas/Survival Fountain of Youth Captain’s Edition/5.webp",
+      "path": "capturas/Survival Fountain of Youth/5.webp",
       "size": 16012,
       "sha256": "23426fd5289767b6bfc2979d09fe9f460e25c0651d22126eaff77b0d73a16666"
     },
     {
-      "path": "capturas/Survival Fountain of Youth Captain’s Edition/6.webp",
+      "path": "capturas/Survival Fountain of Youth/6.webp",
       "size": 20144,
       "sha256": "45f7fd427e07e2e77c2eda4c16b8749e6742fad26462ac4943acd3df764d8360"
     },
@@ -28827,32 +28827,32 @@
       "sha256": "feaa494107a5f8a699a8586518ffa919c202bb87539e4be0d9efbb9cae1ea507"
     },
     {
-      "path": "capturas/Takeover 2 Deluxe Edition/1.webp",
+      "path": "capturas/Takeover 2/1.webp",
       "size": 52502,
       "sha256": "7fdb583a4818b08ce7b8dfab7bff31bebe30ccaf5c3eb929e987fcb2e095ba86"
     },
     {
-      "path": "capturas/Takeover 2 Deluxe Edition/2.webp",
+      "path": "capturas/Takeover 2/2.webp",
       "size": 37394,
       "sha256": "25ea4ca99ac824d943442c9d93a7893ba409de11c53641e2f6218f8891c76dc1"
     },
     {
-      "path": "capturas/Takeover 2 Deluxe Edition/3.webp",
+      "path": "capturas/Takeover 2/3.webp",
       "size": 40678,
       "sha256": "502122ce8df8110cc9b3ad8f6c55fe578ca2948de625e306148b9d32fda78a0f"
     },
     {
-      "path": "capturas/Takeover 2 Deluxe Edition/4.webp",
+      "path": "capturas/Takeover 2/4.webp",
       "size": 65722,
       "sha256": "dc56331d8b0fce6c7fc5d2fbb6d78cd2a1dac22d0ae85478037b857229d9fe62"
     },
     {
-      "path": "capturas/Takeover 2 Deluxe Edition/5.webp",
+      "path": "capturas/Takeover 2/5.webp",
       "size": 65702,
       "sha256": "8ae661d94d5a16fe2b6cf801dd54bc665af2b7a4be7e5b037d8f17a742ada5df"
     },
     {
-      "path": "capturas/Takeover 2 Deluxe Edition/6.webp",
+      "path": "capturas/Takeover 2/6.webp",
       "size": 60668,
       "sha256": "3820f99c10d78fa2d0ca81a0af09c78a7e9de2e50741bd0b452c8bed1cbea30b"
     },
@@ -29517,32 +29517,32 @@
       "sha256": "0676ddd347d42e2b8d2a9c017cfd2d35cda697ac68b702ca0d3650e14929a874"
     },
     {
-      "path": "capturas/The Alters Deluxe Edition/1.webp",
+      "path": "capturas/The Alters/1.webp",
       "size": 10954,
       "sha256": "5ee2ee787c756ff2bdccc78818d65492dcebdfb64289b4a706a9d114c4e6dea1"
     },
     {
-      "path": "capturas/The Alters Deluxe Edition/2.webp",
+      "path": "capturas/The Alters/2.webp",
       "size": 21362,
       "sha256": "5c5522e9f4fb87dda1273bd05e34c6769320d62fb8ef4c567a6c1440c082dd89"
     },
     {
-      "path": "capturas/The Alters Deluxe Edition/3.webp",
+      "path": "capturas/The Alters/3.webp",
       "size": 7524,
       "sha256": "7316b2f5200c28516d66cf773cff93be6701beba2642ea09c4a69fe2ae43dae2"
     },
     {
-      "path": "capturas/The Alters Deluxe Edition/4.webp",
+      "path": "capturas/The Alters/4.webp",
       "size": 24068,
       "sha256": "77d050440b512bf0b569ebbdbc28871c4e37ba917ee9e11a46822c858a3fdd31"
     },
     {
-      "path": "capturas/The Alters Deluxe Edition/5.webp",
+      "path": "capturas/The Alters/5.webp",
       "size": 17180,
       "sha256": "aa23a724d542212b5b7bd318262ba1089eb994795f5ff1dc181468cdf689b0c2"
     },
     {
-      "path": "capturas/The Alters Deluxe Edition/6.webp",
+      "path": "capturas/The Alters/6.webp",
       "size": 25676,
       "sha256": "6da822ca7f1034ac622e87da9a8c1923ac9f3b6deaedd1c39f2941873362a596"
     },
@@ -32677,32 +32677,32 @@
       "sha256": "0d785419d2816c0f2231779ab780a92272c8aae0cec2f5cf2fb35edec09a46aa"
     },
     {
-      "path": "capturas/Until Then Deluxe Edition/1.webp",
+      "path": "capturas/Until Then/1.webp",
       "size": 32094,
       "sha256": "67fa28cabfeee9a9ac87b56de58a8399f124633f06df339e08a57dab42cbbc0e"
     },
     {
-      "path": "capturas/Until Then Deluxe Edition/2.webp",
+      "path": "capturas/Until Then/2.webp",
       "size": 19452,
       "sha256": "1d4abe11909e72bb686fec323ba28a5197e8c554ba1935e2598e329ff329c81f"
     },
     {
-      "path": "capturas/Until Then Deluxe Edition/3.webp",
+      "path": "capturas/Until Then/3.webp",
       "size": 11184,
       "sha256": "3f9ed45d0c144ddbfe4dce2e3c6346be332966c3d4afe81789bfaee63e30751a"
     },
     {
-      "path": "capturas/Until Then Deluxe Edition/4.webp",
+      "path": "capturas/Until Then/4.webp",
       "size": 16040,
       "sha256": "ff0c0d93b3376496037e5386568d290e18acfd306bbf5f7f3dda6119385c0c24"
     },
     {
-      "path": "capturas/Until Then Deluxe Edition/5.webp",
+      "path": "capturas/Until Then/5.webp",
       "size": 32256,
       "sha256": "d99a127851c1b3fdba5f40ea2065bb41bc65cfc1df2f159ff446e706ee6d0a7f"
     },
     {
-      "path": "capturas/Until Then Deluxe Edition/6.webp",
+      "path": "capturas/Until Then/6.webp",
       "size": 15314,
       "sha256": "61663de1a552ef24d67a00b1ae22e5f36099fa1d2ef22e6cc94cb9b98c1a2022"
     },
@@ -33577,32 +33577,32 @@
       "sha256": "752faf2736abd7f645854b61f1d31ca5da27b3251eb9ae76110cca31904502fd"
     },
     {
-      "path": "capturas/WARNO Gold Edition/1.webp",
+      "path": "capturas/WARNO/1.webp",
       "size": 34882,
       "sha256": "241f71f29d0fe916659df6bc5334f2aa16acc5458be06e0d83d2a2efde23dd8d"
     },
     {
-      "path": "capturas/WARNO Gold Edition/2.webp",
+      "path": "capturas/WARNO/2.webp",
       "size": 32942,
       "sha256": "3908e1fcf01078cab0a98512bd969fbf9ee66a85538c0c5e39dcfde1e239c1c2"
     },
     {
-      "path": "capturas/WARNO Gold Edition/3.webp",
+      "path": "capturas/WARNO/3.webp",
       "size": 28760,
       "sha256": "ee3403f209c3173bb43723c5ba397a730189629a4150848a310a6ca787d32754"
     },
     {
-      "path": "capturas/WARNO Gold Edition/4.webp",
+      "path": "capturas/WARNO/4.webp",
       "size": 24632,
       "sha256": "92ce9e29abdc2f0da27586cf9d9ac65f9a585945a19c74104cf078140aed78ee"
     },
     {
-      "path": "capturas/WARNO Gold Edition/5.webp",
+      "path": "capturas/WARNO/5.webp",
       "size": 46528,
       "sha256": "09c1c7d4ad98da590be8cade66e5b9d645be2cd59a5ffda25a3295dbe3df4e24"
     },
     {
-      "path": "capturas/WARNO Gold Edition/6.webp",
+      "path": "capturas/WARNO/6.webp",
       "size": 36756,
       "sha256": "f4c39411ad6bcbd0b79ffe14455d2411609e36adc51b4b536335bc8e4b34e3a6"
     },
@@ -34312,32 +34312,32 @@
       "sha256": "03693deab5179f7aaf55d88c294c8fb80f8876a593650c1724798e841e68e561"
     },
     {
-      "path": "capturas/Woodo Endless Summer Edition/1.webp",
+      "path": "capturas/Woodo/1.webp",
       "size": 21240,
       "sha256": "8c9afc43451fa03c0b65675fd455b9293116590cfc39b5add66828c68483b0a5"
     },
     {
-      "path": "capturas/Woodo Endless Summer Edition/2.webp",
+      "path": "capturas/Woodo/2.webp",
       "size": 16200,
       "sha256": "86c31687c76149f7f3bf6613212631115601896b421fb3af4cd3b3134e845e0b"
     },
     {
-      "path": "capturas/Woodo Endless Summer Edition/3.webp",
+      "path": "capturas/Woodo/3.webp",
       "size": 8798,
       "sha256": "61ada9ea4d52432d271d21b2e22ba590f9db4d66f0ab33ef74471123c1b9cde6"
     },
     {
-      "path": "capturas/Woodo Endless Summer Edition/4.webp",
+      "path": "capturas/Woodo/4.webp",
       "size": 20046,
       "sha256": "f480ac27bfd349de6c5d45e74bcdbf97e2c1baaad5ec3b708178167654ca03ff"
     },
     {
-      "path": "capturas/Woodo Endless Summer Edition/5.webp",
+      "path": "capturas/Woodo/5.webp",
       "size": 6560,
       "sha256": "b4a598060835a84744e454e01796b725bfd11d8da1d527e7b6009a73b4d00a89"
     },
     {
-      "path": "capturas/Woodo Endless Summer Edition/6.webp",
+      "path": "capturas/Woodo/6.webp",
       "size": 11904,
       "sha256": "e59b25035ab4c2a803d867e9178946816d96c51afa1a27815842878096292311"
     },
@@ -34402,32 +34402,32 @@
       "sha256": "77b73da6c9c1aad4b21c8dcc5843cc43d5687a938d6a969d62d674f9b0fa2c7f"
     },
     {
-      "path": "capturas/World War Z Aftermath Deluxe Edition Viral State/1.webp",
+      "path": "capturas/World War Z Aftermath Viral State/1.webp",
       "size": 23480,
       "sha256": "7ba096a821b5382f96e8e515018a68e52f32586b931cfca294e816d35bf7d5d6"
     },
     {
-      "path": "capturas/World War Z Aftermath Deluxe Edition Viral State/2.webp",
+      "path": "capturas/World War Z Aftermath Viral State/2.webp",
       "size": 20828,
       "sha256": "3bc5f5470bdc7014f074f88274db7b12e379fdc2012bb4c94d877a9b21ed4134"
     },
     {
-      "path": "capturas/World War Z Aftermath Deluxe Edition Viral State/3.webp",
+      "path": "capturas/World War Z Aftermath Viral State/3.webp",
       "size": 17048,
       "sha256": "dcba93095907e4c02be34f6b3f8d6e6d967f945943e1db560253f75490e3cdde"
     },
     {
-      "path": "capturas/World War Z Aftermath Deluxe Edition Viral State/4.webp",
+      "path": "capturas/World War Z Aftermath Viral State/4.webp",
       "size": 15260,
       "sha256": "17d516e4ecc90edfba97f2b40e7008d561626959d780565fef6d0549ff7c0ac1"
     },
     {
-      "path": "capturas/World War Z Aftermath Deluxe Edition Viral State/5.webp",
+      "path": "capturas/World War Z Aftermath Viral State/5.webp",
       "size": 19238,
       "sha256": "ba37acd8f94d2bc4ff6771896175a1ad16d478b5bd00f9dd2abb1e262cfe6a06"
     },
     {
-      "path": "capturas/World War Z Aftermath Deluxe Edition Viral State/6.webp",
+      "path": "capturas/World War Z Aftermath Viral State/6.webp",
       "size": 28892,
       "sha256": "fa6d2773bb4512cabef70ad93ea42eb5ac0d13613345f329e26f209d379560bf"
     },
@@ -34882,7 +34882,7 @@
       "sha256": "da476ccfe5659362aa915f0f837079fd9d84b22389c23033257f6a1cbdc5fdb4"
     },
     {
-      "path": "sinopsis/Age of Wonders 4 2026 Collector’s Bundle.txt",
+      "path": "sinopsis/Age of Wonders 4.txt",
       "size": 972,
       "sha256": "2b005edfaf619c4d2842bea145a55b67dce6a0725207a47bc537a7fa1656c40e"
     },
@@ -34962,12 +34962,12 @@
       "sha256": "fb97e69b68208a8877c9926a74a18f168e30efe75acca0eb664d09cdf645043a"
     },
     {
-      "path": "sinopsis/Anno Mutationem Collectors Edition.txt",
+      "path": "sinopsis/Anno Mutationem.txt",
       "size": 466,
       "sha256": "2547cbcfa12fc48156bdfa48e4213a0c3f8dff4021e7b0e96249e7f4cc307143"
     },
     {
-      "path": "sinopsis/Anomalith Digital Deluxe Edition.txt",
+      "path": "sinopsis/Anomalith.txt",
       "size": 704,
       "sha256": "c00ca187c38bad77b60b7be57a2f50ee9c690fe5685bed0804e6d26f7bba0400"
     },
@@ -34992,7 +34992,7 @@
       "sha256": "817135ff08fa920d706ba32d72707e671096053320da473e9f7e0fd17dfcb398"
     },
     {
-      "path": "sinopsis/Arma Reforger Deluxe Edition.txt",
+      "path": "sinopsis/Arma Reforger.txt",
       "size": 607,
       "sha256": "a806984a66fe7530f6f09a9c385482fa0cf262798c710615d1ee15a11d0d9ac7"
     },
@@ -35102,7 +35102,7 @@
       "sha256": "691413fb8e87ccfa4e8fc92f0ae2c83a2d10d5b3524df55c7b49010436054266"
     },
     {
-      "path": "sinopsis/Atomic Heart Ultimate Edition.txt",
+      "path": "sinopsis/Atomic Heart.txt",
       "size": 1005,
       "sha256": "bab63478e6ccd995be4b3792b46187cb40a333d2d2cacc876aea77b332147046"
     },
@@ -35492,7 +35492,7 @@
       "sha256": "0c137229a10e10e2bceed6eeb59bdadb9a48675997a62219372a0221776f5134"
     },
     {
-      "path": "sinopsis/Clair Obscur Expedition 33  Deluxe Edition.txt",
+      "path": "sinopsis/Clair Obscur Expedition 33.txt",
       "size": 794,
       "sha256": "4031e6950778f4c362585a1ca914df7b117a481850e392eea4bd19d881559aee"
     },
@@ -35527,7 +35527,7 @@
       "sha256": "53e48febb13bb065020b89306fa3311fcad57e784f7ea3497581bf7b054efc45"
     },
     {
-      "path": "sinopsis/Conan Exiles Enhanced Complete Edition.txt",
+      "path": "sinopsis/Conan Exiles.txt",
       "size": 1116,
       "sha256": "41ad77fb449ee1518324833d44947ba3b7ba2b9aaf38b74e88b7761631fe3cc3"
     },
@@ -35807,7 +35807,7 @@
       "sha256": "337c37a332a395a7a7e1caee0a9b315008c103161feb8b66db857656470d3cb9"
     },
     {
-      "path": "sinopsis/Demons Souls Black Phantom Edition.txt",
+      "path": "sinopsis/Demons Souls.txt",
       "size": 459,
       "sha256": "a1bc8eb91a2682b0253959359484ff80bea7e9eb0d9f981d8241e7a7859fe622"
     },
@@ -36407,7 +36407,7 @@
       "sha256": "670ec9275196e20fcaf6ef518c2ef69ac38350a370d4d1c3dbad06b737c4b324"
     },
     {
-      "path": "sinopsis/From Space Resistance Bundle.txt",
+      "path": "sinopsis/From Space.txt",
       "size": 305,
       "sha256": "e6911225399f59520cf9c5ad218118e9a26ecd411cdd57e497b6b14e3a50fd43"
     },
@@ -36522,7 +36522,7 @@
       "sha256": "75a89b27b2d0d05ad9caa551c43bce339ecc20b1db13c3222ab024c6b6de6bbb"
     },
     {
-      "path": "sinopsis/Godzilla Destroy All Monsters Melee Remastered Digital Deluxe Edition.txt",
+      "path": "sinopsis/Godzilla Destroy All Monsters Melee Remastered.txt",
       "size": 913,
       "sha256": "f77814bc1b72aee05af53fce10f22e1c208a13e440df8d97aedf194345e3ebe0"
     },
@@ -36552,7 +36552,7 @@
       "sha256": "0f12f3c8a14067e1126424fe03922e92613dd4343b64633a58ea7966bcf07d9b"
     },
     {
-      "path": "sinopsis/Granblue Fantasy Relink Endless Ragnarok Special Edition.txt",
+      "path": "sinopsis/Granblue Fantasy Relink Endless Ragnarok.txt",
       "size": 1366,
       "sha256": "143ba2c544fcf47f4e8e5e2310d57b79b4b1abae98de5984e1d642ccb1ef1f5c"
     },
@@ -36682,7 +36682,7 @@
       "sha256": "b58999ff5739f96a6431df56edda53b5e3e8e29f8c0306ea567f849c8ee7f9ca"
     },
     {
-      "path": "sinopsis/Halo Wars 2 Complete Edition.txt",
+      "path": "sinopsis/Halo Wars 2.txt",
       "size": 472,
       "sha256": "6c119e0db17c63568663429077bcc972c9e5072cd945c95d6e3bdad5749e5695"
     },
@@ -37897,7 +37897,7 @@
       "sha256": "48c3217558560e50a4cd4f18ebbbed7255c0a6ad6322c7fe2fe5bc98da6aac82"
     },
     {
-      "path": "sinopsis/Project Motor Racing Year 1 Bundle.txt",
+      "path": "sinopsis/Project Motor Racing.txt",
       "size": 300,
       "sha256": "bcea31cbb8b8cf4b66b35b495e6f87908c4ab5c530ba780769dac6f8fc5c9b4a"
     },
@@ -38377,7 +38377,7 @@
       "sha256": "15e21505f93676bca4764a30d99cfaf78ec024cf2d04319bf57b2c984b233457"
     },
     {
-      "path": "sinopsis/Silent Hill 2 Digital Deluxe Edition.txt",
+      "path": "sinopsis/Silent Hill 2.txt",
       "size": 542,
       "sha256": "026257374cccbc5779a5fdd71fbdca995e5fcddb3287b788a7365253accdcc89"
     },
@@ -38387,7 +38387,7 @@
       "sha256": "1070d0c353b3cf432647974a257c409eed2f115196831d628112437e2488cc84"
     },
     {
-      "path": "sinopsis/Silent Hill f Digital Deluxe Edition.txt",
+      "path": "sinopsis/Silent Hill f.txt",
       "size": 757,
       "sha256": "24b714eaf37fcf9f3f5837cc1673ac91f51fca1f812180a9cc616f7bca9d2492"
     },
@@ -38512,7 +38512,7 @@
       "sha256": "52ee245c5df06114ad919c92632a91a65867b05eb46fb4cab68a90b4065429ad"
     },
     {
-      "path": "sinopsis/Sonic Frontiers Digital Deluxe Edition.txt",
+      "path": "sinopsis/Sonic Frontiers.txt",
       "size": 395,
       "sha256": "b1628fdaa707369420674adc86d24c5c8db55972eea3ba7cd4b5fa1c098c8c14"
     },
@@ -38747,7 +38747,7 @@
       "sha256": "80232e644673805c6e4c091afb570a9d3fcbdc7785acdd812c72a8a05f88fc9e"
     },
     {
-      "path": "sinopsis/Survival Fountain of Youth Captain’s Edition.txt",
+      "path": "sinopsis/Survival Fountain of Youth.txt",
       "size": 775,
       "sha256": "6811f93554fd1daad23797424993cc8734966217a7c6329b1ecb30c90f3de0a5"
     },
@@ -38777,7 +38777,7 @@
       "sha256": "6204d3b9a3fe96e4d8745c4d60af6da05739aefb369f43717397a9b2238f761b"
     },
     {
-      "path": "sinopsis/Takeover 2 Deluxe Edition.txt",
+      "path": "sinopsis/Takeover 2.txt",
       "size": 626,
       "sha256": "1cbb082f76dc628b33863fa7346c54b4c7e1888271e2dcbe061f9070eeb738c5"
     },
@@ -38892,7 +38892,7 @@
       "sha256": "63c32980850e92a4b6039fb12563266956d4615650f0c178667e013b3886f04c"
     },
     {
-      "path": "sinopsis/The Alters Deluxe Edition.txt",
+      "path": "sinopsis/The Alters.txt",
       "size": 1198,
       "sha256": "296b1c9e4ebdda7085697a492106ea66f8ba7517e6d02d0cfaf141ae173aab07"
     },
@@ -39417,7 +39417,7 @@
       "sha256": "5ac32de0b1186d70acb773389a51ce4dd1663fd10c981ac3dc227b69f693dfa6"
     },
     {
-      "path": "sinopsis/Until Then Deluxe Edition.txt",
+      "path": "sinopsis/Until Then.txt",
       "size": 1204,
       "sha256": "99fedbb2f3a0af4b0ae01a17e6cb906ed7f864f95c68ec72dd5507c95887ce22"
     },
@@ -39567,7 +39567,7 @@
       "sha256": "6b5e2445193ae181d558e0072f1babc41291bcab2bf5828e3e81b52d6f854ada"
     },
     {
-      "path": "sinopsis/WARNO Gold Edition.txt",
+      "path": "sinopsis/WARNO.txt",
       "size": 792,
       "sha256": "3efc4c1979fb3a1ff781aaeb4aa854e9c490528b1332e2269db839d0d7104857"
     },
@@ -39692,7 +39692,7 @@
       "sha256": "428a52817cd8f895b1f9b339d5b98f4b527266f3f7f99fb8946f424a4134822b"
     },
     {
-      "path": "sinopsis/Woodo Endless Summer Edition.txt",
+      "path": "sinopsis/Woodo.txt",
       "size": 886,
       "sha256": "7140d33e4106acb4b81d52cf324e4745a673bd4e97f65521a1cf24cf2dcec3af"
     },
@@ -39707,7 +39707,7 @@
       "sha256": "c4e6b8fe9968ddf608b6c744e9991ad4cefb79d2ffcbbd52985bb0c37914a326"
     },
     {
-      "path": "sinopsis/World War Z Aftermath Deluxe Edition Viral State.txt",
+      "path": "sinopsis/World War Z Aftermath Viral State.txt",
       "size": 1052,
       "sha256": "4bc110891e8188cf4c389e00dda714eec0619c439674732e936cf935dbe400b5"
     },
@@ -39867,7 +39867,7 @@
       "sha256": "6a90b5e47e3929bc38399f97234e722bfa14a4b381c45b5e11bf45971ec7b3a3"
     },
     {
-      "path": "datos/Age of Wonders 4 2026 Collector’s Bundle.txt",
+      "path": "datos/Age of Wonders 4.txt",
       "size": 194,
       "sha256": "96bf13b8ec37e06310ecee433066cc6024169b6dc7aa809508ba8e164cbdb8f7"
     },
@@ -39947,12 +39947,12 @@
       "sha256": "2aa4e0781643987809e896fd1f5a853b71e61c54997d7238828dc8b848e58286"
     },
     {
-      "path": "datos/Anno Mutationem Collectors Edition.txt",
+      "path": "datos/Anno Mutationem.txt",
       "size": 211,
       "sha256": "930124e624c8fee3a92ac4528993b76df15bfa0a599d164c0b10cde478d4c775"
     },
     {
-      "path": "datos/Anomalith Digital Deluxe Edition.txt",
+      "path": "datos/Anomalith.txt",
       "size": 167,
       "sha256": "b1ff737afc09f7ad401aa80b583431ca6543d5260de53584eb0151144675d2d5"
     },
@@ -39977,7 +39977,7 @@
       "sha256": "99856fe35d2e2a5bdcffb3d05b6e4b6d6cb74bdea03a6b5d225840aee9d7974d"
     },
     {
-      "path": "datos/Arma Reforger Deluxe Edition.txt",
+      "path": "datos/Arma Reforger.txt",
       "size": 239,
       "sha256": "8f4333457473cacb8c8e9639e7060c4be012b734c2ce625f9ded5dc769e1290f"
     },
@@ -40087,7 +40087,7 @@
       "sha256": "a8678174cf4f13fbb9cc88aa8f28f9ce4e973ab99253d323c91b0cbcd2228d1d"
     },
     {
-      "path": "datos/Atomic Heart Ultimate Edition.txt",
+      "path": "datos/Atomic Heart.txt",
       "size": 205,
       "sha256": "dd887c6f8c38e4eb69b82b33f0427271d3873fff119787e5fb9aee45305be3ae"
     },
@@ -40477,7 +40477,7 @@
       "sha256": "1d61077a01920401dc0e4797f0e791a1f7966eb8b924130d473eff2720333c65"
     },
     {
-      "path": "datos/Clair Obscur Expedition 33  Deluxe Edition.txt",
+      "path": "datos/Clair Obscur Expedition 33.txt",
       "size": 176,
       "sha256": "d44d7e5d00eebb5c3828603c80980f83634ae29e8a71423c65b684768d8a4f3c"
     },
@@ -40512,7 +40512,7 @@
       "sha256": "d6de0ffaae2a9c9b25cb1d0db3e9f3ab3a60103ec5340f4676ce642735beed7a"
     },
     {
-      "path": "datos/Conan Exiles Enhanced Complete Edition.txt",
+      "path": "datos/Conan Exiles.txt",
       "size": 274,
       "sha256": "48680d9495208b8863ab3035eedbb71a07a8006ab4e0d999ffa249a6695d261c"
     },
@@ -40792,7 +40792,7 @@
       "sha256": "53ac07713cb9096031bd8b490a4e9485e6a2e97163d6bfcd5662ebf144f7e001"
     },
     {
-      "path": "datos/Demons Souls Black Phantom Edition.txt",
+      "path": "datos/Demons Souls.txt",
       "size": 234,
       "sha256": "142828095b3735e5fb3f3e08a35e339ddd103d7bc9134f54c96dfedb6ec874c2"
     },
@@ -41392,7 +41392,7 @@
       "sha256": "bc5bd7babe5f64e23f78999bdb14a514ac571eb5084671608f485a83e1bd8cd0"
     },
     {
-      "path": "datos/From Space Resistance Bundle.txt",
+      "path": "datos/From Space.txt",
       "size": 193,
       "sha256": "9cf7eaef9adac926dd6e951633b0ad850994a706542586b26ff806ca28867a4f"
     },
@@ -41507,7 +41507,7 @@
       "sha256": "6005fb64ae446574c37c402060b20fb9ff8c3e33e5ce18c8cde1f3450e8fa763"
     },
     {
-      "path": "datos/Godzilla Destroy All Monsters Melee Remastered Digital Deluxe Edition.txt",
+      "path": "datos/Godzilla Destroy All Monsters Melee Remastered.txt",
       "size": 184,
       "sha256": "82f893d15efadb2a02a982887e94f34c99a508de6328ac283cbbe7854e9d8445"
     },
@@ -41537,7 +41537,7 @@
       "sha256": "3ef9e409580bd3ad9361232339f9d88f9ba673c79fc552f6e84327cfc48aa2b4"
     },
     {
-      "path": "datos/Granblue Fantasy Relink Endless Ragnarok Special Edition.txt",
+      "path": "datos/Granblue Fantasy Relink Endless Ragnarok.txt",
       "size": 218,
       "sha256": "6dfed7cac37ee06f01df5a8dc26e520726208f76ce7fe8052d88c5dd450a54d1"
     },
@@ -41667,7 +41667,7 @@
       "sha256": "1e5017f16218ec88da65c1f06ae79d6520557d2d99a2ef0d6bb4e74dd1a52fde"
     },
     {
-      "path": "datos/Halo Wars 2 Complete Edition.txt",
+      "path": "datos/Halo Wars 2.txt",
       "size": 228,
       "sha256": "7496bf28b4e6d048c0c896f195325483999138e72dfd0fb0e0d8fe98eb0505ab"
     },
@@ -42882,7 +42882,7 @@
       "sha256": "3bb2f4c51ce4aa2c99591f989cf7f21bb24db053b4f5f64dd032bc7d57c1da41"
     },
     {
-      "path": "datos/Project Motor Racing Year 1 Bundle.txt",
+      "path": "datos/Project Motor Racing.txt",
       "size": 219,
       "sha256": "6bbba485341773384850cc408a637ad5572da6962ab6425426f744ae3f6f5814"
     },
@@ -43362,7 +43362,7 @@
       "sha256": "e8467dc1f438db1468edf9ac4af9617249f1c0b58cd6a41c0aa78b2f50b08817"
     },
     {
-      "path": "datos/Silent Hill 2 Digital Deluxe Edition.txt",
+      "path": "datos/Silent Hill 2.txt",
       "size": 216,
       "sha256": "5b97081dc714eba3889476f130a54bfbaec86e7a7f786bb7f67d881e91aa8cf6"
     },
@@ -43372,7 +43372,7 @@
       "sha256": "5a60f0d3c2c14666b685665c0e12c11a2b1f160fa500f1d3fb61e528cbdb00cf"
     },
     {
-      "path": "datos/Silent Hill f Digital Deluxe Edition.txt",
+      "path": "datos/Silent Hill f.txt",
       "size": 195,
       "sha256": "bb9231535653f5f3793a3556f8f8cf934e7255015ef9c3ab32ffc4124ea43d77"
     },
@@ -43497,7 +43497,7 @@
       "sha256": "83de0490d9243280cf6898bde0d4dd5162c197b520d9f9f27c4410cf950bd463"
     },
     {
-      "path": "datos/Sonic Frontiers Digital Deluxe Edition.txt",
+      "path": "datos/Sonic Frontiers.txt",
       "size": 171,
       "sha256": "706686d0f2a13b477d8c67fcbd7cc85051da05d86324cc7b34e529adf3ef1a01"
     },
@@ -43732,7 +43732,7 @@
       "sha256": "0016dbc6b08602b66a480e39b1e6be8e2c3f80653d56d8d0cead9e4cfbaef1b9"
     },
     {
-      "path": "datos/Survival Fountain of Youth Captain’s Edition.txt",
+      "path": "datos/Survival Fountain of Youth.txt",
       "size": 253,
       "sha256": "21c227c58150138a3eca43e33b5725d0364e2d36fc31159edbcd29dbe44194d4"
     },
@@ -43762,7 +43762,7 @@
       "sha256": "0f1e735002cc7fbf62d4c17387b2f538d1b5771381cb8e9a405406b26c3915c4"
     },
     {
-      "path": "datos/Takeover 2 Deluxe Edition.txt",
+      "path": "datos/Takeover 2.txt",
       "size": 223,
       "sha256": "01d1dfde7be20f6716d182c95c1116d0f46a3578392da778cb22dece274b6657"
     },
@@ -43877,7 +43877,7 @@
       "sha256": "21630c6957202c4021f103c66d4d8ddd165581b5c71bb4d4ae3d3ae52a50fc4f"
     },
     {
-      "path": "datos/The Alters Deluxe Edition.txt",
+      "path": "datos/The Alters.txt",
       "size": 206,
       "sha256": "0db32f500225fe98f33f40430a155c18c5b116c0d4a58a6f1a2a40bd260c7b4f"
     },
@@ -44402,7 +44402,7 @@
       "sha256": "a12df33b779ea733e1ae318e1e7ea7ddd05170c41c20b89243527c5bc0e226b3"
     },
     {
-      "path": "datos/Until Then Deluxe Edition.txt",
+      "path": "datos/Until Then.txt",
       "size": 179,
       "sha256": "09e36f5677dbc6f5f53beedf65f83b54093397cbfab980f84eb4d10e5cabb607"
     },
@@ -44552,7 +44552,7 @@
       "sha256": "5dc1c58c59f9ed63fe776d3d7b7cfeb272854f804eb0b4f98f6b756165f16e27"
     },
     {
-      "path": "datos/WARNO Gold Edition.txt",
+      "path": "datos/WARNO.txt",
       "size": 216,
       "sha256": "3034b957e2f291153ac51711aa9923311598ae1a7155d611178dc0eec991203b"
     },
@@ -44677,7 +44677,7 @@
       "sha256": "b0cb4e87537f41cea4b98c755faa442989f57681d1c2b3521d1eec5efe29bd54"
     },
     {
-      "path": "datos/Woodo Endless Summer Edition.txt",
+      "path": "datos/Woodo.txt",
       "size": 186,
       "sha256": "e3866568a9506af80f51882e8781e1a8f0ba8771ec25d55522571d11e540f3a0"
     },
@@ -44692,7 +44692,7 @@
       "sha256": "0a49c163f8ceabae68413325b1ab2ee7cc318cc1c72aef3f46ef8a5a7318ba76"
     },
     {
-      "path": "datos/World War Z Aftermath Deluxe Edition Viral State.txt",
+      "path": "datos/World War Z Aftermath Viral State.txt",
       "size": 174,
       "sha256": "4856c202cd86c5b2b84b747ff0d7cc8981d12a13f875565d473436a6755abf8d"
     },

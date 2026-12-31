@@ -1257,6 +1257,11 @@
       "sha256": "697ec0c50e7d749bc6f6a0be87e23ccefb9d9d0d37542f955df05c2b34c90570"
     },
     {
+      "path": "imagenes/Dying Light 2 Stay Human.webp",
+      "size": 26370,
+      "sha256": "4aa3d7aeb42d28d14116ac09488b61f38768bef84dfb2adb170d0e7a762a0811"
+    },
+    {
       "path": "imagenes/Dying Light The Beast Restored Land.webp",
       "size": 64658,
       "sha256": "347943b013368754f971f75ffd7a13723692c3661a736cd08a51a91e53f7a6f4"
@@ -1722,6 +1727,11 @@
       "sha256": "9803614f4b64169f3b53545394807508a4682fe7d28227e1747834f99d71bfa0"
     },
     {
+      "path": "imagenes/Ghost of Tsushima Director’S Cut.webp",
+      "size": 71444,
+      "sha256": "f914e1c7a2800639c35c3219e5737987cf8b85424e0183edf6ffe369df09c558"
+    },
+    {
       "path": "imagenes/Giggleland.webp",
       "size": 18712,
       "sha256": "9c356f94384bd8963431c631c3c3c1506dab91d5f04f3ffd95f3a3fdd7ea0f87"
@@ -2027,6 +2037,11 @@
       "sha256": "c06d0819c620e7a757b0c6c6437b1d61c6d6e6a975a92cc4fdb3bd7f484694fc"
     },
     {
+      "path": "imagenes/Hot Wheels Infinite Rush.webp",
+      "size": 114430,
+      "sha256": "eb4c598ecb9719f5ec58b9fa8b3787adf067f817f3f20db680ee69feb94f5560"
+    },
+    {
       "path": "imagenes/House Party.webp",
       "size": 36626,
       "sha256": "a33d544c0cb039d1e5174068cfbdf71ce396162b5c8d2646d0132546da42706a"
@@ -2090,6 +2105,11 @@
       "path": "imagenes/Incision.webp",
       "size": 146038,
       "sha256": "5b0c5f6fa8b324604d789d5a5f4d250a8c88f17e376d4b630302fc31d2a5e58e"
+    },
+    {
+      "path": "imagenes/Indiana Jones and the Great Circle.webp",
+      "size": 128290,
+      "sha256": "72568969fc3e984e8a0ee1ffd5840afb0409d5b9d93b91e4279e9c6467a4ae6d"
     },
     {
       "path": "imagenes/Industria 2.webp",
@@ -2190,6 +2210,11 @@
       "path": "imagenes/Killzone Shadow Fall.webp",
       "size": 22130,
       "sha256": "8880b20493421eef908eba3f0fc4c1fca66b7468447478f6950c26a6eb447c61"
+    },
+    {
+      "path": "imagenes/Kingdom Come Deliverance II.webp",
+      "size": 85276,
+      "sha256": "adda876d470d7d460075def1007ececb0095d9fcc13c4a9291514f121f8908a0"
     },
     {
       "path": "imagenes/Kingdom Come Deliverance.webp",
@@ -12512,6 +12537,36 @@
       "sha256": "ddd43796ed10bf963bad1965cc632815ea66311f65e87ed603918eed1b488f9e"
     },
     {
+      "path": "capturas/Dying Light 2 Stay Human/1.webp",
+      "size": 33654,
+      "sha256": "faa81fd17ade747f314df6bcfdcf8e53501b2ed23471ba4baab305be21bf9ea8"
+    },
+    {
+      "path": "capturas/Dying Light 2 Stay Human/2.webp",
+      "size": 18882,
+      "sha256": "9a47bdb74050a6065641efa32e2699cc2df27b029d69c6ca1ae51be6d1c7c6b3"
+    },
+    {
+      "path": "capturas/Dying Light 2 Stay Human/3.webp",
+      "size": 8624,
+      "sha256": "b8a165a427f9198cac201311f9737645829c932d32164eac953ce92c0464adcc"
+    },
+    {
+      "path": "capturas/Dying Light 2 Stay Human/4.webp",
+      "size": 24616,
+      "sha256": "91fb854ad66cdd62ea80f5af39bb33cab9b9e4432fbafcf095163063611b6f97"
+    },
+    {
+      "path": "capturas/Dying Light 2 Stay Human/5.webp",
+      "size": 18932,
+      "sha256": "51acc83cd57485b58563d1855a57991f1984f3cba785c5b222ea7872407b1801"
+    },
+    {
+      "path": "capturas/Dying Light 2 Stay Human/6.webp",
+      "size": 8190,
+      "sha256": "114782f8d07aef4fea7a18c368f0b7035b0dce39b9ceb0358583e00c752b82e2"
+    },
+    {
       "path": "capturas/Dying Light The Beast Restored Land/1.webp",
       "size": 18274,
       "sha256": "1928c21d5ad130966ae81e1c3bd0c71f5e4d92c1d4b85ee5dc62f0240219cd4b"
@@ -15292,6 +15347,36 @@
       "sha256": "4968a42c200c0a29314c6ba28e50df5ca156055a5c5307312e04da5d7f521a00"
     },
     {
+      "path": "capturas/Ghost of Tsushima Director’S Cut/1.webp",
+      "size": 9490,
+      "sha256": "682890a96c4063cf7c48df056210f29ad48cd1641333de9d765c23eadadc3854"
+    },
+    {
+      "path": "capturas/Ghost of Tsushima Director’S Cut/2.webp",
+      "size": 30750,
+      "sha256": "1e8c833b8b26c8f31eb28b39892d06cc4513b4a0d2d1dabc4c54fd0c58dae0eb"
+    },
+    {
+      "path": "capturas/Ghost of Tsushima Director’S Cut/3.webp",
+      "size": 13216,
+      "sha256": "94db4a619d42ff924ebc96b75d63761770b8b784eb06ccc6a9474fb26d74bd69"
+    },
+    {
+      "path": "capturas/Ghost of Tsushima Director’S Cut/4.webp",
+      "size": 26978,
+      "sha256": "8cd1adb992c8c65f174f7e26e34271ca54caabf17cac8c3c5d4ee463d10dc5ff"
+    },
+    {
+      "path": "capturas/Ghost of Tsushima Director’S Cut/5.webp",
+      "size": 21396,
+      "sha256": "aad7e769fa6ca70f213d1158938de8ee6eb8f5623eb63ce57b4be24ccee57dee"
+    },
+    {
+      "path": "capturas/Ghost of Tsushima Director’S Cut/6.webp",
+      "size": 20092,
+      "sha256": "2e5f96028a92d8db70a52ae56f0b83aee3d35c7a0f5b4f0e8323269ae40683a5"
+    },
+    {
       "path": "capturas/Giggleland/1.webp",
       "size": 30878,
       "sha256": "2c4aff397e18bd402c44b697d263e71c9fa6fbe8cc7d51e3b2e630e9b5d2d845"
@@ -17142,6 +17227,36 @@
       "sha256": "5724988d042a01c07d5293dd92ac75666f97e876cb7f0b27d84acb9567dc216b"
     },
     {
+      "path": "capturas/Hot Wheels Infinite Rush/1.webp",
+      "size": 40166,
+      "sha256": "aa928a908d6360eb1b1a3c913f164da4e46e1eaabe6b8e11131a9174ad8ab11d"
+    },
+    {
+      "path": "capturas/Hot Wheels Infinite Rush/2.webp",
+      "size": 22850,
+      "sha256": "667e7ec10ca0e817efcca5847353ded5954a211af940185620e421710be78f43"
+    },
+    {
+      "path": "capturas/Hot Wheels Infinite Rush/3.webp",
+      "size": 33252,
+      "sha256": "2186135e3dcdb57b9c53f281df03c10aeab17b16f0aaeb52a5cc872a2a093733"
+    },
+    {
+      "path": "capturas/Hot Wheels Infinite Rush/4.webp",
+      "size": 32014,
+      "sha256": "a76d29e8d2f26fb294b58380b5df7e46f61a01ad8fecf27cfff60729b098b725"
+    },
+    {
+      "path": "capturas/Hot Wheels Infinite Rush/5.webp",
+      "size": 31636,
+      "sha256": "c9c4528766169cd3a4a334c7206a9939e1c3a4df635cc943389364990860a8c6"
+    },
+    {
+      "path": "capturas/Hot Wheels Infinite Rush/6.webp",
+      "size": 29250,
+      "sha256": "ea8ea71dd69907bb468b692b263b21f723d783c8b0ecc70991fde145bf89fff1"
+    },
+    {
       "path": "capturas/House Party/1.webp",
       "size": 20578,
       "sha256": "1c9f86504c6a19b94bc86fc2fa9b871c3ce9c2019943ae56b5d859cb07a62b09"
@@ -17530,6 +17645,36 @@
       "path": "capturas/Incision/6.webp",
       "size": 21622,
       "sha256": "914197a0601d1433d8636b53f9c2f52b3d63b6cbaa3ad5f48fcba84ac70c070b"
+    },
+    {
+      "path": "capturas/Indiana Jones And The Great Circle/1.webp",
+      "size": 10156,
+      "sha256": "c48b85f27135e035813e359f0600e0b495c1a7d1c4aeb14be7a9f39eba32f753"
+    },
+    {
+      "path": "capturas/Indiana Jones And The Great Circle/2.webp",
+      "size": 37790,
+      "sha256": "728513adffb42012d14f09ee8589ca3fba837a0c5e14e3112c85bd812b6a5d19"
+    },
+    {
+      "path": "capturas/Indiana Jones And The Great Circle/3.webp",
+      "size": 38550,
+      "sha256": "d0c73b5c6fc8d36781d042d22405c920459a2e93a69f76217166829f0a4f34cf"
+    },
+    {
+      "path": "capturas/Indiana Jones And The Great Circle/4.webp",
+      "size": 26670,
+      "sha256": "025f5e160a5451b119f9ebfa602d9cd99efdbbe5b60d5172f5d94a42e07477f2"
+    },
+    {
+      "path": "capturas/Indiana Jones And The Great Circle/5.webp",
+      "size": 26754,
+      "sha256": "265134ef72e244e0f930b217597036349c33e22c9fd05003ed2ca89888882ea7"
+    },
+    {
+      "path": "capturas/Indiana Jones And The Great Circle/6.webp",
+      "size": 16564,
+      "sha256": "0934551601b94075872043218490dccbbce255625390d9af00b55b34b02aef8f"
     },
     {
       "path": "capturas/Industria 2/1.webp",
@@ -18160,6 +18305,36 @@
       "path": "capturas/Kingdom Come Deliverance/6.webp",
       "size": 26182,
       "sha256": "9db44e1ed3b8a108235c8047ab447e554ce7acded54b0a0f9a34e709d1a6e197"
+    },
+    {
+      "path": "capturas/Kingdom Come Deliverance II/1.webp",
+      "size": 39532,
+      "sha256": "cbf7b4dedcca22aac26503928fe4ef4b21ff13309445f6d277ced558c3590a22"
+    },
+    {
+      "path": "capturas/Kingdom Come Deliverance II/2.webp",
+      "size": 34564,
+      "sha256": "cc2daeb9cfa3f2e4ef9d6239ef801abfde704e2d720d737d05baff3925c8745f"
+    },
+    {
+      "path": "capturas/Kingdom Come Deliverance II/3.webp",
+      "size": 22538,
+      "sha256": "8f85af6cc2801f14cf8c3d40c996be74ee8fce5d64e008895288b2c55e44795a"
+    },
+    {
+      "path": "capturas/Kingdom Come Deliverance II/4.webp",
+      "size": 42878,
+      "sha256": "6986de0a07dcc31e3e92c45104c6ce42da675fdb63be1a4d8bbb20194a7fc143"
+    },
+    {
+      "path": "capturas/Kingdom Come Deliverance II/5.webp",
+      "size": 23030,
+      "sha256": "2fd31677a8821343b67373d5312c6b18a1b70c605124f10bc66cd7149cf8b474"
+    },
+    {
+      "path": "capturas/Kingdom Come Deliverance II/6.webp",
+      "size": 9754,
+      "sha256": "5e3e8a34645219c657918b66290b145e10a9cbcf1fbebc4853186a120dfac260"
     },
     {
       "path": "capturas/Kingdom Rush 5 Alliance Td/1.webp",
@@ -36322,6 +36497,11 @@
       "sha256": "6e768fdca0290d5b27608bc0b26797c0dddb30d0233839b3982532b17d5ff78a"
     },
     {
+      "path": "sinopsis/Dying Light 2 Stay Human.txt",
+      "size": 621,
+      "sha256": "2d3d93494e896ee159fb3343b6e54851383c409c6ff7c325747f1586c2f51033"
+    },
+    {
       "path": "sinopsis/Dying Light The Beast Restored Land.txt",
       "size": 1323,
       "sha256": "401c0c26f2f4e2c0993c21762b7bea8cb8b97cdfd6175b0fabd4ee62cb16ab4f"
@@ -36787,6 +36967,11 @@
       "sha256": "8f22fc1e07c64070d03d7061bc5d077041375c115677dafc25adee0f5cb012e5"
     },
     {
+      "path": "sinopsis/Ghost of Tsushima Director’S Cut.txt",
+      "size": 2371,
+      "sha256": "a02b8d220499b39908becb57b2cdd88ce2db89079ac8cb867695b427b11d5676"
+    },
+    {
       "path": "sinopsis/Giggleland.txt",
       "size": 510,
       "sha256": "2c0397b0b0f22867cb19d3f8542a3ff79f0c6e39fe28b11c81a24aedf7a40400"
@@ -37092,6 +37277,11 @@
       "sha256": "dfd8b4d659b6f792fa713f20d615ac82979c4dfda804fa919e65c1581464bd30"
     },
     {
+      "path": "sinopsis/Hot Wheels Infinite Rush.txt",
+      "size": 1787,
+      "sha256": "a5bfd12be18a41587c1afa4c3b67832c4e7eeac9a4587024812165fab67892fe"
+    },
+    {
       "path": "sinopsis/House Party.txt",
       "size": 691,
       "sha256": "c32410e921e8abd48e3277f7f48f0b7fb750b056cd67edb13ebe00289731c99e"
@@ -37155,6 +37345,11 @@
       "path": "sinopsis/Incision.txt",
       "size": 500,
       "sha256": "524cac47e69f6109f9dd4235493adb742f3cb4ad4b2c78f3fcc41145d34412ba"
+    },
+    {
+      "path": "sinopsis/Indiana Jones and the Great Circle.txt",
+      "size": 2667,
+      "sha256": "c58624c7c8a59aee981e82c0c19a6971dee18dc4481283e7c68c60969bd5bb42"
     },
     {
       "path": "sinopsis/Industria 2.txt",
@@ -37255,6 +37450,11 @@
       "path": "sinopsis/Killzone Shadow Fall.txt",
       "size": 640,
       "sha256": "195521a1a269716f67d5abe041e0fe0f5384645e8cac78db24b97bd522abf6eb"
+    },
+    {
+      "path": "sinopsis/Kingdom Come Deliverance II.txt",
+      "size": 554,
+      "sha256": "9335d10029fe520b75b876f1b114907809940eb9b98cb6b91a8bfd842fb1469c"
     },
     {
       "path": "sinopsis/Kingdom Come Deliverance.txt",
@@ -41347,6 +41547,11 @@
       "sha256": "a24a648f69da96b55bc4715b7b252be103669ff33abc07534a69e516dba36786"
     },
     {
+      "path": "datos/Dying Light 2 Stay Human.txt",
+      "size": 247,
+      "sha256": "9dfd32411a09da6f78cf2b37e0c342cd5ae7423494b0860d544b11fa3dcddb93"
+    },
+    {
       "path": "datos/Dying Light The Beast Restored Land.txt",
       "size": 261,
       "sha256": "f2b37045bfff742e40cc91389d16046657c13ae6ea6827b80cc48d2159189a72"
@@ -41812,6 +42017,11 @@
       "sha256": "757cf6422274552596422321d30a81851e30833c9624176d67121a2c20e02268"
     },
     {
+      "path": "datos/Ghost of Tsushima Director’S Cut.txt",
+      "size": 216,
+      "sha256": "60bf02eb3dfb71e47904c12ef0fb641699cdb3a37008782ba16bfb468a38bc44"
+    },
+    {
       "path": "datos/Giggleland.txt",
       "size": 198,
       "sha256": "508b888b7a9b816276c34db2835f8e2e021565d8900ff5dc96481549fc43ceff"
@@ -42117,6 +42327,11 @@
       "sha256": "723f9d295b79e993edcdceaaba19637e0086e9984d2ae171dea9766ca8a70ace"
     },
     {
+      "path": "datos/Hot Wheels Infinite Rush.txt",
+      "size": 208,
+      "sha256": "9af3869db4271e58d8b01ce58560ed0e47fda3366e3db6d8a58fa034c86c5565"
+    },
+    {
       "path": "datos/House Party.txt",
       "size": 208,
       "sha256": "b19707e331bb905739f8916f64abc99d8ed3816a0d0c88da368cea71725e2c60"
@@ -42180,6 +42395,11 @@
       "path": "datos/Incision.txt",
       "size": 208,
       "sha256": "0a0f28fb98b3771942b6bba076b662b13a5bbfec93080e9b1f4ff178f54d8011"
+    },
+    {
+      "path": "datos/Indiana Jones and the Great Circle.txt",
+      "size": 188,
+      "sha256": "df116eb47193eee203b43c6261c47f2dcb0dff91698214fe7313f6e4a62c335d"
     },
     {
       "path": "datos/Industria 2.txt",
@@ -42280,6 +42500,11 @@
       "path": "datos/Killzone Shadow Fall.txt",
       "size": 216,
       "sha256": "66b6015449cfc374c3f64a7e2fbb121a4293677d20ac7204fd5a90fc86af37bc"
+    },
+    {
+      "path": "datos/Kingdom Come Deliverance II.txt",
+      "size": 217,
+      "sha256": "f6d9f37bd2ffd042718ad035c10ed50887ecdf09eff18b0da8cc2a1421aa5127"
     },
     {
       "path": "datos/Kingdom Come Deliverance.txt",

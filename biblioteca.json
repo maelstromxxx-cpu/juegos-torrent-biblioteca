@@ -17,6 +17,11 @@
       "sha256": "ab627986b709ad687cecea0dd6439daaaf043979619ed58d6516c7a988e7f65f"
     },
     {
+      "path": "imagenes/A Plague Tale Requiem.webp",
+      "size": 109290,
+      "sha256": "1d56e7f329d805f69ed859338884fcb2c1d45ed2a1708cfd3625f58dbf0a4945"
+    },
+    {
       "path": "imagenes/A Quiet Place The Road Ahead.webp",
       "size": 41902,
       "sha256": "805a1e003566825c96821fd1337dcf5af6439dec3c24116d6b3be3d51dd8542e"
@@ -112,6 +117,11 @@
       "sha256": "7ba20af25dc1be0a16a401787f9e79b961e65213439d5852d06b6863706bd6bc"
     },
     {
+      "path": "imagenes/Alan Wake 2.webp",
+      "size": 65012,
+      "sha256": "77d2fcc1df1fd9bf205e3e937a12e19677302a2e1281160685f988013de784fd"
+    },
+    {
       "path": "imagenes/Alan Wake Remastered.webp",
       "size": 13930,
       "sha256": "9a815b3453a88a6cbebefc83fd2841f8daa2ba6ff36bf07d89bd290e8a6ab363"
@@ -205,6 +215,11 @@
       "path": "imagenes/Armored Brigade II.webp",
       "size": 55338,
       "sha256": "4f42dbf1b790d9f89f83db5f55798bc354ed24525cdf86721b6fde6d0aec0f30"
+    },
+    {
+      "path": "imagenes/Armored Core VI Fires of Rubicon.webp",
+      "size": 43824,
+      "sha256": "f1e919889f0b85abf08ce51b67c567b75b0057b358a6cd3b98a31e975d74a4c2"
     },
     {
       "path": "imagenes/Artifice War Tactics.webp",
@@ -320,6 +335,11 @@
       "path": "imagenes/Avowed.webp",
       "size": 52376,
       "sha256": "a8619dbef243ca409411c39c760fcfc8ff2698a9266ee0ce72263e33e8b836f8"
+    },
+    {
+      "path": "imagenes/Back 4 Blood.webp",
+      "size": 29210,
+      "sha256": "9c6d4498096053a90a872e37ea9195a6bedf73115142e26e28cdcbefe4b0c909"
     },
     {
       "path": "imagenes/Backyard Boxing.webp",
@@ -557,6 +577,11 @@
       "sha256": "76e1c427297d40ec309cd96546ce7361709ec27e0c1b5e8f8c60bf8c2b9970e4"
     },
     {
+      "path": "imagenes/Call of Duty Black Ops 6.webp",
+      "size": 43636,
+      "sha256": "986013403b4486cab5de66023c938afd57707a9b8d83dbfd9b4fd6a6215649d3"
+    },
+    {
       "path": "imagenes/Call of Duty Black Ops Cold War.webp",
       "size": 35200,
       "sha256": "5c1e7d1876c1003b03594a6393a8dbf3846f2e12b06018ae7a21299c27f159e7"
@@ -737,6 +762,11 @@
       "sha256": "59076792ec8c698b1dc7572a2bc721552a1485adf1a72b76ab16bbcdc2c0aef4"
     },
     {
+      "path": "imagenes/Control Resonant.webp",
+      "size": 45484,
+      "sha256": "5b2c78dec447eca5c7a41855cf1f552414470c86123a77e09c3b88ef6ddb4fe0"
+    },
+    {
       "path": "imagenes/Cooking Simulator 2 Better Together.webp",
       "size": 10886,
       "sha256": "84eca32db7823fc543a7ed0caea3e961ef6bcd647bbedd7cc1850aca247a4d31"
@@ -855,6 +885,11 @@
       "path": "imagenes/Cursed Feed.webp",
       "size": 14238,
       "sha256": "e43e1cfbfd201314884471be5b39dbf9267f6669544556ca5af580d5f58804e1"
+    },
+    {
+      "path": "imagenes/Cyberpunk 2077.webp",
+      "size": 70534,
+      "sha256": "049bf8abd3473b97d7843d6d862d24b7cc113e11cec97da24c83a564ff5b5563"
     },
     {
       "path": "imagenes/Damon and Baby.webp",
@@ -1115,6 +1150,16 @@
       "path": "imagenes/Don’t Stop, Girlypop!.webp",
       "size": 51878,
       "sha256": "b17a87b7b590d622ef6c40cfe62427cb9706dbd1029c5083046021e975356068"
+    },
+    {
+      "path": "imagenes/Doom Eternal.webp",
+      "size": 80218,
+      "sha256": "7949eff25bcfdc6a7de01a6d4bca61bed5c1b33b320b64e90fa24b402f6a0984"
+    },
+    {
+      "path": "imagenes/Doom The Dark Ages.webp",
+      "size": 85342,
+      "sha256": "fa896d167ece5a5f99e261b0c914cfd1fee353e01b3f0f38880dfd5b4d6c4976"
     },
     {
       "path": "imagenes/Door Kickers 2 Task Force North.webp",
@@ -1410,6 +1455,26 @@
       "path": "imagenes/Fairy Tail 2.webp",
       "size": 59126,
       "sha256": "270f836271a020dd25d03cae861d1c6d07be600b9eb9e0d8619dd0e919769675"
+    },
+    {
+      "path": "imagenes/Fallout 3.webp",
+      "size": 60380,
+      "sha256": "65e6e61ea08663bce706bc010f7e7843139a68648d4696eb3ed69a4d9040b0b5"
+    },
+    {
+      "path": "imagenes/Fallout 4.webp",
+      "size": 48324,
+      "sha256": "0056d2b165283527c9b10c006081b715824bb9ef027dcfc5ac2716184c15776f"
+    },
+    {
+      "path": "imagenes/Fallout London.webp",
+      "size": 42264,
+      "sha256": "a47c27d003e43b4cc234cec25eb961ceaf647669c9f2cf13ad8c405a9332553d"
+    },
+    {
+      "path": "imagenes/Fallout New Vegas.webp",
+      "size": 57316,
+      "sha256": "c5aa2fd15399bd2f397d99038b4ceb242cfb07843c617b0720a6fc2242e927bc"
     },
     {
       "path": "imagenes/Fantasy Life i The Girl Who Steals Time.webp",
@@ -2225,6 +2290,11 @@
       "path": "imagenes/Ledgerbound.webp",
       "size": 42500,
       "sha256": "e8cfbd25be73c824a39b67e2e91ddfdbbe9b0aef88ebddfbbc0d3f1fbdfd0e29"
+    },
+    {
+      "path": "imagenes/Left 4 Dead 2.webp",
+      "size": 36374,
+      "sha256": "8fa33c70b4533a51509f52cd9db134a95440d9da3773595e7081464ce0375967"
     },
     {
       "path": "imagenes/Legacy of Kain Ascendance.webp",
@@ -3077,6 +3147,11 @@
       "sha256": "2fc7fc3669fcfad559650a83f6fec9e19f73bb007cdef573b31310b0091c714d"
     },
     {
+      "path": "imagenes/Project Warlock.webp",
+      "size": 43012,
+      "sha256": "fd8567d7e3602416cac450f31cf17f0442dacb4916300f91000b413ce3bbd316"
+    },
+    {
       "path": "imagenes/Psycho Fear.webp",
       "size": 26842,
       "sha256": "24006c3d5437846765662a883a98df3b91117258ea18a91122fc4fd49af84dd4"
@@ -3730,6 +3805,11 @@
       "path": "imagenes/SpaceBourne 2.webp",
       "size": 15356,
       "sha256": "51a6e170f77d29eaacd0ee60826a9ec4a124f8821dea4c8a80150e6f5a4108ce"
+    },
+    {
+      "path": "imagenes/Spelunky 2.webp",
+      "size": 42656,
+      "sha256": "98475478def75565c4c7b3e9ce913b5657de7e085f0120ea33c3018cd0e30d0e"
     },
     {
       "path": "imagenes/Spider-Man Shattered Dimensions.webp",
@@ -4857,6 +4937,21 @@
       "sha256": "9e175cfeb7cb448c951e1c08154a6007d55188011b843b81abddc3074f8efff7"
     },
     {
+      "path": "imagenes/Wolfenstein II The New Colossus.webp",
+      "size": 40654,
+      "sha256": "4fe5ad360c7a443dc8963ab878b86e8fdea59f7227b4308a9111be206ae7568b"
+    },
+    {
+      "path": "imagenes/Wolfenstein The Old Blood.webp",
+      "size": 50470,
+      "sha256": "d041dba4ef3cd45bd0e772347c55521492603db706b39cd65b641b8f5cb1015c"
+    },
+    {
+      "path": "imagenes/Wolfenstein Youngblood.webp",
+      "size": 87814,
+      "sha256": "12886de7080f1312b711a10781bc0948a172c263afe755d75d92126c4aa7d08a"
+    },
+    {
       "path": "imagenes/WolfQuest.webp",
       "size": 38650,
       "sha256": "b9ab224a63f1b69e99bfc07d8f8a429d11a834ad976a454800f88f1c96e87de5"
@@ -5035,6 +5130,36 @@
       "path": "capturas/4 AM/6.webp",
       "size": 11998,
       "sha256": "2b78ccf995fc6331669d92596d564ce6f10f6779bc4c979da4ce0f9e0f481852"
+    },
+    {
+      "path": "capturas/A Plague Tale Requiem/1.webp",
+      "size": 36422,
+      "sha256": "485d0d25900d1ad147b01fa37de3db600d123020b1fd4b39da33b2fec68f9fbd"
+    },
+    {
+      "path": "capturas/A Plague Tale Requiem/2.webp",
+      "size": 36066,
+      "sha256": "9f557a6dfa0b2ca67f9443fda668efe38db400e92a001c5cf7e1af21c2ba76a4"
+    },
+    {
+      "path": "capturas/A Plague Tale Requiem/3.webp",
+      "size": 27414,
+      "sha256": "197dbfac4258a7ae0b5b1c9a76aef522c126ed6414fe5ee6f0fde7de46cbee96"
+    },
+    {
+      "path": "capturas/A Plague Tale Requiem/4.webp",
+      "size": 9676,
+      "sha256": "5a220c61943f9ec8c42a1e9f9d65ee0649f03d7f0bce8ec002fb2bf3867e1b55"
+    },
+    {
+      "path": "capturas/A Plague Tale Requiem/5.webp",
+      "size": 35848,
+      "sha256": "d38c7451ccacb42497db772edabefccefa3837ed000965a3d1e39500c8fe76aa"
+    },
+    {
+      "path": "capturas/A Plague Tale Requiem/6.webp",
+      "size": 40394,
+      "sha256": "6c336857588c31822065b20df92a7bd699e30df93328756c16db9f7f0763a07d"
     },
     {
       "path": "capturas/A Quiet Place The Road Ahead/1.webp",
@@ -5595,6 +5720,36 @@
       "path": "capturas/Alaloth Champions of The Four Kingdoms/6.webp",
       "size": 23372,
       "sha256": "e419b3eb5af57ad3815ae6d6eac3358b4d1d8e8224cb960df953db7d4dd7220b"
+    },
+    {
+      "path": "capturas/Alan Wake 2/1.webp",
+      "size": 10160,
+      "sha256": "dd309cf6020bf1c3b8d606df69a00be63558a3a7401a8763448af1a1ea2b10a1"
+    },
+    {
+      "path": "capturas/Alan Wake 2/2.webp",
+      "size": 13896,
+      "sha256": "02803aa328caf03159cb9a85172281d8a7ff88d4bb8f0be987a9478dad5fb592"
+    },
+    {
+      "path": "capturas/Alan Wake 2/3.webp",
+      "size": 9046,
+      "sha256": "6fd132e85218ac2c9f94d225471d0978a5ed55a22cf58c848a4ae306844e32b2"
+    },
+    {
+      "path": "capturas/Alan Wake 2/4.webp",
+      "size": 16320,
+      "sha256": "8021cadeb88fa3b5098802cbbb0712f710c1794cb7a941d7bf5658ca7867b1ed"
+    },
+    {
+      "path": "capturas/Alan Wake 2/5.webp",
+      "size": 7302,
+      "sha256": "55e8867a5a1327924702bba91ae56bcf7f18a34c4884e9a59fd416197b8b131f"
+    },
+    {
+      "path": "capturas/Alan Wake 2/6.webp",
+      "size": 8540,
+      "sha256": "5b03ee81e2fce894d1c62d9bbcff847c30bb5acc590602d403b93718e1bcba8d"
     },
     {
       "path": "capturas/Alan Wake Remastered/1.webp",
@@ -6160,6 +6315,36 @@
       "path": "capturas/Armored Brigade II/6.webp",
       "size": 18808,
       "sha256": "de6daa7c549e018ce5a33515b7c59dfc0dff270a7a8acf2607c4f07123d8d002"
+    },
+    {
+      "path": "capturas/Armored Core VI Fires Of Rubicon/1.webp",
+      "size": 35410,
+      "sha256": "1e3c5f2580fa517e0427dc70e92ea8c4282dee72115af4c58cedff70c2d361ca"
+    },
+    {
+      "path": "capturas/Armored Core VI Fires Of Rubicon/2.webp",
+      "size": 20700,
+      "sha256": "df191287e7ace49746be4c9d4428e39cece7e638f4b74ecfd282f59fc5fc21b7"
+    },
+    {
+      "path": "capturas/Armored Core VI Fires Of Rubicon/3.webp",
+      "size": 28876,
+      "sha256": "7d5eca10cc4f40f240bc69f79a8a5b79242e4c82f5797b652b856a2ba8bda136"
+    },
+    {
+      "path": "capturas/Armored Core VI Fires Of Rubicon/4.webp",
+      "size": 21344,
+      "sha256": "f74fe55d2fada599b5ee4e1b3a4605b306cc414d27d6c91371984f90afe33139"
+    },
+    {
+      "path": "capturas/Armored Core VI Fires Of Rubicon/5.webp",
+      "size": 32940,
+      "sha256": "ebec17e3908ed9e09569158e6faacf497b70b6c363868569db29e30c48fb7be2"
+    },
+    {
+      "path": "capturas/Armored Core VI Fires Of Rubicon/6.webp",
+      "size": 25914,
+      "sha256": "3c9267b356edb0af01896b5124e25ce1ed2140c3739e9344d96e96b94ad08b66"
     },
     {
       "path": "capturas/Artifice War Tactics/1.webp",
@@ -6845,6 +7030,36 @@
       "path": "capturas/Avowed/6.webp",
       "size": 37110,
       "sha256": "4fcd72126c1105bf12fa15b1a2a85d31d8bf18d18d54c50df0fed7a98750ef07"
+    },
+    {
+      "path": "capturas/Back 4 Blood/1.webp",
+      "size": 10806,
+      "sha256": "53c7e3e92ce77585122916a848b374f512ad5af38003c6cb0b45ba88f2d877ad"
+    },
+    {
+      "path": "capturas/Back 4 Blood/2.webp",
+      "size": 12012,
+      "sha256": "6612e2e71c2cb822d41231f49c3173dfe1eee4e3a57db43f44cf85a45feacfad"
+    },
+    {
+      "path": "capturas/Back 4 Blood/3.webp",
+      "size": 23206,
+      "sha256": "116990943ada7c4c9264c790549a86ff3d2edc4a9f4976c33d6daaa63aee2495"
+    },
+    {
+      "path": "capturas/Back 4 Blood/4.webp",
+      "size": 23136,
+      "sha256": "c6f4bf4c3e927bf2e397b97249c8ced8478e7031c6b1624c952d0baa59f621ff"
+    },
+    {
+      "path": "capturas/Back 4 Blood/5.webp",
+      "size": 24674,
+      "sha256": "b3c3068c30b98add1a7868b47540e66601f8f9407b6b0013cf7aaecbed4695df"
+    },
+    {
+      "path": "capturas/Back 4 Blood/6.webp",
+      "size": 21594,
+      "sha256": "da90d8ca5d18bf3f1350a7abe2ea7e7c39b44e1b7f12486d127fe886a7b67158"
     },
     {
       "path": "capturas/Backyard Boxing/1.webp",
@@ -8267,6 +8482,36 @@
       "sha256": "d56b2bdf6ec6abdb5a062727d07712414601681da7db4ba227123bbd4c72099b"
     },
     {
+      "path": "capturas/Call Of Duty Black Ops 6/1.webp",
+      "size": 29176,
+      "sha256": "ef2c68aa7de662810dfebd511815992b01f458b223d6498ea3d317aee26643d4"
+    },
+    {
+      "path": "capturas/Call Of Duty Black Ops 6/2.webp",
+      "size": 26110,
+      "sha256": "d66174051f32e221264e26c6eee23496cc6ce03583750b3ec845956bc8d4b252"
+    },
+    {
+      "path": "capturas/Call Of Duty Black Ops 6/3.webp",
+      "size": 23722,
+      "sha256": "f770dae9940f837e33758f4bd7d881f9fe2c0b9283a38b823ff6b695dc45d753"
+    },
+    {
+      "path": "capturas/Call Of Duty Black Ops 6/4.webp",
+      "size": 23864,
+      "sha256": "40d65e6c0384caac7829fa5e5758ae6df6ae51cfe01c51544d8c22c148a575fa"
+    },
+    {
+      "path": "capturas/Call Of Duty Black Ops 6/5.webp",
+      "size": 20092,
+      "sha256": "a4d66997b6ad45613ce8eb4b068e3934dec74acb807198c48a94576bb440d2d2"
+    },
+    {
+      "path": "capturas/Call Of Duty Black Ops 6/6.webp",
+      "size": 24830,
+      "sha256": "b6abd3b8fe3f3f3c6c0b69e064f9bc8498a48b86beb4f82ab4fb9ac86259b61a"
+    },
+    {
       "path": "capturas/Call of Duty Black Ops Cold War/1.webp",
       "size": 16082,
       "sha256": "3f8164e4965904819c3f12207f7e41aa5db507e719654e326fafee08d1926d2b"
@@ -9317,6 +9562,36 @@
       "sha256": "6eb6af06a3a19995fd3ae9c31eb421ac392fefba25803ec7814069e56b34d506"
     },
     {
+      "path": "capturas/Control Resonant/1.webp",
+      "size": 16258,
+      "sha256": "ca840b38561d412fca48b04a1d734f18d777967be7189ed5459f8d4612b4e3ed"
+    },
+    {
+      "path": "capturas/Control Resonant/2.webp",
+      "size": 20234,
+      "sha256": "bd48e2ea4f95f3e5510fdeba8d3f82da31cbc8d315874fef6920153954cf9e9a"
+    },
+    {
+      "path": "capturas/Control Resonant/3.webp",
+      "size": 22982,
+      "sha256": "18ad0b9a316d42006d0a8b0d6ddaff0ce225757db51c8f83068a0ab869ac2254"
+    },
+    {
+      "path": "capturas/Control Resonant/4.webp",
+      "size": 10394,
+      "sha256": "7a2f20e02a6f7313f70fd3eca3af10bb1403c2566b8ae8b763b74d87cb316ddd"
+    },
+    {
+      "path": "capturas/Control Resonant/5.webp",
+      "size": 17114,
+      "sha256": "3e14889790cfeb6cc63d8377f48db7e38d3413f29dddcc8ece33c742ae742d1a"
+    },
+    {
+      "path": "capturas/Control Resonant/6.webp",
+      "size": 21308,
+      "sha256": "56c310627f691a367791ea7f05c323bdbd7df455fb28a8d4b0ad5301b4dc9644"
+    },
+    {
       "path": "capturas/Cooking Simulator 2 Better Together/1.webp",
       "size": 10594,
       "sha256": "04a24712bf746aeef7c16fc96ab20e788b3deb0f5dd6f0ef9021191be40372ff"
@@ -10035,6 +10310,36 @@
       "path": "capturas/Cursed Feed/6.webp",
       "size": 6610,
       "sha256": "a1f9b421c884a3614df7d818a63ae6d3382ba9392c9e91526afc990bb5111c5a"
+    },
+    {
+      "path": "capturas/Cyberpunk 2077/1.webp",
+      "size": 13478,
+      "sha256": "3f2126d48ce587076ac9bd3dde0fb7df9919f60cca0dccfebdb4e51e3b6d24e5"
+    },
+    {
+      "path": "capturas/Cyberpunk 2077/2.webp",
+      "size": 18194,
+      "sha256": "9ac8e17cefd3dba74e54c589954e35fad3782e4fc33bd3106844169895bffa31"
+    },
+    {
+      "path": "capturas/Cyberpunk 2077/3.webp",
+      "size": 12152,
+      "sha256": "ba8be97626e053b80a5f51ff4588548015751340f5acdf3814ba00713c72d1c7"
+    },
+    {
+      "path": "capturas/Cyberpunk 2077/4.webp",
+      "size": 15856,
+      "sha256": "9aa19e1a44bfc0aabf8c22ad408e1f20fe82b64bcad65f2bee640c0225c27cb3"
+    },
+    {
+      "path": "capturas/Cyberpunk 2077/5.webp",
+      "size": 17944,
+      "sha256": "02f30d586ee3b0e978252890612ec70bb19df7300c5cbfb0fd186383b4301eb2"
+    },
+    {
+      "path": "capturas/Cyberpunk 2077/6.webp",
+      "size": 12492,
+      "sha256": "abbc9b2445c98339e80bb7b68ce3a2118b6069d5c9b9b55b8aa10ccab33980fb"
     },
     {
       "path": "capturas/Damon and Baby/1.webp",
@@ -11605,6 +11910,66 @@
       "path": "capturas/Don’t Stop, Girlypop!/6.webp",
       "size": 45296,
       "sha256": "b73f70d3fbd47779e07367a7d6c8fedfcce872b876f492e327ded34bd8256ff0"
+    },
+    {
+      "path": "capturas/Doom Eternal/1.webp",
+      "size": 14730,
+      "sha256": "708b35bdd5b0791a013ff7e58f6020d9d0e7972c1f71a398259502d5c8d48b2d"
+    },
+    {
+      "path": "capturas/Doom Eternal/2.webp",
+      "size": 23704,
+      "sha256": "5accbb7fc553b7ee42addd3989a0b52cdff89af05614afaf4928a1bcc43eddab"
+    },
+    {
+      "path": "capturas/Doom Eternal/3.webp",
+      "size": 23382,
+      "sha256": "f6c631a65b9016a2d1cdba59bea6f993b49d21cda0352fcd9525491fa8e60b2b"
+    },
+    {
+      "path": "capturas/Doom Eternal/4.webp",
+      "size": 32958,
+      "sha256": "3c00ec843cf87ae1ef8d2906557ab8268bef633011d126feede00d336ee36abc"
+    },
+    {
+      "path": "capturas/Doom Eternal/5.webp",
+      "size": 22632,
+      "sha256": "3ef567792e2a5fcbee6ce40930bcea5eb8946332699ae8e43c574a9266f6cdf9"
+    },
+    {
+      "path": "capturas/Doom Eternal/6.webp",
+      "size": 26468,
+      "sha256": "9b9b39b20aa3d0cd66f82f37541e0a872e3e8fd3b17f5146eabd9ee76ff827f7"
+    },
+    {
+      "path": "capturas/Doom The Dark Ages/1.webp",
+      "size": 24638,
+      "sha256": "6fe0350cac3c6ea700de1e6be9cf461046dcfd1354977c6ae2e8153e99a6b752"
+    },
+    {
+      "path": "capturas/Doom The Dark Ages/2.webp",
+      "size": 23352,
+      "sha256": "018b2e40ac4e655eee5f8fccfb007769c167764918b360b942a2d249bc8d60ac"
+    },
+    {
+      "path": "capturas/Doom The Dark Ages/3.webp",
+      "size": 18296,
+      "sha256": "0a965a7c6fe621100ba57a9df421417ea2cbc7c1edaa83a01b0deda7aa451f53"
+    },
+    {
+      "path": "capturas/Doom The Dark Ages/4.webp",
+      "size": 17264,
+      "sha256": "0c633a21d0cb2af2badfb276013006cf62ae15523197f6a3e4aefe1b6a8bf82c"
+    },
+    {
+      "path": "capturas/Doom The Dark Ages/5.webp",
+      "size": 7010,
+      "sha256": "6f2b611e937e0c0df3f925eab9e9280195b3c4f10783deed0381fcc6ba45da1d"
+    },
+    {
+      "path": "capturas/Doom The Dark Ages/6.webp",
+      "size": 11712,
+      "sha256": "b52070ac416c17d35bde5d94a99edb4700829caffbe5afd626d7291a0e4d1f99"
     },
     {
       "path": "capturas/Door Kickers 2 Task Force North/1.webp",
@@ -13365,6 +13730,126 @@
       "path": "capturas/Fairy Tail 2/6.webp",
       "size": 24082,
       "sha256": "1a91165b29b52325ae3766da31c9cca86bbe81d5d7ffc18b585037042291ad23"
+    },
+    {
+      "path": "capturas/Fallout 3/1.webp",
+      "size": 22764,
+      "sha256": "1090dea3be1a3e1a80aa273458dd8d3f20ba5983aca7339e9fa805cdf13ac3e0"
+    },
+    {
+      "path": "capturas/Fallout 3/2.webp",
+      "size": 29450,
+      "sha256": "e3e18a394bb7335e68724d77d447a0be7256c866758efd6d468cd85c821228f3"
+    },
+    {
+      "path": "capturas/Fallout 3/3.webp",
+      "size": 42002,
+      "sha256": "3ea84527527f2e11fa9b21162b89aa744d31e107d01e47f7e8d97e0a758b8944"
+    },
+    {
+      "path": "capturas/Fallout 3/4.webp",
+      "size": 19492,
+      "sha256": "b52bb45abd6c5632bee20fb39f0697ee819ddec552bb72d9b15bf59e1cd1264c"
+    },
+    {
+      "path": "capturas/Fallout 3/5.webp",
+      "size": 26140,
+      "sha256": "b0367d2a0432e0d81dd7f708c795d7c01d049e06bd90ef464247ba2a5c59f624"
+    },
+    {
+      "path": "capturas/Fallout 3/6.webp",
+      "size": 29364,
+      "sha256": "8fdeeee96ab77149f156f4696bcf0be943e7a1687063d0ad613577aefacc4687"
+    },
+    {
+      "path": "capturas/Fallout 4/1.webp",
+      "size": 26026,
+      "sha256": "f2c41d4fcde478535c4052d72db979a329a271faea3af8371756be5ca3d8eba3"
+    },
+    {
+      "path": "capturas/Fallout 4/2.webp",
+      "size": 21312,
+      "sha256": "2ffac5a68d9d157400147be1eacbb5706bc30ab9e874dd5459254e83f4ffe61f"
+    },
+    {
+      "path": "capturas/Fallout 4/3.webp",
+      "size": 17366,
+      "sha256": "e5419bf32a48b8c7549ff027c0282987d569c16793b323ca246da7cf3fe6967f"
+    },
+    {
+      "path": "capturas/Fallout 4/4.webp",
+      "size": 21780,
+      "sha256": "982f56a1e84866909afdc903ba30a2745fa1f4efcf4116a256bc50d0aca8812b"
+    },
+    {
+      "path": "capturas/Fallout 4/5.webp",
+      "size": 17860,
+      "sha256": "185296e4b354a90b129c4afc67a3fb514e9a59f251c675ca0d2e7054f5c58b37"
+    },
+    {
+      "path": "capturas/Fallout 4/6.webp",
+      "size": 23198,
+      "sha256": "90b26ac2c9b50cf339a2decafe4f472a5705ecbb673683804c8b08753ba8ad3f"
+    },
+    {
+      "path": "capturas/Fallout London/1.webp",
+      "size": 26982,
+      "sha256": "4a838d1228250f5df482abdc88e48ac26245327b127943f9f4b6b3d4eaf2d51d"
+    },
+    {
+      "path": "capturas/Fallout London/2.webp",
+      "size": 35334,
+      "sha256": "33d2e1180a64e0c8ce6fbffa677072f33dc2801039d7530bfd6d174ef8441510"
+    },
+    {
+      "path": "capturas/Fallout London/3.webp",
+      "size": 14660,
+      "sha256": "b2fe1fe7144c2d41a5b655f41ffea215b380e8d5b1e7f82cd55897eb82961537"
+    },
+    {
+      "path": "capturas/Fallout London/4.webp",
+      "size": 12474,
+      "sha256": "9385eeaff8e5629609bb253c719ea7280d8edb3a76aa7d3aee2a9ecac2c8da77"
+    },
+    {
+      "path": "capturas/Fallout London/5.webp",
+      "size": 18660,
+      "sha256": "d92030d3dee6854db2e4c9195449a72c63f4e2029c3ff3fcfb4dfe73c55b8b19"
+    },
+    {
+      "path": "capturas/Fallout London/6.webp",
+      "size": 7524,
+      "sha256": "cea331ef849298af9df9eac179c715b19973dc53819a25729b1efa270baae1e0"
+    },
+    {
+      "path": "capturas/Fallout New Vegas/1.webp",
+      "size": 22862,
+      "sha256": "b6513dd7e50a693b904226f7eace144a16fca3a43ced5ba8b6471c4b5950664a"
+    },
+    {
+      "path": "capturas/Fallout New Vegas/2.webp",
+      "size": 19172,
+      "sha256": "2b9f66b334cecafd527b3b91f9e5b3b8b5a812fc69030da91b22585614d0d604"
+    },
+    {
+      "path": "capturas/Fallout New Vegas/3.webp",
+      "size": 21172,
+      "sha256": "c682d26cdf6f7fc00e66cceeb6ba80e0fa8753510f1a6db52468fc1c5b14900a"
+    },
+    {
+      "path": "capturas/Fallout New Vegas/4.webp",
+      "size": 27876,
+      "sha256": "313da58b4f6330dbd8dc0b11041e26179bde8cba2cb7d3cc559205e57676b398"
+    },
+    {
+      "path": "capturas/Fallout New Vegas/5.webp",
+      "size": 17650,
+      "sha256": "dd9d893f068f38069b657b53cc2a13f70ae31feea0cafc8da6a79194d7426c02"
+    },
+    {
+      "path": "capturas/Fallout New Vegas/6.webp",
+      "size": 36190,
+      "sha256": "f951334f8bc98f2b3a21d3046da51f095ef4f5519a4a6e4da5cc73db4159c48a"
     },
     {
       "path": "capturas/Fantasy Life i The Girl Who Steals Time/1.webp",
@@ -18260,6 +18745,36 @@
       "path": "capturas/Ledgerbound/6.webp",
       "size": 31078,
       "sha256": "b44ef19e0a0b01a7c4a5bc9bbcd54839e270ef5da3d6a46adf688df4ac80cebc"
+    },
+    {
+      "path": "capturas/Left 4 Dead 2/1.webp",
+      "size": 25226,
+      "sha256": "2e712ca479b34deea71e05db6967500745d48564cc998ab5064d8a2ba79619bf"
+    },
+    {
+      "path": "capturas/Left 4 Dead 2/2.webp",
+      "size": 15676,
+      "sha256": "8c0fe228802e0279260da8eef14cfa7ef60e25997223941880dea05b5ea523ee"
+    },
+    {
+      "path": "capturas/Left 4 Dead 2/3.webp",
+      "size": 11888,
+      "sha256": "aaface10da8cc2b6fa079e39fd5b5d8233cbe5e35b9d3465595689d25b41cb4a"
+    },
+    {
+      "path": "capturas/Left 4 Dead 2/4.webp",
+      "size": 5680,
+      "sha256": "dcd475cb7fc277b38ae3f750dae4c34e48bfb8badc8ff18fea5766de73b53cc4"
+    },
+    {
+      "path": "capturas/Left 4 Dead 2/5.webp",
+      "size": 15244,
+      "sha256": "d0b9015ffc82cba0180bf8001cf1b32315df15f838bb47fec5ec988de954b99b"
+    },
+    {
+      "path": "capturas/Left 4 Dead 2/6.webp",
+      "size": 22690,
+      "sha256": "1569898d3c90a5ca495cc5d283b13c29c17f2e7e4c78f92d8e56ff62f6ef600f"
     },
     {
       "path": "capturas/Legacy of Kain Ascendance/1.webp",
@@ -23282,6 +23797,36 @@
       "sha256": "e36ff922aadee10677913fb88cfeedd0507e0bea9590b3b86924adbabbf89e23"
     },
     {
+      "path": "capturas/Project Warlock/1.webp",
+      "size": 33244,
+      "sha256": "c654bf6c0fc87f44523dea0909b30b6952c35b9dd018c1c8dfc5d88f766004e3"
+    },
+    {
+      "path": "capturas/Project Warlock/2.webp",
+      "size": 19876,
+      "sha256": "438fbe14cfc8ee14eaf61fb8e5127e20bd9110de3d56ec6afbd71225be0b2d2c"
+    },
+    {
+      "path": "capturas/Project Warlock/3.webp",
+      "size": 39008,
+      "sha256": "fd1fe879a9c06d3b57def92746ffb38f5964709ec416997f839dfbbed953fb95"
+    },
+    {
+      "path": "capturas/Project Warlock/4.webp",
+      "size": 13690,
+      "sha256": "88a1ff7300f7ec1780cfa33c2fe79825f5592683bf52878f38248566c31d27f0"
+    },
+    {
+      "path": "capturas/Project Warlock/5.webp",
+      "size": 40976,
+      "sha256": "2b02112e248be3e987100467372f75c70b15e78434f41fdfb5687a8f628e9c84"
+    },
+    {
+      "path": "capturas/Project Warlock/6.webp",
+      "size": 36074,
+      "sha256": "8657459385312b97c70c277d2e49c41fc9dc3cb4e7c797f2643f9f41cd3e6262"
+    },
+    {
       "path": "capturas/Psycho Fear/1.webp",
       "size": 8894,
       "sha256": "605539212bb96926bf54d5dea1cc3bba12e112bb5956d2d316f0f98ce2cf0eca"
@@ -27235,6 +27780,36 @@
       "path": "capturas/SpaceBourne 2/6.webp",
       "size": 25464,
       "sha256": "45bfcd43f0e9ec53fc1aa5849b394d7eebb56010f452281477c6003f61bec4e0"
+    },
+    {
+      "path": "capturas/Spelunky 2/1.webp",
+      "size": 31402,
+      "sha256": "ab99db1bebbf0346e9b8a469c3272d4649dc0f83ca2a7d443306e66f25da2197"
+    },
+    {
+      "path": "capturas/Spelunky 2/2.webp",
+      "size": 35020,
+      "sha256": "a87748c864681b77250def87c680f5dc949175c8fe7d8e350f0f4b145312f858"
+    },
+    {
+      "path": "capturas/Spelunky 2/3.webp",
+      "size": 28788,
+      "sha256": "2947b1aef416971570c4dd8b544a3db23f9d67d68ecd6046df4b18dfd96dbfd0"
+    },
+    {
+      "path": "capturas/Spelunky 2/4.webp",
+      "size": 34780,
+      "sha256": "345919f4f9f0d355f6c23d59e7b71c64ed7119f663d6f830327971dcac176e31"
+    },
+    {
+      "path": "capturas/Spelunky 2/5.webp",
+      "size": 10004,
+      "sha256": "fd06ab81780d7e1ee90699736e887d814a436385aea27e5cfc17291aef466e75"
+    },
+    {
+      "path": "capturas/Spelunky 2/6.webp",
+      "size": 27866,
+      "sha256": "bd34b2242d35012df8d7454254cb269098ae1c6a52a69fe525f817e4ee921d5f"
     },
     {
       "path": "capturas/Spider-Man Shattered Dimensions/1.webp",
@@ -33972,6 +34547,96 @@
       "sha256": "7f5f850c1e897be0774a87afa3ca00b633150c3cfbe792ef7ca2edaf7a58ac8b"
     },
     {
+      "path": "capturas/Wolfenstein II The New Colossus/1.webp",
+      "size": 15742,
+      "sha256": "225ae96448776784f753df9b0b8d7e5910a251dd3652f592d9e28e8cc9281cd5"
+    },
+    {
+      "path": "capturas/Wolfenstein II The New Colossus/2.webp",
+      "size": 24656,
+      "sha256": "49c0a091927b6d2ba781509b7cebb915f5a502bfd7a8cce4488a817b008aa4fe"
+    },
+    {
+      "path": "capturas/Wolfenstein II The New Colossus/3.webp",
+      "size": 20912,
+      "sha256": "4e14e67e0841c2b7e8aaf0c60f84a83832789ebfbe0011c142143f5c4ff15da8"
+    },
+    {
+      "path": "capturas/Wolfenstein II The New Colossus/4.webp",
+      "size": 30504,
+      "sha256": "6521510b96d648e991382f0a21256ee0932ecaf38da8deffa65a47a98a201c24"
+    },
+    {
+      "path": "capturas/Wolfenstein II The New Colossus/5.webp",
+      "size": 20480,
+      "sha256": "b0d2c893255cabc55ba7709c6c8770132bb3602756a13ec94b19d6eb6abd7099"
+    },
+    {
+      "path": "capturas/Wolfenstein II The New Colossus/6.webp",
+      "size": 14132,
+      "sha256": "e5564b314029fa7ff9926cf8e026ef1989b6a14c96488978063fc8203d3c0ae8"
+    },
+    {
+      "path": "capturas/Wolfenstein The Old Blood/1.webp",
+      "size": 20300,
+      "sha256": "4fb549a0aa828156edd3ef932ffea967cc5f3fca92a453c64f028822d9af1817"
+    },
+    {
+      "path": "capturas/Wolfenstein The Old Blood/2.webp",
+      "size": 17800,
+      "sha256": "59322675826f5924b08ff557281b4c1bde8a081d28e912f93ad8b9853283c7db"
+    },
+    {
+      "path": "capturas/Wolfenstein The Old Blood/3.webp",
+      "size": 24148,
+      "sha256": "332dbfa85e20e9880d661fe311f91166df77e20902bf300135a2ccfe2cbb2ec9"
+    },
+    {
+      "path": "capturas/Wolfenstein The Old Blood/4.webp",
+      "size": 23430,
+      "sha256": "8f67e299bd1e832afb4cabaed5c51eb89ebb4cbbf648a18d9db6e8bb3911dd3b"
+    },
+    {
+      "path": "capturas/Wolfenstein The Old Blood/5.webp",
+      "size": 19042,
+      "sha256": "3e07f50a194dec4892b540ffc7cb9cb0896f3ba14a8690fdc1c57bb8c178e06b"
+    },
+    {
+      "path": "capturas/Wolfenstein The Old Blood/6.webp",
+      "size": 15074,
+      "sha256": "78a51d5f07cebdc1ebdffd7207109e85694bcbbfbd43db6c69f332c19d746e8e"
+    },
+    {
+      "path": "capturas/Wolfenstein Youngblood/1.webp",
+      "size": 27462,
+      "sha256": "30b951f2ead5928220510a536a3a3426b23592dee21899be1d7d4a604843fda8"
+    },
+    {
+      "path": "capturas/Wolfenstein Youngblood/2.webp",
+      "size": 20720,
+      "sha256": "112258ad0340b28d419b7055e89c0912859771ae99c7f51b3b3389a09724a12a"
+    },
+    {
+      "path": "capturas/Wolfenstein Youngblood/3.webp",
+      "size": 24440,
+      "sha256": "57ef35ebceaf9dbba96b085618e3d5281f0bf164bead8c7d2a89bab0979baca4"
+    },
+    {
+      "path": "capturas/Wolfenstein Youngblood/4.webp",
+      "size": 32838,
+      "sha256": "7fcce7370585b155ab07c2632a81c70d92d5738c41ba03ab0b2a44f3438a2742"
+    },
+    {
+      "path": "capturas/Wolfenstein Youngblood/5.webp",
+      "size": 18968,
+      "sha256": "a3cb45f52936d7bbd03341054affeb07ab6707f519a1af8951cb5adce10e14f8"
+    },
+    {
+      "path": "capturas/Wolfenstein Youngblood/6.webp",
+      "size": 17318,
+      "sha256": "1abf8df0cab6f8209185c9c72bb33e3add62a1c163f91d830f089352be669306"
+    },
+    {
       "path": "capturas/WolfQuest/1.webp",
       "size": 27562,
       "sha256": "f83e98d26d4015d54a80a1b03da3428e5ac4a55393d88a2338f58c092675c7da"
@@ -34522,6 +35187,11 @@
       "sha256": "b6d588fad3e07fcdf7929d36c85727533e2fc73a89c86db9d6103ebcdaf88e46"
     },
     {
+      "path": "sinopsis/A Plague Tale Requiem.txt",
+      "size": 1014,
+      "sha256": "3408c14808f5d7fa540ba6c0742a3182725c249ce795768d7f7fdbcd87fa7090"
+    },
+    {
       "path": "sinopsis/A Quiet Place The Road Ahead.txt",
       "size": 1217,
       "sha256": "3511a326959d77f5ba6300a843ab131335193509a5e22dfb3ecf4190a9849729"
@@ -34617,6 +35287,11 @@
       "sha256": "d185eb8c5e0f03d7a8eab6ce653f342544b9a29305b479b6a15908c433b21850"
     },
     {
+      "path": "sinopsis/Alan Wake 2.txt",
+      "size": 275,
+      "sha256": "47209f7d4f64b64bf809f5e439a8b9702adac7f8565a8bf779ff3b4a50a7ffe9"
+    },
+    {
       "path": "sinopsis/Alan Wake Remastered.txt",
       "size": 384,
       "sha256": "d7a18952904538ff4682a6cffdf679290cdcfed7a09c30c03556df837026408e"
@@ -34710,6 +35385,11 @@
       "path": "sinopsis/Armored Brigade II.txt",
       "size": 4485,
       "sha256": "377d7c35210c939a916114d2369150f1f9d1f5bcadb34f379a1bda8a89742d54"
+    },
+    {
+      "path": "sinopsis/Armored Core VI Fires of Rubicon.txt",
+      "size": 969,
+      "sha256": "3be7d382cd501d2d4a79bb95968c3625c99189256dc5e53df2a25872c93cc267"
     },
     {
       "path": "sinopsis/Artifice War Tactics.txt",
@@ -34825,6 +35505,11 @@
       "path": "sinopsis/Avowed.txt",
       "size": 4569,
       "sha256": "9b4c4b3a0baa58df0e9156a97e900f2c0e999966e172fbad48692f7b992d7034"
+    },
+    {
+      "path": "sinopsis/Back 4 Blood.txt",
+      "size": 1803,
+      "sha256": "a3f4544381306fb5cecbfbb33c712b978272a7f382651a9bcd386812aa9a4165"
     },
     {
       "path": "sinopsis/Backyard Boxing.txt",
@@ -35062,6 +35747,11 @@
       "sha256": "6c0f4eeb84fadf7dd33bdc26f6b7650e45fd4b2f8ba6a43842e24c6c4c53b08e"
     },
     {
+      "path": "sinopsis/Call of Duty Black Ops 6.txt",
+      "size": 1188,
+      "sha256": "40fb8e21d85adb4ddd904502e4cacd8cc0efbe5fb3c1b4550b459f51c2146026"
+    },
+    {
       "path": "sinopsis/Call of Duty Black Ops Cold War.txt",
       "size": 472,
       "sha256": "ece1a5099aa981579ed20e4ca41e1cd8fe96808e391e1b5ced342f96a0894b12"
@@ -35242,6 +35932,11 @@
       "sha256": "c16cc035685502c9fbb72faec8c9723ce2be7a64a388def964ceab29a43ba82b"
     },
     {
+      "path": "sinopsis/Control Resonant.txt",
+      "size": 2986,
+      "sha256": "612bd577cbe3ee710faa3822374a080239c81a46de1fe89b8b8e28c0d638997e"
+    },
+    {
       "path": "sinopsis/Cooking Simulator 2 Better Together.txt",
       "size": 3951,
       "sha256": "d032d2f4261088caf5f5fde8d2d7fbdba86b2f474b854ee138226f1bf87aedcb"
@@ -35360,6 +36055,11 @@
       "path": "sinopsis/Cursed Feed.txt",
       "size": 1323,
       "sha256": "af60c9c674345747752ee95f313b663eb968172889051d3c2a7eb1cfee330d13"
+    },
+    {
+      "path": "sinopsis/Cyberpunk 2077.txt",
+      "size": 1619,
+      "sha256": "e6199c53571c0b34e3626884b9ccb16f3b868ce71ed4be977e89401daac9b583"
     },
     {
       "path": "sinopsis/Damon and Baby.txt",
@@ -35620,6 +36320,16 @@
       "path": "sinopsis/Don’t Stop, Girlypop!.txt",
       "size": 1252,
       "sha256": "5916ecfb081ba2350b3438ae8d00d70b5eed390df6ef8d66be4c858f6dc6ece8"
+    },
+    {
+      "path": "sinopsis/Doom Eternal.txt",
+      "size": 1009,
+      "sha256": "fb87458ab2cb8570f499beb54334d01cb2ed84aa902b4f3a948a8ed8faf57141"
+    },
+    {
+      "path": "sinopsis/Doom The Dark Ages.txt",
+      "size": 2022,
+      "sha256": "616fb7bf81516cf70197201714f88a4e4892e7479b170e4e4ab023c5d42c397b"
     },
     {
       "path": "sinopsis/Door Kickers 2 Task Force North.txt",
@@ -35915,6 +36625,26 @@
       "path": "sinopsis/Fairy Tail 2.txt",
       "size": 1792,
       "sha256": "620620ab1b404a5fe72f5fcfc8a94adc5a228a22d9946766c23cbdc563ece80c"
+    },
+    {
+      "path": "sinopsis/Fallout 3.txt",
+      "size": 3147,
+      "sha256": "8519107203b528105ecaebe9bee12388579d32c7a3707fb06cd0d7cd04870193"
+    },
+    {
+      "path": "sinopsis/Fallout 4.txt",
+      "size": 1535,
+      "sha256": "76efbd7fe5898bc961cb2d30b21e013639b26a31760ca1eb8f24b7f5a6f44b37"
+    },
+    {
+      "path": "sinopsis/Fallout London.txt",
+      "size": 3140,
+      "sha256": "a78b183929d3a02e1d3aabd200cf6c33481f1f3c5e9fb2c203f7144be829bb68"
+    },
+    {
+      "path": "sinopsis/Fallout New Vegas.txt",
+      "size": 3131,
+      "sha256": "613fdeb4fcb42332f8dea03b51b44c1d2cecd81404d32f2cefd4748a1aa84036"
     },
     {
       "path": "sinopsis/Fantasy Life i The Girl Who Steals Time.txt",
@@ -36730,6 +37460,11 @@
       "path": "sinopsis/Ledgerbound.txt",
       "size": 1171,
       "sha256": "0802cd326f880ab66a31bcfdc039b492f8a2c16c7d979391deb84600a9142dfe"
+    },
+    {
+      "path": "sinopsis/Left 4 Dead 2.txt",
+      "size": 2678,
+      "sha256": "29a80fad88b780913087efb4ed57fb157c38356c981bb649285318186027323d"
     },
     {
       "path": "sinopsis/Legacy of Kain Ascendance.txt",
@@ -37582,6 +38317,11 @@
       "sha256": "bcea31cbb8b8cf4b66b35b495e6f87908c4ab5c530ba780769dac6f8fc5c9b4a"
     },
     {
+      "path": "sinopsis/Project Warlock.txt",
+      "size": 2184,
+      "sha256": "e388f5e44523cef778d37d9a093d91c2f78478f8e6d9b7576cfeb20d877b4e54"
+    },
+    {
       "path": "sinopsis/Psycho Fear.txt",
       "size": 2138,
       "sha256": "a82e09d397c1c2a304787bf4e2ddc281cd97114aa0d3b7ba10fdad38be761642"
@@ -38235,6 +38975,11 @@
       "path": "sinopsis/SpaceBourne 2.txt",
       "size": 378,
       "sha256": "a3eb6ecf8128f2259792091ae14b1538338c4e842e7e9dfb31a17177eeaf002e"
+    },
+    {
+      "path": "sinopsis/Spelunky 2.txt",
+      "size": 3449,
+      "sha256": "c64b3263d6b82d456816c220482777c77192524c923206e2e1870283ef6181b9"
     },
     {
       "path": "sinopsis/Spider-Man Shattered Dimensions.txt",
@@ -39362,6 +40107,21 @@
       "sha256": "fb3f17ed2848bbd20b389caee4d8698a881cc70c53a595a70595973037193ef8"
     },
     {
+      "path": "sinopsis/Wolfenstein II The New Colossus.txt",
+      "size": 3223,
+      "sha256": "5dd6d61498cceaf4a8585ddb7355b5bcbce6486c7a6a34a05eeb73bc40c46c98"
+    },
+    {
+      "path": "sinopsis/Wolfenstein The Old Blood.txt",
+      "size": 2410,
+      "sha256": "487db92305541b354bedf0cd73c65d9c84acefed4e13fe8bf99bf8091923385d"
+    },
+    {
+      "path": "sinopsis/Wolfenstein Youngblood.txt",
+      "size": 851,
+      "sha256": "79ae77771896fa381758c82fe4af6e14c1a56ca7b9e75b7624548da24c774b5a"
+    },
+    {
       "path": "sinopsis/WolfQuest.txt",
       "size": 316,
       "sha256": "2fdf68d564680b20a263297759b3643abe442b4b331b48250c02cc611a4e8c21"
@@ -39467,6 +40227,11 @@
       "sha256": "05f3639f6d02e68eeff34dde779f82d251d5ade8b7159cadfe966dd088097028"
     },
     {
+      "path": "datos/A Plague Tale Requiem.txt",
+      "size": 208,
+      "sha256": "6a030083fa4f228f7173aa2095ac4a61a19fdaabf5e927380823ec6045b66a7d"
+    },
+    {
       "path": "datos/A Quiet Place The Road Ahead.txt",
       "size": 218,
       "sha256": "3c4c51410bd560e81542944ad266b97808937b85d2ad2fe5c96bf1f2e313b554"
@@ -39562,6 +40327,11 @@
       "sha256": "d020b9b681d7e41bda67d307f01759c4fd4f9a60b5f250bf4628c41cb51d6bef"
     },
     {
+      "path": "datos/Alan Wake 2.txt",
+      "size": 215,
+      "sha256": "8226d8fa70b15abe8a7ed2d90ce1c15163725d928b4dc550624e1e2a04232b9c"
+    },
+    {
       "path": "datos/Alan Wake Remastered.txt",
       "size": 199,
       "sha256": "c96c0c6d549ccd2386cce31a06350aa7046676bade11506ada90479d03d87717"
@@ -39655,6 +40425,11 @@
       "path": "datos/Armored Brigade II.txt",
       "size": 186,
       "sha256": "0c10462fd9ab6cf5e42e465e90f291dfbbd51214bf155b11bed58b876e74396b"
+    },
+    {
+      "path": "datos/Armored Core VI Fires of Rubicon.txt",
+      "size": 227,
+      "sha256": "ad755b526d8476e1426e2173abcf2fb4ce7561ca7720606bb029b6c49a667497"
     },
     {
       "path": "datos/Artifice War Tactics.txt",
@@ -39770,6 +40545,11 @@
       "path": "datos/Avowed.txt",
       "size": 189,
       "sha256": "db0a76db7dea94dd629cd861f5c3ffa2c42179940fb2051e5243d6811a4554f5"
+    },
+    {
+      "path": "datos/Back 4 Blood.txt",
+      "size": 223,
+      "sha256": "f43a00684fa5717ea76c1b2258830f29acc179db1cf27a6a30a5d800dceb91c5"
     },
     {
       "path": "datos/Backyard Boxing.txt",
@@ -40007,6 +40787,11 @@
       "sha256": "1367c15d16d1c347edf4bbf436e4600709f978e6c628d088941793ceac6bd0dd"
     },
     {
+      "path": "datos/Call of Duty Black Ops 6.txt",
+      "size": 202,
+      "sha256": "359b8ef40d6a27024900497ffa69a351b1096aa549a73085bb33f1f2c39e2250"
+    },
+    {
       "path": "datos/Call of Duty Black Ops Cold War.txt",
       "size": 211,
       "sha256": "1509177c8dafc227b6eec5e981adcb0eaa70240f66b73d8bc062f1379569aaac"
@@ -40187,6 +40972,11 @@
       "sha256": "669ff3e5684f23beb9e757fae31b3aff1bfec35b790cc0300ff34aba7dc482d7"
     },
     {
+      "path": "datos/Control Resonant.txt",
+      "size": 190,
+      "sha256": "c0382f56d6b716e7845a5a822d337b1767a51e68f7f57d3e5aa4f3dc8db8881c"
+    },
+    {
       "path": "datos/Cooking Simulator 2 Better Together.txt",
       "size": 192,
       "sha256": "7a6174024bd3e27bbe3ab064efb9a12b07a487956c039d93b9968074e1482591"
@@ -40305,6 +41095,11 @@
       "path": "datos/Cursed Feed.txt",
       "size": 186,
       "sha256": "4751a8b3f56a03298b418cbec20cc1838e5097bf12af6e83cb60103f30d14d89"
+    },
+    {
+      "path": "datos/Cyberpunk 2077.txt",
+      "size": 212,
+      "sha256": "385bf3bbe37ffdbbebe46a0f2d00c18366e81c4d4aafaa5b0ed9166bb5019bb0"
     },
     {
       "path": "datos/Damon and Baby.txt",
@@ -40565,6 +41360,16 @@
       "path": "datos/Don’t Stop, Girlypop!.txt",
       "size": 204,
       "sha256": "f2f926ac23ec199ab4cbab87f77d01055eaee76006dcc3ada53f1d215b63c0fe"
+    },
+    {
+      "path": "datos/Doom Eternal.txt",
+      "size": 204,
+      "sha256": "1ac5722ce5cbd62c0f506becde75c0048362ff76a365ba515f810263743057f0"
+    },
+    {
+      "path": "datos/Doom The Dark Ages.txt",
+      "size": 197,
+      "sha256": "e52ad76d33eda6b9d89f4583ad9c2a6017fb6795905f23cb316abadb58d962fa"
     },
     {
       "path": "datos/Door Kickers 2 Task Force North.txt",
@@ -40860,6 +41665,26 @@
       "path": "datos/Fairy Tail 2.txt",
       "size": 212,
       "sha256": "74706f935857860d905cb2b169da731fd77fbaa9aa1f7a52f8abcb92cd7339fe"
+    },
+    {
+      "path": "datos/Fallout 3.txt",
+      "size": 205,
+      "sha256": "871e759c672c47b629cd123c21de9334be4abacb6db8394ad04bc74e9b23347e"
+    },
+    {
+      "path": "datos/Fallout 4.txt",
+      "size": 181,
+      "sha256": "fd8acd705d79ece7d45079b5335fa0679f869536be31d8650f842040898a6a25"
+    },
+    {
+      "path": "datos/Fallout London.txt",
+      "size": 178,
+      "sha256": "2e0fdf1959281c209518d5f21d2e5967c6f819812c75e5455dddffb42230d0be"
+    },
+    {
+      "path": "datos/Fallout New Vegas.txt",
+      "size": 207,
+      "sha256": "57c0ebf731db2cb35e45a527b44a0759b4f6bb60788a53d12f8d0bbddda63c14"
     },
     {
       "path": "datos/Fantasy Life i The Girl Who Steals Time.txt",
@@ -41675,6 +42500,11 @@
       "path": "datos/Ledgerbound.txt",
       "size": 205,
       "sha256": "efe1a4ed8235bfb6d4fe7f6df629ee3a2ff954ca38ffdf3a8b5b7695c282bb2b"
+    },
+    {
+      "path": "datos/Left 4 Dead 2.txt",
+      "size": 203,
+      "sha256": "d1d6fd6a74d56a6f76308edd8376b39470fd51895f8219eeb31875bfe5ecbec4"
     },
     {
       "path": "datos/Legacy of Kain Ascendance.txt",
@@ -42527,6 +43357,11 @@
       "sha256": "6bbba485341773384850cc408a637ad5572da6962ab6425426f744ae3f6f5814"
     },
     {
+      "path": "datos/Project Warlock.txt",
+      "size": 189,
+      "sha256": "93cb28d208456aaba5712dce14c8122508674aa95602fdb4405ae65069c69b72"
+    },
+    {
       "path": "datos/Psycho Fear.txt",
       "size": 209,
       "sha256": "ac7c002e1d66da7df74c1d73533da8dbeb6f938b1a9ee3b8eadc3daa77d40613"
@@ -43180,6 +44015,11 @@
       "path": "datos/SpaceBourne 2.txt",
       "size": 237,
       "sha256": "018948084420b0141c022e799d13602fa021398b64c8bfe9ec69fff3b347acd6"
+    },
+    {
+      "path": "datos/Spelunky 2.txt",
+      "size": 203,
+      "sha256": "8cf41f9dafca2a36939afdd69658128e0911b4875cfd4ae2d086be7c8a599835"
     },
     {
       "path": "datos/Spider-Man Shattered Dimensions.txt",
@@ -44305,6 +45145,21 @@
       "path": "datos/WiZmans World Re Try.txt",
       "size": 199,
       "sha256": "cb194d2b26911a9ce8633bbd110971a9171303bbeee721a4adba95a09768e722"
+    },
+    {
+      "path": "datos/Wolfenstein II The New Colossus.txt",
+      "size": 190,
+      "sha256": "a7904744cf5e535fd049c62878a7c852620c570902e5d4fdb90e65765d6f2efb"
+    },
+    {
+      "path": "datos/Wolfenstein The Old Blood.txt",
+      "size": 164,
+      "sha256": "7d38579cf471e502346731ea75df7444bba11b166c6219f3ef75139c6b454199"
+    },
+    {
+      "path": "datos/Wolfenstein Youngblood.txt",
+      "size": 204,
+      "sha256": "c3e3cf8d2c0e976795c6e3ade53413b85c3225dfa1b0a344a6163345e0e85527"
     },
     {
       "path": "datos/WolfQuest.txt",

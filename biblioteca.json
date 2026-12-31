@@ -2417,6 +2417,11 @@
       "sha256": "6b60b7159bac0d0c11bf2d4e3d7d7063dabb153158c93b2bf3b6dc16c8e68e99"
     },
     {
+      "path": "imagenes/Machinarium.webp",
+      "size": 74344,
+      "sha256": "0c4e544cc3e6cd5cf0b3c802b9129fb4bc4b5d65ab7d6b596df28428b13bc83f"
+    },
+    {
       "path": "imagenes/Machine Tower 2984.webp",
       "size": 23906,
       "sha256": "9c0a69245545ecf844b80010b932317bf86e33cad1d8898aadafa82f7ea9ab21"
@@ -19475,6 +19480,36 @@
       "path": "capturas/Lust ‘n Dead/6.webp",
       "size": 11458,
       "sha256": "85d1defc2f5900fd542334b646a38794252ba80de706273d59e14537538cf470"
+    },
+    {
+      "path": "capturas/Machinarium/1.webp",
+      "size": 27320,
+      "sha256": "b0cacb6648a6a73ad7781c897957e23aeb64454c91845923425aa82163e96681"
+    },
+    {
+      "path": "capturas/Machinarium/2.webp",
+      "size": 20752,
+      "sha256": "462fd4db123bb7a5dc9f1f12a6866ab275cbda7751b75c9e94afd1e2bf9917a8"
+    },
+    {
+      "path": "capturas/Machinarium/3.webp",
+      "size": 32226,
+      "sha256": "e50b534fde2366a1a15a88d6a0a69761af22907d4418a8047d88e891823bfcf3"
+    },
+    {
+      "path": "capturas/Machinarium/4.webp",
+      "size": 25676,
+      "sha256": "1618ff98f2d44663da9f2fc6f94e518c4c3e9896ba62b37bc7d253e48d8a7d01"
+    },
+    {
+      "path": "capturas/Machinarium/5.webp",
+      "size": 35916,
+      "sha256": "86949702f5bdc6b071655c0c76075106dc2ed1d0c25080b8212573726705e5bf"
+    },
+    {
+      "path": "capturas/Machinarium/6.webp",
+      "size": 20724,
+      "sha256": "1f49b72bb913a4985d7364b41ed94229be177d5d2f3d444daba672eb35c96918"
     },
     {
       "path": "capturas/Machine Tower 2984/1.webp",
@@ -37587,6 +37622,11 @@
       "sha256": "f23e4c9dd0b91e423de46a4759c755ab5fb5425d89f6726272317e177063d22f"
     },
     {
+      "path": "sinopsis/Machinarium.txt",
+      "size": 1140,
+      "sha256": "a6acfb9369b48b0e400e33f3ee867ed04e2d650d2365a620414d743a8b83bfb6"
+    },
+    {
       "path": "sinopsis/Machine Tower 2984.txt",
       "size": 382,
       "sha256": "4155423d65bba8d90916dc49ea26e591be1f01f4fa9ec4228f45f543f2c26999"
@@ -42625,6 +42665,11 @@
       "path": "datos/Lust ‘n Dead.txt",
       "size": 187,
       "sha256": "b6f3c823a4de4486484be13e34b5436e80e7e650d046ead391bbd88c65de7dce"
+    },
+    {
+      "path": "datos/Machinarium.txt",
+      "size": 185,
+      "sha256": "29bd4e43c8020e4723161398df570d42dc5d6531c994a1575702252f1515bd54"
     },
     {
       "path": "datos/Machine Tower 2984.txt",

@@ -3662,6 +3662,11 @@
       "sha256": "e23fcbd677a41462daedb6f0c09aa652e2da8adca82ed8743cb3041204022e01"
     },
     {
+      "path": "imagenes/Silver Pines.webp",
+      "size": 21202,
+      "sha256": "1a697d4275be1568e886039ccafbc4b5d813f7fba9aa51cdc976137b3ecb43c0"
+    },
+    {
       "path": "imagenes/SimRail The Railway Simulator.webp",
       "size": 55688,
       "sha256": "fa8f469cafe03fcb63e4a83d723afb83147e712d19103beee6d4071d82d8ce9a"
@@ -26897,6 +26902,36 @@
       "sha256": "109e9d6dad049387668dd10a267759d4d6deade3f80beb99d2234b5cf2a87f97"
     },
     {
+      "path": "capturas/Silver Pines/1.webp",
+      "size": 10634,
+      "sha256": "129b584e1c72216057d614c695f345b8e3b4bab1613f2613bc355a7b64ba1e1d"
+    },
+    {
+      "path": "capturas/Silver Pines/2.webp",
+      "size": 12836,
+      "sha256": "8e177ef03980506ad0263e0e0c2def18c7b38a5263960a29498168ac570a6565"
+    },
+    {
+      "path": "capturas/Silver Pines/3.webp",
+      "size": 8526,
+      "sha256": "bdb07c2a2b2be067a7d84ac61e25682be233be46e57ce00939e6f1ec7a56f4c0"
+    },
+    {
+      "path": "capturas/Silver Pines/4.webp",
+      "size": 4130,
+      "sha256": "35d4461b2dd948a9b9118cbf3915c5c1990f3d7d5acc9c138118f4ba60736f33"
+    },
+    {
+      "path": "capturas/Silver Pines/5.webp",
+      "size": 5830,
+      "sha256": "50e1b6fd8e6ed44f7177632d8d20ed0cc9b0f6ed8ccbc7ce68b956dfbf6f80f4"
+    },
+    {
+      "path": "capturas/Silver Pines/6.webp",
+      "size": 4242,
+      "sha256": "65e8baa5badfe4aafae09f2d1773c25bf0a6d69e0c64972e43eb4e8670ebadf7"
+    },
+    {
       "path": "capturas/SimRail The Railway Simulator/1.webp",
       "size": 21524,
       "sha256": "bb9142805e8038a7214993074f3efae5faca33de3061046f0b9055fd437b78f3"
@@ -38867,6 +38902,11 @@
       "sha256": "fdec081def928c9d210f309425b82e86bd96452443d5aec01ac24ec76dfe89af"
     },
     {
+      "path": "sinopsis/Silver Pines.txt",
+      "size": 1380,
+      "sha256": "7b5451ec667ef4a4fbe8151c077577a71620999321e7f033a20f81199bdbb3f9"
+    },
+    {
       "path": "sinopsis/SimRail The Railway Simulator.txt",
       "size": 1789,
       "sha256": "759c38e9a610f65bb0e35fe3809c5ef6d935e14199efb9ddaae538a2ceb72e4a"
@@ -43910,6 +43950,11 @@
       "path": "datos/Silica.txt",
       "size": 232,
       "sha256": "a1ccd26f814437c69b86ac493110c61fa1ab4f0b2cb9f198279c51123e8e70eb"
+    },
+    {
+      "path": "datos/Silver Pines.txt",
+      "size": 185,
+      "sha256": "eb27f2f9e6147c04ee3a0de477fd3eb82d2e4c8266db27d4d03f996efb75b458"
     },
     {
       "path": "datos/SimRail The Railway Simulator.txt",

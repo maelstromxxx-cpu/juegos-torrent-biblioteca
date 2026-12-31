@@ -1,9 +1,0 @@
-Año: 2026
-Género: Carreras / Conducción / Arcade
-Tamaño: 14GB
-Modo: Singleplayer / Multiplayer
-Idioma: Español
-Fecha de incorporación: 25/10/2026
-Puntuación: 7,9
-Metacritic: 76
-Repacker: ElAmigos

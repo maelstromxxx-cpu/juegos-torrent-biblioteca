@@ -1,9 +1,0 @@
-Año: 2020
-Género: Acción / Shooter / FPS
-Tamaño: 69GB
-Modo: Singleplayer / Multiplayer
-Idioma: Español
-Fecha de incorporación: 25/10/2026
-Puntuación: 9,0
-Metacritic: 88
-Repacker: ElAmigos

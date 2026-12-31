@@ -1,9 +1,0 @@
-Año: 2025
-Género: Acción / Shooter / FPS
-Tamaño: 88GB
-Modo: Singleplayer
-Idioma: Español
-Fecha de incorporación: 25/10/2026
-Puntuación: 8,8
-Metacritic: 86
-Repacker: ElAmigos

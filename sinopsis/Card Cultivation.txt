@@ -1,0 +1,17 @@
+《Card Cultivation》 es un juego de simulación basado en cartas ambientado en un mundo de cultivo. En este juego, todo, desde los personajes hasta los monstruos, los artefactos mágicos y los materiales, está representado por cartas. Incluso conceptos abstractos como los recuerdos, las percepciones y los demonios interiores se visualizan como cartas. Tendrás que gestionar estas diversas cartas para volver a cultivar y alcanzar la inmortalidad dentro del juego.
+
+Al arrastrar cartas a la mesa de operaciones, puedes ejecutar diferentes comandos para crear nuevas cartas. Por ejemplo: combinar materiales para obtener artefactos mágicos o combinar conocimientos para adquirir técnicas mentales.
+
+El juego incluirá más de 500 cartas:
+
+Más de 100 artefactos mágicos diferentes
+Más de 200 materiales raros diferentes
+Más de 50 técnicas mentales diferentes
+
+¡Crea artefactos mágicos y prepárate para vivir aventuras en el mundo marcial!
+
+Empuña tu espada para matar monstruos y reunir materiales raros.
+
+¡Descubre artefactos mágicos incomparables y vence a dioses y demonios!
+
+Has perdido la memoria. A lo largo del juego, cada acción te da la oportunidad de recuperar fragmentos de recuerdos perdidos, descubrir partes de tus recuerdos perdidos y revivir esa experiencia pasada.

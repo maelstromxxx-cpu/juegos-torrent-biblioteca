@@ -97,6 +97,11 @@
       "sha256": "fe159500cf119bc373aaed268b1841111e92b7047291f332537ec1a0c14ce1f8"
     },
     {
+      "path": "imagenes/Age of Water.webp",
+      "size": 49154,
+      "sha256": "331adc2cb0959ef83f25e3a1d88d2c9444f68868c85324005907e887e362acb9"
+    },
+    {
       "path": "imagenes/Age of Wonders 4.webp",
       "size": 47620,
       "sha256": "186af2aff7bc82b2f884827d733e32e94e85b286a316edb5d229ba0bc1b760bb"
@@ -417,6 +422,11 @@
       "sha256": "5e4749a397be9c24eabad5cf4539a9d8f824736e8e14496e82f65a3dfc1d8269"
     },
     {
+      "path": "imagenes/Battlestar Galactica Scattered Hopes.webp",
+      "size": 54572,
+      "sha256": "b441e3aff098c61e287a377312d139e072c6047e4d3c8e844762e8eee1fd18eb"
+    },
+    {
       "path": "imagenes/Beast of Reincarnation.webp",
       "size": 395938,
       "sha256": "b0dbb9204d5fa7c15961d2ce2b9c376e7a5c6930acbb2e6edfa161b0e3b5002e"
@@ -510,6 +520,11 @@
       "path": "imagenes/Blitzkrieg 3.webp",
       "size": 28622,
       "sha256": "c6a4bdee1339828ca2b69ff2588e243960f71bbea2135f2db538e2a6bbeee22e"
+    },
+    {
+      "path": "imagenes/Blood High!.webp",
+      "size": 55320,
+      "sha256": "6312bf0a3b198364bed61d39da1660628b5ac53fc70d0e0d2210ad901abee12b"
     },
     {
       "path": "imagenes/Bloodborne.webp",
@@ -642,6 +657,11 @@
       "sha256": "5b06329f95795ba77dd79e77249c75a6483009944e8d848f1db0e0a30275e123"
     },
     {
+      "path": "imagenes/Card Cultivation.webp",
+      "size": 27828,
+      "sha256": "b7a9a22207d246ff25b0121634568a125b0a39eed5c4b868f83695cd7ef5e82b"
+    },
+    {
       "path": "imagenes/Cardfight Vanguard Dear Days 2.webp",
       "size": 96460,
       "sha256": "367e5e7f74a912a9c55e9b62dc69666a5c6267af1b39a0d0287bc0db33001ae4"
@@ -680,6 +700,11 @@
       "path": "imagenes/Chained Together.webp",
       "size": 50964,
       "sha256": "d6b9378027f443541afc2c3c95d718c44f9a4868bbd4182a78d2866f0cc8c681"
+    },
+    {
+      "path": "imagenes/Cheap Car Repair.webp",
+      "size": 21332,
+      "sha256": "bb7be000236464e6a619688b6afa6f0d8c3c5f592be6a9f51630c9ef709f37dc"
     },
     {
       "path": "imagenes/Chernobylite.webp",
@@ -795,6 +820,11 @@
       "path": "imagenes/Corner Shop NightShift.webp",
       "size": 19792,
       "sha256": "6897231959479378d7d7127495a500c04caedc9cddf134ada4eaf498eea4c049"
+    },
+    {
+      "path": "imagenes/Coromon Remastered.webp",
+      "size": 29952,
+      "sha256": "6b5cc6682255b4ea175fce7ca5042680fbb86fa91b436db69c95153828175925"
     },
     {
       "path": "imagenes/Cozy Caravan.webp",
@@ -1065,6 +1095,11 @@
       "path": "imagenes/Demon Tides.webp",
       "size": 69080,
       "sha256": "b673b0a73f270eef349302d7639774045ed6dbfd300593a58801ecec5836d314"
+    },
+    {
+      "path": "imagenes/Demonologist.webp",
+      "size": 13214,
+      "sha256": "4b1facb84bf4a3a4d9d2e8af48eb4190ec7d8c12f77c3988f3d3c5da7b285eb9"
     },
     {
       "path": "imagenes/Demons Souls.webp",
@@ -1357,6 +1392,11 @@
       "sha256": "3f524064440361d813975ea5dc591650e585f82fade6b7d2531b7fc43c1f216f"
     },
     {
+      "path": "imagenes/Echo Generation 2.webp",
+      "size": 72872,
+      "sha256": "46ee8a54d084ada2b5de6ed3eb5c383d9bf609c5121b586a96b96b516f437dbf"
+    },
+    {
       "path": "imagenes/Echo Point Nova.webp",
       "size": 49934,
       "sha256": "3210cdb99a1dfb2b8a863be7fe9d0eeb6597fbe002376619885930547aea3987"
@@ -1390,6 +1430,11 @@
       "path": "imagenes/Elden Ring.webp",
       "size": 9244,
       "sha256": "ccdc90a5f4d5944a14e28fad5d2e016fb583e545930fec4500ae86244bc97b17"
+    },
+    {
+      "path": "imagenes/Elements Destiny.webp",
+      "size": 21250,
+      "sha256": "a79cffe2d8f9a50044f71f22228ae52bd3b09e0a3309e888dfcf0ea797b0608c"
     },
     {
       "path": "imagenes/Enotria The Last Song.webp",
@@ -2102,6 +2147,11 @@
       "sha256": "eb4c598ecb9719f5ec58b9fa8b3787adf067f817f3f20db680ee69feb94f5560"
     },
     {
+      "path": "imagenes/House Flipper 2.webp",
+      "size": 41182,
+      "sha256": "697ab914445388ce855e5f51f828713ad7e60aacaa4c834209072fa5c3e1ba71"
+    },
+    {
       "path": "imagenes/House of Lost Souls.webp",
       "size": 15236,
       "sha256": "2eb825e3953c41650e0284be694809e8c43afb3698cc356b4615538a4ce358d4"
@@ -2210,6 +2260,11 @@
       "path": "imagenes/Isla de la Muerte.webp",
       "size": 14220,
       "sha256": "1cdceba69302bdc2932a3c9a4472e293d6ca2101bb0a49e8cce71021f37f6f08"
+    },
+    {
+      "path": "imagenes/It Reaches.webp",
+      "size": 65486,
+      "sha256": "d65f40d3d914b6ae87296864fdb28afb9b04ef46c6ee99fd1bd4845e3ae30504"
     },
     {
       "path": "imagenes/It Takes Two.webp",
@@ -2417,6 +2472,11 @@
       "sha256": "e06d38d3f93d4e798e7f5c2fa05d6c1c23d90c6e5aa7492bac21a68982e8a0f6"
     },
     {
+      "path": "imagenes/Life Below.webp",
+      "size": 16358,
+      "sha256": "2e9ee56b81ba6219dbf8f17deb623816dec80b1762b619f5dfd581a1b6eefbdc"
+    },
+    {
       "path": "imagenes/Life is Strange Reunion.webp",
       "size": 43780,
       "sha256": "14e5362312c0cf9484e50a7d867085e29c8677b6dce451457bf35e472b1b495c"
@@ -2487,6 +2547,11 @@
       "sha256": "c7f861356fd1d8c1948ad09d4dbeb023ba9f6eb2e87b7ff5362a3b77c546ba3e"
     },
     {
+      "path": "imagenes/Luma Island.webp",
+      "size": 78456,
+      "sha256": "d9c9c29722d3a196d02b941bfa198b1f45ea51eb65510249f5be4b23d4bd30e1"
+    },
+    {
       "path": "imagenes/Lust ‘n Dead.webp",
       "size": 21430,
       "sha256": "6b60b7159bac0d0c11bf2d4e3d7d7063dabb153158c93b2bf3b6dc16c8e68e99"
@@ -2505,6 +2570,11 @@
       "path": "imagenes/Mad Max.webp",
       "size": 60700,
       "sha256": "afbc54fa71823ca4355eb45a8578b08d489efda0d9c6673fc0a0332ac7a698c3"
+    },
+    {
+      "path": "imagenes/Madden NFL 24.webp",
+      "size": 36666,
+      "sha256": "86cbf30470534baa3f54eb3426f4f96a3d4585ccfceb7796ecd937db10885e9b"
     },
     {
       "path": "imagenes/Maelstrom The Battle for Earth Begins Enhanced.webp",
@@ -2890,6 +2960,11 @@
       "path": "imagenes/New Heights Realistic Climbing and Bouldering.webp",
       "size": 18690,
       "sha256": "f049e2ef1a77e0be2aa70bf0a349e03816a9d825f2d98f98a8d45a228cf64baf"
+    },
+    {
+      "path": "imagenes/Nickelodeon Extreme Tennis Next!.webp",
+      "size": 51518,
+      "sha256": "a608ffb74e5dafb179b7c9f7d0781c9fb8e751e982b47497b0817f5d3d3da410"
     },
     {
       "path": "imagenes/NieR Automata.webp",
@@ -3617,6 +3692,16 @@
       "sha256": "1dcf7f6880f1b19a50153892743b2fbf8c8e17d0632dd8156a9fdeb7a8a00d31"
     },
     {
+      "path": "imagenes/Schrodinger’s Cat Burglar.webp",
+      "size": 79682,
+      "sha256": "99188a21eb575f20eda4dcac9873dcb4eddb9ed751974854f181e1925b61c280"
+    },
+    {
+      "path": "imagenes/Schrödinger’s Call.webp",
+      "size": 148284,
+      "sha256": "f436f9ebeccc60c7f5afc723798665bacee26ec4294cbc6f786fdf408fb7e8e0"
+    },
+    {
       "path": "imagenes/Scott Pilgrim Ex.webp",
       "size": 81258,
       "sha256": "2912befa343bce8b01acdec762d96d7b09bc04e08f7c002cdfc073442980455b"
@@ -3937,6 +4022,11 @@
       "sha256": "5649d1b1cb3cc07d09f4a0b39e8e0bbae168c69f4415f86987d92d9f7d63692c"
     },
     {
+      "path": "imagenes/Spray Paint Simulator.webp",
+      "size": 58758,
+      "sha256": "6d73d209e047f4f634fe45ad2c6f7d733e5891ceec1ab4103531477b0da957e4"
+    },
+    {
       "path": "imagenes/Stalker 2 Heart Of Chornobyl.webp",
       "size": 46886,
       "sha256": "8d5576adfd9713074207fbea1907feb2e10e7996c19e2a9d1fb64acd5b154a4c"
@@ -4020,6 +4110,11 @@
       "path": "imagenes/Still Wakes the Deep.webp",
       "size": 27124,
       "sha256": "d87f92d73d736d266fa2e8321fcbe95a1430b378e11f8a893a97eb14880629e6"
+    },
+    {
+      "path": "imagenes/Stonemachia.webp",
+      "size": 107454,
+      "sha256": "1bdb934b24bea0b1326228bb11342b05a11623a80c86bc25214aebef2252dc2b"
     },
     {
       "path": "imagenes/Stranded Alien Dawn.webp",
@@ -4132,6 +4227,11 @@
       "sha256": "0a424fa85f375ab4be5dd47aba5e0d14ab5616e30db2ee1260f92af9d2038ee8"
     },
     {
+      "path": "imagenes/Tabletop Tavern.webp",
+      "size": 28178,
+      "sha256": "5c06779cba0ab2ebc629e07b26f91603740aa15b6aadfb9fef9739cd1f19a42b"
+    },
+    {
       "path": "imagenes/Taboo Trial.webp",
       "size": 55588,
       "sha256": "9a39ce73dbd5d84f388067ec4a677e84233a9b858645a80743f6eb2407f2d880"
@@ -4190,6 +4290,11 @@
       "path": "imagenes/Tape to Tape.webp",
       "size": 106408,
       "sha256": "e3b823adb73597008d0820c9eedc01343c737d8e3c7cfdab12a4ccfe3213eff5"
+    },
+    {
+      "path": "imagenes/Tavern Talk.webp",
+      "size": 48908,
+      "sha256": "3ace2a3d33f52c2603f191554fbe50c1c515065429ec4ad6e734d1842756810c"
     },
     {
       "path": "imagenes/Tech Store Simulator.webp",
@@ -5735,6 +5840,36 @@
       "path": "capturas/Age of Mythology Retold/6.webp",
       "size": 55784,
       "sha256": "40dcd66317f15522b58ba3d480c9ac9950113f532289e17967b1a342e30e515a"
+    },
+    {
+      "path": "capturas/Age of Water/1.webp",
+      "size": 50482,
+      "sha256": "3967f383ff94fac99eb6684ddd42dc074fe604b0e4c637f8c59a7714078b2392"
+    },
+    {
+      "path": "capturas/Age of Water/2.webp",
+      "size": 31444,
+      "sha256": "537051ac1b73aded021c6855137b8a96e5d61edc233abc5e559e015e52e922f0"
+    },
+    {
+      "path": "capturas/Age of Water/3.webp",
+      "size": 33042,
+      "sha256": "ffcc35611d3879a8b71ec690b3d8c42b9a165f9ee752eff220a24994b4ef5ef4"
+    },
+    {
+      "path": "capturas/Age of Water/4.webp",
+      "size": 38486,
+      "sha256": "035d9cbd66a0751b19fd8722ae1a959f59f8cdfc3a611abc14b47118b77d2e60"
+    },
+    {
+      "path": "capturas/Age of Water/5.webp",
+      "size": 35622,
+      "sha256": "f41122cbe2fa61c37be61102339bea262e0383fde0c603352bfc43116dd324cf"
+    },
+    {
+      "path": "capturas/Age of Water/6.webp",
+      "size": 28926,
+      "sha256": "573baf155d411455df6e0804e5098ec0ad402f4a00e7e625872089c882bfd8c2"
     },
     {
       "path": "capturas/Age of Wonders 4/1.webp",
@@ -7612,6 +7747,36 @@
       "sha256": "25cea34cc01893533414df310292511658f1e3c22893c69bf6b76d059103adfe"
     },
     {
+      "path": "capturas/Battlestar Galactica Scattered Hopes/1.webp",
+      "size": 20648,
+      "sha256": "41bb5f62ef76caace76fe1ed68741154a062616082209d2f59a43afab804c2c9"
+    },
+    {
+      "path": "capturas/Battlestar Galactica Scattered Hopes/2.webp",
+      "size": 22514,
+      "sha256": "217e05145d24117b26c7619459b2cc0090bbe4b15ddef3dbc88dfd56bdc22f5f"
+    },
+    {
+      "path": "capturas/Battlestar Galactica Scattered Hopes/3.webp",
+      "size": 20722,
+      "sha256": "96b1b5803d77ec4f922b4c0ce1cd0f5ab2a309fd2ab7c05db4b13bebd1dcfba0"
+    },
+    {
+      "path": "capturas/Battlestar Galactica Scattered Hopes/4.webp",
+      "size": 15914,
+      "sha256": "719fa8c4bb2438a026dfdbaaf00173e4238881842349d9f5cb48c55d6040a0a2"
+    },
+    {
+      "path": "capturas/Battlestar Galactica Scattered Hopes/5.webp",
+      "size": 21732,
+      "sha256": "ac4706b0fa34fe6066e562119e758800c1586f05e08084c18052c50503a4a394"
+    },
+    {
+      "path": "capturas/Battlestar Galactica Scattered Hopes/6.webp",
+      "size": 19908,
+      "sha256": "28523a393dd7ac41cffa15fb11be56110006b940e1b54f820b709ce3df1a359a"
+    },
+    {
       "path": "capturas/Beast of Reincarnation/1.webp",
       "size": 27230,
       "sha256": "d78fa3bbb1e5f96f760466097896b5ab1b32e919062246e3c251e889418b726e"
@@ -8175,6 +8340,36 @@
       "path": "capturas/Blitzkrieg 3/6.webp",
       "size": 54472,
       "sha256": "a68da4672790afc2afda7bd84818d8d70eea6cbb4a82a6aad2df4432b46cd010"
+    },
+    {
+      "path": "capturas/Blood High!/1.webp",
+      "size": 23566,
+      "sha256": "49933daea75feeb14e676263e35338e3924a4e2735894801eb530c55fd58e044"
+    },
+    {
+      "path": "capturas/Blood High!/2.webp",
+      "size": 30652,
+      "sha256": "8cd2bcecac55b3f959c386058d4a6891d695d76c7f477d1e220626b340088a98"
+    },
+    {
+      "path": "capturas/Blood High!/3.webp",
+      "size": 17976,
+      "sha256": "017fce2ec2b30edfefa971c5e1cd63720c681b66eecab2cf85f82c57bd8f05c8"
+    },
+    {
+      "path": "capturas/Blood High!/4.webp",
+      "size": 22372,
+      "sha256": "fcd8e1e7806e825275779c8f35530ea888bac588f008c17c013e1126d533e952"
+    },
+    {
+      "path": "capturas/Blood High!/5.webp",
+      "size": 20454,
+      "sha256": "ddf5ba51a3c66a900f22805f0e99a6dd2f8c8f61c155ac24075cf3bfad33cb70"
+    },
+    {
+      "path": "capturas/Blood High!/6.webp",
+      "size": 22500,
+      "sha256": "86f206dd2aa0175481e867e89ae5977da4616eb9123cb5145ed532d5f23ab8f8"
     },
     {
       "path": "capturas/Bloodborne/01.webp",
@@ -8967,6 +9162,36 @@
       "sha256": "a8fa4cd8e7f11e1fb702bb3e69fb3a64c169cfdcf7a3987c4fc4b0446ca088a9"
     },
     {
+      "path": "capturas/Card Cultivation/1.webp",
+      "size": 29172,
+      "sha256": "d22f975195d72642f1493ba0e5abe53fe3b00675593c07474f83ee6c4c8782b7"
+    },
+    {
+      "path": "capturas/Card Cultivation/2.webp",
+      "size": 16070,
+      "sha256": "4b05976041a31a342b69d6c7bea3c84c8a6ef7b6cdaeb97848d20b42a877ff40"
+    },
+    {
+      "path": "capturas/Card Cultivation/3.webp",
+      "size": 32394,
+      "sha256": "e075621e4e439fc138a529fc50feaadb6e8a48a9c8a1f4e994d2a486a917e7b5"
+    },
+    {
+      "path": "capturas/Card Cultivation/4.webp",
+      "size": 33744,
+      "sha256": "054f406f90765124eef5fefac4efa04e3defbd51e713bfc655485e42d4e73ba5"
+    },
+    {
+      "path": "capturas/Card Cultivation/5.webp",
+      "size": 10860,
+      "sha256": "e6c535fce0b18ee07df34e4f5fccc0dce8ef4b98ab08a40947991f5c9ff21b1e"
+    },
+    {
+      "path": "capturas/Card Cultivation/6.webp",
+      "size": 37300,
+      "sha256": "816138f8be925e516eb493cf212f4979c2918e0a663ba95ca949384ece3a1241"
+    },
+    {
       "path": "capturas/Cardfight Vanguard Dear Days 2/1.webp",
       "size": 54916,
       "sha256": "35735385143945195a13f0fcdd802d0f40f0478148f805362f9f7c474f52809a"
@@ -9200,6 +9425,36 @@
       "path": "capturas/Chained Together/6.webp",
       "size": 14484,
       "sha256": "4015b7a54fcdad948ec2604b256235a89c347b1d63dcb5d7814d0b1193ae335b"
+    },
+    {
+      "path": "capturas/Cheap Car Repair/1.webp",
+      "size": 34712,
+      "sha256": "4d1bbf20d45bfba9a1c8d7bab03a2b53ed91fcc11fc7868a5f689bef05bb9d78"
+    },
+    {
+      "path": "capturas/Cheap Car Repair/2.webp",
+      "size": 43370,
+      "sha256": "9cd1fcb35c7d558a3460f40e6dc9701a5a56bd6bfdab5b03a5533e7d06bb31e2"
+    },
+    {
+      "path": "capturas/Cheap Car Repair/3.webp",
+      "size": 27714,
+      "sha256": "8bfe01f644219d70781635c800d461ccc92cf4b70f89c5a3df3589396d1e13f4"
+    },
+    {
+      "path": "capturas/Cheap Car Repair/4.webp",
+      "size": 22948,
+      "sha256": "73bd852a9377e65fa3efd2bdd8afe20046d42d25fbf48ed4a6a8b65ddc832f17"
+    },
+    {
+      "path": "capturas/Cheap Car Repair/5.webp",
+      "size": 30352,
+      "sha256": "c28a3f24959bc85c5ca11f9376163de400cf6a865c721f5c7a103538857f88a7"
+    },
+    {
+      "path": "capturas/Cheap Car Repair/6.webp",
+      "size": 14620,
+      "sha256": "d7b7d69777638631c0e4131c526720b4fa7d7da2490526afe56a0d46f67172b7"
     },
     {
       "path": "capturas/Chernobylite/1.webp",
@@ -9895,6 +10150,36 @@
       "path": "capturas/Corner Shop NightShift/6.webp",
       "size": 4190,
       "sha256": "6617f066b0c5ba96d1e1206193b7efa1cc2dc6bdacf0762afc25da7e05b0ea6c"
+    },
+    {
+      "path": "capturas/Coromon Remastered/1.webp",
+      "size": 29582,
+      "sha256": "4fd3c22c4e89434ecfa8c49d3b8c8271097db4683710e1b559b073f8f00badb4"
+    },
+    {
+      "path": "capturas/Coromon Remastered/2.webp",
+      "size": 53306,
+      "sha256": "dfdc2e8efe7c0ee85821042d312924a9d8729327ce4ca7bcb9d0d8bd66851142"
+    },
+    {
+      "path": "capturas/Coromon Remastered/3.webp",
+      "size": 62218,
+      "sha256": "a0188f54792cbe53a028c108d0d69df624c3882bf200f8f4b5613a0a9f8263bd"
+    },
+    {
+      "path": "capturas/Coromon Remastered/4.webp",
+      "size": 7758,
+      "sha256": "50700a94981a26f861f2ad6ed17577b88ee860fbc230b5bc9a719d5cf1f8d6a7"
+    },
+    {
+      "path": "capturas/Coromon Remastered/5.webp",
+      "size": 30058,
+      "sha256": "b189a553646b3313968e7a16a43ce1ca81be5d02144dc617b358184a440b5875"
+    },
+    {
+      "path": "capturas/Coromon Remastered/6.webp",
+      "size": 29014,
+      "sha256": "f9cf0a9ec0d7498d9711d7a3b2845bc54cfc722f1268ef3ca1e43661e7221b76"
     },
     {
       "path": "capturas/Cozy Caravan/1.webp",
@@ -11525,6 +11810,36 @@
       "path": "capturas/Demon Tides/6.webp",
       "size": 22064,
       "sha256": "091d2470554a0a600ce46f61e8fe3caefbcbdb0855c42ca463f6be559c7a4a7e"
+    },
+    {
+      "path": "capturas/Demonologist/1.webp",
+      "size": 4084,
+      "sha256": "6c69c9ffefde9dd3f4039ec86aee546483d0b34bd663c848dca3b34a3ebfbaf8"
+    },
+    {
+      "path": "capturas/Demonologist/2.webp",
+      "size": 4330,
+      "sha256": "851afbf7007ee20d4df4d7dba4a36f629c93f7106cbe29763a84b872e1d8e851"
+    },
+    {
+      "path": "capturas/Demonologist/3.webp",
+      "size": 2392,
+      "sha256": "53d3efc967e9368617d65d44a77128dc59cee8de4e0a41cfd1d7ba44b3922182"
+    },
+    {
+      "path": "capturas/Demonologist/4.webp",
+      "size": 10658,
+      "sha256": "f08a0714d8bcffdb979ed739caf3229fa67ec8c30a9f6c439a8b61864ae35db0"
+    },
+    {
+      "path": "capturas/Demonologist/5.webp",
+      "size": 9126,
+      "sha256": "1c29cad70fb26122b9ab0beec005b725f6cabaae2a87cca264231080b245dc45"
+    },
+    {
+      "path": "capturas/Demonologist/6.webp",
+      "size": 11636,
+      "sha256": "aa56b28c0bd3cdb8badc2b735f0abe69c4f90c1c71b261d0cf37c2325e13135b"
     },
     {
       "path": "capturas/Demons Souls/1.webp",
@@ -13232,6 +13547,36 @@
       "sha256": "094021e00da86d510f6e2a186aa8aa927fa645289a0975ac8d7fc937d7a38068"
     },
     {
+      "path": "capturas/Echo Generation 2/1.webp",
+      "size": 33278,
+      "sha256": "59f7a498fa91698240604354d4266a1eb6f8f5c958d88ffe85571881928a5b2f"
+    },
+    {
+      "path": "capturas/Echo Generation 2/2.webp",
+      "size": 31532,
+      "sha256": "7c8d6efed27019130f2fa062c54c2b75e0f8cfb5ca68823df7fccb851be5b559"
+    },
+    {
+      "path": "capturas/Echo Generation 2/3.webp",
+      "size": 19208,
+      "sha256": "eb30e1afba6eabc3ee378050fe4eb1a543e92801ef71401bed21c9ce6499f04e"
+    },
+    {
+      "path": "capturas/Echo Generation 2/4.webp",
+      "size": 38914,
+      "sha256": "bea0f520f854f9e52a5ba15f91070efaf54b9d53ab1288c3e443253484ce3c0f"
+    },
+    {
+      "path": "capturas/Echo Generation 2/5.webp",
+      "size": 18058,
+      "sha256": "9adaac1920f6d969cb5e8501faa04bfc0f01de9b9c02ff1e201d472856ec6e14"
+    },
+    {
+      "path": "capturas/Echo Generation 2/6.webp",
+      "size": 24062,
+      "sha256": "b7b2d0084e6b9aa9606f52c1a0be5bba92fcbd1a154108466f29a38bce118677"
+    },
+    {
       "path": "capturas/Echo Point Nova/1.webp",
       "size": 14774,
       "sha256": "dff3e58d49ce6d5456a2c6380e5e7370134b3d49c2859f6bf6ed0fe3dd748fd0"
@@ -13440,6 +13785,36 @@
       "path": "capturas/Elden Ring Shadow of the Erdtree/6.webp",
       "size": 14362,
       "sha256": "047218a38d56bceb65aa36d85d27c5392008af8e33e8a463e7c45ec40a261636"
+    },
+    {
+      "path": "capturas/Elements Destiny/1.webp",
+      "size": 24822,
+      "sha256": "fef340fd4abf17f4a278fbcc08586e95c46bb65b6c006c5fd347f3846d1ef6b5"
+    },
+    {
+      "path": "capturas/Elements Destiny/2.webp",
+      "size": 28350,
+      "sha256": "4e7f20ac6489e1959b31d8099372bc661974b9876e5f106ca6d9c642dc01018f"
+    },
+    {
+      "path": "capturas/Elements Destiny/3.webp",
+      "size": 32188,
+      "sha256": "9d1c43da09f3091bae284de6742baf8a8ad7f5d65408f91d147cb3d4d186a682"
+    },
+    {
+      "path": "capturas/Elements Destiny/4.webp",
+      "size": 14446,
+      "sha256": "60d3005aef4a13a32f994c4b26197699d01511966c5e1442b2bea2d4a05d52ce"
+    },
+    {
+      "path": "capturas/Elements Destiny/5.webp",
+      "size": 21668,
+      "sha256": "0a1ce187511fddf975f552f34564c67d32bf169f307cd3b6ab18498b75d1771b"
+    },
+    {
+      "path": "capturas/Elements Destiny/6.webp",
+      "size": 20110,
+      "sha256": "d66057c91a1b7ffd90958031f24af8b54309aa11a98466f2c950e84fcda80dd6"
     },
     {
       "path": "capturas/Enotria The Last Song/1.webp",
@@ -17732,6 +18107,36 @@
       "sha256": "ea8ea71dd69907bb468b692b263b21f723d783c8b0ecc70991fde145bf89fff1"
     },
     {
+      "path": "capturas/House Flipper 2/1.webp",
+      "size": 24206,
+      "sha256": "6bdc47d58d2fd214124cc3b62500e753c9b8285dd26135505cf000da5e303e56"
+    },
+    {
+      "path": "capturas/House Flipper 2/2.webp",
+      "size": 23424,
+      "sha256": "88f3fd5b4cd8140e0431c4b57e4af3bd563054a9c58586824ce81c3a875d8750"
+    },
+    {
+      "path": "capturas/House Flipper 2/3.webp",
+      "size": 33706,
+      "sha256": "950b555c0237504368e5f4ced444f673fd1091e38f715ed10679b1ba7461ed1c"
+    },
+    {
+      "path": "capturas/House Flipper 2/4.webp",
+      "size": 47160,
+      "sha256": "ff4cbb4117d2a26df28e1c8950d81738bc1848b5520e0998b252938d29dedd2a"
+    },
+    {
+      "path": "capturas/House Flipper 2/5.webp",
+      "size": 40358,
+      "sha256": "fac91d2183d0bb391ed24aa479cc48a17eb2d52610e7bf43f522d7e651fe4647"
+    },
+    {
+      "path": "capturas/House Flipper 2/6.webp",
+      "size": 33964,
+      "sha256": "4a900236891443d8355f9d22642fcc51a51325550bce159ba418f5560af77fe2"
+    },
+    {
       "path": "capturas/House of Lost Souls/1.webp",
       "size": 3394,
       "sha256": "ad65981cc19fdb8c0bb5179a849790cee06c193a8e606af5fcde37dc5bfdadfd"
@@ -18385,6 +18790,36 @@
       "path": "capturas/Isla de la Muerte/6.webp",
       "size": 32770,
       "sha256": "f405ecf2ecd567e6b6de360c4f86f0c53e1c18445c9f5cd493b41081ba2a5845"
+    },
+    {
+      "path": "capturas/It Reaches/1.webp",
+      "size": 5358,
+      "sha256": "7c832c1ccd9e5af2e0969144c0d5a0d344ff31d675d5dbc4194a5a4e59d46c93"
+    },
+    {
+      "path": "capturas/It Reaches/2.webp",
+      "size": 5038,
+      "sha256": "fb321a75b8cfb1023d10cb3ae19f6c68d82dac4a4d27bc25b007a1e041080179"
+    },
+    {
+      "path": "capturas/It Reaches/3.webp",
+      "size": 10182,
+      "sha256": "9b2a2e878cef356c4f013b65e2073af89b42c37778e35f4546339e792e378c7c"
+    },
+    {
+      "path": "capturas/It Reaches/4.webp",
+      "size": 9094,
+      "sha256": "e91eaec61863bcc3f065f7b3d3e5ac3fdd17fb09fc830c1e02d1f0eb3bb18211"
+    },
+    {
+      "path": "capturas/It Reaches/5.webp",
+      "size": 5856,
+      "sha256": "62ffe5284454b4873cf5357b24199ff4e66769d9b2ddaf0e2ead7e321a12b965"
+    },
+    {
+      "path": "capturas/It Reaches/6.webp",
+      "size": 5972,
+      "sha256": "9a784063bd1ff3a6cffbdda73c58072b16aa7066724e321b96231ff5df1776d1"
     },
     {
       "path": "capturas/It Takes Two/1.webp",
@@ -19612,6 +20047,36 @@
       "sha256": "b1b9c8eb16b0690d8102fa4184027036239f4cf5205823608de630da805788ab"
     },
     {
+      "path": "capturas/Life Below/1.webp",
+      "size": 33578,
+      "sha256": "3cc2083415e006b5ca2b52d026ec669ae5a8ddecd74f38bde461b0bd9dd1153e"
+    },
+    {
+      "path": "capturas/Life Below/2.webp",
+      "size": 37588,
+      "sha256": "e84a6d4332095a0345ab375e1acbb098f11f315ad6492a7e3d713dbd11b2c6a5"
+    },
+    {
+      "path": "capturas/Life Below/3.webp",
+      "size": 45248,
+      "sha256": "42dfa8414aa1ddecaa1b03d42fa813b84c4c297e367f61c21a36b22ea76d4188"
+    },
+    {
+      "path": "capturas/Life Below/4.webp",
+      "size": 38140,
+      "sha256": "0ebe9cab386aac708df02c3f3ed67e209078333b7430226747eb8fa61eea8036"
+    },
+    {
+      "path": "capturas/Life Below/5.webp",
+      "size": 43478,
+      "sha256": "7d325c257d7a76be4751830826554223096ae4680d0c327b4860418383b8b99e"
+    },
+    {
+      "path": "capturas/Life Below/6.webp",
+      "size": 35218,
+      "sha256": "94d6f127ca2cda6c81d9c495102fe6473b80b14cd57346cf367ec8d94021a6f0"
+    },
+    {
       "path": "capturas/Life is Strange Reunion/1.webp",
       "size": 6944,
       "sha256": "1094aa09b254e3f188718d7c37b7198cd591173baae6259c20b0fd4d0826b3ef"
@@ -20017,6 +20482,36 @@
       "sha256": "6fd59704371ea777ff43e0724ca5399fc6e37290178a49467c18165fc1640abf"
     },
     {
+      "path": "capturas/Luma Island/1.webp",
+      "size": 46674,
+      "sha256": "9d92fe83ab6e751f8389b4489f0c335fb4d6b761a33ba58bd79c2947e030d3bf"
+    },
+    {
+      "path": "capturas/Luma Island/2.webp",
+      "size": 25854,
+      "sha256": "2584ab1c408ca247957fc6b0dc52e4cd440719433eb7e3eaebd4c6d519bc7994"
+    },
+    {
+      "path": "capturas/Luma Island/3.webp",
+      "size": 34088,
+      "sha256": "d4c030564d6e0a18f365dde5ca54c5d446f8664522e5e72d30ccf2f159ef72d6"
+    },
+    {
+      "path": "capturas/Luma Island/4.webp",
+      "size": 32956,
+      "sha256": "ccef068c88d510540ac69ef464ef7231ff3efbab155f7e15676e4fc6a80dd87c"
+    },
+    {
+      "path": "capturas/Luma Island/5.webp",
+      "size": 32120,
+      "sha256": "bf14e3f33e2f61cc21d5d2b0279df835796a1c866c9d016ad60894021c8f3732"
+    },
+    {
+      "path": "capturas/Luma Island/6.webp",
+      "size": 24378,
+      "sha256": "0b81ab815d785b71ba33ae48de9a8a0c44ce7048061109d67c8c00eb475326a9"
+    },
+    {
       "path": "capturas/Lust ‘n Dead/1.webp",
       "size": 13564,
       "sha256": "de97399703d84a71fda2e10e4f73b2e07713eca7be2240b2a14e5ba822c98a8d"
@@ -20135,6 +20630,36 @@
       "path": "capturas/Mad Max/6.webp",
       "size": 19018,
       "sha256": "ec96341a166e7c57396a915212d09958eba9a0b3d5a13b939a1690b144089dc9"
+    },
+    {
+      "path": "capturas/Madden NFL 24/1.webp",
+      "size": 29462,
+      "sha256": "7b3a75c7b286ab2097b3ed30de931f21049ef170613656e6cf0c71e342ab7ce3"
+    },
+    {
+      "path": "capturas/Madden NFL 24/2.webp",
+      "size": 54002,
+      "sha256": "83f6ed09cf7a38819c1062b5322c9029200317c16d7b319a8d3241e66e551229"
+    },
+    {
+      "path": "capturas/Madden NFL 24/3.webp",
+      "size": 23294,
+      "sha256": "e0c7b320f691d94edd6c08963bb124d6d9d242c3b6128aceb2b8eed8bcf19205"
+    },
+    {
+      "path": "capturas/Madden NFL 24/4.webp",
+      "size": 26412,
+      "sha256": "bd888f5abf247babd5d970ef6e268d86074ec7016b9219b9c81925028ca5a890"
+    },
+    {
+      "path": "capturas/Madden NFL 24/5.webp",
+      "size": 27956,
+      "sha256": "debef2f71e78dcdb6ea9326a98388454d2614e5697de0cde98b56f7e626b6a41"
+    },
+    {
+      "path": "capturas/Madden NFL 24/6.webp",
+      "size": 27104,
+      "sha256": "5b534ab015e7a4886a5ccef203f0df8f12c079c5f9cb13921a2f9a2773000608"
     },
     {
       "path": "capturas/Maelstrom The Battle for Earth Begins Enhanced/1.webp",
@@ -22400,6 +22925,36 @@
       "path": "capturas/New Heights Realistic Climbing and Bouldering/6.webp",
       "size": 40072,
       "sha256": "21fa03008d6ed282aac29608cc52445676afa7db66c15f778c0e4e6f406e833e"
+    },
+    {
+      "path": "capturas/Nickelodeon Extreme Tennis Next!/1.webp",
+      "size": 25670,
+      "sha256": "81e2dd2e5b0a9c448ee1a6f3bac933f9a15622f3d97a16eba2910c82db414565"
+    },
+    {
+      "path": "capturas/Nickelodeon Extreme Tennis Next!/2.webp",
+      "size": 34340,
+      "sha256": "7e91053382fb5497a444c908e9b6f3a3dfe4bfa21c9a8cc1ae9c820b951a668a"
+    },
+    {
+      "path": "capturas/Nickelodeon Extreme Tennis Next!/3.webp",
+      "size": 30964,
+      "sha256": "c1dc05190ec17ae769bb495514b254638bd870eaa2abeb55c8ba6e6d321f52e5"
+    },
+    {
+      "path": "capturas/Nickelodeon Extreme Tennis Next!/4.webp",
+      "size": 24082,
+      "sha256": "837620af347cb89d4b10751843e1c2233899c9f3d0c7c01e17cc52766857bea8"
+    },
+    {
+      "path": "capturas/Nickelodeon Extreme Tennis Next!/5.webp",
+      "size": 25766,
+      "sha256": "091ed7e69848888e24d99ad19c1abbea07ed208f24a7a8864559e777a4645992"
+    },
+    {
+      "path": "capturas/Nickelodeon Extreme Tennis Next!/6.webp",
+      "size": 21750,
+      "sha256": "137cfccbcec728caf915f844b4a7f3e32b839b4480f000597137c02c897511de"
     },
     {
       "path": "capturas/NieR Automata/1.webp",
@@ -26747,6 +27302,66 @@
       "sha256": "7a2cabac364b58951c65d370dd1b37c6a362e995dcf84a5386914b7aaf3d9c9c"
     },
     {
+      "path": "capturas/Schrodinger’s Cat Burglar/1.webp",
+      "size": 11234,
+      "sha256": "7f7c6b9409107eda882c1ad5c5a08dd217319b0a65a6625cdcf7bfb479b110b9"
+    },
+    {
+      "path": "capturas/Schrodinger’s Cat Burglar/2.webp",
+      "size": 20210,
+      "sha256": "d49cc7f4c77711191a779e104e07a053be6c316c59165bfab483811e25ef502e"
+    },
+    {
+      "path": "capturas/Schrodinger’s Cat Burglar/3.webp",
+      "size": 23402,
+      "sha256": "0b6094f86ca1a5c628884e3bfc65101e914b05fb021d454f909e130c285bb97f"
+    },
+    {
+      "path": "capturas/Schrodinger’s Cat Burglar/4.webp",
+      "size": 19326,
+      "sha256": "c473513203f118f02b6a279c8764b4c89998e09bf7207dc084eaa3440e67cc8a"
+    },
+    {
+      "path": "capturas/Schrodinger’s Cat Burglar/5.webp",
+      "size": 23646,
+      "sha256": "024985d6b437d8a1a9dbd8eb5ff068a9eec0807c8f7e63ef3f07843ed84971c1"
+    },
+    {
+      "path": "capturas/Schrodinger’s Cat Burglar/6.webp",
+      "size": 14778,
+      "sha256": "3077708d0efa921cb3c6cf3424d4e9a9435791d25ca8a37900eed1910f9dbd18"
+    },
+    {
+      "path": "capturas/Schrödinger’s Call/1.webp",
+      "size": 8620,
+      "sha256": "c3c47390add5ecca9d7cffb8154e586599e716dfd876c12c0cad46d89c50bc1f"
+    },
+    {
+      "path": "capturas/Schrödinger’s Call/2.webp",
+      "size": 40054,
+      "sha256": "b0ff31b9df9745f07d2e846bcf0d00ecc923c98751125b64eebad00dff4a77d3"
+    },
+    {
+      "path": "capturas/Schrödinger’s Call/3.webp",
+      "size": 19690,
+      "sha256": "adf870da445873a8b3dd3da4115386cd78ebed8bb5fa43ab1a6c56191ad95a92"
+    },
+    {
+      "path": "capturas/Schrödinger’s Call/4.webp",
+      "size": 11452,
+      "sha256": "7ab3faca4ddbefcb65249605f7a39bb3c39c97d8cb89c9518a365ea2b6c0c55c"
+    },
+    {
+      "path": "capturas/Schrödinger’s Call/5.webp",
+      "size": 21218,
+      "sha256": "2402631deacd57dce768c4fae9bea5c5026fc3a3e4714c1af200e667286297c0"
+    },
+    {
+      "path": "capturas/Schrödinger’s Call/6.webp",
+      "size": 21818,
+      "sha256": "eff1a996da22a9d8456645ca136b0ea460ac9332b43ead098f06299a73391af6"
+    },
+    {
       "path": "capturas/Scott Pilgrim Ex/1.webp",
       "size": 28098,
       "sha256": "a052029908d59d758156e035d5a895c0f1c44a1b3ce2300beb17f811eb8e6bdf"
@@ -28682,6 +29297,36 @@
       "sha256": "21a6a11feef736b86261e10603b8cc0cdded08e5ef460d8a7b5f47fd1c9f54a7"
     },
     {
+      "path": "capturas/Spray Paint Simulator/1.webp",
+      "size": 35808,
+      "sha256": "efab82ef481aab0b46ffae3cfe722a7e072023d249f50f28f413063f8ccb8118"
+    },
+    {
+      "path": "capturas/Spray Paint Simulator/2.webp",
+      "size": 21824,
+      "sha256": "df59b0a9ff568dc001b874f1953283ee2484c410f28d771f6bfddf0a967f0b7e"
+    },
+    {
+      "path": "capturas/Spray Paint Simulator/3.webp",
+      "size": 45944,
+      "sha256": "50cde3bb5b1d679f3429536d4edb65bdbee62bc41dd3dc733e9c823a4ede4329"
+    },
+    {
+      "path": "capturas/Spray Paint Simulator/4.webp",
+      "size": 29330,
+      "sha256": "4f91c2a3323e71e96944001cacd0666f2190cf58ea297f20269d6be963dd6199"
+    },
+    {
+      "path": "capturas/Spray Paint Simulator/5.webp",
+      "size": 16726,
+      "sha256": "9079f9f9c0fd3116706b281f3650968f6c95ea6f8f7eb8b9047b66082661e4a2"
+    },
+    {
+      "path": "capturas/Spray Paint Simulator/6.webp",
+      "size": 41536,
+      "sha256": "8f4f3dfc2feaffc02412d0da5a3d1f27ab77f0b6a4dad239d156dcd6b765de79"
+    },
+    {
       "path": "capturas/Stalker 2 Heart Of Chornobyl/1.webp",
       "size": 46060,
       "sha256": "c1a9554b4c67092967570c14dd6ed932b6660528316fb5433fb01babe322a5ad"
@@ -29185,6 +29830,36 @@
       "path": "capturas/Still Wakes the Deep/6.webp",
       "size": 8176,
       "sha256": "e86fcd4330f44aaecffb31d458e5c7e95094a9d3f91bec80d9444ea56f2a2fbf"
+    },
+    {
+      "path": "capturas/Stonemachia/1.webp",
+      "size": 22138,
+      "sha256": "5afaea21fb7c2ef09d823d3556b0aed620ae1cbeaa0ce4b133a716eef5bacf4e"
+    },
+    {
+      "path": "capturas/Stonemachia/2.webp",
+      "size": 16866,
+      "sha256": "de10937638b8a268e8ae500e2bd3fe6925bdf0830baf5b528153e5c6fa18ac28"
+    },
+    {
+      "path": "capturas/Stonemachia/3.webp",
+      "size": 18848,
+      "sha256": "a624a5fae71cb276ac9eb00c8a6863744da909e419418268d8f799ca4fb444f8"
+    },
+    {
+      "path": "capturas/Stonemachia/4.webp",
+      "size": 18668,
+      "sha256": "34c401989b0c621fb09ad2ad1e45557041e69b88013ff678cfa8356fae88538a"
+    },
+    {
+      "path": "capturas/Stonemachia/5.webp",
+      "size": 33012,
+      "sha256": "a7c168628686b4a5be6c36fa16d872f6cec5c95771fbfb1e4500d1c5a80a83cb"
+    },
+    {
+      "path": "capturas/Stonemachia/6.webp",
+      "size": 16598,
+      "sha256": "2af26646f36d1199869d69b411176b33890915a5821430bee231091c956186f9"
     },
     {
       "path": "capturas/Stranded Alien Dawn/1.webp",
@@ -29842,6 +30517,36 @@
       "sha256": "aec92c955cd33234499469347c51060e691e929c40ff000ed4c7a722e47e93a6"
     },
     {
+      "path": "capturas/Tabletop Tavern/1.webp",
+      "size": 37528,
+      "sha256": "03edb1a2d12c0a18ec25e391e873a32f43095455b49ea809a6497d0982180bf0"
+    },
+    {
+      "path": "capturas/Tabletop Tavern/2.webp",
+      "size": 28104,
+      "sha256": "b8c36313a0ffc6c6071f2e0d29f4629cca65757dec3e376e00f3bc95c42d18ca"
+    },
+    {
+      "path": "capturas/Tabletop Tavern/3.webp",
+      "size": 21226,
+      "sha256": "cfe8e43c5807cee24c7a5faff140735116bd8b3cee525f6f62c402f48ee8d835"
+    },
+    {
+      "path": "capturas/Tabletop Tavern/4.webp",
+      "size": 33346,
+      "sha256": "b522673c8d2fbd58b937541437827f2e3f6d2508d8d0a8a301b255849263a051"
+    },
+    {
+      "path": "capturas/Tabletop Tavern/5.webp",
+      "size": 20616,
+      "sha256": "b04d6496f1256a1567f6d39308236cd149c619678c08df518584dda74f3b9b54"
+    },
+    {
+      "path": "capturas/Tabletop Tavern/6.webp",
+      "size": 26308,
+      "sha256": "f199820d26114c8bf181f44bfd6a714c775195bc79ccd694830f0471ec711c48"
+    },
+    {
       "path": "capturas/Taboo Trial/1.webp",
       "size": 26066,
       "sha256": "dfc2281123f288f344c35d4e76a8671c070f68797488d6cd686362e681e6e0a6"
@@ -30200,6 +30905,36 @@
       "path": "capturas/Tape to Tape/6.webp",
       "size": 35106,
       "sha256": "ad54e5f120294293717a51b4dc1ed8ffaa4c1e6d74f2c0540f4cc4ee4e95b2cb"
+    },
+    {
+      "path": "capturas/Tavern Talk/1.webp",
+      "size": 24264,
+      "sha256": "44416176470ed7fde7ad1e65517b35806e82e21ed3e1bf8569cc9d609c539a6e"
+    },
+    {
+      "path": "capturas/Tavern Talk/2.webp",
+      "size": 19350,
+      "sha256": "6d3c60bc7cfad0fd6ccccb86e14ee0843a08f1afcc47325d65389c6f027bf64d"
+    },
+    {
+      "path": "capturas/Tavern Talk/3.webp",
+      "size": 23810,
+      "sha256": "982be95df39aecc4e2b9d77003678ce5837a9b1c45164f65fe02a848fead80c7"
+    },
+    {
+      "path": "capturas/Tavern Talk/4.webp",
+      "size": 24198,
+      "sha256": "f846ecc2c214242bb9adc91e7207439e3c1c0dd4ab6de380ed9b8c009be87d37"
+    },
+    {
+      "path": "capturas/Tavern Talk/5.webp",
+      "size": 25796,
+      "sha256": "b93d7c78e848bc7e457b0921c652c4834804d62023e6948471e77e14354f3d40"
+    },
+    {
+      "path": "capturas/Tavern Talk/6.webp",
+      "size": 26668,
+      "sha256": "6fcb2b0d255e7494d8fef2c2a295367e88b16fc66dcfb3bd121d72cec37c86aa"
     },
     {
       "path": "capturas/Tech Store Simulator/1.webp",
@@ -36167,6 +36902,11 @@
       "sha256": "da476ccfe5659362aa915f0f837079fd9d84b22389c23033257f6a1cbdc5fdb4"
     },
     {
+      "path": "sinopsis/Age of Water.txt",
+      "size": 2891,
+      "sha256": "8e1a3f0f54a586a6d7ff54d521b060158f9cb197d1f415357e35c17c2d6e69b1"
+    },
+    {
       "path": "sinopsis/Age of Wonders 4.txt",
       "size": 972,
       "sha256": "2b005edfaf619c4d2842bea145a55b67dce6a0725207a47bc537a7fa1656c40e"
@@ -36487,6 +37227,11 @@
       "sha256": "e03612225958e5495e0883d5a36759d8b4cf9ce7967a877c3d411943cad67553"
     },
     {
+      "path": "sinopsis/Battlestar Galactica Scattered Hopes.txt",
+      "size": 3258,
+      "sha256": "79283bbc3fd295ba3e4de98ee1790764fadbc163e9d2d03e81c6247318466ee0"
+    },
+    {
       "path": "sinopsis/Beast of Reincarnation.txt",
       "size": 246,
       "sha256": "a71b5aa5591a6c19e56792c772b22411e0d48598b9146c3ea79ad72857fa3b07"
@@ -36580,6 +37325,11 @@
       "path": "sinopsis/Blitzkrieg 3.txt",
       "size": 1310,
       "sha256": "26237a48b76138d7ef3c171a61a0bb253e418074c92d862950d60c32433cdfb8"
+    },
+    {
+      "path": "sinopsis/Blood High!.txt",
+      "size": 2129,
+      "sha256": "d62c1d211f22561299fc9b71ba0f8b4fbf754105831ad3852e5ca920eb25435c"
     },
     {
       "path": "sinopsis/Bloodborne.txt",
@@ -36712,6 +37462,11 @@
       "sha256": "cd19434209f2a0aa9b27b1ff3b8d934e7dfc8af3d5ff7e762d9168984d51a170"
     },
     {
+      "path": "sinopsis/Card Cultivation.txt",
+      "size": 1298,
+      "sha256": "578a8061dcca5632b37d941d84f222be4f58faa8aefdc7fdee95983d3c28e5c4"
+    },
+    {
       "path": "sinopsis/Cardfight Vanguard Dear Days 2.txt",
       "size": 376,
       "sha256": "34a1ddbe8fa31d9ab389202d1e5b96ac93e0b155bd36390d359813ea09659264"
@@ -36750,6 +37505,11 @@
       "path": "sinopsis/Chained Together.txt",
       "size": 451,
       "sha256": "4aff0f6e9fd0fcf37446ba6538d7802bd97e9f2f7913fafb1389eddef08910a3"
+    },
+    {
+      "path": "sinopsis/Cheap Car Repair.txt",
+      "size": 3218,
+      "sha256": "4de83019038901fde736d6b7e35797674ca0e9fbab97195ce2f5256bb94d46e7"
     },
     {
       "path": "sinopsis/Chernobylite.txt",
@@ -36865,6 +37625,11 @@
       "path": "sinopsis/Corner Shop NightShift.txt",
       "size": 1430,
       "sha256": "7e195272704e55e8bd41d9ba79d34e17a7c5827ef2af6e6b519e9fd9b7bed642"
+    },
+    {
+      "path": "sinopsis/Coromon Remastered.txt",
+      "size": 3183,
+      "sha256": "cca1c5570adf725b214a92489e686685596702e68a0f1e0bfe24447f088975e9"
     },
     {
       "path": "sinopsis/Cozy Caravan.txt",
@@ -37135,6 +37900,11 @@
       "path": "sinopsis/Demon Tides.txt",
       "size": 942,
       "sha256": "337c37a332a395a7a7e1caee0a9b315008c103161feb8b66db857656470d3cb9"
+    },
+    {
+      "path": "sinopsis/Demonologist.txt",
+      "size": 1014,
+      "sha256": "3c3ab1089fcb7f85cc540eea759d0aac98a9f0d19698625ebc0209fdba1aae16"
     },
     {
       "path": "sinopsis/Demons Souls.txt",
@@ -37427,6 +38197,11 @@
       "sha256": "28a95430111316aecbe2c8f82a987ef5fb624e94f5e4e4547bbe526dcd726eee"
     },
     {
+      "path": "sinopsis/Echo Generation 2.txt",
+      "size": 1921,
+      "sha256": "9e1f43a36d268850a9b94bd275ec925c626aab3e3a09394ea22ec8e9d2856713"
+    },
+    {
       "path": "sinopsis/Echo Point Nova.txt",
       "size": 1885,
       "sha256": "a91367c57b0b60121c3c304f3842c9b84f9b218410be2181eba2e64615387c2a"
@@ -37460,6 +38235,11 @@
       "path": "sinopsis/Elden Ring.txt",
       "size": 927,
       "sha256": "292b1e71a61fc1543958eeb4a8a84f689fa27370150286e98ab139638122660d"
+    },
+    {
+      "path": "sinopsis/Elements Destiny.txt",
+      "size": 3444,
+      "sha256": "a2af0f897400b35c73c8ad90f9216b4d4406132175fde410e2e42778a0212bb0"
     },
     {
       "path": "sinopsis/Enotria The Last Song.txt",
@@ -38172,6 +38952,11 @@
       "sha256": "a5bfd12be18a41587c1afa4c3b67832c4e7eeac9a4587024812165fab67892fe"
     },
     {
+      "path": "sinopsis/House Flipper 2.txt",
+      "size": 1968,
+      "sha256": "505d35db18b91eadc60a6ec0eda90e060280a2090af0307f0f62625bde30c084"
+    },
+    {
       "path": "sinopsis/House of Lost Souls.txt",
       "size": 1445,
       "sha256": "4620b14f8fa4a274ee4479b512ab2b0f947ca436e3dbd7b951e68fc565c9f21b"
@@ -38280,6 +39065,11 @@
       "path": "sinopsis/Isla de la Muerte.txt",
       "size": 653,
       "sha256": "1b1be15b021c04a239101de3b3e0c2a2cba5f6e63a99bef2ed13ad2bac57d324"
+    },
+    {
+      "path": "sinopsis/It Reaches.txt",
+      "size": 2288,
+      "sha256": "401c937e3ee9f3527da1228a2c6c3b6ed311a6eaab9c200f3fea73023a6a7d74"
     },
     {
       "path": "sinopsis/It Takes Two.txt",
@@ -38487,6 +39277,11 @@
       "sha256": "75f74bcb3b42694eee2d268c152022eceb8f4186066fe9e60e2661c36c22189a"
     },
     {
+      "path": "sinopsis/Life Below.txt",
+      "size": 3125,
+      "sha256": "d44f6594cac815eb457422b37b3a371a1b28bf9da6e557a50992685650f63e8d"
+    },
+    {
       "path": "sinopsis/Life is Strange Reunion.txt",
       "size": 1493,
       "sha256": "0b2c6d8fa8b70af495b6cd8ba19d97eed00ea26c42a9ddf167df615cadca0c04"
@@ -38557,6 +39352,11 @@
       "sha256": "d596efb7bb390d23a36adbd777090c67f56d4982b4b1efc387fb6e1d3951e919"
     },
     {
+      "path": "sinopsis/Luma Island.txt",
+      "size": 2295,
+      "sha256": "0e28e2f6fbbceb1b3bff20f2fe0304072c1c6e3f77cbd9a474c49109af080c1e"
+    },
+    {
       "path": "sinopsis/Lust ‘n Dead.txt",
       "size": 1016,
       "sha256": "f23e4c9dd0b91e423de46a4759c755ab5fb5425d89f6726272317e177063d22f"
@@ -38575,6 +39375,11 @@
       "path": "sinopsis/Mad Max.txt",
       "size": 660,
       "sha256": "845dbab5256a06c36e661e4ae1a53d2cc9a93b749239467a8243338c65b4d557"
+    },
+    {
+      "path": "sinopsis/Madden NFL 24.txt",
+      "size": 261,
+      "sha256": "3cc889d4d8234900f705968d0ec89b7b786902b6c49da82967f6a996e7b8a007"
     },
     {
       "path": "sinopsis/Maelstrom The Battle for Earth Begins Enhanced.txt",
@@ -38960,6 +39765,11 @@
       "path": "sinopsis/New Heights Realistic Climbing and Bouldering.txt",
       "size": 2148,
       "sha256": "7645e6bff56eb9017d4707bf494ac66df5a5087bc4501d60ef7d1e8099a1ae11"
+    },
+    {
+      "path": "sinopsis/Nickelodeon Extreme Tennis Next!.txt",
+      "size": 1317,
+      "sha256": "cdff1a7aa34a8a7a441cd958eb2b2067f51f46b50ca5c77261ba3f778cf472d0"
     },
     {
       "path": "sinopsis/NieR Automata.txt",
@@ -39687,6 +40497,16 @@
       "sha256": "fe551b024dfdf7b17ba01f3f1507304549aae646e8be39b4a29090360b50e04c"
     },
     {
+      "path": "sinopsis/Schrodinger’s Cat Burglar.txt",
+      "size": 2587,
+      "sha256": "3b8a8419b7362ce704e786fa6edfee6f9f179a5d124b4ddb098e55d39cea6478"
+    },
+    {
+      "path": "sinopsis/Schrödinger’s Call.txt",
+      "size": 2111,
+      "sha256": "f321e0cab4b1b5ea68d3adb327ab6ec2a9c8e0cccd31d266c9cb53bd93b2f9eb"
+    },
+    {
       "path": "sinopsis/Scott Pilgrim Ex.txt",
       "size": 2417,
       "sha256": "989e38181cdbcb9e994b4bd54ac66f7fa5d2b43f3bec131cd151274abfc4a7f8"
@@ -40007,6 +40827,11 @@
       "sha256": "0c2edb464bd8c0abdc2fe055c9a19e6684e714653e74731a941b2bbd2bff0fdc"
     },
     {
+      "path": "sinopsis/Spray Paint Simulator.txt",
+      "size": 2808,
+      "sha256": "ecfe59c7ae5d2c3162cf03f16d18e57485785517f5025843a1e29f41ec8fb596"
+    },
+    {
       "path": "sinopsis/Stalker 2 Heart Of Chornobyl.txt",
       "size": 706,
       "sha256": "a59f0c379679dc14e6d62786c20f0f3165c4dbdf73801684085059ee508494b5"
@@ -40090,6 +40915,11 @@
       "path": "sinopsis/Still Wakes the Deep.txt",
       "size": 1924,
       "sha256": "69de6e4b2f21eabc30d64b4d636e477aadc7ed894b71a607cbc525448409b32d"
+    },
+    {
+      "path": "sinopsis/Stonemachia.txt",
+      "size": 681,
+      "sha256": "9ab2f41c6e9f233db1d1e86dd3cf1e2a52cd0cb4f8b3d97bbfaa6ddca6ab66d8"
     },
     {
       "path": "sinopsis/Stranded Alien Dawn.txt",
@@ -40202,6 +41032,11 @@
       "sha256": "04206b752f54653fc3c45c146dee8d97e7ff4e55f11ad04bddb7742ac2c00d02"
     },
     {
+      "path": "sinopsis/Tabletop Tavern.txt",
+      "size": 1768,
+      "sha256": "95fbef437073b99f56183bdab46bda9ca4b0c0b777cf6d777d7edeb08fb8e28a"
+    },
+    {
       "path": "sinopsis/Taboo Trial.txt",
       "size": 385,
       "sha256": "e8f626b80b064bd8913a3033620577eab82eb048902d88534a36c31d287e7ab7"
@@ -40260,6 +41095,11 @@
       "path": "sinopsis/Tape to Tape.txt",
       "size": 1201,
       "sha256": "a77d9f1c2b916a23f134edeeb1a1b04ed7a551af272c134fe113d31253a15eba"
+    },
+    {
+      "path": "sinopsis/Tavern Talk.txt",
+      "size": 2393,
+      "sha256": "ff2e6fd73a575de146b56fd405bfe7bcd7480c583d29f8b364ab831b4f2065f5"
     },
     {
       "path": "sinopsis/Tech Store Simulator.txt",
@@ -41337,6 +42177,11 @@
       "sha256": "6a90b5e47e3929bc38399f97234e722bfa14a4b381c45b5e11bf45971ec7b3a3"
     },
     {
+      "path": "datos/Age of Water.txt",
+      "size": 237,
+      "sha256": "13ad4fb6d3c6dc5acf08d2c705bf4d25686e96191406647bee9a126582aced8d"
+    },
+    {
       "path": "datos/Age of Wonders 4.txt",
       "size": 194,
       "sha256": "96bf13b8ec37e06310ecee433066cc6024169b6dc7aa809508ba8e164cbdb8f7"
@@ -41657,6 +42502,11 @@
       "sha256": "98b9fb249b37de71613077233b0646f54b2a3b6492ad52695f99ff0610a273fd"
     },
     {
+      "path": "datos/Battlestar Galactica Scattered Hopes.txt",
+      "size": 176,
+      "sha256": "52ea935969f6ff99e6859215cdc3e2446f5c5a714cbadfd37c27e7f2c44cdd94"
+    },
+    {
       "path": "datos/Beast of Reincarnation.txt",
       "size": 264,
       "sha256": "75ea0c48eaa2797a4ada4954e9481ad6cff368288d30bf5eda773f5df421792a"
@@ -41750,6 +42600,11 @@
       "path": "datos/Blitzkrieg 3.txt",
       "size": 209,
       "sha256": "efbd67173e9dc00608fbc4c3720dd0d60d42c54d8114d62a0a53b070ac758154"
+    },
+    {
+      "path": "datos/Blood High!.txt",
+      "size": 200,
+      "sha256": "0b0936ce2309790fedbee4bb8138e1e0d3c194768cf50d9323a32e686510a626"
     },
     {
       "path": "datos/Bloodborne.txt",
@@ -41882,6 +42737,11 @@
       "sha256": "fa8bd1d6d4fbc427b4619abdd43e462eca0414689b8d63b3d9120900c5e20392"
     },
     {
+      "path": "datos/Card Cultivation.txt",
+      "size": 178,
+      "sha256": "0ac82cd0ef1877834353094eb1a39aeab7fd93877204ceac717025287e86b6db"
+    },
+    {
       "path": "datos/Cardfight Vanguard Dear Days 2.txt",
       "size": 225,
       "sha256": "9c65db6da840143e39e4b10e28def86de89e6d5a85f48af065c632d61c87a8e7"
@@ -41920,6 +42780,11 @@
       "path": "datos/Chained Together.txt",
       "size": 207,
       "sha256": "1fe4e00e7e6d18b0390827b4fd4090469dde8748c44e282944e05f90d061690e"
+    },
+    {
+      "path": "datos/Cheap Car Repair.txt",
+      "size": 191,
+      "sha256": "94e290512f4c934c482275248d302077af580a2bd54240130f9722ac834bd28f"
     },
     {
       "path": "datos/Chernobylite.txt",
@@ -42035,6 +42900,11 @@
       "path": "datos/Corner Shop NightShift.txt",
       "size": 208,
       "sha256": "2dd64e6a16664905ddf4b3758cc9d033e585dd869ce4fdadf02aac42953afc5b"
+    },
+    {
+      "path": "datos/Coromon Remastered.txt",
+      "size": 205,
+      "sha256": "f61dc4916b325c9e97633a27b366ba193cd50acbe2321479fed27c4d456c7b67"
     },
     {
       "path": "datos/Cozy Caravan.txt",
@@ -42305,6 +43175,11 @@
       "path": "datos/Demon Tides.txt",
       "size": 205,
       "sha256": "53ac07713cb9096031bd8b490a4e9485e6a2e97163d6bfcd5662ebf144f7e001"
+    },
+    {
+      "path": "datos/Demonologist.txt",
+      "size": 198,
+      "sha256": "f3e7879b026f671d9b25fe97daad9b4446f2141ec07b7ed485c0de4d1b80fd3e"
     },
     {
       "path": "datos/Demons Souls.txt",
@@ -42597,6 +43472,11 @@
       "sha256": "565caf689e1af9f75a72467091f7847742de89b3e6fb529c03f574bef2f21a42"
     },
     {
+      "path": "datos/Echo Generation 2.txt",
+      "size": 177,
+      "sha256": "2e2532e6a6a6c0ed3f2de7252e563efa36cb4a3b7ff1ce378561448e02749740"
+    },
+    {
       "path": "datos/Echo Point Nova.txt",
       "size": 194,
       "sha256": "f2198d8817679d8d0f2e171df7b15c902a82f984db6bc30ae0d23bf0a1a4ca0a"
@@ -42630,6 +43510,11 @@
       "path": "datos/Elden Ring.txt",
       "size": 223,
       "sha256": "5be8cd7d298a5cced2656dcbe705af14902a4ab9000addd4d29be5e1a1dbfb17"
+    },
+    {
+      "path": "datos/Elements Destiny.txt",
+      "size": 199,
+      "sha256": "54045323d3d397379f1164625eebe98184463ef0114c9e435ed86d4dc912de52"
     },
     {
       "path": "datos/Enotria The Last Song.txt",
@@ -43342,6 +44227,11 @@
       "sha256": "9af3869db4271e58d8b01ce58560ed0e47fda3366e3db6d8a58fa034c86c5565"
     },
     {
+      "path": "datos/House Flipper 2.txt",
+      "size": 194,
+      "sha256": "c3e61d216177f787bdcd9634e372e9afc06018f5afc87da2592b2d7b669ce016"
+    },
+    {
       "path": "datos/House of Lost Souls.txt",
       "size": 175,
       "sha256": "9a23c01b8112a21809015da16729b0f4dd60e3155ec8b6ad0b343e2106bc7ad9"
@@ -43450,6 +44340,11 @@
       "path": "datos/Isla de la Muerte.txt",
       "size": 233,
       "sha256": "e34390caf0634d1740c7ee85c0e5574723173f11801f938f0bc27f65a24943e5"
+    },
+    {
+      "path": "datos/It Reaches.txt",
+      "size": 201,
+      "sha256": "df98cbc2cd25a6f8e835c90cf7b88835b63734eeee765a40f312bf46d0b3347a"
     },
     {
       "path": "datos/It Takes Two.txt",
@@ -43657,6 +44552,11 @@
       "sha256": "7384eb57a14cb5c49f1a149b73a235086dc4523defceb52bdefa3df3e3e2b345"
     },
     {
+      "path": "datos/Life Below.txt",
+      "size": 188,
+      "sha256": "5324462487d660e4a46a5ae3e218c1af443591564117eccc9366d1c6ee6a5fe4"
+    },
+    {
       "path": "datos/Life is Strange Reunion.txt",
       "size": 193,
       "sha256": "ed9d4a6321b9b48b32cc4838ef10f69a62684331d205954d7f0aa9f523baa642"
@@ -43727,6 +44627,11 @@
       "sha256": "f976b499efe590f2a2b1fa24757bff4123ad392756af22e1426bd7d0114dc49c"
     },
     {
+      "path": "datos/Luma Island.txt",
+      "size": 224,
+      "sha256": "c4ddf7440a092d263ee55dc5de05943f336a992b0401390944a277ab05de5405"
+    },
+    {
       "path": "datos/Lust ‘n Dead.txt",
       "size": 187,
       "sha256": "b6f3c823a4de4486484be13e34b5436e80e7e650d046ead391bbd88c65de7dce"
@@ -43745,6 +44650,11 @@
       "path": "datos/Mad Max.txt",
       "size": 218,
       "sha256": "b6e29357d04f9cdc17495972f34274381ab14fa3844e74637404014a5337393c"
+    },
+    {
+      "path": "datos/Madden NFL 24.txt",
+      "size": 211,
+      "sha256": "bb865d17607ea393c4e569cea67784d653478cd2c8a4e79a2d832e41cf26da91"
     },
     {
       "path": "datos/Maelstrom The Battle for Earth Begins Enhanced.txt",
@@ -44130,6 +45040,11 @@
       "path": "datos/New Heights Realistic Climbing and Bouldering.txt",
       "size": 196,
       "sha256": "dfb857f92cfb0b9d5334390d76d2c44d2a007dffc5dbb267dc2d861ccfeefa04"
+    },
+    {
+      "path": "datos/Nickelodeon Extreme Tennis Next!.txt",
+      "size": 220,
+      "sha256": "e028a095911094b135a3e08317ddfaa5cd9f54eb5b73666ba50b837877e7601b"
     },
     {
       "path": "datos/NieR Automata.txt",
@@ -44857,6 +45772,16 @@
       "sha256": "3264be529f8b4440c35d6dafc4f674a54bdf6410c984a82ebc963bf7f3409d14"
     },
     {
+      "path": "datos/Schrodinger’s Cat Burglar.txt",
+      "size": 202,
+      "sha256": "be904b07d48a9a894e8d4636e79ac2a026be2108fa36deea1c03d1169e8732d1"
+    },
+    {
+      "path": "datos/Schrödinger’s Call.txt",
+      "size": 214,
+      "sha256": "cf39a597a7843a9c17fee681a8ce391da478bc8d5e40c8e13e7a675895f62acd"
+    },
+    {
       "path": "datos/Scott Pilgrim Ex.txt",
       "size": 223,
       "sha256": "fc8a49ccead34bb8da91794da14c23c5655fdded67c3263d0b2f3abf7499e9ae"
@@ -45177,6 +46102,11 @@
       "sha256": "084257bfbf62795cb7346b86e2307162302f851842ff5023fd3eb465d6d318e9"
     },
     {
+      "path": "datos/Spray Paint Simulator.txt",
+      "size": 192,
+      "sha256": "2f45328c11b3a2bb4193f4f8414f14b041cea3ea0bf25381c892e86b2eddc4ab"
+    },
+    {
       "path": "datos/Stalker 2 Heart Of Chornobyl.txt",
       "size": 240,
       "sha256": "8756713dc36e44be66d99939fe65a554e0701a0e05eb894a0ff22850c4b1ef67"
@@ -45260,6 +46190,11 @@
       "path": "datos/Still Wakes the Deep.txt",
       "size": 188,
       "sha256": "084d001a8338e437c4985ae6fd668fd061d46b36878acb1ec9f98d14ceb91d1a"
+    },
+    {
+      "path": "datos/Stonemachia.txt",
+      "size": 203,
+      "sha256": "06e4922264cd0e1f9ba4b307c2778988b6186b3cfdb3ca16d72645ab5bac0cf0"
     },
     {
       "path": "datos/Stranded Alien Dawn.txt",
@@ -45372,6 +46307,11 @@
       "sha256": "25576b81b20c717c8ba42837926b579b608a19a73800a66ab056b7cbbaf725ab"
     },
     {
+      "path": "datos/Tabletop Tavern.txt",
+      "size": 215,
+      "sha256": "fdc20d9506bac00cda7cd091024dbb27035d28674e3e9ae66bd5110c55be05f5"
+    },
+    {
       "path": "datos/Taboo Trial.txt",
       "size": 186,
       "sha256": "e7df8dc6ea004776d33b415a873e52b9e41d6aa9b1375d50eaf7afa769336eca"
@@ -45430,6 +46370,11 @@
       "path": "datos/Tape to Tape.txt",
       "size": 205,
       "sha256": "19bee15a38c4ce0e672d37f043713450a0f8e67b34f7fc771e42a1136dfc9781"
+    },
+    {
+      "path": "datos/Tavern Talk.txt",
+      "size": 201,
+      "sha256": "e39370c5c367fd9436a89816c4176cff9c3b2737a8d6d02fa0ada8ab832a0fef"
     },
     {
       "path": "datos/Tech Store Simulator.txt",

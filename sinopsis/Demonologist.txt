@@ -1,0 +1,13 @@
+Demonologist es un juego de terror cooperativo que puede jugarse con al menos 1 y hasta 4 jugadores. Tu objetivo es identificar el tipo de espíritu maligno en lugares malditos y exorcizarlo usando tu equipo, solo o con tu equipo.
+
+Los mejores gráficos del género de terror cooperativo a los que podrás jugar. Desarrollado con Unreal Engine 5.
+
+Te encontrarás con eventos aleatorios y fantasmas en cada partida.
+
+Además de hablar con fantasmas, ten cuidado con lo que hablas, los lugares malditos reaccionarán en consecuencia(Una palabra que digas puede abrir una puerta secreta).
+
+Podrás invitar a otras personas a tu casa segura y podrás seleccionar lugares paranormales para jugar. Tendrás un escaparate donde podrás mostrar tus logros.
+
+Con el dinero que ganes, puedes mejorar tu casa segura o comprar una nueva. Puedes comprar una mascota que estará contigo en la casa segura.
+
+Múltiples mapas y equipamiento para jugar. Tareas diarias y semanales. Eventos y misiones únicas en fechas especiales.

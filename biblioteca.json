@@ -127,6 +127,11 @@
       "sha256": "9a815b3453a88a6cbebefc83fd2841f8daa2ba6ff36bf07d89bd290e8a6ab363"
     },
     {
+      "path": "imagenes/Alien Isolation.webp",
+      "size": 17184,
+      "sha256": "a9fa195e19600aa43eeac4db21b16f398763f2a15396e1ae7a7ddd5712e94f51"
+    },
+    {
       "path": "imagenes/Aliens Dark Descent.webp",
       "size": 42326,
       "sha256": "6e319d55762aef971576799acceff9d19eec2dd7cd7df0248f4f154b19f4c9d8"
@@ -330,6 +335,16 @@
       "path": "imagenes/Avatar Frontiers of Pandora.webp",
       "size": 36790,
       "sha256": "4e6ddfa742b3f1244905173496973f2db71675cec75dc7b6654a6d522ccd4daf"
+    },
+    {
+      "path": "imagenes/Avatar Legends The Fighting Game.webp",
+      "size": 58582,
+      "sha256": "82df9f3e380772d35c57d5356b346b2f1981267c5c15e48162a3a83e6b15ebb8"
+    },
+    {
+      "path": "imagenes/Avatar The Last Airbender Quest for Balance.webp",
+      "size": 81604,
+      "sha256": "a6f4679aa15ae63a1bb622b1c2a323ae48e8fd74610d9b6b2a9a8060e4fb0e48"
     },
     {
       "path": "imagenes/Avowed.webp",
@@ -902,6 +917,11 @@
       "sha256": "fb1977e8c0d9ffa30557f9fad5c8886db32fadcf25cac8bc6e39186ff6e521dc"
     },
     {
+      "path": "imagenes/Dark Dominion.webp",
+      "size": 7424,
+      "sha256": "346e287c598d4e7173f7dbea114d47083d61a5e09f43249ef71376cf529742ab"
+    },
+    {
       "path": "imagenes/Dark Envoy Director’s Cut.webp",
       "size": 23952,
       "sha256": "112b3903bd3d3cfee40227abddb57bb1d528b5b403330e279475a816ce065e07"
@@ -915,6 +935,21 @@
       "path": "imagenes/Dark Pgt.webp",
       "size": 24102,
       "sha256": "0be10a2e54601dd8d9fefdb26c0c0556beaf5f6bd92f20ab697bf3d068df4dbd"
+    },
+    {
+      "path": "imagenes/Dark Souls II Scholar of the First Sin.webp",
+      "size": 90584,
+      "sha256": "663da5c7ca113b18075189b3b0a61c68f8b236318ceefa16e0e883c567329f53"
+    },
+    {
+      "path": "imagenes/Dark Souls III.webp",
+      "size": 54508,
+      "sha256": "0bf9060654485f8c18420e57f0872a71384d0fcbde0a90cc6a7038579eb9a3a1"
+    },
+    {
+      "path": "imagenes/Dark Souls Remastered.webp",
+      "size": 81658,
+      "sha256": "a7d4468aa18122578814a2ff2e9e635475848ec60d28c192f1b15351ba45f49c"
     },
     {
       "path": "imagenes/Darwin’s Paradox!.webp",
@@ -1022,6 +1057,11 @@
       "sha256": "dada154b9eacf0dbeee608b812984ce1eed30364f7ea78ebd26ea6bf10861a4b"
     },
     {
+      "path": "imagenes/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles.webp",
+      "size": 88122,
+      "sha256": "cde3ed8848fafe7aee46d7fa9ffd455a0d06d8674654b306003ac4619a902e23"
+    },
+    {
       "path": "imagenes/Demon Tides.webp",
       "size": 69080,
       "sha256": "b673b0a73f270eef349302d7639774045ed6dbfd300593a58801ecec5836d314"
@@ -1075,6 +1115,11 @@
       "path": "imagenes/Diablo II Resurrected.webp",
       "size": 30046,
       "sha256": "e6037a69ba5e053bea4b4c97fb387ce12f998cd9c36cc4ee64b3ec1349a9a2fc"
+    },
+    {
+      "path": "imagenes/Diablo III Eternal Collection.webp",
+      "size": 68650,
+      "sha256": "b9eb473094b778c36484fdf3c669128cea9a941cab530d5e8ad331962f8609cb"
     },
     {
       "path": "imagenes/Dice With Death.webp",
@@ -1360,6 +1405,11 @@
       "path": "imagenes/Entity The Black Day.webp",
       "size": 44308,
       "sha256": "735603fee10715f2d1f52b1fe679984973dda5bd4ca7c3a6a8cd634a5ecff69d"
+    },
+    {
+      "path": "imagenes/Eriksholm The Stolen Dream.webp",
+      "size": 11678,
+      "sha256": "097ad5c6f5ea5b6c6be9ace6fb5b33fb660b38e147b4fe07e5b098d8d1c89aa5"
     },
     {
       "path": "imagenes/Erma The Game.webp",
@@ -1652,9 +1702,19 @@
       "sha256": "cabd417c7df7420b7b5a8b73d7c306cda05b657e038cfcc39cd3ee09ba7f0e2d"
     },
     {
+      "path": "imagenes/Front Mission 1st Remake.webp",
+      "size": 144914,
+      "sha256": "97a06359a0a14b9078ae74fcd33eceb7caa9fba87b63977d1ab642d48a6d0fc1"
+    },
+    {
       "path": "imagenes/Front Mission 2 Remake.webp",
       "size": 13064,
       "sha256": "6ebfe7be57485d3704d261db2884ec081a269ddbe6e1700c87772a69273af0ba"
+    },
+    {
+      "path": "imagenes/Front Mission 3 Remake.webp",
+      "size": 130402,
+      "sha256": "b3918bc69da78b2646f6752cd230d42e328770f1fc68474af4519fc8cafb2c3b"
     },
     {
       "path": "imagenes/Frontier Paladin.webp",
@@ -2042,6 +2102,11 @@
       "sha256": "eb4c598ecb9719f5ec58b9fa8b3787adf067f817f3f20db680ee69feb94f5560"
     },
     {
+      "path": "imagenes/House of Lost Souls.webp",
+      "size": 15236,
+      "sha256": "2eb825e3953c41650e0284be694809e8c43afb3698cc356b4615538a4ce358d4"
+    },
+    {
       "path": "imagenes/House Party.webp",
       "size": 36626,
       "sha256": "a33d544c0cb039d1e5174068cfbdf71ce396162b5c8d2646d0132546da42706a"
@@ -2085,6 +2150,11 @@
       "path": "imagenes/I Am Your Beast.webp",
       "size": 73874,
       "sha256": "44cac273f28e904e3472e9bd24ae4ead6388e1e5da54cda6fc735dbce3a123d1"
+    },
+    {
+      "path": "imagenes/Immortals Fenyx Rising.webp",
+      "size": 69142,
+      "sha256": "65ca98ffaa699f81953800a2dedef507470476dc8fc2e7fea6901ae92010e246"
     },
     {
       "path": "imagenes/Immortals of Aveum.webp",
@@ -2205,6 +2275,11 @@
       "path": "imagenes/Kill It With Fire! 2.webp",
       "size": 33306,
       "sha256": "d652869c807328cb4e3cf8e48d5ab9d93e7f5845df853e660a1f02ab57cd0178"
+    },
+    {
+      "path": "imagenes/Killer Frequency.webp",
+      "size": 37420,
+      "sha256": "70c20da4c21caf6d6cdbfd3093a9f9ff40e7b5f84b5d1a04970276ce309db601"
     },
     {
       "path": "imagenes/Killzone Shadow Fall.webp",
@@ -2732,6 +2807,11 @@
       "sha256": "9af7923f043df5e1b6491c521d24ee52cfa589c68cde63e18c218ea72672763e"
     },
     {
+      "path": "imagenes/Mutant Year Zero Road to Eden.webp",
+      "size": 73664,
+      "sha256": "20c809058923bcb879893d1f5e5e72c0be7d3e497eb501a0d755c4014dd9d724"
+    },
+    {
       "path": "imagenes/My Cafe Manager Simulator.webp",
       "size": 14456,
       "sha256": "6376e0804adf87c1b82d961ec664825f9b568a5991e5cdcb9d0ee724257501e4"
@@ -2852,6 +2932,11 @@
       "sha256": "03bf81d6a9a72949a411c140c7a13c4f70b6bb896352ca0835a4f019a2348e71"
     },
     {
+      "path": "imagenes/Nobody Wants to Die.webp",
+      "size": 77668,
+      "sha256": "62e248f8ed705a0fc603e8aa714160694e9e98e8eb21567a157e0413a5461800"
+    },
+    {
       "path": "imagenes/Nocturnal 2.webp",
       "size": 28328,
       "sha256": "f03d96b21cde0c0797eb7e07258a6a987c218c8edea639b1cdedf2e8755d7bd8"
@@ -2960,6 +3045,11 @@
       "path": "imagenes/Overthrown.webp",
       "size": 38998,
       "sha256": "a3d5303931fbd6162e7da46196b9a709b85eb993120200c246e8a394594d7a59"
+    },
+    {
+      "path": "imagenes/Pacific Drive.webp",
+      "size": 13952,
+      "sha256": "648f46d4f57cc7736491885e42b0efc73cb290ed1609cc1e158fc7dd5a46be15"
     },
     {
       "path": "imagenes/Painkiller Complete Pack.webp",
@@ -3255,6 +3345,11 @@
       "path": "imagenes/Ranger’s Path National Park Simulator.webp",
       "size": 84826,
       "sha256": "98e8bcb37a67b54bda012b3dbec26ff51be4bcd42201ec645808069cf3c86961"
+    },
+    {
+      "path": "imagenes/Ravenlok.webp",
+      "size": 84664,
+      "sha256": "b004d01225efdea62d737f3bc1e61f7847d2922fe2a54cf8407e78630743ff38"
     },
     {
       "path": "imagenes/Ravenswatch.webp",
@@ -3817,6 +3912,11 @@
       "sha256": "51a6e170f77d29eaacd0ee60826a9ec4a124f8821dea4c8a80150e6f5a4108ce"
     },
     {
+      "path": "imagenes/Spec Ops The Line.webp",
+      "size": 51152,
+      "sha256": "1bcd6c18b828ba48fb3f71d4e0472ec98b010dc6a4bf9a994820c4086c12262c"
+    },
+    {
       "path": "imagenes/Spelunky 2.webp",
       "size": 42656,
       "sha256": "98475478def75565c4c7b3e9ce913b5657de7e085f0120ea33c3018cd0e30d0e"
@@ -3915,6 +4015,11 @@
       "path": "imagenes/Stellaris.webp",
       "size": 28132,
       "sha256": "f64eccbdcead3950dbd4b85d18dca0ccab330f53d970f27503c2d8aa51cfa28d"
+    },
+    {
+      "path": "imagenes/Still Wakes the Deep.webp",
+      "size": 27124,
+      "sha256": "d87f92d73d736d266fa2e8321fcbe95a1430b378e11f8a893a97eb14880629e6"
     },
     {
       "path": "imagenes/Stranded Alien Dawn.webp",
@@ -4232,6 +4337,11 @@
       "sha256": "7d50f57ab3c0df730549ff04f69482e9fadf342877ea98f36babb74e7e095510"
     },
     {
+      "path": "imagenes/The Forgotten City.webp",
+      "size": 43874,
+      "sha256": "53c9afc33530c518d3c1e034e2e9440a95c10520041cfd7758776fc96f0b970a"
+    },
+    {
       "path": "imagenes/The Genesis Order.webp",
       "size": 16848,
       "sha256": "0e7a2d103266b46589f9be2378d158a992626f11634a3e4c7a2c0bdced14d97f"
@@ -4542,6 +4652,11 @@
       "sha256": "fb780ff2c3dd7e7ef047f850f40a655781eaa71a26aa412839d86342bdf22553"
     },
     {
+      "path": "imagenes/Tormented Souls 2.webp",
+      "size": 31374,
+      "sha256": "a32483706c322cecc03676043cff61cd90f4cf15c7dda8f5c23508bc63891ec7"
+    },
+    {
       "path": "imagenes/TORMENTOR.webp",
       "size": 55484,
       "sha256": "3dc662df0f685cc4fee9f686469dda67cd8fc8a4291a5df8fea1be84888ad07f"
@@ -4605,6 +4720,11 @@
       "path": "imagenes/Trakonius.webp",
       "size": 18432,
       "sha256": "de63612bce7209312a29f95197b24c1fb0266d95c17c2a5db81f391a1c0b9dd7"
+    },
+    {
+      "path": "imagenes/Trepang2.webp",
+      "size": 28130,
+      "sha256": "1842f23e44418e0c29f11be6d79f23da9b13b4f6a399d6a17b4abb9cc38554c8"
     },
     {
       "path": "imagenes/Tribute.webp",
@@ -5790,6 +5910,36 @@
       "path": "capturas/Alan Wake Remastered/6.webp",
       "size": 11738,
       "sha256": "e6b3e31f11e80c8d6dfc7eb7fa24f4f578261b0b5bfc7b3c62d740fa73814bad"
+    },
+    {
+      "path": "capturas/Alien Isolation/1.webp",
+      "size": 9738,
+      "sha256": "7bfd3d6b06c66d34d88b28eb2a8df270f2d42ff296a7ccee130038477b708766"
+    },
+    {
+      "path": "capturas/Alien Isolation/2.webp",
+      "size": 12268,
+      "sha256": "9dba4fa95f500d80d03af73ebbd7998269135d156c631b35890acc3443a118c7"
+    },
+    {
+      "path": "capturas/Alien Isolation/3.webp",
+      "size": 11586,
+      "sha256": "a1658300b7e678c68632551a48b5c116fda8d0d160a76438f543441e2a668786"
+    },
+    {
+      "path": "capturas/Alien Isolation/4.webp",
+      "size": 10104,
+      "sha256": "2f529076ec44a06cf7eee85a197874af12604979a3fd1a28cad7799dd575e895"
+    },
+    {
+      "path": "capturas/Alien Isolation/5.webp",
+      "size": 7894,
+      "sha256": "226acd086d04ccc54b94cdfd8fe01d9652d863bed0d71b7ca572889b9b38ded4"
+    },
+    {
+      "path": "capturas/Alien Isolation/6.webp",
+      "size": 10958,
+      "sha256": "a18abc9c7b38ac2dc47ad19a3b4e4d12a8310e33fc222c9f738c8288f6937e1a"
     },
     {
       "path": "capturas/Aliens Dark Descent/1.webp",
@@ -7010,6 +7160,61 @@
       "path": "capturas/Avatar Frontiers of Pandora/6.webp",
       "size": 37062,
       "sha256": "30fe7bdab492592fad9fda8cd43d653a4e045cf7f822b5962ea84ef439fc5b9f"
+    },
+    {
+      "path": "capturas/Avatar Legends The Fighting Game/1.webp",
+      "size": 20822,
+      "sha256": "e4eb82eaeba844ddbd7ad769cce1d7db1df2651f2c8432aa7a119ac714bd6d19"
+    },
+    {
+      "path": "capturas/Avatar Legends The Fighting Game/2.webp",
+      "size": 21814,
+      "sha256": "e52f144bfbd13ea6279ee56c4f30f3f2130dc0bfa0dc3d683610f9183fb31b94"
+    },
+    {
+      "path": "capturas/Avatar Legends The Fighting Game/3.webp",
+      "size": 33528,
+      "sha256": "8654a584424b32f0bd1a2f6d77f739f934ecbb7afcc2be086176d0016e4349a3"
+    },
+    {
+      "path": "capturas/Avatar Legends The Fighting Game/4.webp",
+      "size": 26164,
+      "sha256": "c8513aeba756c1611440655e5d1beac0d441a7b7b4a54689c76c730eeb7f839c"
+    },
+    {
+      "path": "capturas/Avatar Legends The Fighting Game/5.webp",
+      "size": 19636,
+      "sha256": "1f82386b7cc9820636cf234353add169678157b7a7d0965cecf99df70b5535de"
+    },
+    {
+      "path": "capturas/Avatar Legends The Fighting Game/6.webp",
+      "size": 23490,
+      "sha256": "14f7b4cfc4419dafb702dc3111c279eae20dadb00fef02e45f5587ff81feb943"
+    },
+    {
+      "path": "capturas/Avatar The Last Airbender Quest for Balance/1.webp",
+      "size": 27416,
+      "sha256": "beaf1e811854331ca9d6817f1e5a18ef16eef2c1383d9bbd4d6799bb998b3a5c"
+    },
+    {
+      "path": "capturas/Avatar The Last Airbender Quest for Balance/2.webp",
+      "size": 25276,
+      "sha256": "e7fc11c2b6ebdb12b708d3c74fa7767b6a081ebabe44281e359425bed1a72bd3"
+    },
+    {
+      "path": "capturas/Avatar The Last Airbender Quest for Balance/3.webp",
+      "size": 16276,
+      "sha256": "d39cac6ae2b6e00443962fdcdb4f27615bca0235b45577235fb23466156f4a18"
+    },
+    {
+      "path": "capturas/Avatar The Last Airbender Quest for Balance/4.webp",
+      "size": 16886,
+      "sha256": "adbdb204082660099e1bc1d28d9ba205349d2c2555aa63734f45547f39d511b1"
+    },
+    {
+      "path": "capturas/Avatar The Last Airbender Quest for Balance/5.webp",
+      "size": 19514,
+      "sha256": "6f352b4f995c2b18125277d448ef964aeb1a732d858b7e6431b22a66319f8c5d"
     },
     {
       "path": "capturas/Avowed/1.webp",
@@ -10412,6 +10617,36 @@
       "sha256": "82f524e680dc569541757fff448416df92c6eab2948f71d97418858b2a16b72b"
     },
     {
+      "path": "capturas/Dark Dominion/1.webp",
+      "size": 12468,
+      "sha256": "313e3d88f0ce5d9eca167a48e122a215222b7bd7e5096fcb9e7fd71772c365ee"
+    },
+    {
+      "path": "capturas/Dark Dominion/2.webp",
+      "size": 12884,
+      "sha256": "a2a199d7d5c38abb36766c5d5dfeb2deed74891b89c41029d37043a94ddf1fc3"
+    },
+    {
+      "path": "capturas/Dark Dominion/3.webp",
+      "size": 18742,
+      "sha256": "8af07cc6b5e050c472f3e90afc66163eacd3f9fb6abb7843cdfc9b8aeb54dad6"
+    },
+    {
+      "path": "capturas/Dark Dominion/4.webp",
+      "size": 17604,
+      "sha256": "35f941124d80479602af0647060c25c88ea55f7f1ccb269df29e57c35f43673b"
+    },
+    {
+      "path": "capturas/Dark Dominion/5.webp",
+      "size": 10284,
+      "sha256": "240950c2c40ea5876d9d598837d6b0c2136474281a12540043e7843f7534ff77"
+    },
+    {
+      "path": "capturas/Dark Dominion/6.webp",
+      "size": 7412,
+      "sha256": "9870b6b2ce6bcb827da611888d667bb7a5b42e4be8dd0b36a5370aa4e92c0a5f"
+    },
+    {
       "path": "capturas/Dark Envoy Director’s Cut/1.webp",
       "size": 43404,
       "sha256": "589e22f92e64db2c30da3aa548d915d94f924c1ca385d12e7b6dcb9d46feae66"
@@ -10500,6 +10735,96 @@
       "path": "capturas/Dark Pgt/6.webp",
       "size": 9304,
       "sha256": "fd4298ff58584940f7e3450dbddbe4c79cf4da6671bf4a7f216949895dffa060"
+    },
+    {
+      "path": "capturas/Dark Souls II Scholar of the First Sin/1.webp",
+      "size": 32438,
+      "sha256": "e269da63e4c63e4c22f3a9cf5b5058c36aca492d3e6d673e9e7b22058dd6abcc"
+    },
+    {
+      "path": "capturas/Dark Souls II Scholar of the First Sin/2.webp",
+      "size": 29718,
+      "sha256": "12e0c093870bce33982386178e7bfd0071a36553265c917e9f65a9ccb24e5e9f"
+    },
+    {
+      "path": "capturas/Dark Souls II Scholar of the First Sin/3.webp",
+      "size": 36182,
+      "sha256": "5672e39d25a8093ead468b72709b5d56f7a07391a5cdc8f47ab1b920f5d09a69"
+    },
+    {
+      "path": "capturas/Dark Souls II Scholar of the First Sin/4.webp",
+      "size": 30032,
+      "sha256": "8c94ad8dc64e02c3a668aa7ee663c77b379c3ebf37e71e569d504826b5a64e7c"
+    },
+    {
+      "path": "capturas/Dark Souls II Scholar of the First Sin/5.webp",
+      "size": 17996,
+      "sha256": "8b93845c2695ca30ae9894506f78beb40accdd5ce63b5b19a3cfe115d68fbee9"
+    },
+    {
+      "path": "capturas/Dark Souls II Scholar of the First Sin/6.webp",
+      "size": 35970,
+      "sha256": "d4691922d5cfc5852ecefb1f67ecafaeb580b84a92d3ba9e424269db4bb7f4b3"
+    },
+    {
+      "path": "capturas/Dark Souls III/1.webp",
+      "size": 25904,
+      "sha256": "0fbd308adcd55ce82a04ce399f78a5357b4a9c4b214a4de7c8dd03d9cf4db03d"
+    },
+    {
+      "path": "capturas/Dark Souls III/2.webp",
+      "size": 26186,
+      "sha256": "9c826b50bfb6d03f86669d356e722c2d96d24f42bbdf1ce6801c4b910cb2899d"
+    },
+    {
+      "path": "capturas/Dark Souls III/3.webp",
+      "size": 37932,
+      "sha256": "1918bbe12a748613409dd2b9e17ed39205f1a615b5035eb921450fd20b89b157"
+    },
+    {
+      "path": "capturas/Dark Souls III/4.webp",
+      "size": 34628,
+      "sha256": "d3d1c59f4d99940a545f90a5c410ec2dc761f6ab3e9a2838bde2691cd4675467"
+    },
+    {
+      "path": "capturas/Dark Souls III/5.webp",
+      "size": 29786,
+      "sha256": "571166b66b63d213b8d7ed3ada0b5d2326bdf89a264dec1f0cccaa5f741b404b"
+    },
+    {
+      "path": "capturas/Dark Souls III/6.webp",
+      "size": 19718,
+      "sha256": "42b8b24df21436c1d56a069228d44e3606c511adf7d5712eefb8bd767b21fbcb"
+    },
+    {
+      "path": "capturas/Dark Souls Remastered/1.webp",
+      "size": 19196,
+      "sha256": "f58c1968f596541309abf7c044d0ab2cd6367ee4a34a1b38b0a90c1743b27635"
+    },
+    {
+      "path": "capturas/Dark Souls Remastered/2.webp",
+      "size": 21646,
+      "sha256": "21a8228e415e63aeeb73b15af17b4e45ea4d2df8deb7e5d9c8c7d7f67581cd68"
+    },
+    {
+      "path": "capturas/Dark Souls Remastered/3.webp",
+      "size": 27672,
+      "sha256": "eba6ba73f2837d597e9ae307801a35287c4fe8be74b75a76ebb8cb4f185da4bd"
+    },
+    {
+      "path": "capturas/Dark Souls Remastered/4.webp",
+      "size": 22030,
+      "sha256": "aa4621b37c33b9c49d1c945be324ef86d8cc2002a077ac9a6ee6407cc4034fba"
+    },
+    {
+      "path": "capturas/Dark Souls Remastered/5.webp",
+      "size": 29610,
+      "sha256": "6a93bc194511cd3db4d28e72d09b679dd3d6ee1ff24f6c51335edc10f1b35e76"
+    },
+    {
+      "path": "capturas/Dark Souls Remastered/6.webp",
+      "size": 9926,
+      "sha256": "e8bf46fde5c2a451f46271f2f73205788eeed96e2f7382189757eacf7bf3fb22"
     },
     {
       "path": "capturas/Darwin’s Paradox!/1.webp",
@@ -11142,6 +11467,36 @@
       "sha256": "fba5061ceafc967e4c3519984740965d85b548d5bc695c0bd8e4d5decbec7b65"
     },
     {
+      "path": "capturas/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles/1.webp",
+      "size": 24516,
+      "sha256": "903cd33369d4c24129c5452751f3104db29e3a19fd240df1f1b37b18161e1963"
+    },
+    {
+      "path": "capturas/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles/2.webp",
+      "size": 38408,
+      "sha256": "3287e33b8c2e177b8a14231f3df94fd7e97e61a4dcee62415f10d9c430689ca9"
+    },
+    {
+      "path": "capturas/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles/3.webp",
+      "size": 13664,
+      "sha256": "6cfc4dff1d41561322e6e347c56bc09b9f5b1fcf6af3a2b3fdf0688a0d95d6a4"
+    },
+    {
+      "path": "capturas/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles/4.webp",
+      "size": 39554,
+      "sha256": "cb440e6e9a481e7f4645030c0fd59190984d3d0d214b9eb6fd1d7ca17723f424"
+    },
+    {
+      "path": "capturas/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles/5.webp",
+      "size": 39390,
+      "sha256": "ac5896db6f07765f5e5f6cf264b957017258e7f076d839a8628bed6bb5bef31c"
+    },
+    {
+      "path": "capturas/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles/6.webp",
+      "size": 24604,
+      "sha256": "b29dcbd3e37c245d832e65d4b5c54f3678274845f9b38da20269d4a4424a4a43"
+    },
+    {
       "path": "capturas/Demon Tides/1.webp",
       "size": 31408,
       "sha256": "f138eeb8078733dedb643fdf7b1ec54e45cfa64893dab24479b69436a99d560d"
@@ -11470,6 +11825,36 @@
       "path": "capturas/Diablo II Resurrected/6.webp",
       "size": 16698,
       "sha256": "326d0623e76e5e6f5b350fa7f27b7c88bde4cccc10692f0a865af2edb45d036b"
+    },
+    {
+      "path": "capturas/Diablo III Eternal Collection/1.webp",
+      "size": 20388,
+      "sha256": "bd5f55376d1d150061e71b9fbc987370c926ded55c0e6ff914ccecc57f5b0269"
+    },
+    {
+      "path": "capturas/Diablo III Eternal Collection/2.webp",
+      "size": 18432,
+      "sha256": "d39c7fc866b6a31252ca0e615ed066db52e82cdcae9f17bb67ce7e8e55bb1c4e"
+    },
+    {
+      "path": "capturas/Diablo III Eternal Collection/3.webp",
+      "size": 19604,
+      "sha256": "5c18a06df72a305f0b640536d221d985c0076f261186ca5258f64737ddae329d"
+    },
+    {
+      "path": "capturas/Diablo III Eternal Collection/4.webp",
+      "size": 26670,
+      "sha256": "409c699845e2050f31528b16fa2cb4cc5333cbc314fc69fa0d37884bb7d9966a"
+    },
+    {
+      "path": "capturas/Diablo III Eternal Collection/5.webp",
+      "size": 29436,
+      "sha256": "8d73244f6a3ba5edb42ce6b77f3bb0501025657fb867bce623ae231d64adc80c"
+    },
+    {
+      "path": "capturas/Diablo III Eternal Collection/6.webp",
+      "size": 36104,
+      "sha256": "57ce2cee64f3325073dd4c3796ee00ec9ec7a5ce3c4a5c7fca35d4ca297c7839"
     },
     {
       "path": "capturas/Dice With Death/1.webp",
@@ -13145,6 +13530,36 @@
       "path": "capturas/Entity The Black Day/6.webp",
       "size": 18056,
       "sha256": "71fe6da15f086c443f088124711233b85be2392d51d3a3ebd446aede4b602ddb"
+    },
+    {
+      "path": "capturas/Eriksholm The Stolen Dream/1.webp",
+      "size": 34820,
+      "sha256": "8033eac0571c54b3aae78d3274ee700f5fd7f8381d01c9e6cb1b93bf8cde5de3"
+    },
+    {
+      "path": "capturas/Eriksholm The Stolen Dream/2.webp",
+      "size": 18964,
+      "sha256": "955000ff51a2d74c714a780bb7ae54254ca8ba9432831358ec4e517da41f6272"
+    },
+    {
+      "path": "capturas/Eriksholm The Stolen Dream/3.webp",
+      "size": 8054,
+      "sha256": "f409a4e396d67a30d4104bcda8dd322e765e3e974982ffafb201808026922545"
+    },
+    {
+      "path": "capturas/Eriksholm The Stolen Dream/4.webp",
+      "size": 12188,
+      "sha256": "a617d2378c22ae5f0dc7c08ab507125c567192fd1327666f5fbaf405d76eb749"
+    },
+    {
+      "path": "capturas/Eriksholm The Stolen Dream/5.webp",
+      "size": 40884,
+      "sha256": "161f4deddeeefc49797b40d4a6f855156eae63acf359c8a3b6a5345fc8d5bcb8"
+    },
+    {
+      "path": "capturas/Eriksholm The Stolen Dream/6.webp",
+      "size": 12514,
+      "sha256": "217c83b33edbac4aef93d33ed10ed8846edbfd4be777abea6698699ba02b7003"
     },
     {
       "path": "capturas/Erma The Game/1.webp",
@@ -14897,6 +15312,36 @@
       "sha256": "6f0692df3aed27b50614f0adcfe202d77d3e9f0dcdd6a19fe52c8e2eec4678a9"
     },
     {
+      "path": "capturas/Front Mission 1st Remake/1.webp",
+      "size": 30486,
+      "sha256": "1fcc8fb3b52eb395dae32b709ef8d8ec3459b7c733807df49d17b523a9ff8621"
+    },
+    {
+      "path": "capturas/Front Mission 1st Remake/2.webp",
+      "size": 31080,
+      "sha256": "b0078723ce82c5f6fcb0b7d3e7bf84bf71693bd14d510fc212e906d1ad489fbf"
+    },
+    {
+      "path": "capturas/Front Mission 1st Remake/3.webp",
+      "size": 40542,
+      "sha256": "d0221f0f220cd63af98cccedc23d3ac53bf3a7094dd00d4a1cfbe5b5d80cb7c0"
+    },
+    {
+      "path": "capturas/Front Mission 1st Remake/4.webp",
+      "size": 43102,
+      "sha256": "7bf8b7b78bbcbeaa0800b682dc2fa42b9d2ba148dfb9b7dcd2fef5818bf5c03e"
+    },
+    {
+      "path": "capturas/Front Mission 1st Remake/5.webp",
+      "size": 33578,
+      "sha256": "5338b673447ab7cc418ed8067b15c8a962233eb6b0f802034ee3b46b78a17f63"
+    },
+    {
+      "path": "capturas/Front Mission 1st Remake/6.webp",
+      "size": 51544,
+      "sha256": "e7f7ef418c2043fd6d041e852f7324d6b4a5c3c665d31f4bcdafe89d2af6d8e4"
+    },
+    {
       "path": "capturas/Front Mission 2 Remake/1.webp",
       "size": 32666,
       "sha256": "f92d4124442ca9b382bdaaf27f2f0b32a3cd6f9be7d70788c2b692768722715d"
@@ -14925,6 +15370,36 @@
       "path": "capturas/Front Mission 2 Remake/6.webp",
       "size": 16876,
       "sha256": "367739e93de7083b9101e4d780c064f2ab410f68640a94f1c0bea028276ad119"
+    },
+    {
+      "path": "capturas/Front Mission 3 Remake/1.webp",
+      "size": 20244,
+      "sha256": "a72e228b0e9f310501b49dfe44b58d068f82688e09a38ed97a976c5702ecd9c6"
+    },
+    {
+      "path": "capturas/Front Mission 3 Remake/2.webp",
+      "size": 25400,
+      "sha256": "81310c7c0aaf0a3be16eeef98174add274898a9bfa3e8a25a7b7987af90d86a0"
+    },
+    {
+      "path": "capturas/Front Mission 3 Remake/3.webp",
+      "size": 20874,
+      "sha256": "94d9558517eb7297577a568be62d6070f4cef6cadee9e29a18e7218641ce4880"
+    },
+    {
+      "path": "capturas/Front Mission 3 Remake/4.webp",
+      "size": 17594,
+      "sha256": "16befb0b5027c11a91593624a2c071820387e73af1c5b4e57330d3f6a9f019b4"
+    },
+    {
+      "path": "capturas/Front Mission 3 Remake/5.webp",
+      "size": 16244,
+      "sha256": "ee8e217cfcc4d6e6aecbcd6b57fe2e0e68c60a3da72e7da2b5c0eca8702342e5"
+    },
+    {
+      "path": "capturas/Front Mission 3 Remake/6.webp",
+      "size": 27660,
+      "sha256": "2d013df347a2466b7adb3d64d55c053b01af0b246a98036c214c51c29725756e"
     },
     {
       "path": "capturas/Frontier Paladin/1.webp",
@@ -17257,6 +17732,36 @@
       "sha256": "ea8ea71dd69907bb468b692b263b21f723d783c8b0ecc70991fde145bf89fff1"
     },
     {
+      "path": "capturas/House of Lost Souls/1.webp",
+      "size": 3394,
+      "sha256": "ad65981cc19fdb8c0bb5179a849790cee06c193a8e606af5fcde37dc5bfdadfd"
+    },
+    {
+      "path": "capturas/House of Lost Souls/2.webp",
+      "size": 5336,
+      "sha256": "feb189ea6ffb216a2c276bf38eb5e18c5480aefc452a95608faabae2cb69350c"
+    },
+    {
+      "path": "capturas/House of Lost Souls/3.webp",
+      "size": 8572,
+      "sha256": "02da6ab67e248e2ef70f0471578a38cfcae8c160ce6d166dca77f6629f245fa1"
+    },
+    {
+      "path": "capturas/House of Lost Souls/4.webp",
+      "size": 7690,
+      "sha256": "1d9278de2f8f6626783457a90018c9bd87eaf15fb11b68f51acacbe9aeed734b"
+    },
+    {
+      "path": "capturas/House of Lost Souls/5.webp",
+      "size": 1772,
+      "sha256": "a4fcf2d34bd9debe34db262410481bc2313b2c3e35d493dd621974b9d1b49fee"
+    },
+    {
+      "path": "capturas/House of Lost Souls/6.webp",
+      "size": 3042,
+      "sha256": "f5e3a6154cd5998c41db89c0ac81002189c1e42531675037ab71e0779634f058"
+    },
+    {
       "path": "capturas/House Party/1.webp",
       "size": 20578,
       "sha256": "1c9f86504c6a19b94bc86fc2fa9b871c3ce9c2019943ae56b5d859cb07a62b09"
@@ -17525,6 +18030,31 @@
       "path": "capturas/I Am Your Beast/6.webp",
       "size": 12094,
       "sha256": "07a2ddf9965f29c91554392e13b3e43ae98d3f732913d6ba72bcebf60406638d"
+    },
+    {
+      "path": "capturas/Immortals Fenyx Rising/1.webp",
+      "size": 41038,
+      "sha256": "42983a65766fd2f890f9905f528ff2744ffe7398e059a02909f4ecf0c74eb030"
+    },
+    {
+      "path": "capturas/Immortals Fenyx Rising/2.webp",
+      "size": 26916,
+      "sha256": "fd049205f11c0bc8b1c197abcc77f98df08d8c9418dc7dc0a59b6600ada51d9b"
+    },
+    {
+      "path": "capturas/Immortals Fenyx Rising/3.webp",
+      "size": 30634,
+      "sha256": "6f5ba137433f9c8151971b616e07460af987390a608a182bc6d2826902280b71"
+    },
+    {
+      "path": "capturas/Immortals Fenyx Rising/4.webp",
+      "size": 34224,
+      "sha256": "94082b0d3640a94db0a4a8874560c6093f657cb38b0849e361c319aa94bd3418"
+    },
+    {
+      "path": "capturas/Immortals Fenyx Rising/5.webp",
+      "size": 14354,
+      "sha256": "8ad66ec63e89fac8eb65999b21b957bf35464ec52406083accbe28865ed65534"
     },
     {
       "path": "capturas/Immortals of Aveum/1.webp",
@@ -18245,6 +18775,36 @@
       "path": "capturas/Kill It With Fire! 2/6.webp",
       "size": 16800,
       "sha256": "6056f246c02e673b99b063f74c5f9aa0ef4226a149882de3edc656d1fda8b7f1"
+    },
+    {
+      "path": "capturas/Killer Frequency/1.webp",
+      "size": 21962,
+      "sha256": "220d997c18a9d3f9c9c261587ced226add98fd59ebe31d1d522e986514ef326c"
+    },
+    {
+      "path": "capturas/Killer Frequency/2.webp",
+      "size": 18718,
+      "sha256": "2269549614c86c496802b7a08f912d0e7efae303f069c0cacc6cd62906b1e57f"
+    },
+    {
+      "path": "capturas/Killer Frequency/3.webp",
+      "size": 27338,
+      "sha256": "eebb4a982d97c92a168664007aa97cac220b2978d685247a596a48c87b73ac03"
+    },
+    {
+      "path": "capturas/Killer Frequency/4.webp",
+      "size": 18862,
+      "sha256": "29967c005894b3e655f404f29b6e825effab842fe608edffbc5773b06ae8e034"
+    },
+    {
+      "path": "capturas/Killer Frequency/5.webp",
+      "size": 10306,
+      "sha256": "1388ef85615994333678e7697923f864695c8547c03b0dbad575d89e4d7fbf6b"
+    },
+    {
+      "path": "capturas/Killer Frequency/6.webp",
+      "size": 11026,
+      "sha256": "61d932120410b817d9d692aa62c13a2474f5f3cd993fd232aaaeab8d42e1cde8"
     },
     {
       "path": "capturas/Killzone Shadow Fall/1.webp",
@@ -21362,6 +21922,36 @@
       "sha256": "23ef84a429e9ec0387805e9cdb092a2f78e67812e03062845e2cf8a7550c5812"
     },
     {
+      "path": "capturas/Mutant Year Zero Road to Eden/1.webp",
+      "size": 22188,
+      "sha256": "56905b30197d1ebb58e7f67f852424b1d9aeec55e29f2cd7277d4cc602c4386b"
+    },
+    {
+      "path": "capturas/Mutant Year Zero Road to Eden/2.webp",
+      "size": 20786,
+      "sha256": "84d3c5970d74567595c9eeefd614dc4f7f5924a8014677918ea18ebfc215a2d5"
+    },
+    {
+      "path": "capturas/Mutant Year Zero Road to Eden/3.webp",
+      "size": 38640,
+      "sha256": "88c34c21cd2db629e06b2a79d32be22d82533faa3ab1aea3c9bee7f9647a8ee7"
+    },
+    {
+      "path": "capturas/Mutant Year Zero Road to Eden/4.webp",
+      "size": 30576,
+      "sha256": "879e26f1ebdcac1fadab45b46e35c842818cd4716fb99fdac5308306095bae40"
+    },
+    {
+      "path": "capturas/Mutant Year Zero Road to Eden/5.webp",
+      "size": 13964,
+      "sha256": "f0eba0a178cf7ac68a7bd16c4c308cf5db60d7066aa1db974087439cb02cc64d"
+    },
+    {
+      "path": "capturas/Mutant Year Zero Road to Eden/6.webp",
+      "size": 19700,
+      "sha256": "36b706fcbca2522671d2ce69694ac176df319f8677ce7f1b7624f8cd5de6ef73"
+    },
+    {
       "path": "capturas/My Cafe Manager Simulator/1.webp",
       "size": 20726,
       "sha256": "567ee7acc8043dc69e473fb576999548fc54b01058ca27f7c490587fb1023381"
@@ -22067,6 +22657,36 @@
       "sha256": "f2e3620ba9c700d9e6804aba7fbdda062d3c1fccb2884a6b64851e6683e2a78d"
     },
     {
+      "path": "capturas/Nobody Wants to Die/1.webp",
+      "size": 23356,
+      "sha256": "a93618b3e0e95e0222aec2e1a06391c3220dbd193a305f712f1ba4c2cdcd4b40"
+    },
+    {
+      "path": "capturas/Nobody Wants to Die/2.webp",
+      "size": 23708,
+      "sha256": "f9362982dc6a856304f95d14cbe94c95c7f3b7e9326fd0bc1494001dec4bb97f"
+    },
+    {
+      "path": "capturas/Nobody Wants to Die/3.webp",
+      "size": 15408,
+      "sha256": "f1b5dd782f4822c3e621f3f260927bcfa3387c1ebb95a6fd52d1ebdc902f032f"
+    },
+    {
+      "path": "capturas/Nobody Wants to Die/4.webp",
+      "size": 16342,
+      "sha256": "582c7984eca27fec60b694c55433e9bc67602c90286685d65cee510197229e3b"
+    },
+    {
+      "path": "capturas/Nobody Wants to Die/5.webp",
+      "size": 17944,
+      "sha256": "16f97046d06390886c9456760cded7d473d95a0b275a4ef584889cd37a12fd13"
+    },
+    {
+      "path": "capturas/Nobody Wants to Die/6.webp",
+      "size": 26876,
+      "sha256": "6b66c446d8285ab31221ed261c3d9195e4f5afd292c30b207c3ab6bcbc3f6c3b"
+    },
+    {
       "path": "capturas/Nocturnal 2/1.webp",
       "size": 9046,
       "sha256": "b6048a215dbc685c1f76605d503d01f51b1837b6af9e68419f3d5fc576793118"
@@ -22720,6 +23340,36 @@
       "path": "capturas/Overthrown/6.webp",
       "size": 25380,
       "sha256": "c9684dec963b910db2ab984a5b0e4137e83120338366f0db2e9f6bbf19564b49"
+    },
+    {
+      "path": "capturas/Pacific Drive/1.webp",
+      "size": 17742,
+      "sha256": "9fdd4a00afe0cb1cdb30d0904b0c8c9cf81ed04de66ddb38eda6ec49c86dc4d8"
+    },
+    {
+      "path": "capturas/Pacific Drive/2.webp",
+      "size": 27838,
+      "sha256": "0e1e291050b6bd3f923b7ef02f54ff462f2e26104ea62085d6808e564cee1991"
+    },
+    {
+      "path": "capturas/Pacific Drive/3.webp",
+      "size": 7056,
+      "sha256": "7314852a9e5c39d1221a5367c4ac9817d5351e6a1bb21343308ac87507ff836c"
+    },
+    {
+      "path": "capturas/Pacific Drive/4.webp",
+      "size": 18510,
+      "sha256": "1a56a551a86e4ba45fa6d7d7c6024a34635962d3da2822cb5eb8d357c42a5549"
+    },
+    {
+      "path": "capturas/Pacific Drive/5.webp",
+      "size": 9198,
+      "sha256": "3db18d31e603e1b9eb625712c389788e5b8b3530e1029cc5b0d5afaac26f0852"
+    },
+    {
+      "path": "capturas/Pacific Drive/6.webp",
+      "size": 19116,
+      "sha256": "cb72f2d653a1f4da0b1229ff727d159be1b575dff369ab4754d896f250149642"
     },
     {
       "path": "capturas/Painkiller/1.webp",
@@ -24485,6 +25135,36 @@
       "path": "capturas/Ranger’s Path National Park Simulator/6.webp",
       "size": 42698,
       "sha256": "24c2829e3c22e8aa45449fb803b6f929b2c80e3acf3c2faba34db459baff1e04"
+    },
+    {
+      "path": "capturas/Ravenlok/1.webp",
+      "size": 56878,
+      "sha256": "fef20a971f17d41344c8cc834c503ac9ffd7ff740472e085a2f666e27fb1351c"
+    },
+    {
+      "path": "capturas/Ravenlok/2.webp",
+      "size": 31066,
+      "sha256": "97b7378274019e58816033d5c9f562d14bee56cb28255570a1d4a8a1b53c5581"
+    },
+    {
+      "path": "capturas/Ravenlok/3.webp",
+      "size": 30406,
+      "sha256": "5485dc9ea75ec0bbec94701a639035bf0a9395642db713cd595ec9fde3e7febe"
+    },
+    {
+      "path": "capturas/Ravenlok/4.webp",
+      "size": 53348,
+      "sha256": "1bca5642ac97d61c2b88efac97788981a5b157d3c14d3fd56f4ed0888b6857ce"
+    },
+    {
+      "path": "capturas/Ravenlok/5.webp",
+      "size": 31996,
+      "sha256": "45faf67b615221e1309407982e7fa5829cdde100a56328c020b7731b6d28795d"
+    },
+    {
+      "path": "capturas/Ravenlok/6.webp",
+      "size": 47328,
+      "sha256": "da1312809997efb5d7662be9939b0b887177d4d4d8a39dc9c2ccab8e57edbb65"
     },
     {
       "path": "capturas/Ravenswatch/1.webp",
@@ -27852,6 +28532,36 @@
       "sha256": "45bfcd43f0e9ec53fc1aa5849b394d7eebb56010f452281477c6003f61bec4e0"
     },
     {
+      "path": "capturas/Spec Ops The Line/1.webp",
+      "size": 17092,
+      "sha256": "16202e6bdd9e9290e68582bf0601f63adceb988b561c0e645041b5210de7a862"
+    },
+    {
+      "path": "capturas/Spec Ops The Line/2.webp",
+      "size": 9126,
+      "sha256": "b0c340fe6bc49eb7673a735952f35dc4d442157c4992395daa157c5d08bab0c5"
+    },
+    {
+      "path": "capturas/Spec Ops The Line/3.webp",
+      "size": 6626,
+      "sha256": "a1cf8c74d126db44c085a8772cfad5442d0170e923eb35bc4423f430e6db000f"
+    },
+    {
+      "path": "capturas/Spec Ops The Line/4.webp",
+      "size": 17630,
+      "sha256": "a1d427c0b4ca573fa5b7d98f9d8faea07ce15894cd36179ac35183fdc5cc5ae6"
+    },
+    {
+      "path": "capturas/Spec Ops The Line/5.webp",
+      "size": 13188,
+      "sha256": "e07e67febfa3ecae93a14c9787feffe5495ae94dbddf4580f73b4ddc09fc36d0"
+    },
+    {
+      "path": "capturas/Spec Ops The Line/6.webp",
+      "size": 20782,
+      "sha256": "3bf23677368926884d44ef4207156f56f7d4aeb0648a417d807d16ec0088e4b2"
+    },
+    {
       "path": "capturas/Spelunky 2/1.webp",
       "size": 31402,
       "sha256": "ab99db1bebbf0346e9b8a469c3272d4649dc0f83ca2a7d443306e66f25da2197"
@@ -28445,6 +29155,36 @@
       "path": "capturas/Stellaris/6.webp",
       "size": 19242,
       "sha256": "8547dd5c292e3c188df31bc2161c3fd97f40bf32e4e635b5bf9f6ab4f74f84f0"
+    },
+    {
+      "path": "capturas/Still Wakes the Deep/1.webp",
+      "size": 14886,
+      "sha256": "dad48e6c2357a2b77a9dcf1f5514640c5697750056e28a608ca497a4bd644774"
+    },
+    {
+      "path": "capturas/Still Wakes the Deep/2.webp",
+      "size": 12598,
+      "sha256": "ac7c02a0d3bf9ccbdb8c32d42b7ba9d676943c08f8fbf7bda7b90af78a920a64"
+    },
+    {
+      "path": "capturas/Still Wakes the Deep/3.webp",
+      "size": 20320,
+      "sha256": "5aef463ba2c249beb044317af3f855d53075621b306663574478d4ddd3bc9f61"
+    },
+    {
+      "path": "capturas/Still Wakes the Deep/4.webp",
+      "size": 17838,
+      "sha256": "3565d47b4da403ae4531d6916b8803aa6bb67cb48fffc520a01c15434781d669"
+    },
+    {
+      "path": "capturas/Still Wakes the Deep/5.webp",
+      "size": 11074,
+      "sha256": "946acaa1979e9a749296655f0bd4118ea17a3352f07d240e00b79f29c1d96221"
+    },
+    {
+      "path": "capturas/Still Wakes the Deep/6.webp",
+      "size": 8176,
+      "sha256": "e86fcd4330f44aaecffb31d458e5c7e95094a9d3f91bec80d9444ea56f2a2fbf"
     },
     {
       "path": "capturas/Stranded Alien Dawn/1.webp",
@@ -30362,6 +31102,36 @@
       "sha256": "08096924951d4e601bf61431292e9b8fd3e861562a9e2fb8d480bd4681273c5e"
     },
     {
+      "path": "capturas/The Forgotten City/1.webp",
+      "size": 18608,
+      "sha256": "37b76e6f8dca72b4a794cc3e5731f471d766708c3c024d5f24b2f603a14377fe"
+    },
+    {
+      "path": "capturas/The Forgotten City/2.webp",
+      "size": 34240,
+      "sha256": "9c843c87a12dffe4b49e34a11030bd86ae7950a4cef0a440a1e0136c8ad6a8b8"
+    },
+    {
+      "path": "capturas/The Forgotten City/3.webp",
+      "size": 14886,
+      "sha256": "0ce65acb8ca8edb166f32ad2355eb03b0e105efa3aca075f8ad2504a0945f7bf"
+    },
+    {
+      "path": "capturas/The Forgotten City/4.webp",
+      "size": 21204,
+      "sha256": "237477affba793ab7254ee14583552006fdd850370703933e381aa19daa34fa6"
+    },
+    {
+      "path": "capturas/The Forgotten City/5.webp",
+      "size": 14340,
+      "sha256": "26d322cbc0e6a6215f7b009eb4d77e9a134c1e89e442be1157f2daaac7fe6dcd"
+    },
+    {
+      "path": "capturas/The Forgotten City/6.webp",
+      "size": 14560,
+      "sha256": "a7c218ff877f59f1d5e99005acc03d80fd85f186c4a8d512bf068d2f583e1278"
+    },
+    {
       "path": "capturas/The Genesis Order/01.webp",
       "size": 12160,
       "sha256": "d3948198b69da5fc08f62710da8788ec27d6cba7a6f7a1c29ed9e30d4ca22270"
@@ -32207,6 +32977,36 @@
       "sha256": "6596fd08ee8d05ef3a16474a13a3761b2698ac1a97bb8ad4ff605ced75dc206c"
     },
     {
+      "path": "capturas/Tormented Souls 2/1.webp",
+      "size": 12440,
+      "sha256": "1f94a13afbd26d832769f7faf61178b43622da6c1a2945d21e67172f96166b49"
+    },
+    {
+      "path": "capturas/Tormented Souls 2/2.webp",
+      "size": 18508,
+      "sha256": "85bd2c0109e22fdf23e488ed3c385dd443fad53133f19576102dadb5a831d247"
+    },
+    {
+      "path": "capturas/Tormented Souls 2/3.webp",
+      "size": 24004,
+      "sha256": "57879cc6ad849903c1ff0ff4c6662b67a64d981471f00d393dd5ebb1292df047"
+    },
+    {
+      "path": "capturas/Tormented Souls 2/4.webp",
+      "size": 32320,
+      "sha256": "dcf6d0da8e2875489438b854b21263aa392d60ff4290c14c1e1e72ebf967d4a3"
+    },
+    {
+      "path": "capturas/Tormented Souls 2/5.webp",
+      "size": 10072,
+      "sha256": "b4647bf849dd5ec8c299ae4175bbac2a4dd27651460327fe94f15f66e7dd2a7e"
+    },
+    {
+      "path": "capturas/Tormented Souls 2/6.webp",
+      "size": 16224,
+      "sha256": "f801d1b1bd8de238d8ba2cfb2832841f7a699f6730b1cf96b52541073c8d23d5"
+    },
+    {
       "path": "capturas/TORMENTOR/1.webp",
       "size": 12246,
       "sha256": "a6adf1ef907bc4999132e329c3330082d177d00b17adcc4eae91d6638037b200"
@@ -32595,6 +33395,36 @@
       "path": "capturas/Trakonius/6.webp",
       "size": 5886,
       "sha256": "1dc87ba09a990ff8989fafacfa215f123ba05db1f301078c6f38a929dfcfde96"
+    },
+    {
+      "path": "capturas/Trepang2/1.webp",
+      "size": 23066,
+      "sha256": "4cf77f08518d6e8bfa5b6f2d345df90a28559ccd3448d09b5bd26e079312422d"
+    },
+    {
+      "path": "capturas/Trepang2/2.webp",
+      "size": 11366,
+      "sha256": "b727008f9794e0d388ffbca5bcd2e77f2410ab79d137f1f67c8605126b04de9c"
+    },
+    {
+      "path": "capturas/Trepang2/3.webp",
+      "size": 27882,
+      "sha256": "30d7993e4ef5ad9dd24c456d53a23502c08aade9026049bcd4f0d5097312be8b"
+    },
+    {
+      "path": "capturas/Trepang2/4.webp",
+      "size": 13976,
+      "sha256": "0fbee11f0a2e7f287235c507f0dcd983cd8bb375bef14f1e1ac8341b36c7c5dd"
+    },
+    {
+      "path": "capturas/Trepang2/5.webp",
+      "size": 18264,
+      "sha256": "41b4b28613fbdb777b2dbc34642d63d6ccf7f82200a5133915ccbe250206270c"
+    },
+    {
+      "path": "capturas/Trepang2/6.webp",
+      "size": 23856,
+      "sha256": "5689f098d602ccd010faa78a9e2947ba9977f79527ba72646ba81eb5b9cfac06"
     },
     {
       "path": "capturas/Tribute/1.webp",
@@ -35367,6 +36197,11 @@
       "sha256": "d7a18952904538ff4682a6cffdf679290cdcfed7a09c30c03556df837026408e"
     },
     {
+      "path": "sinopsis/Alien Isolation.txt",
+      "size": 834,
+      "sha256": "3bcf9d8f80db462d9920909c8ba4bbeb194471ff42d105d09370ab37de7a8b07"
+    },
+    {
       "path": "sinopsis/Aliens Dark Descent.txt",
       "size": 804,
       "sha256": "93a0545c1f50fe131dddef9b3df27fc6460bd47b6fd5011f73150e5ff303f876"
@@ -35570,6 +36405,16 @@
       "path": "sinopsis/Avatar Frontiers of Pandora.txt",
       "size": 2090,
       "sha256": "99e1b3ef7013f355c5ce0ed5ecb33bef491a3e0251dc82fdcbf521bcac5bc14b"
+    },
+    {
+      "path": "sinopsis/Avatar Legends The Fighting Game.txt",
+      "size": 3725,
+      "sha256": "3fadee003dcee9cc2ecbea288af91a2ab21dd81c975ffe63457c45fa8a8e8ff4"
+    },
+    {
+      "path": "sinopsis/Avatar The Last Airbender Quest for Balance.txt",
+      "size": 1040,
+      "sha256": "b4329b37e11cdaf8c5d61fb013c2e6691603e6bc5246584db5203f4acb2549f7"
     },
     {
       "path": "sinopsis/Avowed.txt",
@@ -36142,6 +36987,11 @@
       "sha256": "7cd9286e53477e02ac8a71bfc0b9f8ac690acddb1849b15c9045402718db3e00"
     },
     {
+      "path": "sinopsis/Dark Dominion.txt",
+      "size": 1432,
+      "sha256": "122c3abe105a3a0f76ab328798086c22f35aa77e92979ac0d7e8671fa439074f"
+    },
+    {
       "path": "sinopsis/Dark Envoy Director’s Cut.txt",
       "size": 410,
       "sha256": "b51ef1cf863e5fc872ce45d2b80abc6ee22f9e93d9cd3f7a3df5a1b3d05e56d3"
@@ -36155,6 +37005,21 @@
       "path": "sinopsis/Dark Pgt.txt",
       "size": 1754,
       "sha256": "c56942c2e8ec270b201bb079596b91d79fed989f4c82e013b2e25ae4ab4c789e"
+    },
+    {
+      "path": "sinopsis/Dark Souls II Scholar of the First Sin.txt",
+      "size": 1837,
+      "sha256": "b87744e3f1999f0cb28277a38d6cad17170b54e45ac4087943f85b6b6babd143"
+    },
+    {
+      "path": "sinopsis/Dark Souls III.txt",
+      "size": 814,
+      "sha256": "9998abbc4b42b59e1d6dd53245ab0dd512e7e3704afeb181199ab82b1d325189"
+    },
+    {
+      "path": "sinopsis/Dark Souls Remastered.txt",
+      "size": 635,
+      "sha256": "150056f42e273239770601ab7221e0368818042e6068c275dc3641e890faeb24"
     },
     {
       "path": "sinopsis/Darwin’s Paradox!.txt",
@@ -36262,6 +37127,11 @@
       "sha256": "28dcbd64b41febf0f0ab2d5a4fcb20f022be42a770f7bf6b96fc1d5d1637bd2b"
     },
     {
+      "path": "sinopsis/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles.txt",
+      "size": 3783,
+      "sha256": "3053b497261e9588bd20c5c1a89056ccadb3bf4f62041e3c792e5010ba569236"
+    },
+    {
       "path": "sinopsis/Demon Tides.txt",
       "size": 942,
       "sha256": "337c37a332a395a7a7e1caee0a9b315008c103161feb8b66db857656470d3cb9"
@@ -36315,6 +37185,11 @@
       "path": "sinopsis/Diablo II Resurrected.txt",
       "size": 3264,
       "sha256": "8e40f9321207602b2d42a3ecd0fc6e308a2d069a015a00d305c35f3c9862e430"
+    },
+    {
+      "path": "sinopsis/Diablo III Eternal Collection.txt",
+      "size": 1471,
+      "sha256": "ca858caf1ec78c176380776d4c2c984108a9f68a21bf9862a50692fea921de9f"
     },
     {
       "path": "sinopsis/Dice With Death.txt",
@@ -36600,6 +37475,11 @@
       "path": "sinopsis/Entity The Black Day.txt",
       "size": 267,
       "sha256": "ce4e4d869674195b10ec912cca15266be9817132ed9d3a6621279475584aa0d0"
+    },
+    {
+      "path": "sinopsis/Eriksholm The Stolen Dream.txt",
+      "size": 1877,
+      "sha256": "650b8979cc7153765a5bbff07cd3dce8cae41588b276f512c2db8c18e26c9969"
     },
     {
       "path": "sinopsis/Erma The Game.txt",
@@ -36892,9 +37772,19 @@
       "sha256": "e6911225399f59520cf9c5ad218118e9a26ecd411cdd57e497b6b14e3a50fd43"
     },
     {
+      "path": "sinopsis/Front Mission 1st Remake.txt",
+      "size": 3241,
+      "sha256": "7b5638f6f58cc727f722fbf979ad40e8e349f0512667f54391bca2621fe60e27"
+    },
+    {
       "path": "sinopsis/Front Mission 2 Remake.txt",
       "size": 1673,
       "sha256": "6f9262712864aa5957429aa40c9886c086afe138c7fb2753ae35354efe436d09"
+    },
+    {
+      "path": "sinopsis/Front Mission 3 Remake.txt",
+      "size": 1904,
+      "sha256": "3faa2af4ae0c106bafd420954f61074c0ca9b19209ff0b7a54ab748f432c2c77"
     },
     {
       "path": "sinopsis/Frontier Paladin.txt",
@@ -37282,6 +38172,11 @@
       "sha256": "a5bfd12be18a41587c1afa4c3b67832c4e7eeac9a4587024812165fab67892fe"
     },
     {
+      "path": "sinopsis/House of Lost Souls.txt",
+      "size": 1445,
+      "sha256": "4620b14f8fa4a274ee4479b512ab2b0f947ca436e3dbd7b951e68fc565c9f21b"
+    },
+    {
       "path": "sinopsis/House Party.txt",
       "size": 691,
       "sha256": "c32410e921e8abd48e3277f7f48f0b7fb750b056cd67edb13ebe00289731c99e"
@@ -37325,6 +38220,11 @@
       "path": "sinopsis/I Am Your Beast.txt",
       "size": 754,
       "sha256": "61432934a1c731e47e9d61ae1edfa96741a47f4a978f7c951aaa9c633411335e"
+    },
+    {
+      "path": "sinopsis/Immortals Fenyx Rising.txt",
+      "size": 783,
+      "sha256": "ff5df0ace60c8506e576a4d7c9b916793fa8f35fdd1106f40de61314da2a5109"
     },
     {
       "path": "sinopsis/Immortals of Aveum.txt",
@@ -37445,6 +38345,11 @@
       "path": "sinopsis/Kill It With Fire! 2.txt",
       "size": 1439,
       "sha256": "436575b229cd44132c3643283500b28281bde8bf7b40f079ba93e8730c466c9a"
+    },
+    {
+      "path": "sinopsis/Killer Frequency.txt",
+      "size": 1792,
+      "sha256": "f7b50e9f8e4eaa579e6906dd20cd9f03710f3c3b402c47a628a2058f876ce417"
     },
     {
       "path": "sinopsis/Killzone Shadow Fall.txt",
@@ -37972,6 +38877,11 @@
       "sha256": "575b28c235a475cda5cd0586af1b757c531898f7e114b35728a6ab7719147df2"
     },
     {
+      "path": "sinopsis/Mutant Year Zero Road to Eden.txt",
+      "size": 3739,
+      "sha256": "444d9382f5741d612c90619c9d5ecb0940710a188ebc75c1f49497a99cb17dda"
+    },
+    {
       "path": "sinopsis/My Cafe Manager Simulator.txt",
       "size": 1937,
       "sha256": "ff324ac4043dfa6ed92214bb26db288bb05fc2c5ac36d708b181a116736dcc32"
@@ -38092,6 +39002,11 @@
       "sha256": "2da40f59d39f6a0b43934264abc37ecd72be5cc64ca18e50de711cd9edc93469"
     },
     {
+      "path": "sinopsis/Nobody Wants to Die.txt",
+      "size": 1735,
+      "sha256": "72cc8aa79edd9b76cbc2a0633191c5d7674662093c763fca8635a6c666806394"
+    },
+    {
       "path": "sinopsis/Nocturnal 2.txt",
       "size": 599,
       "sha256": "89b50d6e5d10f71c5cb944fbb61d2737e344d54e103848b76a8d0cb7fcd665d5"
@@ -38200,6 +39115,11 @@
       "path": "sinopsis/Overthrown.txt",
       "size": 2159,
       "sha256": "c85f2375c2eb37677cdcfa39791f55dde82fde0c39a2f527f13d7bd80c218639"
+    },
+    {
+      "path": "sinopsis/Pacific Drive.txt",
+      "size": 3330,
+      "sha256": "5d848d33b66829b6caf38fa7b36df1cc87b2466256f8eb01669505beb3a9fde6"
     },
     {
       "path": "sinopsis/Painkiller Complete Pack.txt",
@@ -38495,6 +39415,11 @@
       "path": "sinopsis/Ranger’s Path National Park Simulator.txt",
       "size": 1193,
       "sha256": "bf07655833300a73dc27181f5bcd119b8e4429adeb2e1edd974da68a1be67b95"
+    },
+    {
+      "path": "sinopsis/Ravenlok.txt",
+      "size": 351,
+      "sha256": "6f523acaa9def0790094c8c891e43c9a25ea2192d90e9eec994885ee16ecb2bc"
     },
     {
       "path": "sinopsis/Ravenswatch.txt",
@@ -39057,6 +39982,11 @@
       "sha256": "a3eb6ecf8128f2259792091ae14b1538338c4e842e7e9dfb31a17177eeaf002e"
     },
     {
+      "path": "sinopsis/Spec Ops The Line.txt",
+      "size": 1175,
+      "sha256": "50a7211827f16e19ca4a1e965e63cfea8f9b2bf5281e2f4471041f1352dbe281"
+    },
+    {
       "path": "sinopsis/Spelunky 2.txt",
       "size": 3449,
       "sha256": "c64b3263d6b82d456816c220482777c77192524c923206e2e1870283ef6181b9"
@@ -39155,6 +40085,11 @@
       "path": "sinopsis/Stellaris.txt",
       "size": 851,
       "sha256": "30b3602363100b0b8b04fd102795e3b1f92f9d37372d5354ce84ab0d8ef22f87"
+    },
+    {
+      "path": "sinopsis/Still Wakes the Deep.txt",
+      "size": 1924,
+      "sha256": "69de6e4b2f21eabc30d64b4d636e477aadc7ed894b71a607cbc525448409b32d"
     },
     {
       "path": "sinopsis/Stranded Alien Dawn.txt",
@@ -39472,6 +40407,11 @@
       "sha256": "7cba120f61c9d089b48546c4624a412ed7ae08fde3a93a046387f48129badc55"
     },
     {
+      "path": "sinopsis/The Forgotten City.txt",
+      "size": 2033,
+      "sha256": "3a1d66614c4ddebabb73e656165da77b25fe28c2f730c24adb9f042733ae5825"
+    },
+    {
       "path": "sinopsis/The Genesis Order.txt",
       "size": 1176,
       "sha256": "bb3ed0df3a8ae21725474c0ded0eaf75b7abcba63f2a7ee5689c15db3bcc11cb"
@@ -39782,6 +40722,11 @@
       "sha256": "61c3322814c14427e33f31299e32a929de427050580a4aadb2f85bf8c5eb862a"
     },
     {
+      "path": "sinopsis/Tormented Souls 2.txt",
+      "size": 2123,
+      "sha256": "ada0f1cf9607e748a15d10ba29605029b115d115c61218af1b6b4ac619dfa41a"
+    },
+    {
       "path": "sinopsis/TORMENTOR.txt",
       "size": 1074,
       "sha256": "04f8f5700b113624c77d6a9854c23203473ceaa8c497af2452e711b790a0e517"
@@ -39845,6 +40790,11 @@
       "path": "sinopsis/Trakonius.txt",
       "size": 512,
       "sha256": "db493967e02467b05fb79ea06c9a2f1b2da8d5927a5fbe92ab9ae67dfcfafcd7"
+    },
+    {
+      "path": "sinopsis/Trepang2.txt",
+      "size": 1471,
+      "sha256": "6556e33a9ca7642d9eb112939d2957eeaf598ea4c0a176a2d4e7cb7dce834dc1"
     },
     {
       "path": "sinopsis/Tribute.txt",
@@ -40417,6 +41367,11 @@
       "sha256": "c96c0c6d549ccd2386cce31a06350aa7046676bade11506ada90479d03d87717"
     },
     {
+      "path": "datos/Alien Isolation.txt",
+      "size": 161,
+      "sha256": "1d3396c2ff7af0bf9bdf7c4cc240a0680398177a2ef64da6392e3a279d848d70"
+    },
+    {
       "path": "datos/Aliens Dark Descent.txt",
       "size": 205,
       "sha256": "1590cad13e8a9468de48eb603cd5b091478efa87ba24802ba0e08ba7eecad49b"
@@ -40620,6 +41575,16 @@
       "path": "datos/Avatar Frontiers of Pandora.txt",
       "size": 182,
       "sha256": "0fa8cf45867fb2b84dc45854e9b686de098ac4b0ba803fcdb6f822df622796b2"
+    },
+    {
+      "path": "datos/Avatar Legends The Fighting Game.txt",
+      "size": 194,
+      "sha256": "4f50dd8e30ce2b947e018702c5f4b44cb366625128f1aa7ae0994b2969a9e04a"
+    },
+    {
+      "path": "datos/Avatar The Last Airbender Quest for Balance.txt",
+      "size": 204,
+      "sha256": "be28442af83a7d499f2779b598b0d54f377b8e18b279a964f49640baa871d795"
     },
     {
       "path": "datos/Avowed.txt",
@@ -41192,6 +42157,11 @@
       "sha256": "4c3dd02efba501bc61eb3a1019c25436c984768fe20a175a56cfc83dc776ef14"
     },
     {
+      "path": "datos/Dark Dominion.txt",
+      "size": 190,
+      "sha256": "0f4944737092b74db33a7e4c1171cb511633ce70dbfdac64c84dd9860046b4f5"
+    },
+    {
       "path": "datos/Dark Envoy Director’s Cut.txt",
       "size": 212,
       "sha256": "46974921325cc4b2946fafa218f8657f770b78823fb7300d75e22c4fac0a51a6"
@@ -41205,6 +42175,21 @@
       "path": "datos/Dark Pgt.txt",
       "size": 177,
       "sha256": "f96682526d451679af223b8e57f368bf133a03c94baca5e3e7631fb780202866"
+    },
+    {
+      "path": "datos/Dark Souls II Scholar of the First Sin.txt",
+      "size": 183,
+      "sha256": "817bc3de7143e1ab5860e58e81ae56caac94776a7c92edd3678315b2d49d2a51"
+    },
+    {
+      "path": "datos/Dark Souls III.txt",
+      "size": 205,
+      "sha256": "97255b750d2033948fbe1a5aee64186bb8a732e9982adf95a940f5c76cfd7022"
+    },
+    {
+      "path": "datos/Dark Souls Remastered.txt",
+      "size": 221,
+      "sha256": "0600e58bdf3846793d120f3dd26d97c9e30f51159236a431d6cdbf1352801bda"
     },
     {
       "path": "datos/Darwin’s Paradox!.txt",
@@ -41312,6 +42297,11 @@
       "sha256": "763d38ee31742a37f8908bd8a5e39f6b922f45ccad74a51005c3b6c68a12afd7"
     },
     {
+      "path": "datos/Demon Slayer Kimetsu no Yaiba The Hinokami Chronicles.txt",
+      "size": 202,
+      "sha256": "6213c5d59048a6785384a277579d55e66f1dc209f34a7313162190dc576b1f33"
+    },
+    {
       "path": "datos/Demon Tides.txt",
       "size": 205,
       "sha256": "53ac07713cb9096031bd8b490a4e9485e6a2e97163d6bfcd5662ebf144f7e001"
@@ -41365,6 +42355,11 @@
       "path": "datos/Diablo II Resurrected.txt",
       "size": 205,
       "sha256": "6b1e9852a960f6d55192767bcf52fb037c88d00a0a70bc1dd978fc047dd56f91"
+    },
+    {
+      "path": "datos/Diablo III Eternal Collection.txt",
+      "size": 190,
+      "sha256": "d93b28c81c347533c5c3f28c4a51c40410e48952fa1012c0a07c22fa041f063d"
     },
     {
       "path": "datos/Dice With Death.txt",
@@ -41650,6 +42645,11 @@
       "path": "datos/Entity The Black Day.txt",
       "size": 195,
       "sha256": "d5efdbdfade1c05362fde353b91bee36ce991d84b9f6866a05655b0908c4ffdf"
+    },
+    {
+      "path": "datos/Eriksholm The Stolen Dream.txt",
+      "size": 187,
+      "sha256": "c069bac60f0596c4a0b57996737bbe9ff65a26b0ec401059c0befd910e660986"
     },
     {
       "path": "datos/Erma The Game.txt",
@@ -41942,9 +42942,19 @@
       "sha256": "9cf7eaef9adac926dd6e951633b0ad850994a706542586b26ff806ca28867a4f"
     },
     {
+      "path": "datos/Front Mission 1st Remake.txt",
+      "size": 229,
+      "sha256": "832f0bab4704e4a0f0c1bc9fdd57496d707c7b25800a4f7d75d15b916f2d1616"
+    },
+    {
       "path": "datos/Front Mission 2 Remake.txt",
       "size": 215,
       "sha256": "ae9e8427da5d4ac5dd404593b82f0542dc4b993af9ff4c4762a9f9142ad5f84c"
+    },
+    {
+      "path": "datos/Front Mission 3 Remake.txt",
+      "size": 215,
+      "sha256": "fc9a11e2c2f8ab94ec9f5ef593fc3703eef741306020763ac59c070e5e97e758"
     },
     {
       "path": "datos/Frontier Paladin.txt",
@@ -42332,6 +43342,11 @@
       "sha256": "9af3869db4271e58d8b01ce58560ed0e47fda3366e3db6d8a58fa034c86c5565"
     },
     {
+      "path": "datos/House of Lost Souls.txt",
+      "size": 175,
+      "sha256": "9a23c01b8112a21809015da16729b0f4dd60e3155ec8b6ad0b343e2106bc7ad9"
+    },
+    {
       "path": "datos/House Party.txt",
       "size": 208,
       "sha256": "b19707e331bb905739f8916f64abc99d8ed3816a0d0c88da368cea71725e2c60"
@@ -42375,6 +43390,11 @@
       "path": "datos/I Am Your Beast.txt",
       "size": 161,
       "sha256": "422a7be4af7e0c01c24b89416a2a10417dfd0b9e82834be6032a9d0f110a6377"
+    },
+    {
+      "path": "datos/Immortals Fenyx Rising.txt",
+      "size": 193,
+      "sha256": "6a2980c813d3693d2d902b3971f044983faad9a8fb057c4a96f8d58414a96970"
     },
     {
       "path": "datos/Immortals of Aveum.txt",
@@ -42495,6 +43515,11 @@
       "path": "datos/Kill It With Fire! 2.txt",
       "size": 217,
       "sha256": "b326db1c9e628f8d9bad175283ce3eebab13d89ad4363342c36a4c6faa330a28"
+    },
+    {
+      "path": "datos/Killer Frequency.txt",
+      "size": 186,
+      "sha256": "0adcb70ab2b1b8daf0b34d701d4ad086cb9ec2f24ddf727ea7f1cde6143f8890"
     },
     {
       "path": "datos/Killzone Shadow Fall.txt",
@@ -43022,6 +44047,11 @@
       "sha256": "53c368e6d1b00e2945ec7aea3df735cf87bf2b79947cac33d8e52fb02a82f196"
     },
     {
+      "path": "datos/Mutant Year Zero Road to Eden.txt",
+      "size": 203,
+      "sha256": "3f754e45791d0af50ad309236734a6eb51bfbdafce025038d5d42889fc44775e"
+    },
+    {
       "path": "datos/My Cafe Manager Simulator.txt",
       "size": 178,
       "sha256": "5ce732c50cc061723bc4cd3d7e348bf754447a26da8e3004b52078f17d1b8429"
@@ -43142,6 +44172,11 @@
       "sha256": "b93d36963f4636ab4378680b24fae73434d724986fca68c7a8db51511e1a0a6d"
     },
     {
+      "path": "datos/Nobody Wants to Die.txt",
+      "size": 191,
+      "sha256": "ba0f23ed3afd4d583b6c7c733b9697e97f10c07bcd179683948f5afa9521de89"
+    },
+    {
       "path": "datos/Nocturnal 2.txt",
       "size": 204,
       "sha256": "431d98d00f74d4622c89495acffa2a33ba9b04dc31f1c243fed13b6c1f9d2049"
@@ -43250,6 +44285,11 @@
       "path": "datos/Overthrown.txt",
       "size": 230,
       "sha256": "2635bca755833f769e257598e7e7659e2093e5971f95f414c3f4a08cb58b5b94"
+    },
+    {
+      "path": "datos/Pacific Drive.txt",
+      "size": 207,
+      "sha256": "96a285403d3a62e1f1fbfd433bd74f3a0876e5f2702c0faa6261fe5ec038e7dd"
     },
     {
       "path": "datos/Painkiller Complete Pack.txt",
@@ -43545,6 +44585,11 @@
       "path": "datos/Ranger’s Path National Park Simulator.txt",
       "size": 218,
       "sha256": "960ba02db1082af38fbb43a53a64fd0cab99dcb2efa54039fec65e21e3c2f150"
+    },
+    {
+      "path": "datos/Ravenlok.txt",
+      "size": 191,
+      "sha256": "4d8f9b04fece7402875b59ab897d4f9a50b8cad5fcf4ca8db8051612578c6f52"
     },
     {
       "path": "datos/Ravenswatch.txt",
@@ -44107,6 +45152,11 @@
       "sha256": "018948084420b0141c022e799d13602fa021398b64c8bfe9ec69fff3b347acd6"
     },
     {
+      "path": "datos/Spec Ops The Line.txt",
+      "size": 217,
+      "sha256": "17c3f65103c6652c49079f4d8c6c90fce028c51f364397da5b4931e7e85b2deb"
+    },
+    {
       "path": "datos/Spelunky 2.txt",
       "size": 203,
       "sha256": "8cf41f9dafca2a36939afdd69658128e0911b4875cfd4ae2d086be7c8a599835"
@@ -44205,6 +45255,11 @@
       "path": "datos/Stellaris.txt",
       "size": 212,
       "sha256": "46e99b1ee6015fc38516bd2d3ca29c3a7e3d02a9cc2eb8dd84c66e3b778ddb7c"
+    },
+    {
+      "path": "datos/Still Wakes the Deep.txt",
+      "size": 188,
+      "sha256": "084d001a8338e437c4985ae6fd668fd061d46b36878acb1ec9f98d14ceb91d1a"
     },
     {
       "path": "datos/Stranded Alien Dawn.txt",
@@ -44522,6 +45577,11 @@
       "sha256": "c261700f07153f8c8214d30c0bfb78c550507a6f137fe695a799013364e4da42"
     },
     {
+      "path": "datos/The Forgotten City.txt",
+      "size": 190,
+      "sha256": "6f3a4b8452062e27645010db5b17e498bcb5a747d8ff6134c4a75de307ef8807"
+    },
+    {
       "path": "datos/The Genesis Order.txt",
       "size": 176,
       "sha256": "dd91d751be5c60664d5e490f4a620ae02b60f7d6b7983690266e0c421b5c7797"
@@ -44832,6 +45892,11 @@
       "sha256": "7c296b438f00d319eda38212badcbc40df164326d5d137f2c0c5a1f2fbb0aa25"
     },
     {
+      "path": "datos/Tormented Souls 2.txt",
+      "size": 203,
+      "sha256": "7eb8696cf2dfc4cbf92e723b25bf91131cdb84426685cdb311d787e4fded6645"
+    },
+    {
       "path": "datos/TORMENTOR.txt",
       "size": 203,
       "sha256": "a93ba95796c5eb0a8d65ba7a9f543706eacda4f27aa92de89eb7107acb7de4d2"
@@ -44895,6 +45960,11 @@
       "path": "datos/Trakonius.txt",
       "size": 176,
       "sha256": "780364183df4c8645bda4afba1e0cf3c14e539ca2a834e2ade2ce24e6b3942f3"
+    },
+    {
+      "path": "datos/Trepang2.txt",
+      "size": 190,
+      "sha256": "83a250981aed7ecfd5a14588c1829bbd8e8143e3aa37228a6baa09542782407c"
     },
     {
       "path": "datos/Tribute.txt",

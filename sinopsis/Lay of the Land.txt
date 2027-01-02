@@ -1,0 +1,21 @@
+Embárcate en una aventura en un mundo peligroso y misterioso donde los incendios se propagan y queman, la arena se derrumba, y las corrientes de agua y las bolsas de gas asfixian. Oriéntese, explora el mundo y utiliza el medio ambiente en tu ventaja.
+
+¿Cómo vas a sobrevivir? ¿Utilizarás poderosas armas y armaduras de lucha cuerpo a cuerpo para atacar? ¿Quizás prefieres mantener la distancia y atacar desde las sombras? O tal vez usarás potentes hechizos y te convertirás en un maestro de las artes arcanas. La elección es tuya.
+
+Descubre muchos biomas distintos, llenos de lugares únicos y naturaleza salvaje. Explora las ruinas cubiertas de maleza o conquista un templo mortal para encontrar el tesoro que esconde dentro. Desciende por cavernas sinuosas o asciende por montañas colgantes para descubrir los secretos que hay más allá de la cresta.
+
+La generación procedural del mundo de Lay of the Land utiliza simulaciones en capas para crear paisajes naturales e interesantes que dan a cada mundo una sensación de diseño artesanal. El agua talla canales a través de valles, mientras que los caminos serpentean por el terreno, conectando los lugares de manera orgánica.
+
+Usa todo el poder de un sistema de construcción basado en vóxeles para crear cualquier cosa que se te ocurra. Desde humildes cabañas hasta majestuosos castillos, da vida a tus ideas utilizando una variedad de herramientas procedurales y elementos decorativos.
+
+El sistema de formas procedurales de Lay of the Land va mucho más allá de simples muros y techos cuadrados. Crea sin esfuerzo estructuras circulares con la herramienta de cilindro y colócales encima techos inclinados con la herramienta de cono. Eleva o baja el terreno de manera natural con las herramientas de modelado del terreno o construye caminos dibujando directamente sobre el suelo.
+
+Mejora tus creaciones con una amplia variedad de elementos prefabricados, como ventanas, vallas y mucho más. Diseña y crea tus propios elementos prefabricados personalizados para duplicar de forma rápida y fácil decoraciones o incluso estructuras enteras. Decora con una variedad de muebles como mesas, sillas, estanterías y mucho más.
+
+Aprovecha el mundo completamente destructible en enfrentamientos emergentes con una gran variedad de jefes y monstruos. Haz que el techo de una cueva se desplome sobre tus enemigos, derriba un árbol para aplastar a un monstruo peligroso o atraviesa un muro para sorprender a tus enemigos.
+
+Empuña una amplia variedad de poderosas armas mientras luchas y saqueas nuevas armas y equipamiento. Lucha cuerpo a cuerpo con una variedad de armas, ataca desde lejos con tu arsenal de armas a distancia o domina las artes arcanas para desatar poderosos hechizos sobre tus enemigos.
+
+Lay of the Land cuenta con un sistema de elaboración e interacción basado en la física. En lugar de depender solo de los menús, los objetos se colocan e interactúan con el mundo siguiendo las leyes de la física. ¿Quieres crear un hacha básica? Coloca palos, cuerdas y un pedernal sobre el suelo, y ensámblalos para obtener una herramienta funcional. ¿Necesitas cocinar algo? Basta con colocar la comida en una hoguera para que se cocine.
+
+Forja nuevas armas fundiendo minerales, creando moldes de arcilla y fundiendo piezas metálicas. Mejora tus armas para lograr mayor daño, durabilidad, velocidad de ataque y más. Dales efectos elementales especiales, incluido el fuego para quemar enemigos con el tiempo, hielo para ralentizar a tus objetivos o relámpagos para que tus ataques salten de un enemigo a otro cercano.

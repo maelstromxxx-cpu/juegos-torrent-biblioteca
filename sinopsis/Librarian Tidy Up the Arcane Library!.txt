@@ -1,0 +1,27 @@
+Sinopsis
+
+Un hada traviesa ha dejado la antaño majestuosa biblioteca en un caos absoluto. La palabra del director es ley: «¡No podéis iros hasta que los 3072 libros vuelvan a su sitio!» En el silencioso y místico archivo, comienza tu larga batalla contra la montaña de libros.
+
+【Mecánica de juego: Simulador de organización de bibliotecas】Este es un simulador de organización en primera persona ambientado en una biblioteca mágica.
+
+• Categorización: desde «Magia destructiva» y «Los viajes al otro mundo» hasta novelas románticas, usa los títulos y los diseños de las portadas como pistas para llevar una enorme colección a las secciones correctas.
+
+• Volumen enorme: con 3072 libros que organizar, la tarea puede parecer abrumadora al principio. Sin embargo, a medida que apiles cada libro, desbloquearás habilidades mágicas que aumentarán drásticamente tu eficiencia.
+
+Características principales
+
+• Satisfacción visual: Hay una alegría especial en ver cómo los libros que antes atestaban el suelo vuelven a las estanterías, dejando entrever poco a poco el suelo oculto que había debajo. A medida que el caos se transforme en un orden perfecto, experimentarás una sensación de satisfacción incomparable.
+
+• Eficiencia estratégica: ¿Cómo combinarás tus habilidades desbloqueadas? ¿En qué orden abordarás el desorden? La diversión estratégica radica en tu toma de decisiones, ya que tus tácticas pueden dar lugar a un aumento espectacular del flujo de trabajo.
+
+• Atmósfera inmersiva: El sonido ambiental de la biblioteca y la música de fondo cambian de forma dinámica; a medida que se van llenando las estanterías, la resonancia acústica se vuelve más intensa, sumergiéndote aún más en el mundo.
+
+• La estricta evaluación del director: se está supervisando tu precisión. La evaluación del director cambia en tiempo real en función de cuántas filas se «colocan correctamente en las estanterías» según las reglas. La precisión y la velocidad son las claves para conseguir una puntuación perfecta... y para escapar.
+
+【Eficiencia mediante habilidades mágicas】 A medida que avances, podrás desbloquear poderosas habilidades mágicas que te ayudarán en tu trabajo.
+
+• Reunir: un hechizo que convoca otros volúmenes de la misma serie directamente a tus manos.
+
+• Observación: Destaca otros volúmenes de la misma serie, lo que facilita su localización incluso en una pila desordenada.
+
+• Ordenación automática: un hechizo que coloca al instante los libros que tienes en las manos en las estanterías, perfectamente ordenados.

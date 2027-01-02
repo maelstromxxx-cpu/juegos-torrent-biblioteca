@@ -1,0 +1,51 @@
+Sumérjase en la nueva simulación de transporte público de Simuverse Interactive.
+
+¡Explora las tres líneas del metro más pintorescas de toda Alemania! Las líneas U1 y U3 de Berlín y la U3 de Hamburgo esperan tu visita.
+
+Adéntrate en la vida cotidiana de dos metrópolis alemanas y descubre sus atracciones más conocidas, como el Puerto de Hamburgo o el Puente de Oberbaum de Berlín.
+
+Domina varios escenarios y lleva a los pasajeros hacía su destino en tiempo y forma. Aunque, ¡deberás cuidarte de las interrupciones en el metro y otros obstáculos que pueden llegar a hacer tu trabajo más difícil!
+
+¿Estás listo para subir a bordo?
+
+Experimente el transporte público a un nuevo nivel. SubwaySim 2 ofrece un nivel de realismo y autenticidad sin parangón. Los gráficos se han mejorado aún más desde su predecesor, y se ha prestado especial atención a los vehículos, más detallados que nunca.
+
+Escenarios auténticos, climatología dinámica y el nuevo modo carrera completan la imagen realista del trabajo diario de un maquinista de metro.
+
+¡Descubre la red de metro de la capital alemana, Berlín!
+
+Transporta a tus pasajeros por dos líneas de la red de metro de Berlín, con una longitud total de 30 kilómetros y 26 estaciones únicas con todo lujo de detalles.
+
+A lo largo del recorrido, encontrarás los lugares emblemáticos de la ciudad más grande de Alemania. Gracias a la detallada recreación de rutas y alrededores, así como al motor Unreal Engine 5, ¡el Berlín virtual luce más detallado que nunca!
+
+Ponte a los mandos de dos vehículos totalmente funcionales y con todo lujo de detalles y descubre los tramos en superficie de la pista, diseñados con todo lujo de detalles, en pleno centro de la ciudad. Los vehículos incluyen el vehículo A3L, un auténtico icono de Berlín, en la edición A3L92, así como la unidad múltiple eléctrica HK.
+
+Al igual que en las estaciones, se ha prestado especial atención a cada detalle de los vehículos.
+
+Emprende tu viaje por la línea U3 de Hamburgo y asegúrate de que tus pasajeros llegan sanos y salvos de una estación a otra.
+
+20,7 kilómetros y 25 estaciones fielmente recreadas le esperan para ser descubiertas. Desde la Elbphilharmonie, la Landungsbrücken hasta la Elbpromenade, muchos lugares emblemáticos de la ciudad hanseática a lo largo de la U3 han sido recreados y ofrecen una imagen auténtica de Hamburgo.
+
+Gracias a Unreal Engine 5, el DT5, disponible en dos versiones, se ha recreado con todo lujo de detalles. La precisión de la conducción, acompañada de la exactitud de los sonidos, ofrece una visión auténtica de la vida cotidiana de un maquinista del metro de Hamburgo.
+
+Características - SubwaySim 2
+
+• Un total de 3 líneas del metro de Hamburgo y Berlín
+
+• Recorre hasta 41 km de vías recreadas con pasión, en su mayoría, desde la superficie
+
+• Visita 51 estaciones detalladas con pasajeros interactivos
+
+• Encuentra atracciones impresionantes esparcidas a lo largo del trayecto
+
+• Juega con 3 vehículos detallados a profundidad (el tipo DT5, el HK y el A3L92), con un auténtico paisaje sonoro.
+
+• Visita estaciones ferroviarias funcionales
+
+• Enfrenta desafíos con un sistema de clima dinámico
+
+• Visita entornos llenos de vida, con pasajeros, autos y trenes controlados por la inteligencia artificial
+
+• Juega en el modo carrera, con complicaciones de transporte realistas, como las demoras, señales rojas y averías.
+
+• Impresionantes gráficos gracias a Unreal Engine 5
